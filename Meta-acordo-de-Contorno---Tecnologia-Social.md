@@ -99,14 +99,16 @@ Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento 
 
 # 5. Funções básicas em um contorno
 ## 5.1 Guardiã do contorno
-A guardiã de contorno é escolhida por decisão integrativa do contorno externo. Ela é participante do contorno em que se torna guardiã e também do contorno externo.
+Ao criar um contorno interno, a guardiã desse contorno é escolhida por decisão integrativa do contorno externo. Caso seja um contorno existente e possua uma representante, então a guardiã é escolhida por decisão integrativa do contorno externo junto com a representante atual do contorno.
+
+A guardiã será participante tanto do contorno em que se torna guardiã quanto do contorno externo.
 
 Ela tem as mesmas responsabilidades descritas no contorno, além de:
   * direito de participar de decisões integrativas que envolvam o contorno externo ou o contorno que desempenha função de guardiã.
   * trazer informações do contorno externo para o contorno atual.
   * fazer checkin dos indicadores do contorno com o último resultado na frequência sugerida pelo contorno externo.
-  * compartilhar sobre o progresso dos projetos na frequência sugerida pelo contorno externo informando como isso se conecta à estratégia do círculo externo.
-  * compartilhar qualquer informação relacionada ao seu contorno ーprojetos, tarefas, etc ーquando alguém perguntar, exceto se algo for acordado como confidencial.
+  * compartilhar sobre o progresso dos projetos na frequência sugerida pelo contorno externo informando como isso se conecta à estratégia do contorno externo.
+  * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ーquando alguém perguntar, exceto se algo for acordado como confidencial.
   * compartilhar projeções sobre projetos ou tarefas quando perguntada, sem garantia com previsibilidade.
 Ela tem autoridade para: 
   * definir estratégia do contorno alinhada com a estratégia do contorno externo.
