@@ -1,4 +1,4 @@
-Veja uma aplicação do meta acordo nessa prova-de-conceito: https://coda.io/@cali/org-descentralizada
+`Veja uma aplicação do meta acordo nessa prova-de-conceito: https://coda.io/@cali/org-descentralizada`
 
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
@@ -53,7 +53,7 @@ Os projetos têm frequência de atualização sugerida pelo contorno externo. A 
 
 Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーestratégia + responsabilidades + autoridade ー que se conecta com o “por quê” ー razão de existir.
 
-## 3.5 Indicadores de prosperidade [Indicadores ]
+## 3.5 Indicadores de prosperidade
 Cada contorno possui seus próprios indicadores de prosperidade e esses indicadores podem ser compartilhados por mais de um contorno.
 
 A escolha dos indicadores é feita pelo contorno externo que criou esse contorno através de decisão integrativa.
