@@ -1,4 +1,7 @@
-`Veja uma aplicação do meta acordo nessa prova-de-conceito: https://coda.io/@cali/org-descentralizada`
+**Veja uma aplicação do meta acordo nessa prova-de-conceito:** https://coda.io/@cali/org-descentralizada
+
+***
+
 
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
