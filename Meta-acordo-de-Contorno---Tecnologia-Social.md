@@ -1,3 +1,5 @@
+Veja uma aplicação do meta acordo nessa prova-de-conceito: https://coda.io/@cali/org-descentralizada
+
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
 
@@ -69,7 +71,7 @@ A guardiã e representante do contorno externo, junto com as demais guardiãs qu
 A guardiã de um contorno tem a responsabilidade e autoridade para definir:
 * Estratégia do contorno.
 
-# 4. Acordos [Acordos ]
+# 4. Acordos
 Acordos são realizados para definir expectativas estruturais ou relacionais a serem cumpridas.
 
 Esse meta-acordo já garante uma estrutura mínima de acordos simplesmente estabelecendo os próprios contornos, criando compreensão compartilhada e dando visibilidade a muitos aspectos por vezes esquecidos em organizações. 
