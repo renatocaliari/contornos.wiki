@@ -131,11 +131,9 @@ A guardiã de um contorno tem a responsabilidade e autoridade para definir:
 * Estratégia do contorno.
 
 # 6. Acordos
-Acordos são realizados para definir expectativas estruturais ou relacionais a serem cumpridas.
+Essas regras básicas dos Contornos já garantem uma estrutura mínima de acordos simplesmente estabelecendo os próprios contornos, criando compreensão compartilhada e dando visibilidade a muitos aspectos por vezes esquecidos em organizações. 
 
-Esse meta-acordo já garante uma estrutura mínima de acordos simplesmente estabelecendo os próprios contornos, criando compreensão compartilhada e dando visibilidade a muitos aspectos por vezes esquecidos em organizações. 
-
-Ainda assim, podem existir contextos onde mais acordos sejam necessários. Crie acordos apenas quando surgirem tensões recorrentes que precisem do mesmo tipo de decisão e não tentando prever algo. 
+Ainda assim, podem existir contextos onde mais acordos sejam necessários. Crie acordos apenas quando surgirem tensões recorrentes que precisem do mesmo tipo de decisão e não tentando prever algo. Acordos são realizados para definir expectativas estruturais ou pessoais a serem cumpridas.
 
 Quanto mais acordos e mais especificidades, a tendência é ter menos flexibilidade, autonomia e espaço para adaptar a estrutura com fluidez e as pessoas florescerem.
 
