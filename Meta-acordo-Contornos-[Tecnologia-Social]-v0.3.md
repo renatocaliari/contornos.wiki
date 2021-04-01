@@ -16,7 +16,7 @@ Uma pessoa pode estar em vários contornos e um contorno pode conter várias pes
 ## 2.1 Quando criar novos contornos?
 Um contorno evita decidir a todo momento o que é necessário fazer e quem fará algo. Por isso, crie contornos quando perceber alguns padrões recorrentes para potencializar eficácia e compreensão compartilhada.
 
-Um outro critério que pode auxiliar é evitar que um contorno tenha mais de 7 pessoas, quebrando em novos contornos internos. Esse é um número sugestivo para manter reuniões ou interações próprias do contorno se mantenham eficazes.
+Um outro critério que pode auxiliar é evitar que um contorno tenha mais de 7 pessoas, quebrando em novos contornos internos. Esse é um número sugestivo para manter mais eficazes as reuniões ou interações próprias do contorno.
 
 ## 2.2 Como adaptar ou remover um contorno?
 A qualquer momento que alguém perceber que um contorno precisa ser adaptado, seja qual for o atributo, ou que não tem mais uma razão de existir própria, uma proposta pode ser feita para a realização dessa alteração ou remoção.
