@@ -2,7 +2,6 @@
 
 ***
 
-
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
 
@@ -18,6 +17,13 @@ Um contorno evita decidir a todo momento o que é necessário fazer e quem fará
 
 Um outro critério que pode auxiliar é evitar que um contorno tenha mais de 7 pessoas, quebrando em novos contornos internos. Esse é um número sugestivo para manter mais eficazes as reuniões ou interações próprias do contorno.
 
+Com o tempo pode ser necessário ou desejado criar novos contornos internos para delegar parte das responsabilidades e autoridade. 
+
+Por exemplo, um contorno com o nome “Org.Produto.Produto XPTO.Implementação de Funcionalidades” poderia criar um contorno interno chamado “Org.Produto.Produto XPTO.Implementação de Funcionalidades.Implementadora Backend”, no qual teriam responsabilidades e autoridade mais específicas.
+
+Uma mesma pessoa poderia estar no contorno “Org.Produto.Produto XPTO.Implementação de Funcionalidades.Implementadora Backend”, no contorno “Org.Produto.Produto XPTO.Implementação de Funcionalidades”, além de qualquer outro contorno dentro da estrutura organizacional. 
+
+
 ## 2.2 Como adaptar ou remover um contorno?
 A qualquer momento que alguém perceber que um contorno precisa ser adaptado, seja qual for o atributo, ou que não tem mais uma razão de existir própria, uma proposta pode ser feita para a realização dessa alteração ou remoção.
 
@@ -26,7 +32,7 @@ Para remoção de um contorno, é necessário decisão integrativa pelo contorno
 # 3. Funções básicas em um contorno
 Os contornos podem conter 3 funções básicas para mantê-lo ativo: guardiã, representante e apoiadora.
 Necessariamente, todo contorno terá uma guardiã.
-Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam apoiadoras, e se torna necessário então que alguém exerça a função de representante.
+Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam apoiadoras, e se torna necessário que alguém exerça a função de representante.
 
 ## 3.1 Guardiã do contorno
 
@@ -66,7 +72,7 @@ Uma apoiadora é participante apenas do contorno em que foi escolhida, diferente
 # 4. Alocação de pessoas em contornos
 A alocação de pessoas é diferente para cada função exercida no contorno.
 
-Uma guardiã para um novo contorno é selecionada por decisão integrativa pelo contorno externo ao novo contorno.
+Uma guardiã para um novo contorno é selecionada por decisão integrativa pelo contorno externo ao novo contorno. Caso seja um contorno já existente e possua representante, então a guardiã é escolhida por decisão integrativa do contorno externo junto com a representante atual do contorno.
 Uma representante é selecionada por decisão integrativa do próprio contorno em que ela exerce sua função.
 Uma apoiadora é selecionada por decisão integrativa entre guardiã e representante do contorno.
 
