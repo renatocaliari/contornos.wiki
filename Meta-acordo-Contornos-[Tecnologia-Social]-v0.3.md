@@ -190,7 +190,7 @@ A guardiã não tem o dever de dar ou informar alguma data de entrega específic
 
 Veja as responsabilidades da guardiã, no tópico mais acima, sobre projeções e compartilhamento de progresso.
 
-# 10 Ações pessoais
+# 10. Ações pessoais
 É previsto que possam ocorrer ações pessoais fora da estrutura, em caráter excepcional, caso essas precisem ser tomadas o quanto antes pois envolve um grande risco a um contorno, até mesmo a organização como um todo, e não há contorno que cuide dessa questão ou a pessoa do contorno não está disponível ou não há tempo para adaptar algum acordo que tenha uma restrição. 
 Ou seja, essas são ações que estão fora do escopo de algum contorno ou viola temporariamente algum aspecto da estrutura.
 
