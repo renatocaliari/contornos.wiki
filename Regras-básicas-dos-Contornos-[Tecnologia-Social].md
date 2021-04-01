@@ -1,3 +1,4 @@
+# v0.3
 **Veja uma aplicação do meta acordo nessa prova-de-conceito:** https://coda.io/@cali/org-descentralizada
 
 ***
