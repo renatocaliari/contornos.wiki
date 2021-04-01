@@ -159,8 +159,8 @@ Duas perguntas para ajudar encontrar objeções com uma proposta: é boa o sufic
 
 Se houver objeções, a pessoa que fez a proposta deve adaptá-ça para integrar as objeções. Após adaptação, é necessário consentir sobre a alteração com as pessoas no contorno.
 
-# 8. Avaliação de pessoas em contornos [Reações (Feedback) ]
-Toda guardiã, representante ou apoiadoras podem ser (re)avaliadas periodicamente. A intenção é colher reações subjetivas das pessoas com quem colabora com o seu contorno e não cair na ficção de uma avalação de desempenho objetiva.
+# 8. Avaliação de pessoas em contornos
+Toda guardiã, representante ou apoiadora pode ser (re)avaliadas periodicamente. A intenção é colher reações subjetivas das pessoas com quem colabora a respeito do que realiza em seu contorno e não cair na ficção de uma avalação de desempenho objetiva.
 
 É indicado que: 
 * as guardiãs de um contorno sejam avaliadas pelas guardiãs e representantes do contorno externo, pela representante do contorno que faz parte e pelas guardiãs e representantes dos contornos internos.
