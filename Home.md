@@ -17,7 +17,7 @@ Se você deseja ajuda para experimentar ou implementar, entre em contato comigo:
   * [2.1 Quando criar novos contornos?](#21-quando-criar-novos-contornos)
   * [2.2 Como adaptar ou remover um contorno?](#22-como-adaptar-ou-remover-um-contorno)
 - [3. Funções básicas em um contorno](#3-funções-básicas-em-um-contorno)
-  * [3.1 Guardiã do contorno](#31-guardiãs-do-contorno)
+  * [3.1 Guardiã do contorno](#31-guardiã-do-contorno)
   * [3.2 Representante do contorno](#32-representante-do-contorno)
   * [3.3 Apoiadoras do contorno](#33-apoiadoras-do-contorno)
 - [4. Alocação de pessoas em contornos](#4-alocação-de-pessoas-em-contornos)
