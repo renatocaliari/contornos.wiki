@@ -75,7 +75,7 @@ Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam apoiadora
 ## 3.1 Guardiã do contorno
 Uma guardiã é participante do contorno que foi nomeada para ser guardiã além de também participar do contorno externo ao seu.
 
-Ela tem as responsabilidades descritas no próprio contorno, por isso assumindo as responsabilidades que não estejam delegadas a algum contorno interno, além de:
+Ela tem as responsabilidades descritas no próprio contorno, por isso **assumindo as responsabilidades que não estejam delegadas a algum contorno interno**, além de:
 
   * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas.
   * trazer informações do contorno externo para todas participantes do seu contorno.
