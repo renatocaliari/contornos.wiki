@@ -1,4 +1,4 @@
-# Versão: 0.0.19
+# Versão: 0.0.20
 
 [Contornos] é um sistema com regras básicas para estruturar organizações inspirado em tecnologias sociais como [Organizações Orgânicas](https://o2.targetteal.com/), [Sociocracia](https://www.sociocracyforall.org/), [Sociocracia 3.0](https://sociocracy30.org/).
 
@@ -60,10 +60,7 @@ Um outro critério que pode auxiliar é evitar que um contorno tenha mais de 7 p
 
 Com o tempo pode ser necessário ou desejado criar novos contornos internos para delegar parte das responsabilidades e autoridade. 
 
-Por exemplo, um contorno com o nome “Org.Produto.Produto XPTO.Implementação de Funcionalidades” poderia criar um contorno interno chamado “Org.Produto.Produto XPTO.Implementação de Funcionalidades.Implementadora Backend”, no qual teriam responsabilidades e autoridade mais específicas.
-
-Uma mesma pessoa poderia estar no contorno “Org.Produto.Produto XPTO.Implementação de Funcionalidades.Implementadora Backend”, no contorno “Org.Produto.Produto XPTO.Implementação de Funcionalidades”, além de qualquer outro contorno dentro da estrutura organizacional. 
-
+Por exemplo, o contorno “Implementação de Funcionalidades” poderia criar um contorno interno chamado “Implementação Backend”, no qual teriam responsabilidades e autoridade mais específicas.
 
 ## 2.2 Como adaptar ou remover um contorno?
 A qualquer momento que alguém perceber que um contorno precisa ser adaptado, seja qual for o atributo, ou que não tem mais uma razão de existir própria, uma proposta pode ser feita para a realização dessa alteração ou remoção.
