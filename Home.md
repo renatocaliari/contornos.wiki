@@ -75,7 +75,7 @@ Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam apoiadora
 ## 3.1 Guardiã do contorno
 Uma guardiã é participante do contorno que foi nomeada para ser guardiã além de também participar do contorno externo ao seu.
 
-Ela tem as responsabilidades descritas no próprio contorno, por isso **assumindo as responsabilidades que não estejam delegadas a algum contorno interno**, além de:
+Ela tem as responsabilidades descritas no próprio contorno, além de:
 
   * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas.
   * trazer informações do contorno externo para todas participantes do seu contorno.
@@ -113,7 +113,7 @@ Uma representante é participante do contorno que foi nomeada para ser represent
 Ela pode ser escolhida por decisão integrativa, ou caso acordado, por voto da maioria das pessoas em um contorno, sendo aberto para participação da guardiã do contorno atual e das guardiãs e representantes dos contornos internos diretos.
 
 ## 3.3 Apoiadoras do contorno
-Um contorno tem apenas uma guardiã, uma representante, e também pode conter apoiadoras. As apoiadoras possuem as mesmas responsabilidades do contorno, por isso assumindo junto com a guardiã as responsabilidades que não estejam delegadas a algum contorno interno.
+Um contorno tem apenas uma guardiã, uma representante, e também pode conter apoiadoras. As apoiadoras possuem as mesmas responsabilidades do contorno.
 
 Elas são propostas pela guardiã, porém é necessário decisão integrativa entre guardiã, representante e cada pessoa nomeada para iniciar no contorno.
 
