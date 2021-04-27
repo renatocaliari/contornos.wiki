@@ -8,7 +8,8 @@ Pense nisso como um sistema organizacional enxuto 'open-source' (código aberto)
 
 Caso você deseje utilizar esse sistema, declare isso com as pessoas que também utilizarão para poder usá-lo como referência nas tomadas de decisões e desenvolvimento da organização.
 
-Se você deseja ajuda para experimentar ou implementar, entre em contato comigo: [Cali](renatocaliari.com/). 
+***
+Este sistema é mantido por Cali (Renato Caliari). Se você deseja ajuda para experimentar ou implementar, entre em contato: renatocaliari.com/. 
 
 ***
 
