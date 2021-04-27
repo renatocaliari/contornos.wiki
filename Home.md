@@ -1,4 +1,4 @@
-# Versão: 0.0.22
+# Versão: 0.0.23
 
 [Contornos] é um sistema com regras básicas para estruturar organizações inspirado em tecnologias sociais como [Organizações Orgânicas](https://o2.targetteal.com/), [Sociocracia](https://www.sociocracyforall.org/), [Sociocracia 3.0](https://sociocracy30.org/).
 
@@ -73,10 +73,16 @@ Necessariamente, todo contorno terá uma guardiã.
 Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam apoiadoras, e se torna necessário que alguém exerça a função de representante.
 
 ## 3.1 Guardiã do contorno
-Uma guardiã é participante do contorno que foi nomeada para ser guardiã além de também participar do contorno externo ao seu.
+Uma guardiã é participante do contorno que foi nomeada para ser guardiã além de também participar do contorno externo.
 
+### Razão de existir
+  * Guardar o espaço do contorno e responder pela razão de existir do contorno.
+
+### Autoridade exclusiva para controlar:
+  * estratégia do próprio contorno.
+
+### Responsabilidades
 Ela tem as responsabilidades descritas no próprio contorno, além de:
-
   * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas.
   * trazer informações do contorno externo para todas participantes do seu contorno.
   * fazer compartilhamento dos indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
@@ -86,13 +92,8 @@ Ela tem as responsabilidades descritas no próprio contorno, além de:
   * compartilhar projeções sobre projetos ou tarefas quando perguntarem, sem compromisso com data exata, a não ser se acordado de outra forma.
   * convidar e propôr pessoas para apoiar contornos internos ao seu.
 
-Razão de existir:
-  * Guardar o espaço do contorno e responder pela razão de existir do contorno.
-
-Tem autoridade exclusiva para controlar:
-  * estratégia do próprio contorno.
-
-**Não** tem autoridade para:
+### Não tem autoridade
+ **Não** tem autoridade para:
   * mudar razão de existir e responsabilidades do contorno em que está como guardiã atualmente. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e representante também fazem parte.
   * contratar ou demitir novas pessoas. 
     * Para ambos casos podem ser criados contornos específicos. Por exemplo: "Contratação de XPTO", sendo XPTO alguma especialidade ou escopo, tendo uma pessoa ou mais nesse novo contorno; ou, "Encerramento de parceria", o qual pode ter como participantes guardiãs específicas de alguns contornos para proporem, avaliarem e tomarem decisão integrativas sobre demissões, promoções e aumentos salariais, por exemplo.
@@ -104,20 +105,31 @@ Tem autoridade exclusiva para controlar:
     * Alternativas: para apoiar pessoas, experimentar contornos de “Treinamento” (para treinar pessoas em habilidades específicas de um escopo), “Apoio mútuo” (para apoio mútuo durante um período), “Escuta” (para realizar escuta quando necessário) ou "Aconselhamento" (para aconselhamento em determinado escopo ou geral). Uma pessoa na função de guardiã, pode também estar nesses outros contornos exemplificados, porém, não necessariamente. 
 
 ## 3.2 Representante do contorno
-É desejado que todo contorno que possua apoiadoras ou que tenha contornos internos, tenha também uma representante compartilhando das mesmas responsabilidades descritas no contorno, além de:
+É desejado que todo contorno que possua apoiadoras ou que tenha contornos internos, tenha também uma representante. 
+
+Além de ser participante do contorno em que foi nomeada ela automaticamente se torna participante do contorno externo.
+
+### Razão de existir
+Levar informações e outras perspectivas de dentro do contorno em que faz parte para o contorno externo.
+
+### Responsabilidades
+Uma representante compartilha das mesmas responsabilidades descritas no contorno, além de:
 * direito e dever de participar de decisões integrativas.
 * compartilhar perspectivas do contorno atual para o contorno externo.
-
-Uma representante é participante do contorno que foi nomeada para ser representante além de automaticamente se tornar participante do contorno externo.
 
 Ela pode ser escolhida por decisão integrativa, ou caso acordado, por voto da maioria das pessoas em um contorno, sendo aberto para participação da guardiã do contorno atual e das guardiãs e representantes dos contornos internos diretos.
 
 ## 3.3 Apoiadoras do contorno
-Um contorno tem apenas uma guardiã, uma representante, e também pode conter apoiadoras. As apoiadoras possuem as mesmas responsabilidades do contorno.
+Um contorno tem apenas uma guardiã, uma representante, e também pode conter apoiadoras. 
+Elas são propostas pela guardiã, porém é necessário decisão integrativa entre guardiã, representante e a própria pessoa nomeada como apoiadora.
 
-Elas são propostas pela guardiã, porém é necessário decisão integrativa entre guardiã, representante e cada pessoa nomeada para iniciar no contorno.
+Uma apoiadora é participante apenas do contorno em que foi escolhida, diferente de uma guardiã ou representante que participam também do contorno externo.
 
-Uma apoiadora é participante apenas do contorno em que foi escolhida, diferente de uma guardiã ou representante que participam também como apoiadoras do contorno externo.
+### Razão de existir
+Apoiar nas responsabilidades do contorno.
+
+### Responsabilidades
+As apoiadoras possuem as mesmas responsabilidades do contorno.
 
 # 4. Alocação de pessoas em contornos
 A alocação de pessoas é diferente dependendo da função exercida no contorno. 
