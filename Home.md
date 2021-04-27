@@ -14,8 +14,8 @@ Se você deseja ajuda para experimentar ou implementar, entre em contato comigo:
 
 - [1. Estrutura organizacional](#1-estrutura-organizacional)
 - [2. Contornos](#2-contornos)
-  * [2.1 Quando criar novos contornos?](#21-quando-criar-novos-contornos-)
-  * [2.2 Como adaptar ou remover um contorno?](#22-como-adaptar-ou-remover-um-contorno-)
+  * [2.1 Quando criar novos contornos?](#21-quando-criar-novos-contornos)
+  * [2.2 Como adaptar ou remover um contorno?](#22-como-adaptar-ou-remover-um-contorno)
 - [3. Funções básicas em um contorno](#3-fun--es-b-sicas-em-um-contorno)
   * [3.1 Guardiã do contorno](#31-guardi--do-contorno)
   * [3.2 Representante do contorno](#32-representante-do-contorno)
