@@ -130,14 +130,17 @@ Após fazerem uma decisão integrativa de nomeação, se questionem como potenci
 
 
 ## 4.1 Alocação de guardiã, representante e apoiadora
-Uma guardiã para um **novo** contorno é selecionada por decisão integrativa por todas participantes do contorno externo.
+### Guardiã
+Uma guardiã para um **novo** contorno interno é nomeada por decisão integrativa por todas participantes do contorno externo.
 
-Assim que um contorno tiver uma representante ou contornos internos, qualquer pessoa do contorno pode pedir nova nomeação para uma nova guardiã com decisão integrativa. 
-Caso seja um contorno já existente e possua representante, então a guardiã é escolhida por decisão integrativa por:
-- guardiã e representante do contorno externo. 
-- participantes do contorno atual.
+Assim que o novo contorno tiver apoiadoras ou contornos internos, qualquer pessoa do contorno pode pedir um processo de nomeação (4.2) para alocar uma nova guardiã com decisão integrativa. Nesse caso uma adaptação é feita ao processo de nomeação:
+- em vez da guardiã propôr um nome ao final do processo, a representante terá essa responsabilidade.
+- além das participantes do contorno atual, participarão também a guardiã e representante do contorno externo.
 
-Uma representante é nomeada por decisão integrativa do próprio contorno em que ela exerce sua função.
+### Representante
+Uma representante é nomeada por decisão integrativa pelas pessoas do contorno em que ela exerce sua função.
+
+### Apoiadora
 Uma apoiadora é nomeada por decisão integrativa apenas entre guardiã e representante do contorno.
 
 ## 4.2 Processo de nomeação de uma pessoa para um contorno
