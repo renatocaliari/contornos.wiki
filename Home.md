@@ -92,13 +92,15 @@ Razão de existir:
 Tem autoridade exclusiva para controlar:
   * estratégia do próprio contorno.
 
-**Não** tem responsabilidade ou autoridade para:
+**Não** tem autoridade para:
   * mudar razão de existir e responsabilidades do contorno em que está como guardiã atualmente. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e representante também fazem parte.
   * contratar ou demitir novas pessoas. 
     * Para ambos casos podem ser criados contornos específicos. Por exemplo: "Contratação de XPTO", sendo XPTO alguma especialidade ou escopo, tendo uma pessoa ou mais nesse novo contorno; ou, "Encerramento de parceria", o qual pode ter como participantes guardiãs específicas de alguns contornos para proporem, avaliarem e tomarem decisão integrativas sobre demissões, promoções e aumentos salariais, por exemplo.
   * microgerenciar ou violar autoridade de qualquer contorno, inclusive contornos internos.
-  * exigir 'reports' diretos sobre tarefas: 'reports' são compartilhamentos feitos para o próprio contorno e não para a guardiã.
-  * exigir reuniões um-para-um (1+1) com pessoas do contorno. Qualquer pessoas pode voluntariamente acordar sobre conversar com outras, sem autoridade para criar obrigatoriedade sem consentimento.
+  * exigir relatório detalhado de alguém sobre tarefas.
+    * se a intenção de alguém, inclusive a pessoa na função de guardiã, é ter atualizações, informações específicas ou projeções de algo sob demanda, ela pode perguntar a qualquer outra pessoa diretamente.
+    * se o contorno desejar, é possível criar um acordo sobre rituais de compartilhamento em grupo, seja em reuniões ou através de alguma ferramenta, determinando a frequência para ser realizado.
+  * exigir reuniões um-para-um (1+1) com pessoas do contorno. Qualquer pessoa pode voluntariamente combinar conversar com outras, sem autoridade para criar obrigatoriedade sem consentimento.
     * Alternativas: para apoiar pessoas, experimentar contornos de “Treinamento” (para treinar pessoas em habilidades específicas de um escopo), “Apoio mútuo” (para apoio mútuo durante um período), “Escuta” (para realizar escuta quando necessário) ou "Aconselhamento" (para aconselhamento em determinado escopo ou geral). Uma pessoa na função de guardiã, pode também estar nesses outros contornos exemplificados, porém, não necessariamente. 
 
 ## 3.2 Representante do contorno
