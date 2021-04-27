@@ -1,4 +1,4 @@
-# Versão: 0.0.21
+# Versão: 0.0.22
 
 [Contornos] é um sistema com regras básicas para estruturar organizações inspirado em tecnologias sociais como [Organizações Orgânicas](https://o2.targetteal.com/), [Sociocracia](https://www.sociocracyforall.org/), [Sociocracia 3.0](https://sociocracy30.org/).
 
