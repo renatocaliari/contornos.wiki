@@ -4,7 +4,7 @@
 
 Sua intenção é potencializar decisões descentralizadas alinhadas por proppósito e estratégia, transparência e fluxo de informações.
 
-Pense nisso como um sistema organizacional enxuto 'open-source' (código aberto), que permite você desenvolver novas 'funcionalidades' customizadas para o seu contexto, além de adaptar o próprio sistema, se necessário.
+Pense nisso como um sistema organizacional enxuto 'open-source' (código aberto), que permite você importar ou desenvolver 'funcionalidades' extras para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
 Caso você deseje utilizar esse sistema, declare isso com as pessoas que também utilizarão para poder usá-lo como referência nas tomadas de decisões e desenvolvimento da organização.
 
