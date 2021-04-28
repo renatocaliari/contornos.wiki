@@ -46,6 +46,8 @@ Este sistema é mantido por Cali (Renato Caliari). Se você deseja ajuda para ex
 - [7. Decisões integrativas](#7-decisões-integrativas)
 - [8. Avaliação de pessoas em contornos](#8-avaliação-de-pessoas-em-contornos)
 - [9. Tratamento de questões e pedidos por projetos e tarefas](#9-tratamento-de-questões-e-pedidos-por-projetos-e-tarefas)
+  * [9.1 Questões pessoais](#91-questões-pessoais)
+  * [9.2 Questões estruturais e operacionais](#92-questões-estruturais-e-operacionais)
 - [10. Ações pessoais](#10-ações-pessoais)
 
 ---
