@@ -178,7 +178,7 @@ Para um processo de nomeação não é necessário convergência ou consenso ini
 Esse atributo informa o motivo de um contorno existir. Os contornos são aninhados por essa razão.
 A razão de existir de um contorno é decidida pelo contorno externo através de decisão integrativa. 
 
-Em vez de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), a razão de existir aninhadas entre contornos junto com as estratégias permitem resolver boa parte do que se desejaria com metas, sem os perigos que elas trazem.
+Em vez de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), as razções de existir aninhadas entre contornos juntamente com as estratégias dos mesmos permitem resolver boa parte do que se desejaria com metas, sem os perigos que elas trazem.
 
 ## 5.2 Estratégia (’Como?’)
 A estratégia é uma declaração explícita de prioridades, práticas ou renúncias que fornecem limites de segurança para realizar o que for necessário relacionado à razão de existir.
