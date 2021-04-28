@@ -152,27 +152,24 @@ Após fazerem uma decisão integrativa de nomeação, se questionem como potenci
 ### Guardiã
 Uma guardiã para um **novo** contorno interno é nomeada por decisão integrativa por todas participantes do contorno externo.
 
-Assim que o novo contorno tiver apoiadoras ou contornos internos, qualquer pessoa do contorno pode pedir um processo de nomeação (4.2) para alocar uma nova guardiã com decisão integrativa. Nesse caso uma adaptação é feita ao processo de nomeação:
+Assim que o novo contorno tiver outras participantes, qualquer uma delas pode pedir um processo de nomeação (4.2) para alocar uma nova guardiã com decisão integrativa. Nesse caso uma adaptação é feita ao processo de nomeação:
 - em vez da guardiã propôr um nome ao final do processo, a representante terá essa responsabilidade.
 - além das participantes do contorno atual, participarão também a guardiã e representante do contorno externo.
 
 ### Representante
-Uma representante é nomeada por decisão integrativa pelas pessoas do contorno em que ela exerce sua função.
+Uma representante é nomeada por decisão integrativa pelas participantes do contorno em que ela exerce sua função.
 
 ### Apoiadora
-Uma apoiadora é nomeada por decisão integrativa entre participantes do contorno.
+Uma representante é nomeada por decisão integrativa pelas participantes do contorno em que ela exerce sua função.
 
 ## 4.2 Processo de nomeação de uma pessoa para um contorno interno
 Caberá à guardiã de um contorno decidir se deseja fazer uma proposta direta para decisão integrativa ou se desejará fazer um processo de nomeação.
 
-Para um processo de nomeação não é necessário convergência ou consenso inicial.
-
-Veja os passos para nomeação:
+Para um processo de nomeação não é necessário convergência ou consenso inicial. Veja os passos para nomeação:
 - Cada pessoa escreve em privado quem nomeia para determinado contorno e função: eu nomeio PESSOA X para preenher esse contorno como [Guardiã | Representante | Apoiadora]. Lembre a todas as pessoas que cada uma delas pode se auto nomear.
 - Rodada de anúncio das nomeações: em uma rodada, peça para cada pessoa anunciar sua nomeação e suas razões de forma breve.
 - Rodada de alterações: em uma rodada, ofereça oportunidade das pessoas mudarem sua nomeação. Se alguma pessoa alterar sua nomeação, pergunte se ela deseja compartilhar o que levou a essa mudança.
 - Proposta e decisão integrativa: a guardiã faz uma proposta levando em consideração os nomes e razões que as outras pessoas trouxeram nas nomeações. As participantes fazem uma decisão integrativa por consentimento.
-
 
 # 5. Atributos dos contornos
 ## 5.1 Razão de existir (’Por quê?’)
