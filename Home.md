@@ -1,4 +1,4 @@
-# Versão: 0.0.25
+# Versão: 0.0.26
 
 [Contornos] é uma tecnologia social com regras básicas que cuida de aspectos para distribuição de decisões em organizações e grupos, tornando explicitos os contornos de escopo e autoridade, além da forma de tomar decisões, e facilitando a adaptações locais em qualquer nível de contorno.
 
@@ -189,9 +189,9 @@ A estratégia é declarada pela guardiã do contorno. Se desejado, a guardiã po
 ## 5.3 Responsabilidades (’Como?’)
 Responsabilidades são as principais ações recorrentes que as pessoas do contorno precisam realizar. Porém, a autonomia das pessoas não está limitada por essa lista. **Elas podem e devem fazer o que for necessário para expressar a razão de existir de um contorno**, aplicando a estratégia e respeitando autoridade de outros contornos assim como os acordos.
 
-A lista de responsabilidades deixa explicita qualquer coisa que não é facilmente deduzida ao ler a razão de existir.  
+A lista de responsabilidades deixa explícita qualquer coisa que não é facilmente deduzida ao ler a razão de existir.  
 
-As responsabilidades de um contorno são decidida pelo contorno externo através de decisão integrativa.
+As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
 ## 5.4 Autoridade exclusiva (’Como?’)
 Cada contorno pode ter alguma autoridade exclusiva sobre algum artefato (material, ferramenta ou processo) ou aspecto dele que apenas esse contorno pode manipular. Qualquer pessoa de outro contorno que deseje acessar esse artefato, precisará negociar com a pessoa que está no contorno que detém essa autoridade.
