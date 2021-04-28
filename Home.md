@@ -18,7 +18,7 @@ Caso você deseje utilizar esse sistema, declare isso com as pessoas que também
 ### Contato
 Este sistema é mantido por Cali (Renato Caliari). Se você deseja ajuda para experimentar ou implementar, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
 
-***
+### Índice
 
 - [1. Estrutura organizacional](#1-estrutura-organizacional)
 - [2. Contornos](#2-contornos)
