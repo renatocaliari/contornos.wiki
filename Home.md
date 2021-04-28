@@ -1,14 +1,21 @@
-# Versão: 0.0.23
+# Versão: 0.0.24
 
-[Contornos] é um sistema com regras básicas para estruturar organizações inspirado em tecnologias sociais como [Organizações Orgânicas](https://o2.targetteal.com/), [Sociocracia](https://www.sociocracyforall.org/), [Sociocracia 3.0](https://sociocracy30.org/).
-
-Sua intenção é potencializar decisões descentralizadas alinhadas por proppósito e estratégia, transparência e fluxo de informações.
+[Contornos] é uma tecnologia social com regras básicas que cuida de aspectos para distribuição de decisões em organizações e grupos, tornando explicitos os contornos de escopo e autoridade, além da forma de tomar decisões, e facilitando a adaptações locais em qualquer nível de contorno.
 
 Pense nisso como um sistema organizacional enxuto 'open-source' (código aberto), que permite você importar ou desenvolver '[plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)' (funcionalidades extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
-Caso você deseje utilizar esse sistema, declare isso com as pessoas que também utilizarão para poder usá-lo como referência nas tomadas de decisões e desenvolvimento da organização.
+### Contexto
+A natureza, e cenários complexos em geral, se ajusta e evolui normalmente utilizando regras simples. Observe o funcionamento de enxames (animais ou insetos) e sincronização, como no caso de piscadas de vagalumes, ou [formigas criando pontes e torres](https://www.quantamagazine.org/ants-build-complex-structures-with-a-few-simple-rules-20140409/). 
 
-***
+Quanto mais as regras forem complicadas, mais difícil de se administrar algo e mais perigoso se torna, pois dá uma falsa segurança que há mais controle e causa comportamentos simplistas estúpidos. E, o contrário, quando não há qualquer limite ou acordo, também pode levar a desafios enormes com uma tendência ao caos, que quando estimulado e potencializado a se estender, mais difícil pode se tornar a colaboração e seguir uma direção em comum, e/ou uma tendência ao acúmulo de poder em pessoas mais influentes, sem uma estrutura que permita adaptar e distribuir esse poder.
+
+> Propósitos e princípios simples e claros dão origem a um comportamento complexo e inteligente. Regras e regulamentos complexos dão origem a comportamentos simples e estúpidos. — Dee Hock
+
+[Contornos] foi inspirado em tecnologias sociais como [Organizações Orgânicas](https://o2.targetteal.com/), [Sociocracia](https://www.sociocracyforall.org/), [Sociocracia 3.0](https://sociocracy30.org/), além de outras fontes e experiências.
+
+Caso você deseje utilizar esse sistema, declare isso com as pessoas que também utilizarão para poder usá-lo como referência nas tomadas de decisões e desenvolvimento da organização, além de ter uma cópia para que qualquer pessoa tenha fácil acesso.
+
+### Contato
 Este sistema é mantido por Cali (Renato Caliari). Se você deseja ajuda para experimentar ou implementar, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
 
 ***
