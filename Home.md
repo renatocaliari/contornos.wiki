@@ -1,4 +1,4 @@
-# Versão: 0.0.24
+# Versão: 0.0.25
 
 [Contornos] é uma tecnologia social com regras básicas que cuida de aspectos para distribuição de decisões em organizações e grupos, tornando explicitos os contornos de escopo e autoridade, além da forma de tomar decisões, e facilitando a adaptações locais em qualquer nível de contorno.
 
@@ -279,19 +279,27 @@ A intenção é colher reações subjetivas das pessoas com quem colabora a resp
 * as apoiadoras sejam avaliadas pela guardiã, representante e apoiadoras do contorno. 
 
 # 9. Tratamento de questões e pedidos por projetos e tarefas
-As questões são tratadas diretamente com as guardiãs do contorno em que as questões estão relacionadas. Não é uma questão pessoal, mas estrutural: qual contorno tem esse escopo?
+Há ao menos três tipos de questões: estruturais, operacionais e pessoais.
 
-Da mesma forma, isso acontece com pedidos por projetos e tarefas. Qualquer pessoa em um contorno pode realizar pedidos e tarefas para outra pessoa que está em um contorno responsável por aqueles tipos de projetos ou tarefas. 
+## 9.1 Questões pessoais
+É indicado que as pessoas tratem questões pessoais diretamente. É possível existir um contorno que ofereça escuta, aconselhamento ou mediação de conflitos.
 
-A guardiã buscará entender melhor qual é o pedido e registrará em sua lista de projetos para atender essa necessidade. Caso exista alguma objeção com o pedido, deve ser tratado com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
+## 9.2 Questões estruturais e operacionais
+Qualquer questão envolvendo estrutura (acordos, contornos, processo, etc) ou operacionais (projetos, tarefas, etc) deve ser tratada diretamente com as guardiã do contorno em que a questão está relacionada. 
+
+- Qual contorno tem esse escopo?
+
+Pedidos de projetos e tarefas são questões operacionais. Qualquer pessoa em um contorno pode realizar pedidos por projetos e tarefas para outra pessoa que está em um contorno responsável por aqueles tipos de projetos ou tarefas. 
+
+A pessoa buscará entender melhor qual é o pedido e registrará em sua lista de projetos do contorno para atender essa necessidade. Caso exista alguma objeção com o pedido, deve ser tratado com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
 
 Pergunte à pessoa: ー O que você precisa?
 Pergunte a si mesma: ー Isto está dentro de algum contorno meu ー responsabilidades, razão de existir ou autoridade? Qual?
 Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente quem tem autoridade ou responsabilidade com essa decisão?
 
-Cabe à guardiã do contorno para qual foi feito o pedido priorizar da forma que lhe convier, dado o seu contexto e estratégia, não tendo o dever de priorizar por vontade de alguém externo. É esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
+A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, dado o seu contexto e estratégia, não tendo o dever de priorizar por vontade de uma pessoa externa. Ao memso tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
 
-A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim uma projeção quando perguntada, pois a priorização dos projetos e tarefas é dinâmica, conforme necessidade contextual. Exceto caso exista algum acordo estrutural que defina um processo diferente.
+A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim uma projeção quando perguntada, pois a priorização dos projetos e tarefas é dinâmica, conforme necessidade contextual. Uma exceção é possível, caso se crie algum acordo estrutural que defina um processo diferente.
 
 Veja as responsabilidades da guardiã, no tópico mais acima, sobre projeções e compartilhamento de progresso.
 
