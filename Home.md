@@ -93,8 +93,9 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
 ### Responsabilidades
 Ela tem as responsabilidades descritas no próprio contorno, além de:
   * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas.
-  * trazer informações do contorno externo para todas participantes do seu contorno.
+  * avaliar o que é necessário realizar para que o contorno prospere.
   * fazer compartilhamento dos indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
+  * trazer informações do contorno externo para todas participantes do seu contorno.
   * definir estratégia (prioridades ou regras de priorização) do contorno mantendo alinhada com a estratégia e propósito do contorno externo.
   * compartilhar sobre o progresso dos projetos com o contorno externo, na frequência sugerida pelo contorno externo, informando como isso se conecta à estratégia e proppósito do contorno externo.
   * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
