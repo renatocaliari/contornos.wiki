@@ -1,6 +1,6 @@
 # Versão: 0.0.26
 
-![Contornos Logo](https://github.com/renatoac/contornos/blob/main/Contornos%20Logo.png)
+![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
 [Contornos] é uma tecnologia social com regras básicas que cuida de aspectos para distribuição de decisões em organizações e grupos, tornando explicitos os contornos de escopo e autoridade, além da forma de tomar decisões, e facilitando a adaptações locais em qualquer nível de contorno.
 
