@@ -1,4 +1,4 @@
-# Versão: 0.0.26
+# Versão: 0.0.27
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -190,13 +190,13 @@ A lista de responsabilidades deixa explícita qualquer coisa que não é facilme
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
 ## 5.4 Autoridade exclusiva (’Como?’)
-Cada contorno pode ter alguma autoridade exclusiva sobre algum artefato (material, ferramenta ou processo) ou aspecto dele que apenas esse contorno pode manipular. Qualquer pessoa de outro contorno que deseje acessar esse artefato, precisará negociar com a pessoa que está no contorno que detém essa autoridade.
+Cada contorno pode ter alguma autoridade exclusiva para controlar algum artefato (material, digital ou processo) ou aspecto dele. Qualquer pessoa de outro contorno que deseje manipular esse artefato, precisará pedir pela ação desejada para as pessoas do contorno que detém essa autoridade.
 
-Um contorno interno ao contorno que detém autoridade, também tem por herança a autoridade do artefato.
+Um contorno interno ao contorno que detém alguma autoridade exclusiva, também tem por herança essa autoridade.
 
-Nenhuma pessoa da organização detém autoridade sobre esses artefatos e sim o contorno em que ela faz parte. Se em algum momento ela deixa o contorno, ela perde os direitos e deveres daquele contorno.
+Nenhuma pessoa da organização detém autoridade sobre esses artefatos e sim o contorno em que ela faz parte. Se em algum momento ela deixa o contorno, ela perde a autoridade existente naquele contorno.
 
-A autoridade exlusiva sobre um artefato dentro de um contorno é decididas pelo contorno externo através de decisão integrativa.
+A autoridade exlusiva para controlar um artefato é decidida pelo contorno externo ao contorno que deseja a autoridade através de decisão integrativa.
 
 ## 5.5 Projetos (’O quê?’) ー Quadro de projetos e progresso
 É sugerido que todo contorno tenha seu próprio quadro de projetos onde possa dar visibilidade do progresso de seus projetos.
