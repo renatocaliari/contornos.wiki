@@ -1,10 +1,9 @@
 ## A ser desenvolvido
-- Distinção entre energia investida
-  - Energia que uma pessoa investe em diferentes contornos
+- Distinção entre investimento de energia em contornos
     - Foco
       > Invisto ao menos 80% do meu tempo aqui.
     - Especialidade
-      > Esta é a minha especialidade. Este papel é minha ferramenta para ganhar dinheiro. Eu tenho uma vasta experiência neste campo.
+      > Esta é a minha especialidade. É a minha ferramenta para ganhar dinheiro no mercado. Eu tenho uma vasta experiência neste campo.
     - Propósito
       > Torna meu trabalho significativo e me capacita. É minha paixão interior. Contribui para o meu propósito pessoal.
     - Desenvolvimento
