@@ -2,15 +2,19 @@
 
 ### Contornos especiais
 #### Contorno "Manutenção de Parceria"
-Contorno para contratação, encerramento de contrato e mudança de salário.
 
-Sugestão: 
-- acordo estrutural indicando quais guardiãs de contornos da organização participam desse contorno.
-- acordo estrutural que informe que as guardiãs de contornos para qual uma pessoa será contratada, participarão da decisão integrativa para contratação.
+**Razão de existir:** 
+- Cuidar de contratações, encerramentos de contratos e mudanças de salário.
 
-**A ser desenvolvido.**
+**Acordos estruturais:**
+- acordo estrutural informando quais guardiãs de contornos da organização participam desse contorno.
+- acordo estrutural informando que as decisões serão feitas por decisão integrativa.
+- acordo estrutural informando que as guardiãs de contornos que serão impactados - seja para uma contratação, encerramento de parceria ou mudança de salário, participarão da decisão integrativa.
 
-**A ser desenvolvido.**
+**Elementos de controle exclusivo:**
+- contratações
+- encerramentos de contrato
+- mudanças de salário
 
 
 #### Contorno "Aconselhamento e Treinamento"
