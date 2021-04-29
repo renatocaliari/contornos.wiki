@@ -1,7 +1,12 @@
-## A ser desenvolvido
-- Contorno de Manutenção de Parceria: encerramento de contrato, mudança de salário, etc.
-- Processo seletivo
-- Distinção entre investimento de energia em contornos
+## Em desenvolvimento.
+
+### Contorno de Manutenção de Parceria: encerramento de contrato, mudança de salário, etc.
+A ser desenvolvido.
+
+### Processo seletivo
+A ser desenvolvido.
+
+### Distinção entre investimento de energia em contornos
   - Foco
     > Invisto ao menos 80% do meu tempo aqui.
   - Especialidade
@@ -13,21 +18,21 @@
   - Voluntariado
     > Este é um contorno que não possui guardiã e me voluntario a assumir. Talvez não tenha nada a ver com minha paixão e propósito. Quero  ajudar a organização enquanto precisar ou eu puder.
   
-- Cuidado com pessoas
+### Cuidado com pessoas
   - Comunicação Não-Violenta
   - Escuta empática
   - Mediação de conflitos
 
-- Cerimônias estruturadas
+### Cerimônias estruturadas
   - Função "Facilitadora" no contorno
   - Função "Secretária" no contorno
   - Etapas intencionais em cerimônias
  
-- Fluxos
+## Fluxos
   - Fluxo para propostas e decisões
   - Fluxo para tratamento de questões
 
-- Remuneração e salários
+### Remuneração e salários
   - Remuneração baseada em tipos de contornos e tipo de energia que a pessoa investe. 
     Exemplo "foco" ou "especialidade" em contornos específicos.
   - Remuneração baseada em trilhas de progressão 'gamificada'. 
@@ -37,5 +42,3 @@
     Cada nível poderia exigir não só evidências de trabalho mas também uma permanência mínima no nível antes de aplicar para o próximo. Poderia ter medalhas que podem ser conquistadas de forma geral na organização, independente de uma trilha de progressão e que poderiam refletir um acréscimo variável na remuneração. 
     Tanto a trilha de progressão quanto as medalhas poderiam ter tempo de validade das evidência, pedindo reaplicação de tanto em tanto tempo.
   - Mistura das opções acima.
-
-
