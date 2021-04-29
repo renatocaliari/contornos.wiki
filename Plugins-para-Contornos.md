@@ -72,8 +72,7 @@ A ser desenvolvido.
   - Fluxo para tratamento de questões
 
 ## Remuneração e salários
-  - Remuneração baseada em tipos de contornos e tipo de energia que a pessoa investe. 
-    Exemplo "foco" ou "especialidade" em contornos específicos.
+  - Remuneração baseada no contorno de "foco" ou "especialidade" que uma pessoa participa.  
   - Remuneração baseada em trilhas de progressão 'gamificada'. 
     Exemplo: um contorno pode ter declarado trilhas de progressão. 
     Imagine no caso de um contorno de 'design de produto digital'. 
