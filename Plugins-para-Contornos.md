@@ -1,17 +1,27 @@
 ## Em desenvolvimento.
 
 ### Contornos especiais
-#### Contorno para Manutenção de Parceria: encerramento de contrato, mudança de salário, etc.
-A ser desenvolvido.
+#### Contorno "Manutenção de Parceria"
+Contorno para encerramento de contrato, mudança de salário, etc.
+Sugestão: ter um acordo dentro do contorno indicando quais guardiãs de contornos participam desse contorno.
 
-#### Contorno para Aconselhamento e Treinamento de habilidades
-A ser desenvolvido.
+**A ser desenvolvido.**
 
-#### Contorno para Mediação de conflitos
+#### Contorno "Aconselhamento e Treinamento"
+Contorno para aconselhar e treinar em habilidades específicas.
+
+**A ser desenvolvido.**
+
+#### Contorno "Mediação de conflitos"
 A ser desenvolvido
+
+#### Contorno "Escuta"
+Contorno com pessoas com intenção de fazer escuta empática, sem aconselhamento.
 
 ### Processo seletivo
 A ser desenvolvido.
+
+### Contorno "Apoio Mútuo"
 
 ### Distinção entre investimento de energia em contornos
   - Foco
