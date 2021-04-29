@@ -180,7 +180,7 @@ Em vez de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternat
 ## 5.2 Estratégia (’Como?’)
 A estratégia é uma declaração explícita de prioridades, práticas ou renúncias que fornecem limites de segurança para realizar o que for necessário relacionado à razão de existir.
 
-A estratégia é declarada pela guardiã do contorno. Se desejado, a guardiã pode criar um acordo para que a definição de estratégia seja através de decisão integrativa, abrindo mão do controle exclusivo deste elemento.
+A estratégia é declarada pela guardiã do contorno, **alinhada com a estratégia do contorno externo**. Se desejado, a guardiã pode criar um acordo para que a definição de estratégia seja através de decisão integrativa, abrindo mão do controle exclusivo deste elemento.
 
 ## 5.3 Responsabilidades (’Como?’)
 Responsabilidades são as principais ações recorrentes que as pessoas do contorno precisam realizar. Porém, a autonomia das pessoas não está limitada por essa lista. **Elas podem e devem fazer o que for necessário para expressar a razão de existir de um contorno**, aplicando a estratégia e respeitando o controle exclusivo de outros contornos assim como os acordos.
@@ -228,7 +228,7 @@ As participantes do contorno externo são responsáveis por decidirem de forma i
 * Frequência de atualização de progresso dos projetos.
 
 A guardiã de um contorno tem a responsabilidade para definir e controle exclusivo sobre:
-* Estratégia do contorno em que é guardiã.
+* Estratégia do contorno em que é guardiã, alinhada com a estratégia do contorno externo.
 
 As participantes do contorno juntamente com a guardiã e representante do contorno externo fazem decisão integrativa de:
 * Frequência de avaliação da guardiã do contorno.
@@ -338,7 +338,7 @@ Pergunte à pessoa: ー O que você precisa?
 Pergunte a si mesma: ー Isto está dentro de algum contorno que faço parte ー responsabilidades, razão de existir ou controle exclusivo? Qual?
 Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente quem tem controle exclusivo sobre ou responsabilidade com essa decisão?
 
-A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, dado o seu contexto e estratégia, não tendo o dever de priorizar por vontade de uma pessoa externa. Ao memso tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
+A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, levando em conta a estratégia de seu contorno, não tendo o dever de priorizar por vontade ou critério de uma pessoa externa. Ao mesmo tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
 
 A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim uma projeção quando perguntada, pois a priorização dos projetos e tarefas é dinâmica, conforme necessidade contextual. Uma exceção é possível, caso se crie algum acordo estrutural que defina um processo diferente.
 
