@@ -7,7 +7,7 @@
 - [Processo seletivo](#processo-seletivo)
 - [Distinção de investimento de energia em contornos](#distin%C3%A7%C3%A3o-de-investimento-de-energia-em-contornos)
 - [Cuidado com pessoas](#cuidado-com-pessoas)
-- [Colaboração](#cerim%C3%B4nias-estruturadas-e-poder-de-fala)
+- [Colaboração](#colabora%C3%A7%C3%A3o)
 - [Remuneração e salários](#remunera%C3%A7%C3%A3o-e-sal%C3%A1rios)
 
 ## Contornos especiais
