@@ -8,6 +8,9 @@
 - [Distinção de investimento de energia em contornos](#distin%C3%A7%C3%A3o-de-investimento-de-energia-em-contornos)
 - [Cuidado com pessoas](#cuidado-com-pessoas)
 - [Colaboração](#colabora%C3%A7%C3%A3o)
+  - [Comunicação](#comunica%C3%A7%C3%A3o)
+  - [Cerimônias](#)
+  - [Fluxos](#fluxos
 - [Remuneração e salários](#remunera%C3%A7%C3%A3o-e-sal%C3%A1rios)
 
 ## Contornos especiais
@@ -63,9 +66,12 @@ A ser desenvolvido.
 
 ## Colaboração
 
-### Cerimônias
+### Comunicação
   - Rodadas: em sentido horário (ou anti-horário), uma pessoa por vez fala.
-    - É indicado utilizar um tempo máximo acordao para cada pessoa falar. Isso evita que pessoas mais extrovertidas ou influentes usem mais tempo de fala, com ou sem intenção.
+    - É indicado utilizar um tempo máximo acordao para cada pessoa falar. Isso evita que pessoas mais extrovertidas ou influentes usem mais 
+
+### Cerimônias
+tempo de fala, com ou sem intenção.
   - Função "Facilitadora" no contorno
   - Função "Secretária" no contorno
   - Etapas intencionais em cerimônias
