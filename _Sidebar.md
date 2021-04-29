@@ -1,3 +1,3 @@
-- [[Contornos]](https://github.com/renatoac/contornos/wiki)
+- [Início](https://github.com/renatoac/contornos/wiki)
 - [Plugins para [Contornos]](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)
 - [Ferramentas digitais](https://github.com/renatoac/contornos/wiki/Ferramentas-digitais)
