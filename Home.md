@@ -1,4 +1,4 @@
-# Versão: 0.0.28
+# Versão: 0.0.30
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -226,11 +226,12 @@ As participantes do contorno externo são responsáveis por decidirem de forma i
 * Elementos de controle exclusivo.
 * Frequência de atualização de indicadores.
 * Frequência de atualização de progresso dos projetos.
-* Frequência de nomeação.
-* Frequência de avaliação com reações.
 
 A guardiã de um contorno tem a responsabilidade para definir e controle exclusivo sobre:
 * Estratégia do contorno em que é guardiã.
+
+As participantes do contorno juntamente com a guardiã e representante do contorno externo fazem decisão integrativa de:
+* Frequência de avaliação da guardiã do contorno.
 
 # 6. Acordos
 Essas regras básicas dos Contornos já garantem uma estrutura mínima de acordos simplesmente estabelecendo os próprios contornos, criando compreensão compartilhada e dando visibilidade a muitos aspectos por vezes esquecidos em organizações. 
@@ -270,19 +271,60 @@ Se houver adaptação, é necessário consentir sobre a alteração com as parti
 # 8. Avaliação de pessoas em contornos
 Toda guardiã, representante ou apoiadora será avaliada periodicamente nos contornos que preenche. 
 
-A intenção é colher reações subjetivas das pessoas com quem colabora a respeito do que realiza em seu contorno e não cair na ficção de uma [avalação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3) objetiva.
+A intenção é colher reações subjetivas das pessoas com quem colabora a respeito do que realiza em seu contorno e não cair na ficção de uma [avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3) objetiva.
 
 É indicado que: 
-* as guardiãs de um contorno sejam avaliadas pelas guardiãs e representantes do contorno externo, pela representante do contorno que faz parte e pelas guardiãs e representantes dos contornos internos.
-* as representantes sejam avaliadas pela guardiã e apoiadoras do contorno assim como pelas guardiãs e representantes dos contornos internos.
-* as apoiadoras sejam avaliadas pela guardiã, representante e apoiadoras do contorno. 
+* a guardiã e representante de um contorno sejam avaliadas pela guardiã e representante do contorno externo ao que deseja avaliação, além das participantes do contorno em que possuem a função.
+* as apoiadoras sejam avaliadas pelas participantes do contorno que desejam avaliação. 
+
+## Um processo para experimentar
+* Decida para quais contornos deseja reações.
+* Convide as pessoas indicadas acima.
+* Compartilhe as razão de existir, responsabilidades e indicadores do contorno para qual deseja avaliação.
+
+### Estágio de entendimento
+Uma rodada é feita com as perguntas abaixo, começando pela auto-avaliação da pessoa que deseja avaliação e depois pelas outras pessoas:
+
+* o que tem feito bem?
+* o que pode melhorar?
+
+### Estágio de exploração
+Dado o que foi apresentado no estágio de entendimento, descubra temas e aspectos que respondam a pergunta:
+* quais áreas para melhoria você enxerga? 
+
+As pessoas presentes respondem.
+
+Pode ser algo que a pessoa já esteja fazendo bem, mas deseja focar mais.
+
+### Estágio de brainstorming de ações
+Agora, todas juntas podem fazer um brainstorming de ações para melhoria nas áreas listadas.
+
+Como as pessoas gostariam de ver melhorias nessas áreas? Torne isso específico e factível.
+
+Isso não é uma avaliação forçada em algum nível ou número. É uma exploração para ajudar a pessoa decidir o que ela deseja como plano próprio de ação no passo seguinte.
+
+### Estágio de criação de plano de ação
+
+Agora, a pessoa que está sendo avaliada, cria uma proposta de plano de ação com as ações que explorou no passo anterior. Ela pode pedir ajuda a uma pessoa que tenha experiência nesses contornos ou alguém que ela confia.
+
+Esse plano pode ser criado durante ou após a dinâmica.
+
+### Estágio de decisão
+
+É sugerido que exista um acordo estrutural no contorno da pessoa sendo avaliada ou a nível organizacional informando quais dessas alternativas estarão em vigor:
+
+* A própria pessoa pode decidir pelo seu próprio plano de ação.
+* Realizar decisão integrativa com o contorno em que a pessoa trabalha.
+* Realizar decisão integrativa com alguém de um [contorno especial como "Mentoria"](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-mentoria).
+
+No próximo ciclo de avaliação, a pessoa compartilha seu último plano de ação e explora o que conseguiu aplicar dele.
 
 # 9. Tratamento de questões e pedidos por projetos e tarefas
 Há ao menos três tipos de questões: estruturais, operacionais e pessoais.
 
 ## 9.1 Questões pessoais
-É indicado que as pessoas tratem questões pessoais diretamente. É possível existir um contorno que ofereça escuta, aconselhamento ou mediação de conflitos.
-
+É indicado que as pessoas tratem questões pessoais diretamente. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+ 
 ## 9.2 Questões estruturais e operacionais
 Qualquer questão envolvendo estrutura (acordos, contornos, processo, etc) ou operacionais (projetos, tarefas, etc) deve ser tratada diretamente com as guardiã do contorno em que a questão está relacionada. 
 
