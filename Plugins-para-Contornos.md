@@ -67,8 +67,8 @@ A ser desenvolvido.
 ## Colaboração
 
 ### Comunicação
-  - Rodadas: em sentido horário (ou anti-horário), uma pessoa por vez fala.
-    - É indicado utilizar um tempo máximo acordao para cada pessoa falar. Isso evita que pessoas mais extrovertidas ou influentes usem mais 
+  - Rodadas: em sentido horário (ou anti-horário), uma pessoa fala por vez.
+    - É indicado utilizar um tempo máximo acordado para cada pessoa falar. Isso evita que pessoas mais extrovertidas ou influentes usem mais 
 
 ### Cerimônias
 tempo de fala, com ou sem intenção.
