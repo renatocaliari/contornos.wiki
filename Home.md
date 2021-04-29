@@ -1,4 +1,4 @@
-# Versão: 0.0.27
+# Versão: 0.0.28
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -30,7 +30,7 @@ Este sistema é mantido por Cali (Renato Caliari). Se você deseja ajuda para ex
   * [5.1 Razão de existir (’Por quê?’)](#51-razão-de-existir-por-quê)
   * [5.2 Estratégia (’Como?’)](#52-estratégia-como)
   * [5.3 Responsabilidades (’Como?’)](#53-responsabilidades-como)
-  * [5.4 Autoridade exclusiva (’Como?’)](#54-autoridade-exclusiva-como)
+  * [5.4 Elementos de controle exclusivo (’Como?’)](#54-elementos-de-controle-exclusivo-como)
   * [5.5 Projetos (’O quê?’) ー Quadro de projetos e progresso](#55-projetos-o-quê-ー-quadro-de-projetos-e-progresso)
   * [5.6 Indicadores de prosperidade](#56-indicadores-de-prosperidade)
   * [5.7 Tempo pré-determinado de atuação em um contorno](#57-tempo-pré-determinado-de-atuação-em-um-contorno)
@@ -51,7 +51,7 @@ Este sistema é mantido por Cali (Renato Caliari). Se você deseja ajuda para ex
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
 
 # 2. Contornos
-Contorno é um escopo delimitado por razão de existir, responsabilidades, autoridade exclusiva e acordos próprios.
+Contorno é um escopo delimitado por razão de existir, responsabilidades, elementos de controle exclusivo e acordos próprios.
 
 Cada contorno governa a sua própria estrutura, que pode ser alterada pela guardiã do contorno ou por decisão integrativa dependendo do contexto ー ver tópicos mais abaixo.
 
@@ -62,9 +62,9 @@ Um contorno evita decidir a todo momento o que é necessário fazer e quem fará
 
 Um outro critério que pode auxiliar é evitar que um contorno tenha mais de 7 pessoas, quebrando em novos contornos internos. Esse é um número sugestivo para manter as reuniões ou interações próprias do contorno mais eficazes.
 
-Com o tempo pode ser necessário ou desejado criar novos contornos internos para delegar parte das responsabilidades e autoridade. 
+Com o tempo pode ser necessário ou desejado criar novos contornos internos para delegar parte das responsabilidades e elementos de controle exclusivo. 
 
-Por exemplo, o contorno “Implementação de Funcionalidades” poderia criar um contorno interno chamado “Implementação Backend”, no qual teriam responsabilidades e autoridade mais específicas.
+Por exemplo, o contorno “Implementação de Funcionalidades” poderia criar um contorno interno chamado “Implementação Backend”, no qual teriam responsabilidades e elementos de controle exclusivos mais específicos.
 
 ## 2.2 Como adaptar ou remover um contorno?
 A qualquer momento que alguém perceber que um contorno precisa ser adaptado, seja qual for o atributo, ou que não tem mais uma razão de existir própria, uma proposta pode ser feita para a realização dessa alteração ou remoção.
@@ -82,7 +82,7 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
 ### Razão de existir
   * Guardar o espaço do contorno e responder pela razão de existir do contorno.
 
-### Autoridade exclusiva para controlar:
+### Elementos de controle exclusivo:
   * estratégia do próprio contorno.
 
 ### Responsabilidades
@@ -98,11 +98,11 @@ Ela tem as responsabilidades descritas no próprio contorno, além de:
   * convidar e propôr pessoas para apoiar contornos internos ao seu.
 
 ### Não tem autoridade
- **Não** tem autoridade para:
-  * mudar razão de existir e responsabilidades do contorno em que está como guardiã atualmente. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e representante também fazem parte.
-  * contratar ou demitir novas pessoas. 
-    * Para ambos casos podem ser criados contornos específicos. Por exemplo: "Contratação de XPTO", sendo XPTO alguma especialidade ou escopo, tendo uma pessoa ou mais nesse novo contorno; ou, "Encerramento de parceria", o qual pode ter como participantes guardiãs específicas de alguns contornos para proporem, avaliarem e tomarem decisão integrativas sobre demissões, promoções e aumentos salariais, por exemplo.
-  * microgerenciar ou violar autoridade de qualquer contorno, inclusive contornos internos.
+ **Não** tem autoridade para adaptar:
+  * razão de existir e responsabilidades do contorno em que está como guardiã atualmente. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e representante também fazem parte.
+  * contratação ou demissão de novas pessoas. 
+    * Para ambos casos podem ser criados contornos especiais para isso. Por exemplo: "Contratação de XPTO", sendo XPTO alguma especialidade ou escopo, tendo uma pessoa ou mais nesse novo contorno; ou, "Manutenção de parceria", o qual pode ter como participantes guardiãs específicas de alguns contornos para proporem, avaliarem e tomarem decisão integrativas sobre demissões, promoções e aumentos salariais, por exemplo.
+  * microgerenciar ou violar controle exclusivo de outro contorno, inclusive contornos internos.
   * exigir relatório detalhado de alguém sobre tarefas.
     * se a intenção de alguém, inclusive a pessoa na função de guardiã, é ter atualizações, informações específicas ou projeções de algo sob demanda, ela pode perguntar a qualquer outra pessoa diretamente.
     * se o contorno desejar, é possível criar um acordo sobre rituais de compartilhamento em grupo, seja em reuniões ou através de alguma ferramenta, determinando a frequência para ser realizado.
@@ -180,30 +180,30 @@ Em vez de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternat
 ## 5.2 Estratégia (’Como?’)
 A estratégia é uma declaração explícita de prioridades, práticas ou renúncias que fornecem limites de segurança para realizar o que for necessário relacionado à razão de existir.
 
-A estratégia é declarada pela guardiã do contorno. Se desejado, a guardiã pode criar um acordo para que a definição de estratégia seja através de decisão integrativa, abrindo mão de sua autoridade exclusiva sobre isso.
+A estratégia é declarada pela guardiã do contorno. Se desejado, a guardiã pode criar um acordo para que a definição de estratégia seja através de decisão integrativa, abrindo mão do controle exclusivo deste elemento.
 
 ## 5.3 Responsabilidades (’Como?’)
-Responsabilidades são as principais ações recorrentes que as pessoas do contorno precisam realizar. Porém, a autonomia das pessoas não está limitada por essa lista. **Elas podem e devem fazer o que for necessário para expressar a razão de existir de um contorno**, aplicando a estratégia e respeitando autoridade de outros contornos assim como os acordos.
+Responsabilidades são as principais ações recorrentes que as pessoas do contorno precisam realizar. Porém, a autonomia das pessoas não está limitada por essa lista. **Elas podem e devem fazer o que for necessário para expressar a razão de existir de um contorno**, aplicando a estratégia e respeitando o controle exclusivo de outros contornos assim como os acordos.
 
 A lista de responsabilidades deixa explícita qualquer coisa que não é facilmente deduzida ao ler a razão de existir.  
 
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
-## 5.4 Autoridade exclusiva (’Como?’)
-Cada contorno pode ter alguma autoridade exclusiva para controlar algum artefato (material, digital ou processo) ou aspecto dele. Qualquer pessoa de outro contorno que deseje manipular esse artefato, precisará pedir pela ação desejada para as pessoas do contorno que detém essa autoridade.
+## 5.4 Elementos de controle exclusivo (’Como?’)
+Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as pessoas do contorno que detém esse controle.
 
-Um contorno interno ao contorno que detém alguma autoridade exclusiva, também tem por herança essa autoridade.
+Um contorno interno ao contorno que detém controle exclusivo de algum elemento, também tem por herança esse controle.
 
-Nenhuma pessoa da organização detém autoridade sobre esses artefatos e sim o contorno em que ela faz parte. Se em algum momento ela deixa o contorno, ela perde a autoridade existente naquele contorno.
+É importante lembrar que nenhuma pessoa da organização detém controle sobre esses elementos e sim o contorno em que ela faz parte. Se em algum momento ela deixa o contorno, ela perde o controle exclusivo do elemento.
 
-A autoridade exlusiva para controlar um artefato é decidida pelo contorno externo ao contorno que deseja a autoridade através de decisão integrativa.
+Para algum contorno ter controle exclusivo sobre algum elemento é necessário decisão integrativa pelo contorno externo.
 
 ## 5.5 Projetos (’O quê?’) ー Quadro de projetos e progresso
 É sugerido que todo contorno tenha seu próprio quadro de projetos onde possa dar visibilidade do progresso de seus projetos.
 
 Os projetos têm frequência de atualização sugerida pelo contorno externo. A guardiã do contorno do projeto compartilha os principais pontos de progresso, além de referenciar como isso se conecta à estratégia do círculo externo.
 
-Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーestratégia + responsabilidades + autoridade ー que se conecta com o “por quê” ー razão de existir.
+Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーestratégia + responsabilidades + controle exclusivo ー que se conecta com o “por quê” ー razão de existir.
 
 ## 5.6 Indicadores de prosperidade
 Cada contorno possui seus próprios indicadores de prosperidade e esses indicadores podem ser compartilhados por mais de um contorno.
@@ -223,13 +223,13 @@ Cada pessoa pode ter um tempo pré-determinado de atuação em um contorno. Assi
 As participantes do contorno externo são responsáveis por decidirem de forma integrativa pelos seguintes atributos de um contorno interno direto que está em definição ou adaptação:
 * Razão de existir.
 * Responsabilidades.
-* Autoridade exclusiva.
+* Elementos de controle exclusivo.
 * Frequência de atualização de indicadores.
 * Frequência de atualização de progresso dos projetos.
 * Frequência de nomeação.
 * Frequência de avaliação com reações.
 
-A guardiã de um contorno tem a responsabilidade e autoridade para definir:
+A guardiã de um contorno tem a responsabilidade para definir e controle exclusivo sobre:
 * Estratégia do contorno em que é guardiã.
 
 # 6. Acordos
@@ -239,13 +239,13 @@ Ainda assim, podem existir contextos onde mais acordos sejam necessários. Crie 
 
 Quanto mais acordos e mais especificidades, a tendência é ter menos flexibilidade, autonomia e espaço para adaptar a estrutura com fluidez e as pessoas florescerem.
 
-Comece com a máxima de que “tudo é permitido desde que não seja explicitamente proibido” seja em algum acordo de restrição ou declaração de autoridade exclusiva de algum outro contorno” em vez do comum em outros tipos de organizações “tudo é proibido desde que seja explicitamente permitido”. 
+Comece com a máxima de que “tudo é permitido desde que não seja explicitamente proibido” em algum acordo de restrição ou declaração de controle exclusivo de algum outro contorno em vez do comum em algumas organizações de que “tudo é proibido desde que seja explicitamente permitido”. 
 
 Um acordo (ex: novo contorno) deve ser criado apenas com decisão integrativa entre a guardiã e representante do contorno atual e as guardiãs e representantes dos contornos internos.
 
-Os acordos só podem restringir ou criar expectativas dentro do seu próprio contorno, e contornos internos, e desde que não viole autoridade de outros contornos externos.
+Os acordos só podem restringir ou criar expectativas dentro do seu próprio contorno, e contornos internos, e desde que não viole o controle exclusivo de outros contornos externos.
 
-Se uma proposta de acordo também está relacionada à razão de existir, responsabilidades ou autoridade de outros contornos, é indicado que exista uma avaliação da proposta com as guardiãs e representantes desses outros contornos e seja feita uma decisão integrativa. 
+Se uma proposta de acordo também está relacionada à razão de existir, responsabilidades ou controle exclusivo de outros contornos, é indicado que exista uma avaliação da proposta com as guardiãs e representantes desses outros contornos e seja feita uma decisão integrativa. 
 
 Há dois tipos de acordos: estruturais e pessoais. Ambos podem ser adaptados, e qualquer participante do contorno pode sugerir uma proposta de modificação para uma decisão integrativa.
 
@@ -260,7 +260,7 @@ Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento 
 Uma decisão integrativa é uma decisão **em consentimento** envolvendo guardiãs e representantes dentro de um contorno onde a decisão integrativa precisa ser tomada, juntas com guardiãs e representantes dos contornos internos diretos. 
 Se uma decisão impacta outros contornos é indicado que compartilhe a proposta para reações das guardiãs e representantes dos contornos impactados, e apenas depois realizar decisão integrativa no contorno que criou a proposta.
 
-Consentimento não é questão de preferência pessoal e sim de saber se há objeções: algo que coloque em risco as propriedades do contorno ou contornos externos (razão de existir, responsabilidades, autoridade)?
+Consentimento não é questão de preferência pessoal e sim de saber se há objeções: algo que coloque em risco os atributos do contorno ou contornos externos (razão de existir, responsabilidades, controle exclusivo)?
 
 Duas perguntas para ajudar encontrar objeções com uma proposta: é boa o suficiente por agora e segura o suficiente para experimentar?
 
@@ -293,8 +293,8 @@ Pedidos de projetos e tarefas são questões operacionais. Qualquer pessoa em um
 A pessoa buscará entender melhor qual é o pedido e registrará em sua lista de projetos do contorno para atender essa necessidade. Caso exista alguma objeção com o pedido, deve ser tratado com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
 
 Pergunte à pessoa: ー O que você precisa?
-Pergunte a si mesma: ー Isto está dentro de algum contorno meu ー responsabilidades, razão de existir ou autoridade? Qual?
-Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente quem tem autoridade ou responsabilidade com essa decisão?
+Pergunte a si mesma: ー Isto está dentro de algum contorno que faço parte ー responsabilidades, razão de existir ou controle exclusivo? Qual?
+Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente quem tem controle exclusivo sobre ou responsabilidade com essa decisão?
 
 A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, dado o seu contexto e estratégia, não tendo o dever de priorizar por vontade de uma pessoa externa. Ao memso tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
 
