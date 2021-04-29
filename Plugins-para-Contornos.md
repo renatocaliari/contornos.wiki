@@ -1,7 +1,7 @@
-## Em desenvolvimento.
+# Em desenvolvimento.
 
-### Contornos especiais
-#### Contorno "Manutenção de Parceria"
+## Contornos especiais
+### Contorno "Manutenção de Parceria"
 
 **Razão de existir:** 
 - Cuidar de contratações, encerramentos de contratos e mudanças de salário.
@@ -17,23 +17,24 @@
 - mudanças de salário
 
 
-#### Contorno "Aconselhamento e Treinamento"
+### Contorno "Aconselhamento e Treinamento"
 Contorno para aconselhar e treinar em habilidades específicas.
 
 **A ser desenvolvido.**
 
-#### Contorno "Mediação de conflitos"
+### Contorno "Mediação de conflitos"
 A ser desenvolvido
 
-#### Contorno "Escuta"
+### Contorno "Escuta"
 Contorno com pessoas com intenção de fazer escuta empática, sem aconselhamento.
 
-### Processo seletivo
+## Contorno "Apoio Mútuo"
 A ser desenvolvido.
 
-### Contorno "Apoio Mútuo"
+## Processo seletivo
+A ser desenvolvido.
 
-### Distinção entre investimento de energia em contornos
+## Distinção entre investimento de energia em contornos
   - Foco
     > Invisto ao menos 80% do meu tempo aqui.
   - Especialidade
@@ -45,12 +46,12 @@ A ser desenvolvido.
   - Voluntariado
     > Este é um contorno que não possui guardiã e me voluntario a assumir. Talvez não tenha nada a ver com minha paixão e propósito. Quero  ajudar a organização enquanto precisar ou eu puder.
   
-### Cuidado com pessoas
+## Cuidado com pessoas
   - Comunicação Não-Violenta
   - Escuta empática
   - Mediação de conflitos
 
-### Cerimônias estruturadas
+## Cerimônias estruturadas
   - Função "Facilitadora" no contorno
   - Função "Secretária" no contorno
   - Etapas intencionais em cerimônias
@@ -59,7 +60,7 @@ A ser desenvolvido.
   - Fluxo para propostas e decisões
   - Fluxo para tratamento de questões
 
-### Remuneração e salários
+## Remuneração e salários
   - Remuneração baseada em tipos de contornos e tipo de energia que a pessoa investe. 
     Exemplo "foco" ou "especialidade" em contornos específicos.
   - Remuneração baseada em trilhas de progressão 'gamificada'. 
