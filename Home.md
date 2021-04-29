@@ -60,8 +60,6 @@ Uma pessoa pode estar em vários contornos e um contorno pode conter várias pes
 ## 2.1 Quando criar novos contornos?
 Um contorno evita decidir a todo momento o que é necessário fazer e quem fará algo. Por isso, crie contornos quando perceber alguns padrões recorrentes para potencializar eficácia e compreensão compartilhada.
 
-Um outro critério que pode auxiliar é evitar que um contorno tenha mais de 7 pessoas, quebrando em novos contornos internos. Esse é um número sugestivo para manter as reuniões ou interações próprias do contorno mais eficazes.
-
 Com o tempo pode ser necessário ou desejado criar novos contornos internos para delegar parte das responsabilidades e elementos de controle exclusivo. 
 
 Por exemplo, o contorno “Implementação de Funcionalidades” poderia criar um contorno interno chamado “Implementação Backend”, no qual teriam responsabilidades e elementos de controle exclusivos mais específicos.
@@ -111,7 +109,7 @@ Ela tem as responsabilidades descritas no próprio contorno, além de:
     * Se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, veja também ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
 
 ## 3.2 Representante do contorno
-É desejado que todo contorno que possua apoiadoras ou que tenha contornos internos, tenha também uma representante. 
+Todo contorno que possua apoiadoras ou que tenha contornos internos, terá também uma representante. 
 
 Além de ser participante do contorno em que foi nomeada ela automaticamente se torna participante do contorno externo.
 
@@ -127,7 +125,7 @@ Ela pode ser escolhida por decisão integrativa, ou caso acordado, por voto da m
 
 ## 3.3 Apoiadoras do contorno
 Um contorno tem apenas uma guardiã, uma representante, e também pode conter apoiadoras. 
-Elas são propostas pela guardiã, porém é necessário decisão integrativa entre guardiã, representante e a própria pessoa nomeada como apoiadora.
+Elas são propostas pela guardiã, porém é necessário decisão integrativa entre participantes do contorno.
 
 Uma apoiadora é participante apenas do contorno em que foi escolhida, diferente de uma guardiã ou representante que participam também do contorno externo.
 
@@ -183,7 +181,7 @@ A estratégia é uma declaração explícita de prioridades, práticas ou renún
 A estratégia é declarada pela guardiã do contorno, **alinhada com a estratégia do contorno externo**. Se desejado, a guardiã pode criar um acordo para que a definição de estratégia seja através de decisão integrativa, abrindo mão do controle exclusivo deste elemento.
 
 ## 5.3 Responsabilidades (’Como?’)
-Responsabilidades são as principais ações recorrentes que as pessoas do contorno precisam realizar. Porém, a autonomia das pessoas não está limitada por essa lista. **Elas podem e devem fazer o que for necessário para expressar a razão de existir de um contorno**, aplicando a estratégia e respeitando o controle exclusivo de outros contornos assim como os acordos.
+Responsabilidades são as principais ações recorrentes que as pessoas do contorno precisam realizar. Porém, a autonomia das pessoas não está limitada por essa lista. **Elas podem e devem fazer o que for necessário para expressar a razão de existir de um contorno**, sem necessidade de aprovação de outras pessoas de fora de seu contorno, aplicando a estratégia, respeitando os acordos do contorno e respeitando o controle exclusivo de outros contornos.
 
 A lista de responsabilidades deixa explícita qualquer coisa que não é facilmente deduzida ao ler a razão de existir.  
 
@@ -260,6 +258,10 @@ Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento 
 # 7. Decisões integrativas
 Uma decisão integrativa é uma decisão **em consentimento** envolvendo guardiãs e representantes dentro de um contorno onde a decisão integrativa precisa ser tomada, juntas com guardiãs e representantes dos contornos internos diretos. 
 Se uma decisão impacta outros contornos é indicado que compartilhe a proposta para reações das guardiãs e representantes dos contornos impactados, e apenas depois realizar decisão integrativa no contorno que criou a proposta.
+
+Ao criar uma proposta para decisão integrativa, evite mais do que 5 pessoas na criação dessa proposta. Para isso, faça uma decisão integrativa nomeando até no máximo 5 pessoas para criação da proposta. Para nomeação, escolha pessoas com modelos mentais, escopos e especialidades diversas.
+
+Após essa decisão, deixe que esse pequeno grupo discuta, crie a proposta e depois traga para o grupo maior tomar a decisão de forma integrativa. Isso otimiza o tempo e a colaboração.
 
 Consentimento não é questão de preferência pessoal e sim de saber se há objeções: algo que coloque em risco os atributos do contorno ou contornos externos (razão de existir, responsabilidades, controle exclusivo)?
 
