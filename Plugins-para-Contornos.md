@@ -1,4 +1,6 @@
 ## A ser desenvolvido
+- Contorno de Manutenção de Parceria: encerramento de contrato, mudança de salário, etc.
+- Processo seletivo
 - Distinção entre investimento de energia em contornos
   - Foco
     > Invisto ao menos 80% do meu tempo aqui.
