@@ -17,8 +17,8 @@
 - mudanças de salário
 
 
-### Contorno "Aconselhamento e Treinamento"
-Contorno para aconselhar e treinar em habilidades específicas.
+### Contorno "Mentoria"
+Contorno para aconselhar, direcionar e treinar em habilidades específicas.
 
 **A ser desenvolvido.**
 
