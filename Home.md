@@ -101,7 +101,7 @@ Ela tem as responsabilidades descritas no próprio contorno, além de:
  **Não** tem autoridade para adaptar:
   * razão de existir e responsabilidades do contorno em que está como guardiã atualmente. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e representante também fazem parte.
   * contratação ou demissão de novas pessoas. 
-    * Para ambos casos podem ser criados contornos especiais para isso. Por exemplo: "Contratação de XPTO", sendo XPTO alguma especialidade ou escopo, tendo uma pessoa ou mais nesse novo contorno; ou, "Manutenção de parceria", o qual pode ter como participantes guardiãs específicas de alguns contornos para proporem, avaliarem e tomarem decisão integrativas sobre demissões, promoções e aumentos salariais, por exemplo.
+    * Para ambos casos podem ser criados contornos especiais para isso. Veja mais em ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
   * microgerenciar ou violar controle exclusivo de outro contorno, inclusive contornos internos.
   * exigir relatório detalhado de alguém sobre tarefas.
     * se a intenção de alguém, inclusive a pessoa na função de guardiã, é ter atualizações, informações específicas ou projeções de algo sob demanda, ela pode perguntar a qualquer outra pessoa diretamente.
