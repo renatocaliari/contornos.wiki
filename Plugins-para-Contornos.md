@@ -7,8 +7,7 @@
 - [Processo seletivo](#processo-seletivo)
 - [Distinção de investimento de energia em contornos](#distin%C3%A7%C3%A3o-de-investimento-de-energia-em-contornos)
 - [Cuidado com pessoas](#cuidado-com-pessoas)
-- [Cerimônias estruturadas](#remunera%C3%A7%C3%A3o-e-sal%C3%A1rios)
-- [Fluxos](#fluxos)
+- [Colaboração](#cerim%C3%B4nias-estruturadas-e-poder-de-fala)
 - [Remuneração e salários](#remunera%C3%A7%C3%A3o-e-sal%C3%A1rios)
 
 ## Contornos especiais
@@ -62,14 +61,16 @@ A ser desenvolvido.
   - Escuta empática
   - Mediação de conflitos
 
-## Cerimônias estruturadas e poder de fala
+## Colaboração
+
+### Cerimônias
   - Rodadas: em sentido horário (ou anti-horário), uma pessoa por vez fala.
     - É indicado utilizar um tempo máximo acordao para cada pessoa falar. Isso evita que pessoas mais extrovertidas ou influentes usem mais tempo de fala, com ou sem intenção.
   - Função "Facilitadora" no contorno
   - Função "Secretária" no contorno
   - Etapas intencionais em cerimônias
  
-## Fluxos
+### Fluxos
   - Fluxo para propostas e decisões
   - Fluxo para tratamento de questões
 
