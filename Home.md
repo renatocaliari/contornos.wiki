@@ -6,7 +6,7 @@
 
 Pense nisso como um sistema organizacional enxuto 'open-source' (código aberto), que permite você importar ou desenvolver '[plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)' (funcionalidades extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
-[Contornos] foi inspirado em vários conceitos e experiência, além de tecnoologias sociais já existentes e validadas como [Organizações Orgânicas](https://o2.targetteal.com/), [Sociocracia](https://www.sociocracyforall.org/), [Sociocracia 3.0](https://sociocracy30.org/).
+[Contornos] foi inspirado em vários conceitos e experiência, além de tecnoologias sociais já existentes e validadas como [Sociocracia](https://www.sociocracyforall.org/), [Sociocracia 3.0](https://sociocracy30.org/) e [Organizações Orgânicas](https://o2.targetteal.com/).
 
 Caso você deseje utilizar esse sistema, declare isso com as pessoas que também utilizarão para poder usá-lo como referência nas tomadas de decisões e desenvolvimento da organização, além de ter uma cópia para que qualquer pessoa tenha fácil acesso.
 
