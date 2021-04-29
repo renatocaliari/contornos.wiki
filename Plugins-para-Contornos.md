@@ -1,17 +1,17 @@
+- [Colaboração](#colabora%C3%A7%C3%A3o)
+  - [Comunicação](#comunica%C3%A7%C3%A3o)
+  - [Cerimônias](#cerim%C3%B4nias)
+  - [Fluxos](#fluxos)
+- [Distinção de investimento de energia em contornos](#distin%C3%A7%C3%A3o-de-investimento-de-energia-em-contornos)
+- [Cuidado com pessoas](#cuidado-com-pessoas)
 - [Contornos especiais](#contornos-especiais)
   * [Contorno "Manutenção de Parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
   * [Contorno "Mentoria"](#contorno-mentoria)
   * [Contorno "Mediação de conflitos"](#contorno-media%C3%A7%C3%A3o-de-conflitos)
   * [Contorno "Escuta"](#contorno-escuta)
   * [Contorno "Apoio Mútuo"](#contorno-apoio-m%C3%BAtuo)
-- [Processo seletivo](#processo-seletivo)
-- [Distinção de investimento de energia em contornos](#distin%C3%A7%C3%A3o-de-investimento-de-energia-em-contornos)
-- [Cuidado com pessoas](#cuidado-com-pessoas)
-- [Colaboração](#colabora%C3%A7%C3%A3o)
-  - [Comunicação](#comunica%C3%A7%C3%A3o)
-  - [Cerimônias](#)
-  - [Fluxos](#fluxos
 - [Remuneração e salários](#remunera%C3%A7%C3%A3o-e-sal%C3%A1rios)
+- [Processo seletivo](#processo-seletivo)
 
 ## Contornos especiais
 ### Contorno "Manutenção de Parceria"
