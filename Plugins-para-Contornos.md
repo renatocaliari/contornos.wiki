@@ -1,7 +1,14 @@
 ## Em desenvolvimento.
 
-### Contorno de Manutenção de Parceria: encerramento de contrato, mudança de salário, etc.
+### Contornos especiais
+#### Contorno para Manutenção de Parceria: encerramento de contrato, mudança de salário, etc.
 A ser desenvolvido.
+
+#### Contorno para Aconselhamento e Treinamento de habilidades
+A ser desenvolvido.
+
+#### Contorno para Mediação de conflitos
+A ser desenvolvido
 
 ### Processo seletivo
 A ser desenvolvido.
