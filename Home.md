@@ -104,8 +104,9 @@ Ela tem as responsabilidades descritas no próprio contorno, além de:
   * exigir relatório detalhado de alguém sobre tarefas.
     * se a intenção de alguém, inclusive a pessoa na função de guardiã, é ter atualizações, informações específicas ou projeções de algo sob demanda, ela pode perguntar a qualquer outra pessoa diretamente.
     * se o contorno desejar, é possível criar um acordo sobre rituais de compartilhamento em grupo, seja em reuniões ou através de alguma ferramenta, determinando a frequência para ser realizado.
-  * exigir reuniões um-para-um (1+1) com pessoas do contorno. Qualquer pessoa pode voluntariamente combinar conversar com outras, sem autoridade para criar obrigatoriedade sem consentimento.
-    * Alternativas: para apoiar pessoas, experimentar contornos de “Treinamento” (para treinar pessoas em habilidades específicas de um escopo), “Apoio mútuo” (para apoio mútuo durante um período), “Escuta” (para realizar escuta quando necessário) ou "Aconselhamento" (para aconselhamento em determinado escopo ou geral). Uma pessoa na função de guardiã, pode também estar nesses outros contornos exemplificados, porém, não necessariamente. 
+  * **exigir** reuniões um-para-um (1+1) com pessoas do contorno. Qualquer pessoa pode voluntariamente combinar conversar com outras, sem autoridade para criar obrigatoriedade sem consentimento. As conversas podem ser sob demanda ou acordadas, voluntariaente.
+    * Além de uma conversa individual, se a intenção é saber o progresso do que está sendo feito ou direcionar sobre algo, tente utilizar algum espaço comum do contorno -- seja em reunião síncrona ou compartilhamento assíncrono em canal específico. 
+    * Se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, veja também ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
 
 ## 3.2 Representante do contorno
 É desejado que todo contorno que possua apoiadoras ou que tenha contornos internos, tenha também uma representante. 
