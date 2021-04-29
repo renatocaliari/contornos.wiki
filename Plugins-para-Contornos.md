@@ -72,11 +72,14 @@ A ser desenvolvido.
   - Fluxo para tratamento de questões
 
 ## Remuneração e salários
-  - Remuneração baseada no contorno de "foco" ou "especialidade" que uma pessoa participa.  
-  - Remuneração baseada em trilhas de progressão 'gamificada'. 
-    Exemplo: um contorno pode ter declarado trilhas de progressão. 
-    Imagine no caso de um contorno de 'design de produto digital'. 
-    As pessoas poderiam 'aplicar' para subir de nível na trilha enviando evidências que comprovem sua participação em algo prático que fez uso de habilidades deste nível. 
-    Cada nível poderia exigir não só evidências de trabalho mas também uma permanência mínima no nível antes de aplicar para o próximo. Poderia ter medalhas que podem ser conquistadas de forma geral na organização, independente de uma trilha de progressão e que poderiam refletir um acréscimo variável na remuneração. 
-    Tanto a trilha de progressão quanto as medalhas poderiam ter tempo de validade das evidência, pedindo reaplicação de tanto em tanto tempo.
-  - Mistura das opções acima.
+### Remuneração baseada no contorno de "foco" ou "especialidade" que uma pessoa participa.  
+### Remuneração baseada em trilhas de progressão 'gamificada'. 
+Exemplo: um contorno pode ter declarado trilhas de progressão. 
+Imagine no caso de um contorno de 'design de produto digital'. 
+
+As pessoas poderiam 'aplicar' para subir de nível na trilha enviando evidências que comprovem sua participação em algo prático que fez uso de habilidades deste nível. 
+
+Cada nível poderia exigir não só evidências de trabalho mas também uma permanência mínima no nível antes de aplicar para o próximo. Podem existir medalhas para ser conquistadas de forma geral na organização, independente de uma trilha de progressão e que poderiam refletir um acréscimo variável na remuneração. 
+
+Tanto a trilha de progressão quanto as medalhas poderiam ter tempo de validade das evidência, pedindo reaplicação de tanto em tanto tempo.
+### Mistura das opções acima.
