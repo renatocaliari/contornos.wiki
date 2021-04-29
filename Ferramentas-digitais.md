@@ -1,4 +1,6 @@
 Abaixo algumas ferramentas digitais que podem auxiliar na utilização de contornos:
+- [Murmur](https://www.murmur.com/) - Agree to work better together
+- [Loomio](https://www.loomio.org/) - Loomio helps your group make better decisions together
 - [Slashme](slashme.com) - A Platform for Purposeful Self-management
 - [Glassfrog](https://www.glassfrog.com/) - Clear structure, agile governance, efficient meetings.
 - [Peerdom](https://peerdom.org/) - See your organisation as you’ve never seen it before
