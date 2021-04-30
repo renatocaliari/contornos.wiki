@@ -159,6 +159,8 @@ Contorno com pessoas com intenção de fazer escuta empática, sem aconselhament
 [A ser desenvolvido]
 
 ## Remuneração e salários
+[A ser desenvolvido]
+
 ### Remuneração baseada no contorno de "foco" ou "especialidade" que uma pessoa participa.  
 ### Remuneração baseada em trilhas de progressão 'gamificada'. 
 Exemplo: um contorno pode ter declarado trilhas de progressão. 
