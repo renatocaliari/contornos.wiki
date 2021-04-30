@@ -4,7 +4,7 @@
 
 [Contornos] é uma tecnologia social com regras básicas que cuida de aspectos para distribuição de decisões em organizações e grupos, tornando explicitos os contornos de escopo e autoridade, além da forma de tomar decisões, facilitando a adaptações locais em qualquer nível de contorno.
 
-Pense nisso como um sistema operacional  enxuto 'open-source' (código aberto), que permite você importar ou desenvolver '[plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)' (funcionalidades extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
+Pense nisso como um sistema operacional  enxuto 'open-source' (código aberto), que permite você importar ou desenvolver '[Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)' (funcionalidades extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
 [Contornos] foi inspirado em vários conceitos e experiência, além de tecnoologias sociais já existentes e validadas como [Sociocracia](https://www.sociocracyforall.org/), [Sociocracia 3.0](https://sociocracy30.org/) e [Organizações Orgânicas](https://o2.targetteal.com/).
 
@@ -105,7 +105,7 @@ Ela tem as responsabilidades descritas no próprio contorno, além de:
     * se o contorno desejar, é possível criar um acordo sobre rituais de compartilhamento em grupo, seja em reuniões ou através de alguma ferramenta, determinando a frequência para ser realizado.
   * **exigir** reuniões um-para-um (1+1) com pessoas do contorno. Qualquer pessoa pode voluntariamente combinar conversar com outras, sem autoridade para criar obrigatoriedade sem consentimento. As conversas podem ser sob demanda ou acordadas, voluntariaente.
     * Além de uma conversa individual, se a intenção é saber o progresso do que está sendo feito ou direcionar sobre algo, tente utilizar algum espaço comum do contorno -- seja em reunião síncrona ou compartilhamento assíncrono em canal específico. 
-    * Se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, veja também ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+    * Se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, veja sobre ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
 
 ## 3.2 Representante do contorno
 Todo contorno que possua apoiadoras ou que tenha contornos internos, terá também uma representante. 
@@ -183,7 +183,7 @@ Qualquer pessoa pode sugerir que uma pessoa saia de um contorno, porém precisan
 Além disso, qualquer pessoa pode optar por sair de um contorno. 
 
 Caso ela não tenha mais participação em qualquer contorno ou esteja em contornos que não utilize o tempo acordado na contratação da pessoa, ela deve levar essa questão ao contorno mais externo da organização, pedindo para saber sobre contornos que ela poderia participar ou, caso seja intenção dela, pedindo para encerrar sua parceria.
-Também é possível instalar o plugin 'Aconselhamento de alocação' que cuide desse processo, ajudando a pessoa descobrir outros contornos.
+Também é possível instalar o [plugin 'Aconselhamento de Alocação'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o) que cuide desse processo, ajudando a pessoa descobrir outros contornos.
 
 # 5. Atributos dos contornos
 ## 5.1 Razão de existir (’Por quê?’)
@@ -279,7 +279,7 @@ Decisões operacionais são tomadas pela guardiã de um contorno que possui raz�
 A exceção são decisões operacionais de alto risco para as quais é sugerido decisão integrativa.
 
 # 8. Decisões integrativas para acordos
-Uma decisão integrativa, por padrão, é realizada para criação de acordos, adaptação de contornos, instalação de 'plugins' ou qualquer outro tipo de acordo. 
+Uma decisão integrativa, por padrão, é realizada para criação de acordos, adaptação de contornos, instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) ou qualquer outro tipo de acordo. 
 É uma decisão **em consentimento** envolvendo participantes do contorno onde a decisão precisa ser tomada.
  
 Se uma decisão impacta outros contornos é indicado que compartilhe a proposta para reações das pessoas dos contornos impactados, e apenas depois realizar decisão integrativa no contorno que criou a proposta.
