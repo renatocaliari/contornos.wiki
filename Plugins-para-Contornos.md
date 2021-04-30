@@ -12,6 +12,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   - [Cerimônias](#cerim%C3%B4nias)
   - [Fluxos](#fluxos)
 - [Tipo de energia em contorno](#tipo-de-energia-em-contornos)
+- [Avaliação de pessoas em contornos](#avalia%C3%A7%C3%A3o-de-pessoas-em-contornos)
 - [Cuidado com pessoas](#cuidado-com-pessoas)
 - [Contornos especiais](#contornos-especiais)
   * [Contorno "Manutenção de Parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
@@ -21,6 +22,40 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   * [Contorno "Apoio Mútuo"](#contorno-apoio-m%C3%BAtuo)
 - [Remuneração e salários](#remunera%C3%A7%C3%A3o-e-sal%C3%A1rios)
 - [Processo seletivo](#processo-seletivo)
+
+### Colaboração
+
+#### Comunicação
+  - Rodadas: em sentido horário (ou anti-horário), uma pessoa fala por vez.
+    - É indicado utilizar um tempo máximo acordado para cada pessoa falar. Isso evita que pessoas mais extrovertidas ou influentes usem mais 
+
+#### Cerimônias
+tempo de fala, com ou sem intenção.
+  - Função "Facilitadora" no contorno
+  - Função "Secretária" no contorno
+  - Etapas intencionais em cerimônias
+ 
+#### Fluxos
+  - Fluxo para propostas e decisões
+  - Fluxo para tratamento de questões
+
+### Tipo de energia em contorno
+Abaixo estão tipo de energia que uma pessoa pode ter em um contorno:
+  - Foco
+    > Invisto ao menos 80% do meu tempo aqui.
+  - Especialidade
+    > Esta é a minha especialidade. É a minha ferramenta para ganhar dinheiro no mercado. Eu tenho uma vasta experiência neste campo.
+  - Propósito
+    > Torna meu trabalho significativo e me capacita. É minha paixão interior. Contribui para o meu propósito pessoal.
+  - Desenvolvimento
+    > Participar desse contorno pode me ajudar a crescer, praticar, refletir e melhorar continuamente minhas habilidades. Este papel me ajuda a sair da minha zona de conforto e me desafiar. Pode me ajudar a explorar outros caminhos.
+  - Voluntariado
+    > Este é um contorno que não possui guardiã e me voluntario a assumir. Talvez não tenha nada a ver com minha paixão e propósito. Quero  ajudar a organização enquanto precisar ou eu puder.
+
+### Cuidado com pessoas
+  - Comunicação Não-Violenta
+  - Escuta empática
+  - Mediação de conflitos
 
 ### Avaliação de pessoas em contornos
 
@@ -74,6 +109,7 @@ Esse plano pode ser criado durante ou após a dinâmica.
 
 Na próxima avaliação, a pessoa compartilha seu último plano de ação e explora o que conseguiu aplicar dele.
 
+
 ## Contornos especiais
 ### Contorno "Manutenção de Parceria"
 
@@ -122,39 +158,6 @@ A ser desenvolvido.
 ## Processo seletivo
 A ser desenvolvido.
 
-## Tipo de energia em contorno
-Abaixo estão tipo de energia que uma pessoa pode ter em um contorno:
-  - Foco
-    > Invisto ao menos 80% do meu tempo aqui.
-  - Especialidade
-    > Esta é a minha especialidade. É a minha ferramenta para ganhar dinheiro no mercado. Eu tenho uma vasta experiência neste campo.
-  - Propósito
-    > Torna meu trabalho significativo e me capacita. É minha paixão interior. Contribui para o meu propósito pessoal.
-  - Desenvolvimento
-    > Participar desse contorno pode me ajudar a crescer, praticar, refletir e melhorar continuamente minhas habilidades. Este papel me ajuda a sair da minha zona de conforto e me desafiar. Pode me ajudar a explorar outros caminhos.
-  - Voluntariado
-    > Este é um contorno que não possui guardiã e me voluntario a assumir. Talvez não tenha nada a ver com minha paixão e propósito. Quero  ajudar a organização enquanto precisar ou eu puder.
-  
-## Cuidado com pessoas
-  - Comunicação Não-Violenta
-  - Escuta empática
-  - Mediação de conflitos
-
-## Colaboração
-
-### Comunicação
-  - Rodadas: em sentido horário (ou anti-horário), uma pessoa fala por vez.
-    - É indicado utilizar um tempo máximo acordado para cada pessoa falar. Isso evita que pessoas mais extrovertidas ou influentes usem mais 
-
-### Cerimônias
-tempo de fala, com ou sem intenção.
-  - Função "Facilitadora" no contorno
-  - Função "Secretária" no contorno
-  - Etapas intencionais em cerimônias
- 
-### Fluxos
-  - Fluxo para propostas e decisões
-  - Fluxo para tratamento de questões
 
 ## Remuneração e salários
 ### Remuneração baseada no contorno de "foco" ou "especialidade" que uma pessoa participa.  
