@@ -1,12 +1,11 @@
-# Plugins para contornos 
-## O que são plugins
+# O que são plugins
 São acordos estruturais prontos para resolver algumas necessidades não contempladas, intencionalmente, no sistema operacional Contornos.
 Um plugin pode ter dependência de outros plugins, caso seja especificado.
 
-## Como utilizar os plugins
+# Como utilizar os plugins
 Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos acordos estruturais. 
 
-## Plugins
+# Plugins
 - [Colaboração](#colabora%C3%A7%C3%A3o)
   - [Comunicação](#comunica%C3%A7%C3%A3o)
   - [Cerimônias](#cerim%C3%B4nias)
@@ -23,23 +22,23 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Remuneração e salários](#remunera%C3%A7%C3%A3o-e-sal%C3%A1rios)
 - [Processo seletivo](#processo-seletivo)
 
-### Colaboração
+## Colaboração
 
-#### Comunicação
+### Comunicação
   - Rodadas: em sentido horário (ou anti-horário), uma pessoa fala por vez.
     - É indicado utilizar um tempo máximo acordado para cada pessoa falar. Isso evita que pessoas mais extrovertidas ou influentes usem mais 
 
-#### Cerimônias
+### Cerimônias
 tempo de fala, com ou sem intenção.
   - Função "Facilitadora" no contorno
   - Função "Secretária" no contorno
   - Etapas intencionais em cerimônias
  
-#### Fluxos
+### Fluxos
   - Fluxo para propostas e decisões
   - Fluxo para tratamento de questões
 
-### Tipo de energia em contorno
+## Tipo de energia em contorno
 Abaixo estão tipo de energia que uma pessoa pode ter em um contorno:
   - Foco
     > Invisto ao menos 80% do meu tempo aqui.
@@ -57,7 +56,7 @@ Abaixo estão tipo de energia que uma pessoa pode ter em um contorno:
   - Escuta empática
   - Mediação de conflitos
 
-### Avaliação de pessoas em contornos
+## Avaliação de pessoas em contornos
 
 A intenção desse processo é reconhecer e avaliar a participação de pessoas em contornos.
 
@@ -67,18 +66,18 @@ Pessoas oferecerão reações subjetivas para uma determinada pessoa com quem co
 * a guardiã e representante de um contorno sejam avaliadas pela guardiã e representante do contorno externo ao que deseja avaliação, além das participantes do contorno em que possuem a função.
 * as apoiadoras sejam avaliadas pelas participantes do contorno que desejam avaliação. 
 
-#### Processo
+### Processo
 * Decida para quais contornos deseja reações.
 * Convide as pessoas indicadas acima.
 * Compartilhe as razão de existir, responsabilidades e indicadores do contorno para qual deseja avaliação.
 
-##### Estágio de entendimento
+#### Estágio de entendimento
 Uma rodada é feita com as perguntas abaixo, começando pela auto-avaliação da pessoa que deseja avaliação e depois pelas outras pessoas:
 
 * o que tem feito bem?
 * o que pode melhorar?
 
-##### Estágio de exploração
+#### Estágio de exploração
 Dado o que foi apresentado no estágio de entendimento, descubra temas e aspectos que respondam a pergunta:
 * quais áreas para melhoria você enxerga? 
 
@@ -86,20 +85,20 @@ As pessoas presentes respondem.
 
 Pode ser algo que a pessoa já esteja fazendo bem, mas deseja focar mais.
 
-##### Estágio de brainstorming de ações
+#### Estágio de brainstorming de ações
 Agora, todas juntas podem fazer um brainstorming de ações para melhoria nas áreas listadas.
 
 Como as pessoas gostariam de ver melhorias nessas áreas? Torne isso específico e factível.
 
 Isso não é uma avaliação forçada em algum nível ou número. É uma exploração para ajudar a pessoa decidir o que ela deseja como plano próprio de ação no passo seguinte.
 
-##### Estágio de criação de plano de ação
+#### Estágio de criação de plano de ação
 
 Agora, a pessoa que está sendo avaliada, cria uma proposta de plano de ação com as ações que explorou no passo anterior. Ela pode pedir ajuda a uma pessoa que tenha experiência nesses contornos ou alguém que ela confia.
 
 Esse plano pode ser criado durante ou após a dinâmica.
 
-##### Estágio de decisão
+#### Estágio de decisão
 
 É sugerido que exista um acordo estrutural no contorno da pessoa sendo avaliada ou a nível organizacional informando quais dessas alternativas estarão em vigor:
 
