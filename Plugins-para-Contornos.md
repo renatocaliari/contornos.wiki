@@ -12,6 +12,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   - [Fluxos](#fluxos)
 - [Tipo de energia em contorno](#tipo-de-energia-em-contornos)
 - [Cuidado com pessoas](#cuidado-com-pessoas)
+- [Mentoria de Aprendizes](#mentoria-de-aprendizes)
 - [Avaliação de pessoas em contornos](#avalia%C3%A7%C3%A3o-de-pessoas-em-contornos)
 - [Contornos especiais](#contornos-especiais)
   * [Contorno "Manutenção de Parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
