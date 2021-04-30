@@ -1,4 +1,5 @@
-# Versão: 0.1.2
+# [Versão: 0.1.2]
+-> Qualquer 'bug' (falha), entre em contato.
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
