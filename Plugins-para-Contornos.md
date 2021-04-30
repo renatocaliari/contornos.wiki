@@ -61,7 +61,7 @@ Abaixo estão tipo de energia que uma pessoa pode ter em um contorno:
 ## Mentoria de Aprendizes
 Pessoas com tipo de energia 'Desenvolvimento' precisam se aconselhar com alguma pessoa do contorno de 'Mentoria' relacionado ao seu escopo para tomadas de decisões e direcionamento.
 
-Além disso, essas pessoas precisam definir com uma frequência de encontros individuais ou em grupo com alguma pessoa de 'Mentoria'.
+Além disso, essas pessoas precisam definir uma frequência de encontros individuais ou em grupo com alguma pessoa de 'Mentoria'.
 
 **Dependência de plugins:**
 - "Contorno 'Tipo de energia'"
