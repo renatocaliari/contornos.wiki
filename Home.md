@@ -1,6 +1,4 @@
 # [Versão: 0.1.2]
-[Qualquer 'bug' (falha), entre em contato]
-
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -13,10 +11,10 @@ Pense nisso como um sistema operacional  enxuto 'open-source' (código aberto), 
 Caso você deseje utilizar esse sistema, declare isso com as pessoas que também utilizarão para poder usá-lo como referência nas tomadas de decisões e desenvolvimento da organização, além de ter uma cópia para que qualquer pessoa tenha fácil acesso.
 
 ### Contato
-Este sistema é mantido por Cali (Renato Caliari). Se você deseja ajuda para experimentar ou implementar, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
+Este sistema é mantido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Se você deseja ajuda para experimentar ou implementar, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
 
 ### Índice
-
+- [0. Versão alpha - Bugs no sistema]
 - [1. Estrutura organizacional](#1-estrutura-organizacional)
 - [2. Contornos](#2-contornos)
   * [2.1 Quando criar novos contornos?](#21-quando-criar-novos-contornos)
@@ -47,6 +45,9 @@ Este sistema é mantido por Cali (Renato Caliari). Se você deseja ajuda para ex
 - [10. Ações pessoais](#10-ações-pessoais)
 
 ---
+
+# 0. Versão alpha e bugs no sistema
+Se você encontrar qualquer 'bug' (falha), [entre em contato](renatocaliari.com/).
 
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
