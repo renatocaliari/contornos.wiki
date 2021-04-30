@@ -31,13 +31,13 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
     - É indicado utilizar um tempo máximo acordado para cada pessoa falar. Isso evita que pessoas mais extrovertidas ou influentes tenham mais tempo de fala.
 
 ### Cerimônias
-  - Função "Facilitadora" no contorno
-  - Função "Secretária" no contorno
-  - Etapas intencionais em cerimônias
+  - Função "Facilitadora" no contorno. [A ser desenvolvido]
+  - Função "Secretária" no contorno. [A ser desenvolvido]
+  - Etapas intencionais em cerimônias. [A ser desenvolvido]
  
 ### Fluxos
-  - Fluxo para propostas e decisões
-  - Fluxo para tratamento de questões
+  - Fluxo para propostas e decisões. [A ser desenvolvido]
+  - Fluxo para tratamento de questões. [A ser desenvolvido]
 
 ## Tipo de energia em contorno
 Abaixo estão tipo de energia que uma pessoa pode ter em um contorno:
@@ -143,21 +143,20 @@ Caso não descubram em conjunto algum outro contorno para participação ou não
 
 ### Contorno "Mentoria"
 Contorno para aconselhar, direcionar e treinar em habilidades específicas.
-
-A ser desenvolvido.
+[A ser desenvolvido]
 
 ### Contorno "Mediação de conflitos"
-A ser desenvolvido
+[A ser desenvolvido]
 
 ### Contorno "Escuta"
 Contorno com pessoas com intenção de fazer escuta empática, sem aconselhamento.
+[A ser desenvolvido]
 
 ### Contorno "Apoio Mútuo"
-A ser desenvolvido.
+[A ser desenvolvido]
 
 ## Processo seletivo
-A ser desenvolvido.
-
+[A ser desenvolvido]
 
 ## Remuneração e salários
 ### Remuneração baseada no contorno de "foco" ou "especialidade" que uma pessoa participa.  
