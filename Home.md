@@ -8,10 +8,13 @@ Pense nisso como um sistema operacional  enxuto 'open-source' (código aberto), 
 
 [Contornos] foi inspirado em vários conceitos e experiência, além de tecnologias sociais já existentes e validadas como [Sociocracia](https://www.sociocracyforall.org/), [Sociocracia 3.0](https://sociocracy30.org/) e [Organizações Orgânicas](https://o2.targetteal.com/).
 
-Caso você deseje utilizar esse sistema, declare isso com as pessoas que também utilizarão para poder usá-lo como referência nas tomadas de decisões e desenvolvimento da organização, além de ter uma cópia para que qualquer pessoa tenha fácil acesso.
-
 ### Contato
 Este sistema é mantido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Se você deseja ajuda para experimentar ou implementar, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
+
+### Como utilizar e iniciar
+O sistema operacional é este documento com conjunto de regras a serem aplicadas.
+
+Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizando uma [decisão integrativa](#7-decisões-integrativas) para aplicação deste acordo como sistema operacional.
 
 ### Índice
 - [0. Versão alpha - Bugs no sistema](#0-vers%C3%A3o-alpha-e-bugs-no-sistema)
