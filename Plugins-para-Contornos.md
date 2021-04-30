@@ -23,6 +23,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   * [Contorno "Apoio Mútuo"](#contorno-apoio-m%C3%BAtuo)
 - [Remuneração e salários](#remunera%C3%A7%C3%A3o-e-sal%C3%A1rios)
 - [Processo seletivo](#processo-seletivo)
+- [Processo de produto](#processo-produto)
 
 ## Colaboração
 
@@ -155,11 +156,9 @@ Contorno com pessoas com intenção de fazer escuta empática, sem aconselhament
 ### Contorno "Apoio Mútuo"
 [A ser desenvolvido]
 
-## Processo seletivo
-[A ser desenvolvido]
-
 ## Remuneração e salários
 [A ser desenvolvido]
+A remuneração pode ser por horas fixas pré-definidas na contratação, por horas registradas mensalmente sob demanda do trabalho, por projetos entregues ou resultados alcançados.
 
 ### Remuneração baseada no contorno de "foco" ou "especialidade" que uma pessoa participa.  
 ### Remuneração baseada em trilhas de progressão 'gamificada'. 
@@ -172,3 +171,9 @@ Cada nível poderia exigir não só evidências de trabalho mas também uma perm
 
 Tanto a trilha de progressão quanto as medalhas poderiam ter tempo de validade das evidência, pedindo reaplicação de tanto em tanto tempo.
 ### Mistura das opções acima.
+
+## Processo seletivo
+[A ser desenvolvido]
+
+## Processo de produto
+[A ser desenvolvido]
