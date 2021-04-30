@@ -37,7 +37,7 @@ Este sistema é mantido por Cali (Renato Caliari). Se você deseja ajuda para ex
 - [6. Acordos](#6-acordos)
   * [6.1 Estruturais](#61-estruturais)
   * [6.2 Pessoais](#62-pessoais)
-- [7. Decisões operacionais]
+- [7. Decisões operacionais](#7-decis%C3%B5es-operacionais)
 - [8. Decisões integrativas](#7-decisões-integrativas)
 - [9. Tratamento de questões e pedidos por projetos e tarefas](#9-tratamento-de-questões-e-pedidos-por-projetos-e-tarefas)
   * [9.1 Questões pessoais](#91-questões-pessoais)
@@ -274,9 +274,9 @@ Além disso, esse tipo de acordo envolve processos, protocolos ou restrições p
 Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
 # 7. Decisões operacionais
-Decisões operacionais são tomadas pela guardiã de um contorno que possui razão de existir, responsabilidade e controle exclusivo relacionados ao escopo da decisão operacional.
+Decisões operacionais são tomadas pela guardiã de um contorno que possui razão de existir, responsabilidade e controle exclusivo relacionados ao escopo da decisão operacional, sem necessidade de decisão integrativa ou colabração com outras pessoas.
 
-Decisões operacionais de alto risco podem ser tomadas como decisão integrativa, caso desejado pela guardiã.
+A exceção são decisões operacionais de alto risco para as quais é sugerido decisão integrativa.
 
 # 8. Decisões integrativas para acordos
 Uma decisão integrativa, por padrão, é realizada para criação de acordos, adaptação de contornos, instalação de 'plugins' ou qualquer outro tipo de acordo. 
