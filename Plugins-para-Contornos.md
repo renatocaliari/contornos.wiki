@@ -1,8 +1,17 @@
+# Plugins para contornos 
+## O que são plugins
+São acordos estruturais prontos para resolver algumas necessidades não contempladas, intencionalmente, no sistema operacional Contornos.
+Um plugin pode ter dependência de outros plugins, caso seja especificado.
+
+## Como utilizar os plugins
+Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos acordos estruturais. 
+
+## Índice
 - [Colaboração](#colabora%C3%A7%C3%A3o)
   - [Comunicação](#comunica%C3%A7%C3%A3o)
   - [Cerimônias](#cerim%C3%B4nias)
   - [Fluxos](#fluxos)
-- [Distinção de investimento de energia em contornos](#distin%C3%A7%C3%A3o-de-investimento-de-energia-em-contornos)
+- [Tipo de energia em contorno](#tipo-de-energia-em-contornos)
 - [Cuidado com pessoas](#cuidado-com-pessoas)
 - [Contornos especiais](#contornos-especiais)
   * [Contorno "Manutenção de Parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
@@ -12,6 +21,58 @@
   * [Contorno "Apoio Mútuo"](#contorno-apoio-m%C3%BAtuo)
 - [Remuneração e salários](#remunera%C3%A7%C3%A3o-e-sal%C3%A1rios)
 - [Processo seletivo](#processo-seletivo)
+
+## Avaliação de pessoas em contornos
+
+O intuito desse processo é reconhecer e avaliar a participação de pessoas em contornos.
+
+Pessoas oferecerão reações subjetivas para uma determinada pessoa com quem colabora a respeito da participação em determinado contorno. Queremos avaliações subjetivas para não cair na ficção de uma [avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3) objetiva.
+
+É indicado que: 
+* a guardiã e representante de um contorno sejam avaliadas pela guardiã e representante do contorno externo ao que deseja avaliação, além das participantes do contorno em que possuem a função.
+* as apoiadoras sejam avaliadas pelas participantes do contorno que desejam avaliação. 
+
+### Um processo para experimentar
+* Decida para quais contornos deseja reações.
+* Convide as pessoas indicadas acima.
+* Compartilhe as razão de existir, responsabilidades e indicadores do contorno para qual deseja avaliação.
+
+#### Estágio de entendimento
+Uma rodada é feita com as perguntas abaixo, começando pela auto-avaliação da pessoa que deseja avaliação e depois pelas outras pessoas:
+
+* o que tem feito bem?
+* o que pode melhorar?
+
+#### Estágio de exploração
+Dado o que foi apresentado no estágio de entendimento, descubra temas e aspectos que respondam a pergunta:
+* quais áreas para melhoria você enxerga? 
+
+As pessoas presentes respondem.
+
+Pode ser algo que a pessoa já esteja fazendo bem, mas deseja focar mais.
+
+#### Estágio de brainstorming de ações
+Agora, todas juntas podem fazer um brainstorming de ações para melhoria nas áreas listadas.
+
+Como as pessoas gostariam de ver melhorias nessas áreas? Torne isso específico e factível.
+
+Isso não é uma avaliação forçada em algum nível ou número. É uma exploração para ajudar a pessoa decidir o que ela deseja como plano próprio de ação no passo seguinte.
+
+#### Estágio de criação de plano de ação
+
+Agora, a pessoa que está sendo avaliada, cria uma proposta de plano de ação com as ações que explorou no passo anterior. Ela pode pedir ajuda a uma pessoa que tenha experiência nesses contornos ou alguém que ela confia.
+
+Esse plano pode ser criado durante ou após a dinâmica.
+
+#### Estágio de decisão
+
+É sugerido que exista um acordo estrutural no contorno da pessoa sendo avaliada ou a nível organizacional informando quais dessas alternativas estarão em vigor:
+
+* A própria pessoa pode decidir pelo seu próprio plano de ação.
+* Realizar decisão integrativa com o contorno em que a pessoa trabalha.
+* Realizar decisão integrativa com alguém de um [contorno especial como "Mentoria"](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-mentoria).
+
+Na próxima avaliação, a pessoa compartilha seu último plano de ação e explora o que conseguiu aplicar dele.
 
 ## Contornos especiais
 ### Contorno "Manutenção de Parceria"
@@ -29,11 +90,25 @@
 - encerramentos de contrato
 - mudanças de salário
 
+### Contorno "Aconselhamento de alocação"
+Contorno para aconselhar pessoas que desejam participar de outros contornos ou não estão mais participando de qualquer contorno.
+
+Caso não descubram em conjunto algum outro contorno para participação ou não passe na decisão dos contornos, as participantes de "Aconselhamento de alocação" combinam com o contorno de "Manutenção de parceria" para lidar com o caso.
 
 ### Contorno "Mentoria"
 Contorno para aconselhar, direcionar e treinar em habilidades específicas.
 
 **A ser desenvolvido.**
+
+### Contorno "Mentoria de Aprendizes"
+
+Pessoas com tipo de energia 'Desenvolvimento' precisam se aconselhar com alguma pessoa do contorno de 'Mentoria' relacionado ao seu escopo para tomadas de decisões e direcionamento.
+
+Além disso, essas pessoas precisam definir com uma frequência de encontros individuais ou em grupo com alguma pessoa de 'Mentoria'.
+
+**Dependências:**
+- "Contorno 'Tipo de energia'"
+- "Contorno 'Mentoria'"
 
 ### Contorno "Mediação de conflitos"
 A ser desenvolvido
@@ -47,7 +122,8 @@ A ser desenvolvido.
 ## Processo seletivo
 A ser desenvolvido.
 
-## Distinção de investimento de energia em contornos
+## Tipo de energia em contorno
+Abaixo estão tipo de energia que uma pessoa pode ter em um contorno:
   - Foco
     > Invisto ao menos 80% do meu tempo aqui.
   - Especialidade
