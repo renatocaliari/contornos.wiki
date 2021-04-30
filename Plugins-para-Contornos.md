@@ -15,6 +15,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Avaliação de pessoas em contornos](#avalia%C3%A7%C3%A3o-de-pessoas-em-contornos)
 - [Contornos especiais](#contornos-especiais)
   * [Contorno "Manutenção de Parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
+  * [Contorno "Aconselhamento de Alocação"](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o)
   * [Contorno "Mentoria"](#contorno-mentoria)
   * [Contorno "Mediação de conflitos"](#contorno-media%C3%A7%C3%A3o-de-conflitos)
   * [Contorno "Escuta"](#contorno-escuta)
@@ -55,6 +56,16 @@ Abaixo estão tipo de energia que uma pessoa pode ter em um contorno:
   - Comunicação Não-Violenta
   - Escuta empática
   - Mediação de conflitos
+
+## Mentoria de Aprendizes
+Pessoas com tipo de energia 'Desenvolvimento' precisam se aconselhar com alguma pessoa do contorno de 'Mentoria' relacionado ao seu escopo para tomadas de decisões e direcionamento.
+
+Além disso, essas pessoas precisam definir com uma frequência de encontros individuais ou em grupo com alguma pessoa de 'Mentoria'.
+
+**Dependência de plugins:**
+- "Contorno 'Tipo de energia'"
+- "Contorno 'Mentoria'"
+
 
 ## Avaliação de pessoas em contornos
 
@@ -134,16 +145,6 @@ Caso não descubram em conjunto algum outro contorno para participação ou não
 Contorno para aconselhar, direcionar e treinar em habilidades específicas.
 
 **A ser desenvolvido.**
-
-### Contorno "Mentoria de Aprendizes"
-
-Pessoas com tipo de energia 'Desenvolvimento' precisam se aconselhar com alguma pessoa do contorno de 'Mentoria' relacionado ao seu escopo para tomadas de decisões e direcionamento.
-
-Além disso, essas pessoas precisam definir com uma frequência de encontros individuais ou em grupo com alguma pessoa de 'Mentoria'.
-
-**Dependências:**
-- "Contorno 'Tipo de energia'"
-- "Contorno 'Mentoria'"
 
 ### Contorno "Mediação de conflitos"
 A ser desenvolvido
