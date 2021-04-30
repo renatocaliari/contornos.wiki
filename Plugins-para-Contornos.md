@@ -145,7 +145,7 @@ Caso não descubram em conjunto algum outro contorno para participação ou não
 ### Contorno "Mentoria"
 Contorno para aconselhar, direcionar e treinar em habilidades específicas.
 
-**A ser desenvolvido.**
+A ser desenvolvido.
 
 ### Contorno "Mediação de conflitos"
 A ser desenvolvido
