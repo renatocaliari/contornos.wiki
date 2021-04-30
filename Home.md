@@ -186,6 +186,8 @@ Caso ela não tenha mais participação em qualquer contorno ou esteja em contor
 Também é possível instalar o [plugin 'Aconselhamento de Alocação'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o) que cuide desse processo, ajudando a pessoa descobrir outros contornos.
 
 # 5. Atributos dos contornos
+Os atributos iniciais abaixo são ligados pelas perguntas 'Por quê' faremos algo? -> 'Como' faremos algo? -> 'O quê' faremos?.
+
 ## 5.1 Razão de existir (’Por quê?’)
 Esse atributo informa o motivo de um contorno existir. Os contornos são aninhados por essa razão.
 A razão de existir de um contorno é decidida pelo contorno externo através de decisão integrativa. 
