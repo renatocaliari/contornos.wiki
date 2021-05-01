@@ -1,4 +1,4 @@
-# [Versão: 0.1.3]
+# [Versão: 0.1.4]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -46,7 +46,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
     * [7.2.1 Pedidos por projetos e tarefas](#721-pedido-por-projetos-e-tarefas)
   * [7.3 Questões estruturais](#73-questões-estruturais)
 - [8. Decisões integrativas](#8-decisões-integrativas)
-- [9. Ações pessoais fora dos acordos](#10-ações-pessoais-fora-dos-acordos)
+- [9. Ações pessoais fora dos acordos](#9-ações-pessoais-fora-dos-acordos)
 
 ---
 
