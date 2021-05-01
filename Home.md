@@ -287,9 +287,9 @@ Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento 
 
 Se uma decisão é segura, reversível ou irreversível, então a guardiã do contorno toma a decisão, sem necessidade de consultar outras pessoas.
 
-Se é arriscada e reversível, então é recomendado que a guardiã do contorno tome a decisão se aconselhando com mais pessoas.
+Se é arriscada e reversível, então a guardiã do contorno tome a decisão se aconselhando com mais pessoas.
 
-Se a decisão é irreversível e arriscada, então é recomendamdo levar ao conhecimento da guardiã do contorno para ela tomar uma decisão integrativa com as demais participantes do contorno.
+Se a decisão é irreversível e arriscada, então a guardiã do contorno toma decisão integrativa com as demais participantes do contorno.
 
 # 8. Decisões integrativas para acordos
 Uma decisão integrativa, por padrão, é realizada para criação de acordos, adaptação de contornos, instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) ou qualquer outro tipo de acordo. 
