@@ -285,15 +285,11 @@ Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento 
 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisao.png)
 
-Decisão delegada: 
-- se a decisão está no escopo de algum contorno e é segura, seja reversível ou irreversível, então a guardiã do contorno toma a decisão, sem necessidade de consultar outras pessoas.
+Se uma decisão é segura, reversível ou irreversível, então a guardiã do contorno toma a decisão, sem necessidade de consultar outras pessoas.
 
-Decisão delegada e aconselhada: 
-- se não exise contorno específico para a decisão, mas é reversível e segura, então qualquer pessoa pode tomá-la, desde que se aconselhando com algumas pessoas.
-- se a decisão está no escopo de algum contorno, porém é arriscada, então é recomendado que a guardiã do contorno se aconselhe com mais pessoas.
+Se é arriscada e reversível, então é recomendado que a guardiã do contorno tome a decisão se aconselhando com mais pessoas.
 
-Decisão consentida: 
-- se a decisão é irreversível e arriscada, então é recomendamdo levar ao conhecimento do contorno que abrange o escopo para uma decisão integrativa.
+Se a decisão é irreversível e arriscada, então é recomendamdo levar ao conhecimento da guardiã do contorno para ela tomar uma decisão integrativa com as demais participantes do contorno.
 
 # 8. Decisões integrativas para acordos
 Uma decisão integrativa, por padrão, é realizada para criação de acordos, adaptação de contornos, instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) ou qualquer outro tipo de acordo. 
