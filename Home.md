@@ -286,7 +286,7 @@ Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisao.png)
 
 Se uma decisão:
-- É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas.
+- É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas. A maioria das decisões provavelmente se enquadrarão aqui.
 - É arriscada e reversível, a participante do contorno toma a decisão se aconselhando com mais pessoas.
 - É irreversível e arriscada, a participante do contorno toma a decisão integrativa com as demais participantes do contorno.
 
