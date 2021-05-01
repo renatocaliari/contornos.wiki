@@ -282,9 +282,16 @@ Além disso, esse tipo de acordo envolve processos, protocolos ou restrições p
 Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
 # 7. Decisões operacionais
-Decisões operacionais são tomadas pela guardiã de um contorno que possui razão de existir, responsabilidade e controle exclusivo relacionados ao escopo da decisão operacional, sem necessidade de decisão integrativa ou colabração com outras pessoas.
 
-A exceção são decisões operacionais de alto risco para as quais é sugerido decisão integrativa.
+![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisao.png)
+
+Decisão delegada: 
+- se a decisão está no escopo de algum contorno e é segura, seja reversível ou irreversível, então a guardiã do contorno toma a decisão, sem necessidade de consultar outras pessoas.
+Decisão delegada e aconselhada: 
+- se não exise contorno específico para a decisão, mas é reversível e segura, então qualquer pessoa pode tomá-la, desde que se aconselhando com algumas pessoas.
+- se a decisão está no escopo de algum contorno, porém é arriscada, então é recomendado que a guardiã do contorno se aconselhe com mais pessoas.
+Decisão consentida: 
+- se a decisão é irreversível e arriscada, então é recomendamdo levar ao conhecimento do contorno que abrange o escopo para uma decisão integrativa.
 
 # 8. Decisões integrativas para acordos
 Uma decisão integrativa, por padrão, é realizada para criação de acordos, adaptação de contornos, instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) ou qualquer outro tipo de acordo. 
