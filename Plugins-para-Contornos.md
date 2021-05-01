@@ -10,7 +10,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   - [Comunicação](#comunica%C3%A7%C3%A3o)
   - [Cerimônias](#cerim%C3%B4nias)
   - [Fluxos](#fluxos)
-- [Tipo de energia em contorno](#tipo-de-energia-em-contornos)
+- [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Cuidado com pessoas](#cuidado-com-pessoas)
 - [Mentoria de Aprendizes](#mentoria-de-aprendizes)
 - [Avaliação de pessoas em contornos](#avalia%C3%A7%C3%A3o-de-pessoas-em-contornos)
@@ -64,7 +64,7 @@ Pessoas com tipo de energia 'Desenvolvimento' precisam se aconselhar com alguma 
 Além disso, essas pessoas precisam definir uma frequência de encontros individuais ou em grupo com alguma pessoa de 'Mentoria'.
 
 **Dependência de plugins:**
-- "Contorno 'Tipo de energia'"
+- [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - "Contorno 'Mentoria'"
 
 
