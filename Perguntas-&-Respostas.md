@@ -1,7 +1,3 @@
-## "Quem é o chefe?"
-De uma perspectiva, podemos considerar que o chefe são todos os acordos realizados utilizando esse sistema operacional.
-São eles que promovem, direcionam ou limitam o que fazer.
-
 ## "Estou insegura de tomar uma decisão, mesmo sendo guardiã do contorno e ter a responsabilidade sobre a decisão, o que faço?"
 A qualquer momento se aconselhe com as pessoas que parecem ter mais conhecimento sobre o assunto ou que mais se engajam com o assunto. 
 
