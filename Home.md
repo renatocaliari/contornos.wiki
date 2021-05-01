@@ -40,13 +40,12 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - [6. Acordos](#6-acordos)
   * [6.1 Estruturais](#61-estruturais)
   * [6.2 Pessoais](#62-pessoais)
-- [7. Decisões operacionais](#7-decis%C3%B5es-operacionais)
-- [8. Decisões integrativas](#8-decisões-integrativas)
-- [9. Questões pessoais, operacionais (projetos e tarefas) e estruturais](#9-quest%C3%B5es-pessoais-operacionais-projetos-e-tarefas-e-estruturais)
-  * [9.1 Questões pessoais](#91-questões-pessoais)
-  * [9.2 Questões operacionais (projetos e tarefas)](#92-quest%C3%B5es-operacionais-projetos-e-tarefas)
-  * [9.3 Questões estruturais](#93-questões-estruturais)
-- [10. Ações pessoais](#10-ações-pessoais)
+- [7. Questões pessoais, operacionais (projetos e tarefas) e estruturais](#9-quest%C3%B5es-pessoais-operacionais-projetos-e-tarefas-e-estruturais)
+  * [7.1 Questões pessoais](#71-questões-pessoais)
+  * [7.2 Questões operacionais (projetos e tarefas)](#72-quest%C3%B5es-operacionais-projetos-e-tarefas)
+  * [7.3 Questões estruturais](#73-questões-estruturais)
+- [8 Decisões integrativas](#8-decisões-integrativas)
+- [10. Ações pessoais (não delegadas)](#10-ações-pessoais)
 
 ---
 
@@ -282,38 +281,22 @@ Além disso, esse tipo de acordo envolve processos, protocolos ou restrições p
 ## 6.2 Pessoais
 Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
-# 7. Decisões operacionais
+# 7. Questões pessoais, operacionais (projetos e tarefas) e estruturais
+## 7.1 Questões pessoais
+É indicado que as pessoas tratem questões pessoais diretamente. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+ 
+## 7.2 Questões operacionais (projetos e tarefas)
+Questões operacionais são todas questões envolvendo a realização de projetos e tarefas.
 
-![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisao.png)
-
-Se uma decisão:
+Se a uma decisão sobre questão operacional:
 - É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas. A maioria das decisões provavelmente se enquadrará aqui. A ideia do sistema [Contornos] é justamente distribuir decisões e autoridade.
 - É arriscada e reversível, é recomendado que a participante do contorno toma a decisão se aconselhando com mais pessoas.
 - É irreversível e arriscada, é recomendado que a participante do contorno toma a decisão integrativa com as demais participantes do contorno.
 
-# 8. Decisões integrativas
-Uma decisão integrativa, por padrão, é realizada para criação ou modificação de acordos, incluindo criação e modificação de contornos ou instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos). 
-É uma decisão **em consentimento** envolvendo participantes do contorno onde a decisão precisa ser tomada.
- 
-Se uma decisão impacta outros contornos é indicado que compartilhe a proposta para reações das pessoas dos contornos impactados, e apenas depois realizar decisão integrativa no contorno que criou a proposta.
+![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisao.png)
 
-Consentimento não é questão de preferência pessoal e sim de saber se há objeções: algo que coloque em risco os atributos do contorno ou contornos externos (razão de existir, responsabilidades, controle exclusivo)?
-
-Duas perguntas para ajudar encontrar objeções com uma proposta: é boa o suficiente por agora e segura o suficiente para experimentar?
-
-Se houver objeções, a pessoa que fez a proposta deve adaptá-ça para integrar as objeções. Se não for possivel, a proposta não continua.
-Se houver adaptação, é necessário consentir sobre a alteração com as participantes do contorno.
-
-# 9. Questões pessoais, operacionais (projetos e tarefas) e estruturais
-## 9.1 Questões pessoais
-É indicado que as pessoas tratem questões pessoais diretamente. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
- 
-## 9.2 Questões operacionais (projetos e tarefas)
-Qualquer questão operacional deve ser tratada diretamente com uma participante do contorno em que a questão está relacionada.
-
-- Qual contorno tem esse escopo?
-
-Qualquer pessoa em um contorno pode realizar pedidos por projetos e tarefas para a guardiã que está em um contorno responsável por aquele escopo. 
+## 7.2.1 Pedido por projetos e tarefas
+Qualquer pessoa da organização pode realizar pedidos por projetos e tarefas para a guardiã que está em um contorno responsável por aquele escopo. 
 
 A guardiã do contorno que receber a questão buscará entender melhor qual é o pedido e registrará em sua lista de projetos do contorno para atender essa necessidade. Caso exista alguma objeção com o pedido, deve ser tratado com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
 
@@ -325,14 +308,27 @@ A guardiã do contorno para qual foi feito o pedido tem autoridade para prioriza
 
 A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim uma projeção quando perguntada, pois a priorização dos projetos e tarefas é dinâmica, conforme necessidade contextual. Uma exceção é possível, caso se crie algum acordo estrutural que defina um processo diferente.
 
-Veja as responsabilidades da guardiã, no tópico mais acima, sobre projeções e compartilhamento de progresso.
+Veja as responsabilidades da guardiã sobre projeções e compartilhamento de progresso, no tópico mais acima.
 
-## 9.3 Questões estruturais
+## 7.3 Questões estruturais
 Questões relacionadas à criação ou modificação de acordos estruturais deve ser tratada dentro do contorno que possui razão de existir e responsabilidades relacionados a esse escopo, incluindo criação e modificação de contornos ou instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos).
 
 Qualquer participante desse contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
 
-# 10. Ações pessoais
+# 7. Decisões integrativas
+Uma decisão integrativa, por padrão, é realizada para questões estruturais. 
+Esse é um tipo de decisão **em consentimento** envolvendo participantes do contorno onde a decisão precisa ser tomada.
+ 
+Se uma decisão impacta outros contornos é indicado que compartilhe a proposta para reações das pessoas dos contornos impactados, e apenas depois realizar decisão integrativa no contorno que criou a proposta.
+
+Consentimento não é questão de preferência pessoal e sim de saber se há objeções: algo que coloque em risco os atributos do contorno ou contornos externos (razão de existir, responsabilidades, controle exclusivo)?
+
+Duas perguntas para ajudar encontrar objeções com uma proposta: é boa o suficiente por agora e segura o suficiente para experimentar?
+
+Se houver objeções, a pessoa que fez a proposta deve adaptá-ça para integrar as objeções. Se não for possivel, a proposta não continua.
+Se houver adaptação, é necessário consentir sobre a alteração com as participantes do contorno.
+
+# 9. Ações pessoais
 É previsto que possam ocorrer ações pessoais fora da estrutura, em caráter excepcional, caso essas precisem ser tomadas o quanto antes pois envolve um grande risco a um contorno, até mesmo a organização como um todo, e não há contorno que cuide dessa questão ou a pessoa do contorno não está disponível ou não há tempo para adaptar algum acordo que tenha uma restrição. 
 Ou seja, essas são ações que estão fora do escopo de algum contorno ou viola temporariamente algum aspecto da estrutura.
 
