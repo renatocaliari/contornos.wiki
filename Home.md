@@ -40,7 +40,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - [6. Acordos](#6-acordos)
   * [6.1 Estruturais](#61-estruturais)
   * [6.2 Pessoais](#62-pessoais)
-- [7. Questões pessoais, operacionais (projetos e tarefas) e estruturais](#9-quest%C3%B5es-pessoais-operacionais-projetos-e-tarefas-e-estruturais)
+- [7. Questões pessoais, operacionais e estruturais](#9-quest%C3%B5es-pessoais-operacionais-e-estruturais)
   * [7.1 Questões pessoais](#71-questões-pessoais)
   * [7.2 Questões operacionais (projetos e tarefas)](#72-quest%C3%B5es-operacionais-projetos-e-tarefas)
     * [7.2.1 Pedidos por projetos e tarefas](#721-pedido-por-projetos-e-tarefas)
@@ -282,7 +282,7 @@ Além disso, esse tipo de acordo envolve processos, protocolos ou restrições p
 ## 6.2 Pessoais
 Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
-# 7. Questões pessoais, operacionais (projetos e tarefas) e estruturais
+# 7. Questões pessoais, operacionais e estruturais
 ## 7.1 Questões pessoais
 É indicado que as pessoas tratem questões pessoais diretamente. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
  
