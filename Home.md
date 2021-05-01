@@ -43,7 +43,6 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - [7. Decisões operacionais](#7-decis%C3%B5es-operacionais)
 - [8. Decisões integrativas](#8-decisões-integrativas)
 - [9. Questões pessoais, operacionais (projetos e tarefas) e estruturais](#9-quest%C3%B5es-pessoais-operacionais-projetos-e-tarefas-e-estruturais)
-https://github.com/renatoac/contornos/wiki#9-quest%C3%B5es-pessoais-operacionais-projetos-e-tarefas-e-estruturais
   * [9.1 Questões pessoais](#91-questões-pessoais)
   * [9.2 Questões operacionais](#92-questões-estruturais-e-operacionais)
   * [9.3 Questões estruturais](#93-questões-estruturais)
