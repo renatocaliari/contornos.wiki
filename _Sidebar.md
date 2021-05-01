@@ -1,3 +1,4 @@
 - [Início](https://github.com/renatoac/contornos/wiki)
 - [Plugins para Contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)
+- [Perguntas e Respostas](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas)
 - [Ferramentas digitais](https://github.com/renatoac/contornos/wiki/Ferramentas-digitais)
