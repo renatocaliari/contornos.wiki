@@ -43,6 +43,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - [7. Questões pessoais, operacionais (projetos e tarefas) e estruturais](#9-quest%C3%B5es-pessoais-operacionais-projetos-e-tarefas-e-estruturais)
   * [7.1 Questões pessoais](#71-questões-pessoais)
   * [7.2 Questões operacionais (projetos e tarefas)](#72-quest%C3%B5es-operacionais-projetos-e-tarefas)
+    * [7.2.1 Pedidos por projetos e tarefas](#721-pedido-por-projetos-e-tarefas)
   * [7.3 Questões estruturais](#73-questões-estruturais)
 - [8 Decisões integrativas](#8-decisões-integrativas)
 - [10. Ações pessoais (não delegadas)](#10-ações-pessoais)
@@ -104,7 +105,7 @@ Ela tem as responsabilidades descritas no próprio contorno, além de:
  **Não** tem autoridade para adaptar:
   * razão de existir e responsabilidades do contorno em que está como guardiã atualmente. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e representante também fazem parte.
   * contratação ou demissão de novas pessoas. 
-    * Para resolver ambos os casos pode existir um contorno especial para isso. Veja mais em ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+    * Para resolver ambos os casos pode existir um contorno especial para isso. Veja mais sobre ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
   * microgerenciar ou violar controle exclusivo de outro contorno, inclusive contornos internos.
   * exigir relatório detalhado de alguém sobre tarefas.
     * se a intenção de alguém, inclusive a pessoa na função de guardiã, é ter atualizações, informações específicas ou projeções de algo sob demanda, ela pode perguntar a qualquer outra pessoa diretamente.
@@ -295,7 +296,7 @@ Se a uma decisão sobre questão operacional:
 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisao.png)
 
-## 7.2.1 Pedido por projetos e tarefas
+### 7.2.1 Pedido por projetos e tarefas
 Qualquer pessoa da organização pode realizar pedidos por projetos e tarefas para a guardiã que está em um contorno responsável por aquele escopo. 
 
 A guardiã do contorno que receber a questão buscará entender melhor qual é o pedido e registrará em sua lista de projetos do contorno para atender essa necessidade. Caso exista alguma objeção com o pedido, deve ser tratado com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
