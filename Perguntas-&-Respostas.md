@@ -1,4 +1,4 @@
-## "Estou insegura de tomar uma decisão, mesmo sendo guardiã do contorno e ter a responsabilidade sobre a decisão, o que faço?"
+## "Estou insegura para tomar uma decisão, mesmo sendo guardiã do contorno e ter a responsabilidade sobre a decisão, o que faço?"
 A qualquer momento se aconselhe com as pessoas que parecem ter mais conhecimento sobre o assunto ou que mais se engajam com o assunto. 
 
 ## "Se uma pessoa me manda fazer algo (antiga chefe ou qualquer colega), o que faço"?
