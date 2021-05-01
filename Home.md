@@ -45,8 +45,8 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [7.2 Questões operacionais (projetos e tarefas)](#72-quest%C3%B5es-operacionais-projetos-e-tarefas)
     * [7.2.1 Pedidos por projetos e tarefas](#721-pedido-por-projetos-e-tarefas)
   * [7.3 Questões estruturais](#73-questões-estruturais)
-- [8 Decisões integrativas](#8-decisões-integrativas)
-- [10. Ações pessoais (não delegadas)](#10-ações-pessoais)
+- [8. Decisões integrativas](#8-decisões-integrativas)
+- [9. Ações pessoais (não delegadas)](#10-ações-pessoais)
 
 ---
 
@@ -301,8 +301,8 @@ Qualquer pessoa da organização pode realizar pedidos por projetos e tarefas pa
 
 A guardiã do contorno que receber a questão buscará entender melhor qual é o pedido e registrará em sua lista de projetos do contorno para atender essa necessidade. Caso exista alguma objeção com o pedido, deve ser tratado com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
 
-Pergunte à pessoa: ー O que você precisa?
-Pergunte a si mesma: ー Isto está dentro de algum contorno que faço parte ー responsabilidades, razão de existir ou controle exclusivo? Qual?
+- Pergunte à pessoa: O que você precisa?
+- Pergunte a si mesma: Isto está dentro de algum contorno que faço parte ー responsabilidades, razão de existir ou controle exclusivo? Qual?
 Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente quem tem controle exclusivo sobre ou responsabilidade com essa decisão?
 
 A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, levando em conta a estratégia de seu contorno, não tendo o dever de priorizar por vontade ou critério de uma pessoa externa. Ao mesmo tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
@@ -316,9 +316,9 @@ Questões relacionadas à criação ou modificação de acordos estruturais deve
 
 Qualquer participante desse contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
 
-# 7. Decisões integrativas
-Uma decisão integrativa, por padrão, é realizada para questões estruturais. 
-Esse é um tipo de decisão **em consentimento** envolvendo participantes do contorno onde a decisão precisa ser tomada.
+# 8. Decisões integrativas
+Decisão integrativa é um tipo de decisão **em consentimento** envolvendo participantes do contorno onde a decisão precisa ser tomada.
+Uma decisão integrativa, por padrão, é realizada para questões estruturais.
  
 Se uma decisão impacta outros contornos é indicado que compartilhe a proposta para reações das pessoas dos contornos impactados, e apenas depois realizar decisão integrativa no contorno que criou a proposta.
 
