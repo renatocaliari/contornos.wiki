@@ -44,7 +44,8 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - [8. Decisões integrativas](#8-decisões-integrativas)
 - [9. Tratamento de questões e pedidos por projetos e tarefas](#9-tratamento-de-questões-e-pedidos-por-projetos-e-tarefas)
   * [9.1 Questões pessoais](#91-questões-pessoais)
-  * [9.2 Questões estruturais e operacionais](#92-questões-estruturais-e-operacionais)
+  * [9.2 Questões operacionais](#92-questões-estruturais-e-operacionais)
+  * [9.3 Questões estruturais](#93-questões-estruturais)
 - [10. Ações pessoais](#10-ações-pessoais)
 
 ---
@@ -290,8 +291,8 @@ Se uma decisão:
 - É arriscada e reversível, a participante do contorno toma a decisão se aconselhando com mais pessoas.
 - É irreversível e arriscada, a participante do contorno toma a decisão integrativa com as demais participantes do contorno.
 
-# 8. Decisões integrativas para acordos
-Uma decisão integrativa, por padrão, é realizada para criação de acordos, adaptação de contornos, instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) ou qualquer outro tipo de acordo. 
+# 8. Decisões integrativas
+Uma decisão integrativa, por padrão, é realizada para criação ou modificação de acordos, incluindo criação e modificação de contornos ou instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos). 
 É uma decisão **em consentimento** envolvendo participantes do contorno onde a decisão precisa ser tomada.
  
 Se uma decisão impacta outros contornos é indicado que compartilhe a proposta para reações das pessoas dos contornos impactados, e apenas depois realizar decisão integrativa no contorno que criou a proposta.
@@ -303,20 +304,18 @@ Duas perguntas para ajudar encontrar objeções com uma proposta: é boa o sufic
 Se houver objeções, a pessoa que fez a proposta deve adaptá-ça para integrar as objeções. Se não for possivel, a proposta não continua.
 Se houver adaptação, é necessário consentir sobre a alteração com as participantes do contorno.
 
-# 9. Tratamento de questões e pedidos por projetos e tarefas
-Há ao menos três tipos de questões: estruturais, operacionais e pessoais.
-
+# 9. Questões pessoais, operacionais (projetos e tarefas) e estruturais
 ## 9.1 Questões pessoais
 É indicado que as pessoas tratem questões pessoais diretamente. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
  
-## 9.2 Questões estruturais e operacionais
-Qualquer questão envolvendo estrutura (acordos, contornos, processo, etc) ou operacionais (projetos, tarefas, etc) deve ser tratada diretamente com as guardiã do contorno em que a questão está relacionada. 
+## 9.2 Questões operacionais (projetos e tarefas)
+Qualquer questão operacional deve ser tratada diretamente com uma participante do contorno em que a questão está relacionada.
 
 - Qual contorno tem esse escopo?
 
-Pedidos de projetos e tarefas são questões operacionais. Qualquer pessoa em um contorno pode realizar pedidos por projetos e tarefas para outra pessoa que está em um contorno responsável por aqueles tipos de projetos ou tarefas. 
+Qualquer pessoa em um contorno pode realizar pedidos por projetos e tarefas para a guardiã que está em um contorno responsável por aquele escopo. 
 
-A pessoa buscará entender melhor qual é o pedido e registrará em sua lista de projetos do contorno para atender essa necessidade. Caso exista alguma objeção com o pedido, deve ser tratado com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
+A guardiã do contorno que receber a questão buscará entender melhor qual é o pedido e registrará em sua lista de projetos do contorno para atender essa necessidade. Caso exista alguma objeção com o pedido, deve ser tratado com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
 
 Pergunte à pessoa: ー O que você precisa?
 Pergunte a si mesma: ー Isto está dentro de algum contorno que faço parte ー responsabilidades, razão de existir ou controle exclusivo? Qual?
@@ -327,6 +326,11 @@ A guardiã do contorno para qual foi feito o pedido tem autoridade para prioriza
 A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim uma projeção quando perguntada, pois a priorização dos projetos e tarefas é dinâmica, conforme necessidade contextual. Uma exceção é possível, caso se crie algum acordo estrutural que defina um processo diferente.
 
 Veja as responsabilidades da guardiã, no tópico mais acima, sobre projeções e compartilhamento de progresso.
+
+## 9.3 Questões estruturais
+Questões relacionadas à criação ou modificação de acordos estruturais deve ser tratada dentro do contorno que possui razão de existir e responsabilidades relacionados a esse escopo, incluindo criação e modificação de contornos ou instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos).
+
+Qualquer participante desse contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
 
 # 10. Ações pessoais
 É previsto que possam ocorrer ações pessoais fora da estrutura, em caráter excepcional, caso essas precisem ser tomadas o quanto antes pois envolve um grande risco a um contorno, até mesmo a organização como um todo, e não há contorno que cuide dessa questão ou a pessoa do contorno não está disponível ou não há tempo para adaptar algum acordo que tenha uma restrição. 
