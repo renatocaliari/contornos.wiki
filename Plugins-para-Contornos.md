@@ -65,7 +65,7 @@ Além disso, essas pessoas precisam definir uma frequência de encontros individ
 
 **Dependência de plugins:**
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
-- "Contorno 'Mentoria'"
+- [Contorno 'Mentoria'](#contorno-mentoria)
 
 
 ## Avaliação de pessoas em contornos
