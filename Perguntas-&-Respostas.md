@@ -3,7 +3,7 @@ A qualquer momento você pode se aconselhar com as pessoas que parecem ter mais 
 
 Leia também o tópico [Questões operacionais](https://github.com/renatoac/contornos/wiki#72-quest%C3%B5es-operacionais-projetos-e-tarefas).
 
-## "O que faço se alguma pessoa me mandar fazer algo (antiga chefe ou qualquer colega)"?
+## "O que faço se alguma pessoa me mandar fazer algo"?
 Lembre a ela dos contornos e que neles constam que você tem responsabilidade e autoridade para decidir por algo. 
 
 Leia também o tópico [Questões operacionais](https://github.com/renatoac/contornos/wiki#72-quest%C3%B5es-operacionais-projetos-e-tarefas).
