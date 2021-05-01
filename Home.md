@@ -1,4 +1,4 @@
-# [Versão: 0.1.2]
+# [Versão: 0.1.3]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -41,7 +41,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [6.1 Estruturais](#61-estruturais)
   * [6.2 Pessoais](#62-pessoais)
 - [7. Decisões operacionais](#7-decis%C3%B5es-operacionais)
-- [8. Decisões integrativas](#7-decisões-integrativas)
+- [8. Decisões integrativas](#8-decisões-integrativas)
 - [9. Tratamento de questões e pedidos por projetos e tarefas](#9-tratamento-de-questões-e-pedidos-por-projetos-e-tarefas)
   * [9.1 Questões pessoais](#91-questões-pessoais)
   * [9.2 Questões estruturais e operacionais](#92-questões-estruturais-e-operacionais)
@@ -287,9 +287,11 @@ Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento 
 
 Decisão delegada: 
 - se a decisão está no escopo de algum contorno e é segura, seja reversível ou irreversível, então a guardiã do contorno toma a decisão, sem necessidade de consultar outras pessoas.
+
 Decisão delegada e aconselhada: 
 - se não exise contorno específico para a decisão, mas é reversível e segura, então qualquer pessoa pode tomá-la, desde que se aconselhando com algumas pessoas.
 - se a decisão está no escopo de algum contorno, porém é arriscada, então é recomendado que a guardiã do contorno se aconselhe com mais pessoas.
+
 Decisão consentida: 
 - se a decisão é irreversível e arriscada, então é recomendamdo levar ao conhecimento do contorno que abrange o escopo para uma decisão integrativa.
 
