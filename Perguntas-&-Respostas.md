@@ -1,5 +1,5 @@
 ## "O que faço se me sentir insegura para tomar uma decisão, mesmo sabendo que o contorno que participo tem autoridade para a decisão?"
-A qualquer momento você pode se aconselhar com as pessoas que parecem ter mais conhecimento sobre o assunto ou que mais se engajam com o assunto.
+A qualquer momento você pode se aconselhar com as pessoas que parecem ter conhecimento sobre o assunto ou que mais se engajam com o assunto.
 
 Leia também o tópico [Questões operacionais](https://github.com/renatoac/contornos/wiki#72-quest%C3%B5es-operacionais-projetos-e-tarefas).
 
