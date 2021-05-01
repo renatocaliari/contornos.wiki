@@ -1,9 +1,8 @@
-## "Estou insegura para tomar uma decisão, mesmo sendo guardiã do contorno e ter a responsabilidade sobre a decisão, o que faço?"
-A qualquer momento se aconselhe com as pessoas que parecem ter mais conhecimento sobre o assunto ou que mais se engajam com o assunto. 
+## "O que faço se me sentir insegura para tomar uma decisão, mesmo sabendo que o contorno que participo tem autoridade para a decisão?"
+A qualquer momento você pode se aconselhar com as pessoas que parecem ter mais conhecimento sobre o assunto ou que mais se engajam com o assunto. 
 
-## "Se uma pessoa me manda fazer algo (antiga chefe ou qualquer colega), o que faço"?
+## "O que faço se alguma pessoa me mandar fazer algo (antiga chefe ou qualquer colega)"?
 Lembre a ela dos contornos e que neles constam que você tem responsabilidade e autoridade para decidir por algo. 
-Leia também o tópico de [questões operacionais](https://github.com/renatoac/contornos/wiki#92-quest%C3%B5es-estruturais-e-operacionais) no sistema Contornos.
 
 ## "O que fazer com discussões sem fim, sejam síncronas - em reuniões ao vivo - ou assíncronas - por ferramentas digitais?"
 
