@@ -288,8 +288,8 @@ Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento 
 
 Se uma decisão:
 - É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas. A maioria das decisões provavelmente se enquadrará aqui. A ideia do sistema [Contornos] é justamente distribuir decisões e autoridade.
-- É arriscada e reversível, a participante do contorno toma a decisão se aconselhando com mais pessoas.
-- É irreversível e arriscada, a participante do contorno toma a decisão integrativa com as demais participantes do contorno.
+- É arriscada e reversível, é recomendado que a participante do contorno toma a decisão se aconselhando com mais pessoas.
+- É irreversível e arriscada, é recomendado que a participante do contorno toma a decisão integrativa com as demais participantes do contorno.
 
 # 8. Decisões integrativas
 Uma decisão integrativa, por padrão, é realizada para criação ou modificação de acordos, incluindo criação e modificação de contornos ou instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos). 
