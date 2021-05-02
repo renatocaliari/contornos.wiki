@@ -289,7 +289,7 @@ Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento 
 ## 7.2 Questões operacionais (ações, projetos e tarefas)
 Questões operacionais são todas ações ou questões envolvendo a realização de projetos e tarefas.
 
-![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisao.png)
+![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
 
 Se a uma decisão sobre ações e questões operacionais:
 - É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas. As participantes do contorno já detêm autoridade para decidir. **A maioria das decisões provavelmente se enquadrará aqui. A ideia do sistema [Contornos] é justamente distribuir decisões e autoridade.**
