@@ -27,8 +27,10 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [3.2 Representante do contorno](#32-representante-do-contorno)
   * [3.3 Agentes de contorno](#33-agentes-do-contorno)
 - [4. Alocação de pessoas em contornos](#4-alocação-de-pessoas-em-contornos)
-  * [4.1 Alocação de guardiã, representante e agente](#41-alocação-de-guardiã-representante-e-agente)
-  * [4.2 Processo de nomeação de uma pessoa para um contorno](#42-processo-de-nomeação-de-uma-pessoa-para-um-contorno)
+  * [4.1 Alocação de guardiã, representante e agente](#41-alocação-de-guardiãs-representantes-e-agentes)
+  * [4.2 Cuidado com foco e tempo](#42-cuidado-com-foco-e-tempo)
+  * [4.3 Reavaliação de alocação](#43-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o)
+  * [4.4 Processo de nomeação de uma pessoa para um contorno](#42-processo-de-nomeação-de-uma-pessoa-para-um-contorno)
 - [5. Atributos dos contornos](#5-atributos-dos-contornos)
   * [5.1 Razão de existir (’Por quê?’)](#51-razão-de-existir-por-quê)
   * [5.2 Estratégia (’Como?’)](#52-estratégia-como)
@@ -146,7 +148,7 @@ A alocação de pessoas é diferente dependendo da função exercida no contorno
 ### Guardiã
 Uma guardiã para um **novo** contorno interno é nomeada por decisão integrativa por todas participantes do contorno externo.
 
-Assim que o novo contorno tiver outras participantes, qualquer uma delas pode pedir um processo de nomeação (4.2) para alocar uma nova guardiã com decisão integrativa. Nesse caso uma adaptação é feita ao processo de nomeação:
+Assim que o novo contorno tiver outras participantes, qualquer uma delas pode pedir um processo de nomeação (4.4) para alocar uma nova guardiã com decisão integrativa. Nesse caso uma adaptação é feita ao processo de nomeação:
 - em vez da guardiã propôr um nome ao final do processo, a representante terá essa responsabilidade.
 - além das participantes do contorno atual, participarão também a guardiã e representante do contorno externo.
 
