@@ -8,6 +8,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 # Plugins
 - [Colaboração](#colabora%C3%A7%C3%A3o)
   - [Comunicação](#comunica%C3%A7%C3%A3o)
+    - [Rodadas de fala](#rodadas-de-fala)
   - [Cerimônias](#cerim%C3%B4nias)
   - [Fluxos](#fluxos)
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
@@ -28,8 +29,13 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 ## Colaboração
 
 ### Comunicação
-  - Rodadas: em sentido horário (ou anti-horário), uma pessoa fala por vez.
-    - É indicado utilizar um tempo máximo acordado para cada pessoa falar. Isso evita que pessoas mais extrovertidas ou influentes tenham mais tempo de fala.
+#### Rodadas de fala
+Utilize rodadas de fala para oferecer maior equivalência ao grupo e evitar que pessoas mais extrovertidas ou influentes tenham mais poder, ou tempo de fala.
+
+Processo:
+- em sentido horário (ou anti-horário), uma pessoa fala por vez. caso seja uma ferramenta digital, é possível criar uma lista compartilhada das pessoas participantes, em qualquer ordem, e seguir essa lista.
+- é indicado utilizar um tempo máximo acordado para cada pessoa falar. se alguém tiver mais algo para falar, pode esperar a próxima rodada.
+- faça quantas rodadas forem necessárias. 
 
 ### Cerimônias
   - Função "Facilitadora" no contorno. [A ser desenvolvido]
