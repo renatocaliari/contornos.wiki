@@ -286,7 +286,7 @@ Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento 
 ## 7.1 Questões pessoais
 É indicado que as pessoas tratem questões pessoais diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
  
-## 7.2 Questões operacionais (projetos e tarefas)
+## 7.2 Questões operacionais (ações, projetos e tarefas)
 Questões operacionais são todas ações ou questões envolvendo a realização de projetos e tarefas.
 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisao.png)
