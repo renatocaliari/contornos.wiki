@@ -44,7 +44,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [6.2 Pessoais](#62-pessoais)
 - [7. Questões pessoais, operacionais e estruturais](#7-quest%C3%B5es-pessoais-operacionais-e-estruturais)
   * [7.1 Questões pessoais](#71-questões-pessoais)
-  * [7.2 Questões operacionais (projetos e tarefas)](#72-quest%C3%B5es-operacionais-projetos-e-tarefas)
+  * [7.2 Questões operacionais (ações, projetos e tarefas)](#72-quest%C3%B5es-operacionais-projetos-e-tarefas)
     * [7.2.1 Pedidos por projetos e tarefas](#721-pedido-por-projetos-e-tarefas)
   * [7.3 Questões estruturais](#73-questões-estruturais)
 - [8. Decisões integrativas](#8-decisões-integrativas)
