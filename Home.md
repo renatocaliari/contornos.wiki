@@ -1,8 +1,8 @@
-# [Versão: 0.1.4]
+# [Versão: 0.1.5]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
-[Contornos] é uma tecnologia social com regras básicas que cuida de aspectos para distribuição de decisões em organizações e grupos, tornando explicitos os contornos de escopo e autoridade, além da forma de tomar decisões, facilitando a adaptações locais em qualquer nível de contorno.
+[Contornos] é uma tecnologia social com regras básicas que cuida de aspectos para distribuição de decisões em organizações e grupos, tornando explicitos os contornos de escopo e autoridade, além da forma de fazer acordos e tomar decisões, facilitando a adaptações locais em qualquer nível de contorno.
 
 Pense nisso como um sistema operacional  enxuto 'open-source' (código aberto), que permite você importar ou desenvolver '[Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)' (funcionalidades extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
@@ -25,9 +25,9 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - [3. Funções básicas em um contorno](#3-funções-básicas-em-um-contorno)
   * [3.1 Guardiã do contorno](#31-guardiã-do-contorno)
   * [3.2 Representante do contorno](#32-representante-do-contorno)
-  * [3.3 Apoiadoras do contorno](#33-apoiadoras-do-contorno)
+  * [3.3 Agentes de contorno](#33-agentes-do-contorno)
 - [4. Alocação de pessoas em contornos](#4-alocação-de-pessoas-em-contornos)
-  * [4.1 Alocação de guardiã, representante e apoiadora](#41-alocação-de-guardiã-representante-e-apoiadora)
+  * [4.1 Alocação de guardiã, representante e agente](#41-alocação-de-guardiã-representante-e-agente)
   * [4.2 Processo de nomeação de uma pessoa para um contorno](#42-processo-de-nomeação-de-uma-pessoa-para-um-contorno)
 - [5. Atributos dos contornos](#5-atributos-dos-contornos)
   * [5.1 Razão de existir (’Por quê?’)](#51-razão-de-existir-por-quê)
@@ -76,9 +76,9 @@ A qualquer momento que alguém perceber que um contorno precisa ser adaptado, se
 Para remoção de um contorno, é necessário decisão integrativa pelo contorno externo. Para adaptação do contorno, é necessário identificar qual é o atributo e quem tem autoridade para adaptá-lo.
 
 # 3. Funções básicas em um contorno
-Os contornos podem conter 3 funções básicas para mantê-lo ativo: guardiã, representante e apoiadora.
+Os contornos contêm pessoas em 3 funções básicas: guardiã, representante ou agente.
 Necessariamente, todo contorno terá uma guardiã.
-Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam apoiadoras, e se torna necessário que alguém exerça a função de representante.
+Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, e se torna necessário que alguma agente exerça a função de representante.
 
 ## 3.1 Guardiã do contorno
 Uma guardiã é participante do contorno que foi nomeada para ser guardiã além de também participar do contorno externo.
@@ -115,51 +115,34 @@ Ela tem as responsabilidades descritas no próprio contorno, além de:
     * Se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, veja sobre ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
 
 ## 3.2 Representante do contorno
-Todo contorno que possua apoiadoras ou que tenha contornos internos, terá também uma representante. 
+Todo contorno que possua participantes além da guardiã, deve possuir também uma representante que também exerça função de agente no contorno.
 
-Além de ser participante do contorno em que foi nomeada ela automaticamente se torna participante do contorno externo.
+Além de ser participante do contorno em que foi nomeada, a representante também se torna participante do contorno externo.
 
 ### Razão de existir
 Levar informações e outras perspectivas de dentro do contorno em que faz parte para o contorno externo.
 
 ### Responsabilidades
-Uma representante compartilha das mesmas responsabilidades descritas no contorno, além de:
-* direito e dever de participar de decisões integrativas.
+* direito e dever de participar de decisões integrativas do contorno externo.
 * compartilhar perspectivas do contorno atual para o contorno externo.
 
-Ela pode ser escolhida por decisão integrativa, ou caso acordado, por voto da maioria das pessoas em um contorno, sendo aberto para participação da guardiã do contorno atual e das guardiãs e representantes dos contornos internos diretos.
+Ela pode ser escolhida por decisão integrativa, ou caso acordado, por voto da maioria das pessoas em um contorno, sendo aberto para participação das participantes do contorno.
 
-## 3.3 Apoiadoras do contorno
-Um contorno tem apenas uma guardiã, uma representante, e também pode conter apoiadoras. 
-Elas são propostas pela guardiã, porém é necessário decisão integrativa entre participantes do contorno.
+## 3.3 Agentes do contorno
+São pessoas propostas pela guardiã, porém é necessário decisão integrativa entre participantes do contorno.
 
-Uma apoiadora é participante apenas do contorno em que foi escolhida, diferente de uma guardiã ou representante que participam também do contorno externo.
+Uma agente é participante apenas do contorno em que foi escolhida, diferente de uma guardiã ou representante que participam também do contorno externo.
 
 ### Razão de existir
-Apoiar nas responsabilidades do contorno.
+Manter e evoluir o contorno.
 
 ### Responsabilidades
-As apoiadoras possuem as mesmas responsabilidades do contorno.
+* _mesmas responsabilidades do contorno_.
 
 # 4. Alocação de pessoas em contornos
 A alocação de pessoas é diferente dependendo da função exercida no contorno. 
 
-Antes de fazer uma proposta de alocação a um novo contorno, se questionem:
-- o quanto de horas desejam que seja investido nesse contorno?
-
-Após fazerem uma decisão integrativa de nomeação, se questionem como potencializador de objeção:
-- a pessoa possui tempo e foco necessários para esse outro contorno? É indicado que a própria pessoa avalie para possível objeção se está com sobrecarga cognitiva ao estar em muitos contextos diferentes que exigem atividades rotineiras.
-
-Qualquer pessoa pode se candidatar a um contorno, levando a questão para a guardiã do contorno. A guardiã do contorno pode negar o pedido ou trazer para decisão integrativa do contorno, caso considere a inclusão da pessoa.
-
-## Reavaliação de alocação
-Ao alocar alguém em um contorno é necessário definir a frequência de reavaliação dessa alocação.
-Guardiãs, representantes ou apoiadoras terão sua participação avaliada periodicamente, conforme a definição de frequência, nos contornos que participa. 
-
-Caso a reavaliação seja sobre guardiãs ou representantes de algum contorno (um acordo estrutural), é necessário processo de nomeação novamente. 
-Caso seja reavaliação de apoiadoras, apenas passa por decisão integrativa para se manter do contorno.
-
-## Alocação de guardiãs, representantes e apoiadoras
+## 4.1 Alocação de guardiãs, representantes e agentes
 ### Guardiã
 Uma guardiã para um **novo** contorno interno é nomeada por decisão integrativa por todas participantes do contorno externo.
 
@@ -172,14 +155,29 @@ Uma representante é nomeada por decisão integrativa pelas participantes do con
 
 A pessoa necessariamente já tem que ser uma participante do contorno presente e não pode ser a guardiã do mesmo.
 
-### Apoiadora
-Uma apoiadora é nomeada por decisão integrativa pelas participantes do contorno em que ela exercerá sua função.
+### Agente
+Uma agente é nomeada por decisão integrativa pelas participantes do contorno em que ela exercerá sua função.
 
-## 4.2 Processo de nomeação de uma pessoa para um contorno interno
+## 4.2 Cuidado com foco e tempo
+Antes de fazer uma proposta de alocação a um novo contorno, se questionem:
+- o quanto de horas desejam que seja investido nesse contorno?
+
+Após fazerem uma decisão integrativa de nomeação, se questionem como potencializador de objeção:
+- a pessoa possui tempo e foco necessários para esse outro contorno? É indicado que a própria pessoa avalie para possível objeção se está com sobrecarga cognitiva ao estar em muitos contextos diferentes que exigem atividades rotineiras.
+
+Qualquer pessoa pode se candidatar a um contorno, levando a questão para a guardiã do contorno. A guardiã do contorno pode negar o pedido ou trazer para decisão integrativa do contorno, caso considere a inclusão da pessoa.
+
+## 4.3 Reavaliação de alocação
+Ao alocar alguém em um contorno é necessário definir a frequência de reavaliação dessa alocação.
+Guardiãs, representantes ou agentes terão sua participação avaliada periodicamente, conforme a definição de frequência, nos contornos em que participa. 
+
+Caso a reavaliação seja sobre guardiãs ou representantes de algum contorno (um acordo estrutural), é necessário processo de nomeação novamente.  Caso seja reavaliação de agentes, apenas passa por decisão integrativa para se manter no contorno.
+
+## 4.4 Processo de nomeação de uma pessoa para um contorno interno
 Caberá à guardiã de um contorno decidir se deseja fazer uma proposta direta para decisão integrativa ou se desejará fazer um processo de nomeação.
 
 Para um processo de nomeação não é necessário convergência ou consenso inicial. Veja os passos para nomeação:
-- Cada pessoa escreve em privado quem nomeia para determinado contorno e função: eu nomeio PESSOA X para preenher esse contorno como [Guardiã | Representante | Apoiadora]. Lembre a todas as pessoas que cada uma delas pode se auto nomear.
+- Cada pessoa escreve em privado quem nomeia para determinado contorno e função: eu nomeio PESSOA X para preenher esse contorno como [Guardiã | Representante | Agente]. Lembre a todas as pessoas que cada uma delas pode se auto nomear.
 - Rodada de anúncio das nomeações: em uma rodada, peça para cada pessoa anunciar sua nomeação e suas razões de forma breve.
 - Rodada de alterações: em uma rodada, ofereça oportunidade das pessoas mudarem sua nomeação. Se alguma pessoa alterar sua nomeação, pergunte se ela deseja compartilhar o que levou a essa mudança.
 - Proposta e decisão integrativa: a guardiã faz uma proposta levando em consideração os nomes e razões que as outras pessoas trouxeram nas nomeações. As participantes fazem uma decisão integrativa por consentimento.
