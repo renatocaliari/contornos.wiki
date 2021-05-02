@@ -250,7 +250,7 @@ As participantes do contorno externo são responsáveis por decidirem de forma i
 A guardiã de um contorno tem a responsabilidade para definir e controle exclusivo sobre:
 * Estratégia do contorno em que é guardiã, alinhada com a estratégia do contorno externo.
 
-As participantes do contorno juntamente com a guardiã e representante do contorno externo fazem decisão integrativa de:
+As participantes de um contorno juntamente com a guardiã e representante do contorno externo fazem decisão integrativa de:
 * Frequência de avaliação da guardiã do contorno.
 
 # 6. Acordos
