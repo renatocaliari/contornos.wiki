@@ -287,14 +287,14 @@ Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento 
 É indicado que as pessoas tratem questões pessoais diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
  
 ## 7.2 Questões operacionais (projetos e tarefas)
-Questões operacionais são todas questões envolvendo a realização de projetos e tarefas.
-
-Se a uma decisão sobre questão operacional:
-- É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas. A maioria das decisões provavelmente se enquadrará aqui. A ideia do sistema [Contornos] é justamente distribuir decisões e autoridade.
-- É arriscada e reversível, é recomendado que a participante do contorno se aconselhe com mais pessoas, mas ainda tendo autoridade sobre a decisão. Ou seja, ela não precisa tentar agradar, adaptar ou justificar sua decisão. A intenção é que ela possua mais conhecimento e perspectivas sobre o assunto e contexto antes de tomar uma decisão.
-- É irreversível e arriscada, é recomendado que a participante do contorno tome uma [decisão integrativa](#8-decisões-integrativas) com as demais participantes do contorno.
+Questões operacionais são todas ações ou questões envolvendo a realização de projetos e tarefas.
 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisao.png)
+
+Se a uma decisão sobre ações e questões operacionais:
+- É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas. As participantes do contorno já detêm autoridade para decidir. **A maioria das decisões provavelmente se enquadrará aqui. A ideia do sistema [Contornos] é justamente distribuir decisões e autoridade.**
+- É arriscada e reversível, é recomendado que a participante do contorno se aconselhe com mais pessoas, mas ainda tendo autoridade sobre a decisão. Ou seja, ela não precisa tentar agradar, adaptar ou justificar sua decisão. A intenção é que ela possua mais conhecimento e perspectivas sobre o assunto e contexto antes de tomar uma decisão.
+- É irreversível e arriscada, é recomendado que a participante do contorno tome uma [decisão integrativa](#8-decisões-integrativas) com as demais participantes do contorno.
 
 ### 7.2.1 Pedido por projetos e tarefas
 Qualquer pessoa da organização pode realizar pedidos por projetos e tarefas para a guardiã que está em um contorno responsável por aquele escopo. 
