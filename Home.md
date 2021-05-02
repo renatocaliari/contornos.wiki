@@ -38,7 +38,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [5.4 Elementos de controle exclusivo (’Como?’)](#54-elementos-de-controle-exclusivo-como)
   * [5.5 Projetos (’O quê?’) ー Quadro de projetos e progresso](#55-projetos-o-quê-ー-quadro-de-projetos-e-progresso)
   * [5.6 Indicadores de prosperidade](#56-indicadores-de-prosperidade)
-  * [5.7 Quem define o quê?](#58-quem-define-o-quê)
+  * [5.7 Quem define o quê?](#57-quem-define-o-qu%C3%AA)
 - [6. Acordos](#6-acordos)
   * [6.1 Estruturais](#61-estruturais)
   * [6.2 Pessoais](#62-pessoais)
