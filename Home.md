@@ -108,7 +108,7 @@ Ela tem as responsabilidades descritas no próprio contorno, além de:
 
 ### Não tem autoridade
  **Não** tem autoridade para adaptar:
-  * razão de existir e responsabilidades do contorno em que está como guardiã atualmente. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e representante também fazem parte.
+  * razão de existir e responsabilidades do contorno em que está como guardiã atualmente. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e a representante também fazem parte.
   * contratação ou demissão de novas pessoas. 
     * Para resolver ambos os casos pode existir um contorno especial para isso. Veja mais sobre ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
   * microgerenciar ou violar controle exclusivo de outro contorno, inclusive contornos internos.
