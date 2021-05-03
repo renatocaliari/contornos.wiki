@@ -131,17 +131,19 @@ Na próxima avaliação, a pessoa compartilha seu último plano de ação e expl
 ### Contorno "Manutenção de Parceria"
 
 **Razão de existir:** 
-- Cuidar de contratações, encerramentos de contratos e mudanças de salário.
+- cuidar de contratações, encerramentos de contratos e mudanças de salário.
 
-**Acordos estruturais:**
-- acordo estrutural informando quais guardiãs de contornos da organização participam desse contorno.
-- acordo estrutural informando que as decisões serão feitas por decisão integrativa.
-- acordo estrutural informando que as guardiãs de contornos que serão impactados - seja para uma contratação, encerramento de parceria ou mudança de salário, participarão da decisão integrativa.
+**Definir:**
+- quais guardiãs de contornos da organização participam desse contorno.
+
+**Restrições:**
+- decisões deste contorno serão feitas por decisão integrativa.
+- as guardiãs de contornos que serão impactados - seja para uma contratação, encerramento de parceria ou mudança de salário, participarão da decisão integrativa.
 
 **Elementos de controle exclusivo:**
 - contratações
 - encerramentos de contrato
-- mudanças de salário
+- alteração de salário
 
 ### Contorno "Aconselhamento de alocação"
 Contorno para aconselhar pessoas que desejam participar de outros contornos ou não estão mais participando de qualquer contorno.
