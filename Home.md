@@ -61,7 +61,7 @@ Se você encontrar qualquer 'bug' (falha), [entre em contato](renatocaliari.com/
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
 
-## Exemplos de uma estrutura de contornos
+## Exemplo de uma estrutura de contornos
 ![exemplo de contornos](https://github.com/renatoac/contornos/blob/main/exemplo%20contornos.png)
 
 # 2. Contornos
