@@ -1,4 +1,4 @@
-# [Versão: 0.1.5]
+# [Versão: 0.1.6]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -80,7 +80,7 @@ Para remoção de um contorno, é necessário decisão integrativa pelo contorno
 # 3. Funções básicas em um contorno
 Os contornos contêm pessoas em 3 funções básicas: guardiã, representante ou agente.
 Necessariamente, todo contorno terá uma guardiã.
-Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, e se torna necessário que alguma agente exerça a função de representante.
+Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, e se torna necessário que alguma agente seja alocada na função de representante. A função de guardiã e representante não pode ser exercida pela mesma pessoa.
 
 ## 3.1 Guardiã do contorno
 Uma guardiã é participante do contorno que foi nomeada para ser guardiã além de também participar do contorno externo.
@@ -117,18 +117,18 @@ Ela tem as responsabilidades descritas no próprio contorno, além de:
     * Se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, veja sobre ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
 
 ## 3.2 Representante do contorno
-Todo contorno que possua participantes além da guardiã, deve possuir também uma representante que também exerça função de agente no contorno.
+Todo contorno que possua participantes além da guardiã, deve possuir também uma representante. 
+Ela pode ser escolhida por decisão integrativa, ou se fizerem algum acordo, por voto da maioria das participantes do contorno.
 
+A representante não pode ser a mesma pessoa que exerce a função de guardiã.
 Além de ser participante do contorno em que foi nomeada, a representante também se torna participante do contorno externo.
 
 ### Razão de existir
-Levar informações e outras perspectivas de dentro do contorno em que faz parte para o contorno externo.
+Representar necessidades e perspectivas do contorno atual para o contorno externo.
 
 ### Responsabilidades
-* direito e dever de participar de decisões integrativas do contorno externo.
+* participar de decisões integrativas do contorno externo, buscando decisões que funcionem bem para o contorno interno.
 * compartilhar perspectivas do contorno atual para o contorno externo.
-
-Ela pode ser escolhida por decisão integrativa, ou caso acordado, por voto da maioria das pessoas em um contorno, sendo aberto para participação das participantes do contorno.
 
 ## 3.3 Agentes do contorno
 São pessoas propostas pela guardiã, porém é necessário decisão integrativa entre participantes do contorno.
