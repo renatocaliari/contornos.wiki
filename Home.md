@@ -1,12 +1,14 @@
-# [Versão: 0.1.6]
+# [Versão: 0.1.7]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
-[Contornos] é uma tecnologia social com regras básicas que cuida de aspectos para distribuição de decisões em organizações e grupos, tornando explicitos os contornos de escopo e autoridade, além da forma de fazer acordos e tomar decisões, facilitando a adaptações locais em qualquer nível de contorno.
+[Contornos] é um acordo contendo regras básicas que cuida de aspectos organizacionais para distribuição de decisões e criação de acordos, tornando explicitos os contornos de escopo e autoridade, facilitando a adaptações locais em qualquer nível da organização.
+
+Ele torna desnecessário, e incompatível, organogramas hierárquicos onde pessoas têm **poder sobre** as outras, para uma hierarquia de especificidade de escopos através de contornos, onde pessoas têm **poder com** as outras.
 
 Pense nisso como um sistema operacional  enxuto 'open-source' (código aberto), que permite você importar ou desenvolver '[Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)' (funcionalidades extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
-[Contornos] foi inspirado em vários conceitos e experiência, além de tecnologias sociais já existentes e validadas como [Organizações Orgânicas](https://o2.targetteal.com/), [Sociocracia](https://www.sociocracyforall.org/) e [Sociocracia 3.0](https://sociocracy30.org/).
+[Contornos] foi inspirado em vários conceitos existentes e experiência prática, além de tecnologias sociais existentes e validadas como [Organizações Orgânicas](https://o2.targetteal.com/), [Sociocracia](https://www.sociocracyforall.org/) e [Sociocracia 3.0](https://sociocracy30.org/).
 
 ### Contato
 Este sistema é mantido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Se você deseja ajuda para experimentar ou implementar, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
