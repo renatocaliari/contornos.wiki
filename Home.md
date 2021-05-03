@@ -27,7 +27,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - [3. Funções básicas em um contorno](#3-funções-básicas-em-um-contorno)
   * [3.1 Guardiã do contorno](#31-guardiã-do-contorno)
   * [3.2 Representante do contorno](#32-representante-do-contorno)
-  * [3.3 Agentes do contorno](#33-agentes-do-contorno)
+  * [3.3 Agente do contorno](#33-agente-do-contorno)
 - [4. Alocação de pessoas em contornos](#4-alocação-de-pessoas-em-contornos)
   * [4.1 Alocação de guardiã, representante e agente](#41-alocação-de-guardiãs-representantes-e-agentes)
   * [4.2 Cuidado com foco e tempo](#42-cuidado-com-foco-e-tempo)
@@ -132,7 +132,7 @@ Representar necessidades e perspectivas do contorno atual para o contorno extern
 * participar de decisões integrativas do contorno externo, buscando decisões que funcionem bem para o contorno interno.
 * compartilhar perspectivas do contorno atual para o contorno externo.
 
-## 3.3 Agentes do contorno
+## 3.3 Agente do contorno
 São pessoas propostas pela guardiã, porém é necessário decisão integrativa entre participantes do contorno.
 
 Uma agente é participante apenas do contorno em que foi escolhida, diferente de uma guardiã ou representante que participam também do contorno externo.
