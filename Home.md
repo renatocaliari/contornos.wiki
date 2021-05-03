@@ -2,7 +2,7 @@
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
-[Contornos] é um acordo contendo regras básicas que cuida de aspectos organizacionais para distribuição de decisões e criação de acordos, tornando explicitos os contornos de escopo e autoridade, facilitando a adaptações locais em qualquer nível da organização.
+[Contornos] é um acordo contendo regras básicas que cuida de aspectos organizacionais para distribuição de decisões e criação de novos acordos, tornando explicitos os contornos de escopo e autoridade, facilitando a adaptações locais em qualquer nível da organização.
 
 Ele torna desnecessário, e incompatível, organogramas hierárquicos onde pessoas têm **poder sobre** as outras, para uma hierarquia de especificidade de escopos através de contornos, onde pessoas têm **poder com** as outras.
 
