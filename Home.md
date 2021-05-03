@@ -1,4 +1,4 @@
-# [Versão: 0.1.7]
+# [Versão: 0.1.8]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -260,7 +260,7 @@ Essas regras básicas dos Contornos garantem uma estrutura mínima de acordo par
 
 Porém, a partir daí podem ser necessários novos acordos.
 
-Crie acordos apenas quando surgirem tensões recorrentes que precisem do mesmo tipo de decisão e não tentando prever algo sem evidência ou conhecimento. Acordos são realizados para definir expectativas estruturais ou pessoais a serem cumpridas.
+Crie acordos quando surgirem tensões recorrentes que precisem do mesmo tipo de decisão e não tentando prever algo sem evidência ou conhecimento. Acordos são realizados para definir expectativas estruturais ou pessoais a serem cumpridas.
 
 Quanto mais acordos e mais especificidades, a tendência é ter menos flexibilidade, autonomia e espaço para adaptar a estrutura com fluidez e as pessoas florescerem.
 
@@ -274,12 +274,14 @@ Se uma proposta de acordo também está relacionada à razão de existir, respon
 Há dois tipos de acordos: estruturais e pessoais. Ambos podem ser adaptados, e qualquer participante do contorno pode sugerir uma proposta de modificação para uma decisão integrativa.
 
 **Tempo para reavaliação**
+
 É indicado que acordos tenham definido o tempo para reavaliação. E quando a data chegar, o acordo é avaliado para entender se ainda faz sentido no novo contexto e passa por decisão integrativa para continuar válido.
 
 ## 6.1 Estruturais
 Acordos estruturais são relacionados à estrutura organizacional e seus contornos, não criando expectativas sobre pessoas.
-Tanto esse conjunto de regras básicas do sistema 'Contornos' quanto os próprios contornos que serão criados, são acordos estruturais.
-Além disso, esse tipo de acordo envolve processos, protocolos ou restrições para orientar o trabalho.
+Criação ou adaptação de contornos, atributos de contornos, protocolos, restrições para orientação do trabalho, processos, cerimônias e até mesmo o próprio sistema [Contornos] são acordos estruturais.
+
+Crie e adapte novos acordos estruturais conforme necessidade.
 
 ## 6.2 Pessoais
 Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
