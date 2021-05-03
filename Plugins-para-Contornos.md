@@ -164,6 +164,7 @@ Contorno com pessoas com intenção de fazer escuta empática, sem aconselhament
 
 ## Remuneração e salários
 [A ser desenvolvido]
+
 A remuneração pode ser por horas fixas pré-definidas na contratação, por horas registradas mensalmente sob demanda do trabalho, por projetos entregues ou resultados alcançados.
 
 ### Remuneração baseada no contorno de "foco" ou "especialidade" que uma pessoa participa.  
