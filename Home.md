@@ -204,7 +204,7 @@ A razão de existir de um contorno é decidida pelo contorno externo através de
 Em vez de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), as razões de existir aninhadas entre contornos juntamente com as estratégias dos mesmos permitem resolver boa parte do que se desejaria com metas, sem os perigos que elas trazem.
 
 ## 5.2 Estratégia (’Como?’)
-A estratégia é uma declaração explícita de prioridades, práticas ou renúncias que fornecem limites de segurança para realizar o que for necessário relacionado à razão de existir.
+A estratégia é uma declaração explícita de prioridades, práticas ou renúncias que fornecem direcionamento e limites de segurança para realizar o que for necessário relacionado à razão de existir.
 
 A estratégia é declarada pela guardiã do contorno, **alinhada com a estratégia do contorno externo**. Se desejado, a guardiã pode criar um acordo para que a definição de estratégia seja através de decisão integrativa, abrindo mão do controle exclusivo deste elemento.
 
