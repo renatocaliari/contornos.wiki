@@ -97,8 +97,8 @@ A intenção desse processo é reconhecer e avaliar a participação de pessoas 
 Pessoas oferecerão reações subjetivas para uma determinada pessoa com quem colabora a respeito da participação em determinado contorno. Queremos avaliações subjetivas para não cair na ficção de uma [avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3) objetiva.
 
 É indicado que: 
-* a guardiã e representante de um contorno sejam avaliadas pela guardiã e representante do contorno externo ao que deseja avaliação, além das participantes do contorno em que possuem a função.
-* as agentes sejam avaliadas pelas participantes do contorno que desejam avaliação. 
+* a guardiã e representante de um contorno pedem avaliação para guardiã e representante do contorno externo, além de pedir para participantes do contorno em que possuem a função. E também pode pedir para qualquer outra participante de um contorno que tenha interação recorrente.
+* as agentes pdem avaliação para as participantes do contorno que desejam avaliação e mais qualquer outra participante de contorno que tenha interação.
 
 ### Processo
 * Decida para quais contornos deseja reações.
