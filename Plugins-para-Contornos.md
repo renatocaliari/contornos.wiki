@@ -98,7 +98,7 @@ Pessoas oferecerão reações subjetivas para uma determinada pessoa com quem co
 
 É indicado que: 
 * a guardiã e representante de um contorno sejam avaliadas pela guardiã e representante do contorno externo ao que deseja avaliação, além das participantes do contorno em que possuem a função.
-* as apoiadoras sejam avaliadas pelas participantes do contorno que desejam avaliação. 
+* as agentes sejam avaliadas pelas participantes do contorno que desejam avaliação. 
 
 ### Processo
 * Decida para quais contornos deseja reações.
