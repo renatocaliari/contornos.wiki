@@ -320,7 +320,7 @@ A guardiã não tem o dever de dar ou informar alguma data de entrega específic
 Veja as responsabilidades da guardiã sobre projeções e compartilhamento de progresso, no tópico mais acima.
 
 ## 7.3 Questões estruturais
-Questões relacionadas à criação ou modificação de acordos estruturais deve ser tratada dentro do contorno que possui razão de existir e responsabilidades relacionados a esse escopo, incluindo criação e modificação de contornos ou instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos).
+São questões relacionadas à criação ou modificação de acordos estruturais deve ser tratada dentro do contorno que possui razão de existir e responsabilidades relacionados a esse escopo, incluindo criação e modificação de contornos ou instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos).
 
 Qualquer participante desse contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
 
