@@ -32,7 +32,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 [A ser desenvolvido]
 
 ### Apresentação e decisão
-Ao criar uma proposta, é importante considerar um processo mínimo para apresentá-la.
+Ao criar uma proposta, é importante considerar um processo mínimo para lidar com ela.
 
 Segue um processo:
 - Proposta. Uma proposta escrita é criada para lidar com alguma questão.
