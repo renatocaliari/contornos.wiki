@@ -6,7 +6,7 @@ Um plugin pode ter dependência de outros plugins, caso seja especificado.
 Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos acordos estruturais. 
 
 # Plugins
-- [Processo para propostas de decisões integrativas](#processo-para-propostas-de-)
+- [Processo para propostas de decisões integrativas](#processo-para-propostas-de-decis%C3%B5es-integrativas)
 - [Colaboração](#colabora%C3%A7%C3%A3o)
   - [Comunicação](#comunica%C3%A7%C3%A3o)
     - [Rodadas de fala](#rodadas-de-fala)
