@@ -39,7 +39,7 @@ Segue um processo:
 - Esclarecimento. Faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para fazer perguntas para entender à fundo a proposta. Uma pergunta por vez. Assim que surgem perguntas, a pessoa que propõe pode ir respondendo. Se alguma pessoa der opinião ou sugestão, informe-a para salvar isso para o próximo passo. Agora é apenas para esclarecimento.
 - Reação. Faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para oferecer qualquer reação sobre a proposta ou sugestão que possam ajudar a melhorar a proposta. A pessoa proponente escuta todas reações mas não responde a elas.
 - Ajuste. Baseada nas perguntas e reações, a pessoa proponente pode alterar a proposta (ou não) e esclarecer qualquer coisas que ainda não estava explícita e específica.
-- Decisão integrativa: consentimento + integração. Veja o próximo tópico [Decisões Integrativas](https://github.com/renatoac/contornos/wiki#8-decis%C3%B5es-integrativas)
+- Decisão integrativa: consentimento + integração. Veja o tópico [Decisões Integrativas](https://github.com/renatoac/contornos/wiki#8-decis%C3%B5es-integrativas)
 
 
 ## Colaboração
