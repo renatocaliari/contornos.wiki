@@ -1,4 +1,4 @@
-# [Versão: 0.1.8]
+# [Versão: 0.1.9]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -124,7 +124,6 @@ Ela tem as responsabilidades descritas no próprio contorno, além de:
 
 ## 3.2 Representante do contorno
 Todo contorno que possua participantes além da guardiã, deve possuir também uma representante. 
-Ela pode ser escolhida por decisão integrativa, ou se fizerem algum acordo, por voto da maioria das participantes do contorno.
 
 A representante não pode ser a mesma pessoa que exerce a função de guardiã.
 Além de ser participante do contorno em que foi nomeada, a representante também se torna participante do contorno externo.
@@ -137,7 +136,6 @@ Representar necessidades e perspectivas do contorno atual para o contorno extern
 * compartilhar perspectivas do contorno atual para o contorno externo.
 
 ## 3.3 Agente do contorno
-São pessoas propostas pela guardiã, porém é necessário decisão integrativa entre participantes do contorno.
 
 Uma agente é participante apenas do contorno em que foi escolhida, diferente de uma guardiã ou representante que participam também do contorno externo.
 
@@ -152,7 +150,7 @@ A alocação de pessoas é diferente dependendo da função exercida no contorno
 
 ## 4.1 Alocação de guardiãs, representantes e agentes
 ### Guardiã
-Uma guardiã para um **novo** contorno interno é nomeada por decisão integrativa por todas participantes do contorno externo.
+Uma guardiã para um **novo** contorno **interno** é nomeada por decisão integrativa por todas participantes do contorno **externo**.
 
 Assim que o novo contorno tiver outras participantes, qualquer uma delas pode pedir um processo de nomeação (4.4) para alocar uma nova guardiã com decisão integrativa. Nesse caso uma adaptação é feita ao processo de nomeação:
 - em vez da guardiã propôr um nome ao final do processo, a representante terá essa responsabilidade.
@@ -161,19 +159,17 @@ Assim que o novo contorno tiver outras participantes, qualquer uma delas pode pe
 ### Representante
 Uma representante é nomeada por decisão integrativa pelas participantes do contorno em que ela exercerá sua função.
 
-A pessoa necessariamente já tem que ser uma participante do contorno presente e não pode ser a guardiã do mesmo.
-
 ### Agente
-Uma agente é nomeada por decisão integrativa pelas participantes do contorno em que ela exercerá sua função.
+Agentes são propostas diretamene pela guardiã ou após processo de nomeação, porém é necessário decisão integrativa entre participantes do contorno.
+
+Qualquer pessoa pode se candidatar como agente de um contorno a qualquer momento, levando a questão para a guardiã do mesmo. A guardiã do contorno pode negar o pedido ou trazer para decisão integrativa do contorno, caso considere a inclusão da pessoa.
 
 ## 4.2 Cuidado com foco e tempo
 Antes de fazer uma proposta de alocação a um novo contorno, se questionem:
-- o quanto de horas desejam que seja investido nesse contorno?
+- o quanto de horas desejam que seja investido nesse contorno? e com que frequência?
 
-Após fazerem uma decisão integrativa de nomeação, se questionem como potencializador de objeção:
-- a pessoa possui tempo e foco necessários para esse outro contorno? É indicado que a própria pessoa avalie para possível objeção se está com sobrecarga cognitiva ao estar em muitos contextos diferentes que exigem atividades rotineiras.
-
-Qualquer pessoa pode se candidatar a um contorno, levando a questão para a guardiã do contorno. A guardiã do contorno pode negar o pedido ou trazer para decisão integrativa do contorno, caso considere a inclusão da pessoa.
+Ao fazerem uma decisão integrativa de nomeação, se questionem como potencializador de objeção:
+- a pessoa possui tempo e foco necessários para esse outro contorno? É indicado que a própria pessoa também avalie para possível objeção se está com sobrecarga cognitiva ao estar em muitos contextos diferentes que exigem atividades rotineiras.
 
 ## 4.3 Reavaliação de alocação
 Ao alocar alguém em um contorno é necessário definir a frequência de reavaliação dessa alocação.
@@ -182,7 +178,7 @@ Guardiãs, representantes ou agentes terão sua participação avaliada periodic
 Caso a reavaliação seja sobre guardiãs ou representantes de algum contorno (um acordo estrutural), é necessário processo de nomeação novamente.  Caso seja reavaliação de agentes, apenas passa por decisão integrativa para se manter no contorno.
 
 ## 4.4 Processo de nomeação de uma pessoa para um contorno interno
-Caberá à guardiã de um contorno decidir se deseja fazer uma proposta direta para decisão integrativa ou se desejará fazer um processo de nomeação.
+Caberá à guardiã de um contorno decidir se deseja fazer uma proposta direta para decisão integrativa ou se desejará fazer um processo de nomeação anterior para alocar pessoas como **agentes**.
 
 Para um processo de nomeação não é necessário convergência ou consenso inicial. Veja os passos para nomeação:
 - Cada pessoa escreve em privado quem nomeia para determinado contorno e função: eu nomeio PESSOA X para preenher esse contorno como [Guardiã | Representante | Agente]. Lembre a todas as pessoas que cada uma delas pode se auto nomear.
