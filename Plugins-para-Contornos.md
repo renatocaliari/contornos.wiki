@@ -218,9 +218,6 @@ Há várias maneiras de remunerar alguém.
 A remuneração pode ser por horas fixas pré-definidas na contratação, por horas registradas mensalmente sob demanda do trabalho, por projetos entregues, por resultados alcançados ou por avaliações subjetivas (veja .
 
 ### Remuneração baseada no contorno de "foco" ou "especialidade" que uma pessoa participa.  
-Além de poder usar uma fórmula ou faixas salariais para uma especialidade ou contorno de foco, você pode favorecer variação, especialmente se for PJ ou em termos de bônus, dependendo de como ela é avaliada por outras pessoas.
-
-
 
 ### Remuneração baseada em trilhas de progressão 'gamificada'. 
 Exemplo: um contorno pode ter declarado trilhas de progressão. 
@@ -231,7 +228,8 @@ As pessoas poderiam 'aplicar' para subir de nível na trilha enviando evidência
 Cada nível poderia exigir não só evidências de trabalho mas também uma permanência mínima no nível antes de aplicar para o próximo. Podem existir medalhas para ser conquistadas de forma geral na organização, independente de uma trilha de progressão e que poderiam refletir um acréscimo variável na remuneração. 
 
 Tanto a trilha de progressão quanto as medalhas poderiam ter tempo de validade das evidência, pedindo reaplicação de tanto em tanto tempo.
-### Mistura das opções acima.
+### Mistura de opções
+Além de poder misturar as opções acima para criar um acordo, vocês também podem utilizar e misturar com a opção de [Avaliaçao de percepção para influenciar expectativas de parceria ou variações de bônus](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-para-influenciar-expectativas-de-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus) porém adaptando para variar o salário, se for possível (levar em conta se é contratação PJ ou CLT). Lembre-se de acordar isso com as pessoas previamente.
 
 ## Processo seletivo
 [A ser desenvolvido]
