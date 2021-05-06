@@ -63,7 +63,9 @@ Processo:
   - Fluxo para tratamento de questões. [A ser desenvolvido]
 
 ## Tipo de energia em contorno
-Abaixo estão tipo de energia que uma pessoa pode ter em um contorno:
+Uma pessoa pode ter um ou mais tipos de energia em um contorno.
+
+Abaixo estão os tipos que uma pessoa pode ter em um contorno:
   - Foco
     > Invisto ao menos 80% do meu tempo aqui.
   - Especialidade
@@ -74,9 +76,6 @@ Abaixo estão tipo de energia que uma pessoa pode ter em um contorno:
     > Participar deste contorno pode me ajudar a desenvolver, praticar, refletir e melhorar continuamente minhas habilidades. Este papel me ajuda a sair da minha zona de conforto e me desafiar. Pode me ajudar a explorar outros caminhos.
   - Voluntariado
     > Este é um contorno que não possui guardiã e me voluntario a assumir. Talvez não tenha nada a ver com minha paixão e propósito. Quero  ajudar a organização enquanto precisar ou eu puder.
-
-
-Uma pessoa pode ter estar com mais de um tipo de energia em um mesmo contorno.
 
 ### Cuidado com pessoas
   - Comunicação Não-Violenta
