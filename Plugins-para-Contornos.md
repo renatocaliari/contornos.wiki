@@ -96,7 +96,7 @@ Além disso, essas pessoas precisam definir uma frequência de encontros individ
 
 A intenção desse processo é reconhecer e avaliar a participação de pessoas em contornos.
 
-### Avaliação de percepção para influenciar expectativas de parceria ou variações salariais
+### Avaliação de percepção para influenciar expectativas de parceria ou variações de bônus
 Você pode utilizar essa avaliação semestralmente. Peça para as guardiãs e representantes dos contornos em que cada pessoa trabalha, e todas agentes que desejarem, avaliarem sua própria percepção em relação a essa pessoa. 
 
 Afirmações para darem uma nota de 1 a 5:
