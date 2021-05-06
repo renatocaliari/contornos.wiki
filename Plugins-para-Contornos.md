@@ -107,13 +107,21 @@ Afirmações para darem uma nota de 1 a 5:
 As palavras acima foram selecionadas intencionalmente para favorecer confiabilidade e causar variância nos dados. 
 Saiba mais sobre essas informações [no artigo sobre avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3).
 
-Vocês podem criar acordos informando: 
-- qual a média esperada de todas as pessoas, independente do contorno ou função.
-- só serão consideradas médias que tiverem ao menos 3 respostas. Caso tenha acumulado menos de 3 respostas, considerar como média para a pessoa a média acordada acima.
-- a cada vez que ficar abaixo da média, a pessoa é convidada a se aconselhar com o contorno "Mentoria".  
+#### Acordos
+Ao instalar o plugin (importar o acordo), descreva os detalhes desejados e necessários:
+- qual a média mínima esperada de todas as pessoas, independente do contorno ou função.
+- o resultado da avaliação estará atrelada a manutenção de parceria (encerramento, promoção, ou variação de bônus)?
+- qual o mínimo de respostas de uma avaliação por pessoa para considerar na média? ex: "só serão calculadas médias que tiverem ao menos 3 respostas por avaliação de pessoa. Caso tenha menos respostas, considerar a média mínima acordada como média da avaliação da pessoa".
+
+Caso decida atrelar a avaliação à manutenção de parceria, experimente alguns itens a mais no acordo:
+- a cada vez que uma pessoa ficar abaixo da média mínima, ela será convidada a se aconselhar com o contorno "Mentoria".  
 - abaixo da média por 2 vezes seguidas, uma proposta automática é feita para encerramento de parceria no contorno "Manutenção de parceria" passando por decisão integrativa.   
 
-(*princípios pode ser algo perigoso, ambíguo e confuso. Utilize apenas se for algo como regras simples, explícitas, específicas e com exemplos).
+Caso decida criar variação de bônus pela média da avaliação de todas as pessoas (não é a média mínima esperada):
+- a média global do resultado da avaliação da organização, servirá como norteadora para variação da bônus. 
+- a % da diferença da média pessoal para a média global da empresa, será a variação do bônus, para cima ou para baixo.
+
+(*princípios pode ser algo perigoso, ambíguo e confuso. Utilize apenas se forem regras simples, explícitas, específicas e com exemplos).
 
 ### Avaliação com reações para plano de desenvolvimento
 
