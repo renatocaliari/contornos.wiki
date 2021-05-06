@@ -113,11 +113,9 @@ Ao instalar o plugin (importar o acordo), descreva os detalhes desejados e neces
 - o resultado da avaliação estará atrelada a manutenção de parceria (encerramento, promoção, ou variação de bônus)?
 - qual o mínimo de respostas de uma avaliação por pessoa para considerar na média? ex: "só serão calculadas médias que tiverem ao menos 3 respostas por avaliação de pessoa. Caso tenha menos respostas, considerar a média mínima acordada como média da avaliação da pessoa".
 
-Caso decida atrelar a avaliação à manutenção de parceria, experimente alguns itens a mais no acordo:
+Caso decida atrelar a avaliação à mentoria, manutenção de parceria ou variação de bônus, experimente alguns itens a mais no acordo:
 - a cada vez que uma pessoa ficar abaixo da média mínima, ela será convidada a se aconselhar com o contorno "Mentoria".  
 - abaixo da média por 2 vezes seguidas, uma proposta automática é feita para encerramento de parceria no contorno "Manutenção de parceria" passando por decisão integrativa.   
-
-Caso decida criar variação de bônus pela média da avaliação de todas as pessoas (não é a média mínima esperada):
 - a média global do resultado da avaliação da organização, servirá como norteadora para variação da bônus. 
 - a % da diferença da média pessoal para a média global da empresa, será a variação do bônus, para cima ou para baixo.
 
