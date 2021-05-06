@@ -96,6 +96,27 @@ Além disso, essas pessoas precisam definir uma frequência de encontros individ
 
 A intenção desse processo é reconhecer e avaliar a participação de pessoas em contornos.
 
+### Avaliação de percepção para influenciar expectativas de parceria ou variações salariais
+Você pode utilizar essa avaliação semestralmente. Peça para as guardiãs e representantes dos contornos em que cada pessoa trabalha, e todas agentes que desejarem, avaliarem sua própria percepção em relação a essa pessoa. 
+
+Afirmações para darem uma nota de 1 a 5:
+- dado o que eu sei percebo sobre o desempenho da pessoa, e se fosse meu dinheiro, eu sempre recontrataria essa pessoa com a remuneração mais alta em sua faixa. (1–5)
+- eu sempre escolheria esta pessoa para trabalhar junto a mim. (1-5)
+- dado os princípios da organização, para mim essa pessoa é um exemplo perfeito do que é esperado. (ler princípios* da empresa) (1-5)
+
+As palavras acima foram selecionadas intencionalmente para favorecer confiabilidade e causar variância nos dados. 
+Saiba mais sobre essas informações [no artigo sobre avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3).
+
+Vocês podem criar acordos informando: 
+- qual a média esperada de todas as pessoas, independente do contorno ou função.
+- só serão consideradas médias que tiverem ao menos 3 respostas. Caso tenha acumulado menos de 3 respostas, considerar como média para a pessoa a média acordada acima.
+- a cada vez que ficar abaixo da média, a pessoa é convidada a se aconselhar com o contorno "Mentoria".  
+- abaixo da média por 2 vezes seguidas, uma proposta automática é feita para encerramento de parceria no contorno "Manutenção de parceria" passando por decisão integrativa.   
+
+(*princípios pode ser algo perigoso, ambíguo e confuso. Utilize apenas se for algo como regras simples, explícitas, específicas e com exemplos).
+
+### Avaliação com reações para plano de desenvolvimento
+
 Pessoas oferecerão reações subjetivas para uma determinada pessoa com quem colabora a respeito da participação em determinado contorno. Queremos avaliações subjetivas para não cair na ficção de uma [avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3) objetiva.
 
 É indicado que: 
@@ -185,9 +206,14 @@ Contorno com pessoas com intenção de fazer escuta empática, sem aconselhament
 ## Remuneração e salários
 [A ser desenvolvido]
 
-A remuneração pode ser por horas fixas pré-definidas na contratação, por horas registradas mensalmente sob demanda do trabalho, por projetos entregues ou resultados alcançados.
+Há várias maneiras de remunerar alguém.
+A remuneração pode ser por horas fixas pré-definidas na contratação, por horas registradas mensalmente sob demanda do trabalho, por projetos entregues, por resultados alcançados ou por avaliações subjetivas (veja .
 
 ### Remuneração baseada no contorno de "foco" ou "especialidade" que uma pessoa participa.  
+Além de poder usar uma fórmula ou faixas salariais para uma especialidade ou contorno de foco, você pode favorecer variação, especialmente se for PJ ou em termos de bônus, dependendo de como ela é avaliada por outras pessoas.
+
+
+
 ### Remuneração baseada em trilhas de progressão 'gamificada'. 
 Exemplo: um contorno pode ter declarado trilhas de progressão. 
 Imagine no caso de um contorno de 'design de produto digital'. 
