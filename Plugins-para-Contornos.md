@@ -96,7 +96,7 @@ Além disso, essas pessoas precisam definir uma frequência de encontros individ
 
 A intenção desse processo é reconhecer e avaliar a participação de pessoas em contornos.
 
-### Avaliação de percepção para influenciar expectativas de parceria ou variações de bônus
+### Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus
 Você pode utilizar essa avaliação semestralmente. Peça para as guardiãs e representantes dos contornos em que cada pessoa trabalha, e todas agentes que desejarem, avaliarem sua própria percepção em relação a essa pessoa. 
 
 Afirmações para darem uma nota de 1 a 5:
@@ -229,7 +229,7 @@ Cada nível poderia exigir não só evidências de trabalho mas também uma perm
 
 Tanto a trilha de progressão quanto as medalhas poderiam ter tempo de validade das evidência, pedindo reaplicação de tanto em tanto tempo.
 ### Mistura de opções
-Além de poder misturar as opções acima para criar um acordo, vocês também podem utilizar e misturar com a opção de [Avaliaçao de percepção para influenciar expectativas de parceria ou variações de bônus](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-para-influenciar-expectativas-de-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus) porém adaptando para variar o salário, se for possível (levar em conta se é contratação PJ ou CLT). Lembre-se de acordar isso com as pessoas previamente.
+Além de poder misturar as opções acima para criar um acordo, vocês também podem utilizar e misturar com a opção de [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-para-influenciar-expectativas-de-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus) porém adaptando para variar o salário, se for possível (levar em conta se é contratação PJ ou CLT). Lembre-se de acordar isso com as pessoas previamente.
 
 ## Processo seletivo
 [A ser desenvolvido]
