@@ -15,9 +15,9 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Cuidado com pessoas](#cuidado-com-pessoas)
 - [Mentoria de Aprendizes](#mentoria-de-aprendizes)
-- [Avaliação de pessoas](#avalia%C3%A7%C3%A3o-de-pessoas-em-contornos)
+- [Avaliação de pessoas](#avalia%C3%A7%C3%A3o-de-pessoas)
   * [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus)
-  * [Avaliação com reações para plano de desenvolvimento](#avalia%C3%A7%C3%A3o-de-pessoas-em-contornos)
+  * [Avaliação com reações para plano de desenvolvimento](##avalia%C3%A7%C3%A3o-com-rea%C3%A7%C3%B5es-para-plano-de-desenvolvimento)
 - [Contornos especiais](#contornos-especiais)
   * [Contorno "Manutenção de Parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
   * [Contorno "Aconselhamento de Alocação"](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o)
@@ -42,7 +42,6 @@ Segue um processo:
 - Reação. Faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para oferecer qualquer reação sobre a proposta ou sugestão que possam ajudar a melhorar a proposta. A pessoa proponente escuta todas reações mas não responde a elas.
 - Ajuste. Baseada nas perguntas e reações, a pessoa proponente pode alterar a proposta (ou não) e esclarecer qualquer coisas que ainda não estava explícita e específica.
 - Decisão integrativa: consentimento + integração. Veja o tópico [Decisões Integrativas](https://github.com/renatoac/contornos/wiki#8-decis%C3%B5es-integrativas)
-
 
 ## Colaboração
 
@@ -93,7 +92,7 @@ Além disso, essas pessoas precisam definir uma frequência de encontros individ
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Contorno 'Mentoria'](#contorno-mentoria)
 
-## Avaliação de pessoas em contornos
+## Avaliação de pessoas
 
 A intenção desse processo é reconhecer e avaliar a participação de pessoas em contornos.
 
