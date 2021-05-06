@@ -15,7 +15,9 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Cuidado com pessoas](#cuidado-com-pessoas)
 - [Mentoria de Aprendizes](#mentoria-de-aprendizes)
-- [Avaliação de pessoas em contornos](#avalia%C3%A7%C3%A3o-de-pessoas-em-contornos)
+- [Avaliação de pessoas](#avalia%C3%A7%C3%A3o-de-pessoas-em-contornos)
+  * [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus)
+  * [Avaliação com reações para plano de desenvolvimento](#avalia%C3%A7%C3%A3o-de-pessoas-em-contornos)
 - [Contornos especiais](#contornos-especiais)
   * [Contorno "Manutenção de Parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
   * [Contorno "Aconselhamento de Alocação"](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o)
@@ -90,7 +92,6 @@ Além disso, essas pessoas precisam definir uma frequência de encontros individ
 **Dependência de plugins:**
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Contorno 'Mentoria'](#contorno-mentoria)
-
 
 ## Avaliação de pessoas em contornos
 
@@ -229,7 +230,7 @@ Cada nível poderia exigir não só evidências de trabalho mas também uma perm
 
 Tanto a trilha de progressão quanto as medalhas poderiam ter tempo de validade das evidência, pedindo reaplicação de tanto em tanto tempo.
 ### Mistura de opções
-Além de poder misturar as opções acima para criar um acordo, vocês também podem utilizar e misturar com a opção de [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-para-influenciar-expectativas-de-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus) porém adaptando para variar o salário, se for possível (levar em conta se é contratação PJ ou CLT). Lembre-se de acordar isso com as pessoas previamente.
+Além de poder misturar as opções acima para criar um acordo, vocês também podem utilizar e misturar com a opção de [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus) porém adaptando para variar o salário, se for possível (levar em conta se é contratação PJ ou CLT). Lembre-se de acordar isso com as pessoas previamente.
 
 ## Processo seletivo
 [A ser desenvolvido]
