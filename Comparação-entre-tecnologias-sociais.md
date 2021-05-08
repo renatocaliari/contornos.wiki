@@ -1,4 +1,4 @@
-|  [elementos previstos no núcleo] | [Contornos](https://github.com/renatoac/contornos/wiki) | [Organizações Orgânicas (O2)](https://o2.targetteal.com/) | [Sociocracia](https://www.sociocracyforall.org/) | [Sociocracia 3.0](https://sociocracy30.org/) | [Holacracia](https://www.holacracy.org/) |
+|  [elementos previstos no núcleo da tecnologia] | [Contornos](https://github.com/renatoac/contornos/wiki) | [Organizações Orgânicas (O2)](https://o2.targetteal.com/) | [Sociocracia](https://www.sociocracyforall.org/) | [Sociocracia 3.0](https://sociocracy30.org/) | [Holacracia](https://www.holacracy.org/) |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Delimitação de escopo  | Contornos  | Círculos e papéis  | Círculos e papéis  | Círculos e papéis  | Círculos e papéis  |
 | Funções ou papéis de sistema em um escopo  | Guardiã, Representante e Agente  | Elo externo, elo interno, facilitadora, secretária  | Elo externo, elo interno, facilitadora, secretária  | Elos | Elo externo, elo interno, facilitadora, secretária  |
