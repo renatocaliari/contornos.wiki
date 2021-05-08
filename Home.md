@@ -41,7 +41,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [6.3 Estratégia (’Como?’)](#63-estratégia-como)
   * [6.4 Processo (’Como?’)](#64-processo-como)
   * [6.5 Elementos de controle exclusivo (’Como?’)](#65-elementos-de-controle-exclusivo-como)
-  * [6.6 Projetos (’O quê?’) ー Quadro de projetos e progresso](#66-projetos-o-quê-ー-quadro-de-projetos-e-progresso)
+  * [6.6 Projetos (’O quê?’)](#66-projetos-o-quê)
   * [6.7 Indicadores de prosperidade](#67-indicadores-de-prosperidade)
   * [6.8 Quem define o quê?](#68-quem-define-o-qu%C3%AA)
 - [7. Acordos](#7-acordos)
@@ -235,7 +235,7 @@ Para algum contorno ter controle exclusivo sobre algum elemento é necessário d
 
 Se um contorno tem controle exclusivo sobre elementos da organização como um todo (ex: processo de contratação ou ferramentas oficiais), ele pode tomar decisões sem necessidade de decisão integrativa dos contornos impactado. Porém, é recomendado pedir reações sobre possíveis mudanças quando algo impactar muitos contornos ou quando existir um grande risco.
 
-## 6.6 Projetos (’O quê?’) ー Quadro de projetos e progresso
+## 6.6 Projetos (’O quê?’)
 É sugerido que todo contorno tenha seu próprio quadro de projetos onde possa dar visibilidade do progresso de seus projetos.
 
 Os projetos têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno do projeto compartilha os principais pontos de progresso, além de referenciar como isso se conecta à estratégia do círculo externo.
