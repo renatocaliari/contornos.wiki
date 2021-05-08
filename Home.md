@@ -264,11 +264,11 @@ As participantes de um contorno juntamente com a guardiã e representante do con
 * Frequência de avaliação da guardiã do contorno.
 
 # 7. Acordos
-Essas regras básicas dos Contornos garantem uma estrutura mínima de acordo para o desenvolvimento da estrutura organizacional.
+Essas regras básicas de [Contornos] garantem uma estrutura mínima de acordo para o desenvolvimento da estrutura organizacional.
 
 Porém, a partir daí podem ser necessários novos acordos.
 
-Crie acordos quando surgirem tensões recorrentes que precisem do mesmo tipo de decisão e não tentando prever algo sem evidência ou conhecimento. Acordos são realizados para definir expectativas estruturais ou pessoais a serem cumpridas.
+Crie acordos quando surgirem questões recorrentes que precisem do mesmo tipo de decisão e não tentando prever algo sem evidência ou conhecimento. Acordos são realizados para definir expectativas estruturais ou pessoais a serem cumpridas.
 
 Quanto mais acordos e mais especificidades, a tendência é ter menos flexibilidade, autonomia e espaço para adaptar a estrutura com fluidez e as pessoas florescerem.
 
