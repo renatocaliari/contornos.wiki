@@ -1,4 +1,4 @@
-|  . | Contornos | Organizações Orgânicas (O2) | Sociocracia | Sociocracia 3.0 | Holacracia |
+|  [o que é básico] | Contornos | Organizações Orgânicas (O2) | Sociocracia | Sociocracia 3.0 | Holacracia |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Limites de escopo  | Contornos  | Círculos e papéis  | Círculos e papéis  | Círculos e papéis  | Círculos e papéis  |
 | Estratégia  | sim  | sim  | não(1)  | não(1) | sim  |
