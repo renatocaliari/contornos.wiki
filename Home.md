@@ -234,10 +234,11 @@ A estratégia é declarada pela guardiã do contorno, **alinhada com a estratég
 ## 6.4 Processo (’Como?’)
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
 
-É previsto que cada contorno defina um processo mínimo e simplificado para sua operação, identificando quais participantes são responsáveis por cada etapa. Um processo pode cuidar apenas do que diz respeito ao próprio contorno, cuidando para não definir algo que esteja dentro do escopo de contornos internos.
+É previsto que os contornos definam um processo mínimo e simplificado de operação, identificando como os contornos internos se conectam e quais são responsáveis por cada etapa. Caso alguns contornos internos não tenham alguma conexão de etapas, deixá-los agrupados e separados no processo.
 
-O processo é de responsabilidade da guardiã, porém adaptações devem passar por decisão integrativa com as participantes do contorno, caso existam.
+Entregas (__hand-over__) entre contornos que não estejam no mesmo contorno externo, devem ser declaradas no processo dos contornos envolvidos com decisão integrativa entre guardiãs e representantes dos contornos sobre a parte que envolve atuação dos mesmos.
 
+O processo é de responsabilidade da guardiã, porém é necessário decisão integrativa para utilizá-lo.
 
 ## 6.5 Elementos de controle exclusivo (’Como?’)
 Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as participantes do contorno que detém o controle exclusivo.
