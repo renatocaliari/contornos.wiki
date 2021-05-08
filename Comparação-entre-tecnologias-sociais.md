@@ -1,5 +1,4 @@
-| Elementos  | Tecnologia social | Tecnologia social | Tecnologia social | Tecnologia social |
-|   | Contornos | Organizações Orgânicas (O2) | Sociocracia | Holacracia |
+|  . | Contornos | Organizações Orgânicas (O2) | Sociocracia | Holacracia |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Limites de escopo  | Contornos  | Círculos e papéis  | Círculos e papéis  | Círculos e papéis  |
 | Estratégia  | sim  | sim  | (não)(1)  | sim  |
