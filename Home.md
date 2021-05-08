@@ -236,7 +236,7 @@ A estratégia é declarada pela guardiã do contorno, **alinhada com a estratég
 
 É previsto que os contornos definam um processo mínimo e simplificado de operação, identificando como os contornos internos se conectam e quais são responsáveis por cada etapa. Caso alguns contornos internos não tenham alguma conexão de etapas, deixá-los agrupados e separados no processo.
 
-Entregas (__hand-over__) entre contornos que não estejam no mesmo contorno externo, devem ser declaradas no processo dos contornos envolvidos com decisão integrativa entre guardiãs e representantes dos contornos sobre a parte que envolve atuação dos mesmos.
+Entregas (_hand-over_) entre contornos que não estejam no mesmo contorno externo, devem ser declaradas no processo dos contornos envolvidos com decisão integrativa entre guardiãs e representantes dos contornos sobre a parte que envolve atuação dos mesmos.
 
 O processo é de responsabilidade da guardiã, porém é necessário decisão integrativa para utilizá-lo.
 
