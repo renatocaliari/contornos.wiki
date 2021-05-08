@@ -136,7 +136,7 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
   * convidar e propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
 
 ## 3.2 Representante do contorno
-Todo contorno que possua participantes além da guardiã, deve possuir também uma representante, exceto o contorno maior, a organização em si.
+Todo contorno que possua participantes além da guardiã, deve possuir também uma representante, exceto o maior contorno, a organização em si.
 
 A representante não pode ser a mesma pessoa que exerce a função de guardiã.
 Além de ser participante do contorno em que foi nomeada, a representante também se torna participante do contorno externo.
