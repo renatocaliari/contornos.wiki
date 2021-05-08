@@ -1,4 +1,4 @@
-# [Versão: 0.2.4]
+# [Versão: 0.2.5]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -241,7 +241,7 @@ Quando uma estratégia é alterada, é necessário rever os indicadores.
 
 Entregas (_handover_ ou _handoff_) entre contornos que não estejam no mesmo contorno externo, devem ser declaradas no processo dos contornos envolvidos com decisão integrativa entre guardiãs e representantes dos contornos sobre a parte que envolve atuação dos mesmos.
 
-O processo é de responsabilidade da guardiã, porém é necessário decisão integrativa para utilizá-lo.
+O processo é de responsabilidade da guardiã, porém é necessário decisão integrativa.
 
 ## 6.5 Elementos de controle exclusivo (’Como?’)
 Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as participantes do contorno que detém o controle exclusivo.
