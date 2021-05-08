@@ -9,7 +9,7 @@ Neste sistema, criamos uma hierarquia de especificidade de escopos através de c
 
 Pense nisso como um sistema operacional  enxuto 'open-source' (código aberto), que permite você importar ou desenvolver '[Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)' (funcionalidades extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
-[Contornos] foi inspirado em vários conceitos existentes e experiência prática, além de tecnologias sociais existentes e validadas como [Organizações Orgânicas](https://o2.targetteal.com/), [Sociocracia](https://www.sociocracyforall.org/) e [Sociocracia 3.0](https://sociocracy30.org/).
+[Contornos] foi inspirado em vários conceitos existentes e experiência prática, além de tecnologias sociais existentes e validadas como [Organizações Orgânicas](https://o2.targetteal.com/), [Sociocracia](https://www.sociocracyforall.org/) e [Sociocracia 3.0](https://sociocracy30.org/). [Veja uma comparação rápida entre as tecnologias sociais](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais).
 
 ### Contato
 Este sistema é mantido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Se você deseja ajuda para experimentar ou implementar, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
