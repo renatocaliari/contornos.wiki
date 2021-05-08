@@ -49,7 +49,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [7.2 Pessoais](#72-pessoais)
 - [8. Tópicos pessoais, operacionais e estruturais](#8-tópicos-pessoais-operacionais-e-estruturais)
   * [8.1 Tópicos pessoais](#81-tópicos-pessoais)
-  * [8.2 Tópicos operacionais](#82-tópicos-operacionais)
+  * [8.2 Tópicos operacionais (projetos e tarefas)](#82-t%C3%B3picos-operacionais-projetos-e-tarefas)
     * [8.2.1 Pedido por ações em um contorno (projetos ou tarefas)](#821-pedido-por-ações-em-um-contorno)
   * [8.3 Tópicos estruturais](#83-tópicos-estruturais)
 - [9. Decisões integrativas](#9-decisões-integrativas)
@@ -300,7 +300,7 @@ Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento 
 ## 8.1 Tópicos pessoais
 É indicado que as pessoas tratem tópicos pessoais diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
  
-## 8.2 Tópicos operacionais (ações, projetos e tarefas)
+## 8.2 Tópicos operacionais (projetos e tarefas)
 Tópicos operacionais são todas ações que envolvem a realização de projetos e tarefas.
 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
