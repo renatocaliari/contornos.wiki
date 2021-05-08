@@ -5,7 +5,7 @@
 | Decisão integrativa para tópicos estruturais | sim | sim | sim | sim | sim |
 | Estratégia  | sim  | sim  | não(1)  | não(1) | sim  |
 | Processo mínimo operacional | sim  | não(1)  | não(1)  | não(1) | não(1) |
-| Extensão da tecnologia | [plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) | [padrões](https://o2.targetteal.com/biblioteca/padroes) | não | [padrões](https://illustrations.sociocracy30.org/img/en/framework/pattern-map.png) | [apps](https://www.holacracy.org/apps) |
+| Extensão da tecnologia | [plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) | [padrões](https://o2.targetteal.com/biblioteca/padroes) | não(1) | [padrões](https://illustrations.sociocracy30.org/img/en/framework/pattern-map.png) | [apps](https://www.holacracy.org/apps) |
 | Reuniões obrigatórias | não(4)  | Reuniões de círculo (4 modos)  | Reunião de círculo (governança + operacional)  | não(5) | Reunião de governança e reunião operacional  |
 
 
