@@ -308,7 +308,7 @@ Se a uma decisão sobre tópicos operacionais:
 - É arriscada e reversível, é recomendado que a participante do contorno se aconselhe com mais pessoas, mas ainda tendo autoridade sobre a decisão. Ou seja, ela não precisa tentar agradar, adaptar ou justificar sua decisão. A intenção é que ela possua mais conhecimento e perspectivas sobre o assunto e contexto antes de tomar uma decisão.
 - É irreversível e arriscada, é recomendado que a participante do contorno tome uma [decisão integrativa](#8-decisões-integrativas) com as demais participantes do contorno.
 
-### 8.2.1 Pedido por ações em um contorno
+### 8.2.1 Pedido por ações em um contorno (projetos ou tarefas)
 Qualquer pessoa da organização pode realizar pedidos por ações para a guardiã que está em um contorno responsável por aquele escopo. 
 
 A guardiã do contorno que receber o pedido buscará entender melhor a necessidade e se isso é de responsabilidade do seu contorno.
