@@ -1,4 +1,4 @@
-# [Versão: 0.2.0]
+# [Versão: 0.2.1]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -47,10 +47,10 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - [7. Acordos](#7-acordos)
   * [7.1 Estruturais](#71-estruturais)
   * [7.2 Pessoais](#72-pessoais)
-- [8. Questões pessoais, operacionais e estruturais](#8-quest%C3%B5es-pessoais-operacionais-e-estruturais)
-  * [8.1 Questões pessoais](#81-questões-pessoais)
-  * [8.2 Questões operacionais (ações, projetos e tarefas)](#82-quest%C3%B5es-operacionais-a%C3%A7%C3%B5es-projetos-e-tarefas)
-    * [Pedidos por projetos e tarefas](#821-pedido-por-projetos-e-tarefas)
+- [8. Tópicos pessoais, operacionais e estruturais](#8-tópicos-pessoais-operacionais-e-estruturais)
+  * [8.1 Tópicos pessoais](#81-tópicos-pessoais)
+  * [8.2 Tópicos operacionais (ações, projetos e tarefas)](#82-tópicos-operacionais-ações-projetos-e-tarefas)
+    * [8.2.1 Pedido por ações em um contorno](#821-pedido-por-projetos-e-tarefas)
   * [8.3 Questões estruturais](#83-questões-estruturais)
 - [9. Decisões integrativas](#9-decisões-integrativas)
 - [10. Ações pessoais fora dos acordos](#10-ações-pessoais-fora-dos-acordos)
@@ -294,28 +294,30 @@ Crie e adapte novos acordos estruturais conforme necessidade.
 ## 7.2 Pessoais
 Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
-# 8. Questões pessoais, operacionais e estruturais
-## 8.1 Questões pessoais
-É indicado que as pessoas tratem questões pessoais diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+# 8. Tópicos pessoais, operacionais e estruturais
+## 8.1 Tópicos pessoais
+É indicado que as pessoas tratem tópicos pessoais diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
  
-## 8.2 Questões operacionais (ações, projetos e tarefas)
-Questões operacionais são todas ações ou questões envolvendo a realização de projetos e tarefas.
+## 8.2 Tópicos operacionais (ações, projetos e tarefas)
+Tópicos operacionais são todas ações ou questões envolvendo a realização de projetos e tarefas.
 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
 
-Se a uma decisão sobre ações e questões operacionais:
+Se a uma decisão sobre tópicos operacionais:
 - É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas. As participantes do contorno já detêm autoridade para decidir. **A maioria das decisões provavelmente se enquadrará aqui. A ideia do sistema [Contornos] é justamente distribuir decisões e autoridade.**
 - É arriscada e reversível, é recomendado que a participante do contorno se aconselhe com mais pessoas, mas ainda tendo autoridade sobre a decisão. Ou seja, ela não precisa tentar agradar, adaptar ou justificar sua decisão. A intenção é que ela possua mais conhecimento e perspectivas sobre o assunto e contexto antes de tomar uma decisão.
 - É irreversível e arriscada, é recomendado que a participante do contorno tome uma [decisão integrativa](#8-decisões-integrativas) com as demais participantes do contorno.
 
-### 8.2.1 Pedido por projetos e tarefas
-Qualquer pessoa da organização pode realizar pedidos por projetos e tarefas para a guardiã que está em um contorno responsável por aquele escopo. 
+### 8.2.1 Pedido por ações em um contorno
+Qualquer pessoa da organização pode realizar pedidos por ações para a guardiã que está em um contorno responsável por aquele escopo. 
 
-A guardiã do contorno que receber a questão buscará entender melhor qual é o pedido e registrará em sua lista de projetos do contorno para atender essa necessidade. Caso exista alguma objeção com o pedido, deve ser tratado com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
+A guardiã do contorno que receber o pedido buscará entender melhor a necessidade e se isso é de responsabilidade do seu contorno.
+Caso seja, ela registrará na lista de projetos do contorno para atender essa necessidade. 
+Caso ela tenha alguma objeção com o pedido, ela deve ser tratar com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
 
 - Pergunte à pessoa: O que você precisa?
 - Pergunte a si mesma: Isto está dentro de algum contorno que faço parte ー responsabilidades, razão de existir ou controle exclusivo? Qual?
-Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente quem tem controle exclusivo sobre ou responsabilidade com essa decisão?
+Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente quem tem responsabilidade com esse escopo?
 
 A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, levando em conta a estratégia de seu contorno, não tendo o dever de priorizar por vontade ou critério de uma pessoa externa. Ao mesmo tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
 
