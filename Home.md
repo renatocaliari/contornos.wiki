@@ -222,6 +222,7 @@ A estratégia é declarada pela guardiã do contorno, **alinhada com a estratég
 
 ## 6.4 Processo (’Como?’)
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
+
 É previsto que cada contorno defina um processo mínimo e simplificado para sua operação, identificando quais participantes são responsáveis por cada etapa.
 O processo é de responsabilidade da guardiã porém adaptações devem passar por decisão integrativa com as participantes do contorno, caso existam.
 
