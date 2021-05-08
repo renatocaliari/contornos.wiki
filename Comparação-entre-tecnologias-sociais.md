@@ -4,7 +4,7 @@
 | Funções ou papéis de sistema em um escopo  | Guardiã, Representante e Agente<sup>1</sup>  | Elo externo, elo interno, facilitadora, secretária  | Elo externo, elo interno, facilitadora, secretária  | Elos<sup>2</sup> | Elo externo, elo interno, facilitadora, secretária  |
 | Decisão integrativa para tópicos estruturais | sim | sim | sim | sim | sim |
 | Estratégia  | sim  | sim  | não<sup>3</sup>  | não<sup>3</sup> | sim  |
-| Processo mínimo operacional | sim  | não<sup>3</sup>  | não<sup>3</sup>  | não<sup>1</sup> | não<sup>1</sup> |
+| Processo mínimo operacional | sim  | não<sup>3</sup>  | não<sup>3</sup>  | não<sup>3</sup> | não<sup>3</sup> |
 | Extensão da tecnologia | [plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) | [padrões](https://o2.targetteal.com/biblioteca/padroes) | não<sup>3</sup> | [padrões](https://illustrations.sociocracy30.org/img/en/framework/pattern-map.png) | [apps](https://www.holacracy.org/apps) |
 | Reuniões obrigatórias | não<sup>4</sup>  | Reuniões de círculo (4 modos)  | Reunião de círculo (governança + operacional)  | não<sup>5</sup> | Reunião de governança e reunião operacional  |
 
