@@ -17,7 +17,7 @@ Este sistema é mantido por [Cali (Renato Caliari)](https://www.linkedin.com/in/
 ### Como utilizar e iniciar
 O sistema operacional é este documento com conjunto de regras a serem aplicadas.
 
-Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizando uma [decisão integrativa](#7-decisões-integrativas) para aplicação deste acordo como sistema operacional.
+Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizando uma decisão integrativa para aplicação deste acordo como sistema operacional.
 
 ### Índice
 - [0. Versão alpha - Bugs no sistema](#0-vers%C3%A3o-alpha-e-bugs-no-sistema)
@@ -69,7 +69,7 @@ A estrutura organizacional é definida por contornos. As pessoas parceiras da or
 # 2. Contornos
 Contorno é um escopo delimitado por razão de existir, responsabilidades, elementos de controle exclusivo e acordos próprios.
 
-Cada contorno governa a sua própria estrutura, que pode ser alterada pela guardiã do contorno ou por decisão integrativa dependendo do contexto ー ver tópicos mais abaixo.
+Cada contorno governa a sua própria estrutura, que pode ser alterada pela guardiã do contorno ou por decisão integrativa dependendo do contexto.
 
 Uma pessoa pode estar em vários contornos e um contorno pode conter várias pessoas.
 
