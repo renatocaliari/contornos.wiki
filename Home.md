@@ -1,4 +1,4 @@
-# [Versão: 0.2.2]
+# [Versão: 0.2.3]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -117,7 +117,7 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
   * contratação ou demissão de novas pessoas. 
     * Para resolver ambos os casos pode existir um contorno especial para isso. Veja mais sobre ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
   * microgerenciar ou violar controle exclusivo de outro contorno, inclusive contornos internos.
-  * exigir relatório detalhado de alguém sobre tarefas.
+  * exigir relatório detalhado exclusivo de alguém sobre tarefas.
     * se a intenção de alguma pessoa, incluindo quem está na função de guardiã, é ter atualizações, informações específicas ou projeções de algo sob demanda, ela pode perguntar essas questões a qualquer pessoa diretamente.
     * se o contorno desejar, é possível criar um acordo estrutural sobre rituais de compartilhamento em grupo, seja em reuniões ou através de alguma ferramenta, determinando a frequência para ser realizado.
   * **exigir** reuniões um-para-um (1+1) com pessoas do contorno. Qualquer pessoa pode voluntariamente combinar conversar com outras, sem autoridade para criar obrigatoriedade. É possível criar um acordo estrutural em um contorno para definir algo entre as participantes. 
