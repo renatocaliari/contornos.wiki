@@ -51,7 +51,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [8.1 Tópicos pessoais](#81-tópicos-pessoais)
   * [8.2 Tópicos operacionais](#82-tópicos-operacionais)
     * [8.2.1 Pedido por ações em um contorno (projetos ou tarefas)](#821-pedido-por-ações-em-um-contorno)
-  * [8.3 Questões estruturais](#83-questões-estruturais)
+  * [8.3 Tópicos estruturais](#83-tópicos-estruturais)
 - [9. Decisões integrativas](#9-decisões-integrativas)
 - [10. Ações pessoais fora dos acordos](#10-ações-pessoais-fora-dos-acordos)
 
@@ -299,7 +299,7 @@ Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento 
 É indicado que as pessoas tratem tópicos pessoais diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
  
 ## 8.2 Tópicos operacionais (ações, projetos e tarefas)
-Tópicos operacionais são todas ações ou questões envolvendo a realização de projetos e tarefas.
+Tópicos operacionais são todas ações que envolvem a realização de projetos e tarefas.
 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
 
@@ -311,13 +311,13 @@ Se a uma decisão sobre tópicos operacionais:
 ### 8.2.1 Pedido por ações em um contorno (projetos ou tarefas)
 Qualquer pessoa da organização pode realizar pedidos por ações para a guardiã que está em um contorno responsável por aquele escopo. 
 
-A guardiã do contorno que receber o pedido buscará entender melhor a necessidade e se isso é de responsabilidade do seu contorno.
+A guardiã do contorno que receber o pedido buscará entender melhor a necessidade e se isso é do escopo do seu contorno.
 Caso seja, ela registrará na lista de projetos do contorno para atender essa necessidade. 
 Caso ela tenha alguma objeção com o pedido, ela deve ser tratar com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
 
 - Pergunte à pessoa: O que você precisa?
-- Pergunte a si mesma: Isto está dentro de algum contorno que faço parte ー responsabilidades, razão de existir ou controle exclusivo? Qual?
-Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente quem tem responsabilidade com esse escopo?
+- Pergunte a si mesma: Isto está dentro de algum contorno que faço parte ー razão de existir, responsabilidades ou controle exclusivo? Qual?
+Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente qual contorno tem esse escopo?
 
 A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, levando em conta a estratégia de seu contorno, não tendo o dever de priorizar por vontade ou critério de uma pessoa externa. Ao mesmo tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
 
@@ -325,14 +325,14 @@ A guardiã não tem o dever de dar ou informar alguma data de entrega específic
 
 Veja as responsabilidades da guardiã sobre projeções e compartilhamento de progresso, no tópico mais acima.
 
-## 8.3 Questões estruturais
-São questões relacionadas à criação ou modificação de acordos estruturais deve ser tratada dentro do contorno que possui razão de existir e responsabilidades relacionados a esse escopo, incluindo criação e modificação de contornos ou instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos).
+## 8.3 Pedidos estruturais
+São pedidos relacionados à criação ou modificação de acordos estruturais. Devem ser tratados dentro do contorno que possui razão de existir e responsabilidades relacionados a esse escopo, incluindo criação e modificação de contornos ou instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos).
 
 Qualquer participante desse contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
 
 # 9. Decisões integrativas
 Decisão integrativa é um tipo de decisão **em consentimento** envolvendo participantes do contorno onde a decisão precisa ser tomada.
-Uma decisão integrativa, por padrão, é realizada para questões estruturais.
+Uma decisão integrativa, por padrão, é realizada para tópicos estruturais.
 
 Estabeleça um processo para propostas. Se desejar, instale o plugin [processo para propostas de decisões integrativas](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#processo-para-propostas-de-decis%C3%B5es-integrativas).
  
