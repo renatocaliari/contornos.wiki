@@ -1,6 +1,6 @@
 |  [o que é básico] | [Contornos](https://github.com/renatoac/contornos/wiki) | [Organizações Orgânicas (O2)](https://o2.targetteal.com/) | [Sociocracia](https://www.sociocracyforall.org/) | [Sociocracia 3.0](https://sociocracy30.org/) | [Holacracia](https://www.holacracy.org/) |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Limites de escopo  | Contornos  | Círculos e papéis  | Círculos e papéis  | Círculos e papéis  | Círculos e papéis  |
+| Elementos básicos para delimintar escopo  | Contornos  | Círculos e papéis  | Círculos e papéis  | Círculos e papéis  | Círculos e papéis  |
 | Decisão integrativas para tópicos estruturais | sim | sim | sim | sim | sim |
 | Estratégia  | sim  | sim  | não(1)  | não(1) | sim  |
 | Processo operacional | sim  | não(1)  | não(1)  | não(1) | não(1) |
