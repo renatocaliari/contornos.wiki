@@ -7,4 +7,5 @@
 | Reuniões obrigatórias  | não(2)  | Reuniões de círculo (4 modos)  | Reunião de círculo (governança + operacional)  | Reunião de governança e reunião operacional  |
 
 (1) é possível definir através de acordos dentro do próprio círculo.
+
 (2) é possível instalar plugins da biblioteca relacionado a reuniões ou criar acordos próprios para isso.
