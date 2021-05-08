@@ -1,6 +1,7 @@
-|  [o que é básico] | Contornos | [Organizações Orgânicas (O2)](https://o2.targetteal.com/) | [Sociocracia](https://www.sociocracyforall.org/) | [Sociocracia 3.0](https://sociocracy30.org/) | [Holacracia](https://www.holacracy.org/) |
+|  [o que é básico] | [Contornos](https://github.com/renatoac/contornos/wiki) | [Organizações Orgânicas (O2)](https://o2.targetteal.com/) | [Sociocracia](https://www.sociocracyforall.org/) | [Sociocracia 3.0](https://sociocracy30.org/) | [Holacracia](https://www.holacracy.org/) |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Limites de escopo  | Contornos  | Círculos e papéis  | Círculos e papéis  | Círculos e papéis  | Círculos e papéis  |
+| Decisão integrativas para tópicos estruturais | sim | sim | sim | sim | sim |
 | Estratégia  | sim  | sim  | não(1)  | não(1) | sim  |
 | Processo operacional | sim  | não(1)  | não(1)  | não(1) | não(1) |
 | Extensão da tecnologia | [plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) | [padrões](https://o2.targetteal.com/biblioteca/padroes) | não | [padrões](https://illustrations.sociocracy30.org/img/en/framework/pattern-map.png) | [apps](https://www.holacracy.org/apps) |
