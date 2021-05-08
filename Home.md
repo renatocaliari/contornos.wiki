@@ -1,4 +1,4 @@
-# [Versão: 0.2.5]
+# [Versão: 0.2.6]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -237,7 +237,9 @@ Quando uma estratégia é alterada, é necessário rever os indicadores.
 ## 6.4 Processo (’Como?’)
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
 
-É previsto que os contornos definam um processo mínimo e simplificado de operação, identificando como os contornos internos se conectam e quais são responsáveis por cada etapa. Caso alguns contornos internos não tenham alguma conexão de etapas, deixá-los agrupados e separados no processo.
+É previsto que os contornos definam um processo mínimo e simplificado de operação com a intenção de ter um nível de qualidade em suas ações e interações e ter alinhamento de expectativas, identificando como os contornos internos se conectam e quais são responsáveis por cada etapa. Caso alguns contornos internos não tenham qualquer conexão, deixe-os agrupados e separados no processo.
+
+O processo deve tomar cuidado para não prever ou definir o imprevisível ou o desnecessário: a intenção nesse caso é permitir que cada participante do contorno tenha espaço para agir com criatividade conforme informações e desafios do momento, ainda se mantendo alinhada com a estratégia do contorno.
 
 Entregas (_handover_ ou _handoff_) entre contornos que não estejam no mesmo contorno externo, devem ser declaradas no processo dos contornos envolvidos com decisão integrativa entre guardiãs e representantes dos contornos sobre a parte que envolve atuação dos mesmos.
 
