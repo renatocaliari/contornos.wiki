@@ -1,4 +1,4 @@
-# [Versão: 0.1.11]
+# [Versão: 0.2.0]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -221,7 +221,8 @@ A estratégia é uma declaração explícita de prioridades, práticas ou renún
 A estratégia é declarada pela guardiã do contorno, **alinhada com a estratégia do contorno externo**. Se desejado, a guardiã pode criar um acordo para que a definição de estratégia seja através de decisão integrativa, abrindo mão do controle exclusivo deste elemento.
 
 ## 6.4 Processo (’Como?’)
-[Em desenvolvimento]
+É previsto que cada contorno defina um processo mínimo e simplificado para sua operação.
+O processo é de responsabilidade da guardiã porém adaptações devem passar por decisão integrativa com as participantes do contorno, caso existam.
 
 ## 6.5 Elementos de controle exclusivo (’Como?’)
 Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as participantes do contorno que detém o controle exclusivo.
