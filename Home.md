@@ -1,4 +1,4 @@
-# [Versão: 0.1.9]
+# [Versão: 0.1.10]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -36,12 +36,13 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [4.4 Processo de nomeação de uma pessoa para um contorno](#42-processo-de-nomeação-de-uma-pessoa-para-um-contorno)
 - [5. Atributos dos contornos](#5-atributos-dos-contornos)
   * [5.1 Razão de existir (’Por quê?’)](#51-razão-de-existir-por-quê)
-  * [5.2 Estratégia (’Como?’)](#52-estratégia-como)
-  * [5.3 Responsabilidades (’Como?’)](#53-responsabilidades-como)
-  * [5.4 Elementos de controle exclusivo (’Como?’)](#54-elementos-de-controle-exclusivo-como)
-  * [5.5 Projetos (’O quê?’) ー Quadro de projetos e progresso](#55-projetos-o-quê-ー-quadro-de-projetos-e-progresso)
-  * [5.6 Indicadores de prosperidade](#56-indicadores-de-prosperidade)
-  * [5.7 Quem define o quê?](#57-quem-define-o-qu%C3%AA)
+  * [5.2 Responsabilidades (’Como?’)](#53-responsabilidades-como)
+  * [5.3 Estratégia (’Como?’)](#53-estratégia-como)
+  * [5.4 Processo (’Como?’)](#54-processo-como)
+  * [5.5 Elementos de controle exclusivo (’Como?’)](#55-elementos-de-controle-exclusivo-como)
+  * [5.6 Projetos (’O quê?’) ー Quadro de projetos e progresso](#56-projetos-o-quê-ー-quadro-de-projetos-e-progresso)
+  * [5.7 Indicadores de prosperidade](#57-indicadores-de-prosperidade)
+  * [5.8 Quem define o quê?](#58-quem-define-o-qu%C3%AA)
 - [6. Acordos](#6-acordos)
   * [6.1 Estruturais](#61-estruturais)
   * [6.2 Pessoais](#62-pessoais)
@@ -98,16 +99,17 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
   * estratégia do próprio contorno.
 
 ### Responsabilidades
-Ela tem as responsabilidades descritas no próprio contorno, além de:
-  * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas.
-  * avaliar o que é necessário realizar para que o contorno prospere.
-  * compartilhar indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
+  * _todas responsabilidades definidas no contorno_.
   * trazer informações do contorno externo para todas participantes do seu contorno.
+  * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas.
+  * avaliar e realizar o que é necessário para que o contorno prospere.
+  * compartilhar indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
   * definir estratégia (prioridades ou regras de priorização) do contorno mantendo alinhada com a estratégia e propósito do contorno externo.
+  * definir processo mínimo simplificado para operação do contorno.
   * compartilhar sobre o progresso dos projetos com o contorno externo, na frequência sugerida pelo contorno externo, informando como isso se conecta à estratégia e proppósito do contorno externo.
   * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
   * compartilhar projeções sobre projetos ou tarefas quando perguntarem, sem compromisso com data exata, a não ser se acordado de outra forma.
-  * convidar e propôr pessoas para apoiar contornos internos ao seu.
+  * convidar e propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
 
 ### Não tem autoridade
  **Não** tem autoridade para adaptar:
@@ -132,8 +134,10 @@ Além de ser participante do contorno em que foi nomeada, a representante també
 Representar necessidades e perspectivas do contorno atual para o contorno externo.
 
 ### Responsabilidades
+* _todas responsabilidades definidas no contorno_.
 * participar de decisões integrativas do contorno externo, buscando decisões que funcionem bem para o contorno interno.
 * compartilhar perspectivas do contorno atual para o contorno externo.
+* compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
 
 ## 3.3 Agente do contorno
 
@@ -143,7 +147,9 @@ Uma agente é participante apenas do contorno em que foi escolhida, diferente de
 Manter e evoluir o contorno.
 
 ### Responsabilidades
-* _mesmas responsabilidades do contorno_.
+* _todas responsabilidades definidas no contorno_.
+* compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
+
 
 # 4. Alocação de pessoas em contornos
 A alocação de pessoas é diferente dependendo da função exercida no contorno. 
@@ -203,19 +209,22 @@ A razão de existir de um contorno é decidida pelo contorno externo através de
 
 Em vez de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), as razões de existir aninhadas entre contornos juntamente com as estratégias dos mesmos permitem resolver boa parte do que se desejaria com metas, sem os perigos que elas trazem.
 
-## 5.2 Estratégia (’Como?’)
-A estratégia é uma declaração explícita de prioridades, práticas ou renúncias que fornecem direcionamento e limites de segurança para realizar o que for necessário relacionado à razão de existir.
-
-A estratégia é declarada pela guardiã do contorno, **alinhada com a estratégia do contorno externo**. Se desejado, a guardiã pode criar um acordo para que a definição de estratégia seja através de decisão integrativa, abrindo mão do controle exclusivo deste elemento.
-
-## 5.3 Responsabilidades (’Como?’)
+## 5.2 Responsabilidades (’Como?’)
 Responsabilidades são as principais ações recorrentes que as pessoas do contorno precisam realizar. Porém, a autonomia das pessoas não está limitada por essa lista. **Elas podem e devem fazer o que for necessário para expressar a razão de existir de um contorno**, sem necessidade de aprovação de outras pessoas de fora de seu contorno, aplicando a estratégia, respeitando os acordos do contorno e o controle exclusivo de outros contornos.
 
 A lista de responsabilidades deixa explícita qualquer coisa que não é facilmente deduzida ao ler a razão de existir.  
 
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
-## 5.4 Elementos de controle exclusivo (’Como?’)
+## 5.3 Estratégia (’Como?’)
+A estratégia é uma declaração explícita de prioridades, práticas ou renúncias que fornecem direcionamento e limites de segurança para realizar o que for necessário relacionado à razão de existir.
+
+A estratégia é declarada pela guardiã do contorno, **alinhada com a estratégia do contorno externo**. Se desejado, a guardiã pode criar um acordo para que a definição de estratégia seja através de decisão integrativa, abrindo mão do controle exclusivo deste elemento.
+
+## 5.4 Processo (’Como?’)
+[Em desenvolvimento]
+
+## 5.5 Elementos de controle exclusivo (’Como?’)
 Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as participantes do contorno que detém o controle exclusivo.
 
 Os contornos internos herdam os elementos de controle exclusivo do contorno externo.
@@ -227,21 +236,21 @@ Para algum contorno ter controle exclusivo sobre algum elemento é necessário d
 Se um contorno tem controle exclusivo sobre elementos da organização como um todo (ex: processo de contratação ou ferramentas oficiais), ele pode tomar decisões sem necessidade de decisão integrativa dos contornos impactado. Porém, é recomendado pedir reações sobre possíveis mudanças quando algo impactar muitos contornos ou quando existir um grande risco.
 
 
-## 5.5 Projetos (’O quê?’) ー Quadro de projetos e progresso
+## 5.6 Projetos (’O quê?’) ー Quadro de projetos e progresso
 É sugerido que todo contorno tenha seu próprio quadro de projetos onde possa dar visibilidade do progresso de seus projetos.
 
 Os projetos têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno do projeto compartilha os principais pontos de progresso, além de referenciar como isso se conecta à estratégia do círculo externo.
 
 Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーestratégia + responsabilidades + controle exclusivo ー que se conecta com o “por quê” ー razão de existir.
 
-## 5.6 Indicadores de prosperidade
+## 5.7 Indicadores de prosperidade
 Cada contorno possui seus próprios indicadores de prosperidade e esses indicadores podem ser compartilhados por mais de um contorno.
 
 A escolha dos indicadores é feita pelo contorno externo que criou esse contorno através de decisão integrativa.
 
 Os indicadores  têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno compartilha o último resultado dos indicadores.
 
-## 5.7 Quem define o quê?
+## 5.8 Quem define o quê?
 As participantes do contorno externo são responsáveis por decidirem de forma integrativa pelos seguintes atributos de um contorno interno direto que está em definição ou adaptação:
 * Razão de existir.
 * Responsabilidades.
