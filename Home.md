@@ -1,4 +1,4 @@
-# [Versão: 0.2.3]
+# [Versão: 0.2.4]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -103,29 +103,40 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
   * _todas responsabilidades definidas no contorno_.
   * trazer informações do contorno externo para todas participantes do seu contorno.
   * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas.
-  * compartilhar indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
   * definir estratégia (prioridades ou regras de priorização) do contorno mantendo alinhada com a estratégia e propósito do contorno externo.
-  * definir processo mínimo simplificado para a operação do contorno.
-  * convidar e propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
+  * definir processo mínimo simplificado para a operação do contorno, apenas no que diz respeito ao próprio contorno e cuidando para não definir algo que esteja dentro do escopo de contornos internos.
+  * compartilhar indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
   * compartilhar sobre o progresso dos projetos com o contorno externo, na frequência sugerida pelo contorno externo, informando como isso se conecta à estratégia e proppósito do contorno externo.
   * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
-  * compartilhar projeções sobre projetos ou tarefas quando perguntarem, sem compromisso com data exata, a não ser se acordado de outra forma.
+  * compartilhar projeções sobre projetos ou tarefas do seu contorno, quando perguntarem, sem compromisso com data exata, a não ser se acordado de outra forma.
+  * convidar e propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
 
-### Não tem autoridade
- **Não** tem autoridade para adaptar:
-  * razão de existir e responsabilidades do contorno em que está como guardiã atualmente. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e a representante também fazem parte.
-  * contratação ou demissão de novas pessoas. 
-    * Para resolver ambos os casos pode existir um contorno especial para isso. Veja mais sobre ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+### Não tem autoridade para
+  * adapar razão de existir e responsabilidades do contorno em que está como guardiã atualmente. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e a representante também fazem parte.
+  * contratatar novas pessoas para a organização ou demitir pessoas. 
+    * para resolver ambos os casos pode existir um contorno especial para isso. Veja mais sobre ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
   * microgerenciar ou violar controle exclusivo de outro contorno, inclusive contornos internos.
   * exigir relatório detalhado exclusivo de alguém sobre tarefas.
     * se a intenção de alguma pessoa, incluindo quem está na função de guardiã, é ter atualizações, informações específicas ou projeções de algo sob demanda, ela pode perguntar essas questões a qualquer pessoa diretamente.
     * se o contorno desejar, é possível criar um acordo estrutural sobre rituais de compartilhamento em grupo, seja em reuniões ou através de alguma ferramenta, determinando a frequência para ser realizado.
   * exigir reuniões um-para-um (1+1) com pessoas do contorno. Qualquer pessoa pode voluntariamente combinar conversar com outras, sem autoridade para criar obrigatoriedade. É possível criar um acordo estrutural em um contorno para definir algo entre as participantes. 
-    * Além de uma conversa individual, se a intenção é saber o progresso do que está sendo feito ou direcionar sobre algo, tente utilizar algum espaço comum do contorno -- seja em reunião síncrona ou compartilhamento assíncrono em canal específico. 
-    * Se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, veja sobre ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+    * além de uma conversa individual, se a intenção é saber o progresso do que está sendo feito ou direcionar sobre algo, tente utilizar algum espaço comum do contorno -- seja em reunião síncrona ou compartilhamento assíncrono em canal específico. 
+    * se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, veja sobre ["Contornos especiais" em plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+
+
+### Responsabilidades para guardiã do maior contorno, a organização em si
+  * _todas responsabilidades definidas no contorno_.
+  * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas.
+  * definir estratégia (prioridades ou regras de priorização) do contorno.
+  * definir processo mínimo simplificado para a operação do contorno, apenas no que diz respeito ao próprio contorno e cuidando para não definir algo que esteja dentro do escopo de contornos internos.
+  * compartilhar indicadores com a organização.
+  * compartilhar sobre o progresso dos projetos com a organização.
+  * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
+  * compartilhar projeções sobre projetos ou tarefas do seu contorno, quando perguntarem, sem compromisso com data exata, a não ser se acordado de outra forma.
+  * convidar e propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
 
 ## 3.2 Representante do contorno
-Todo contorno que possua participantes além da guardiã, deve possuir também uma representante. 
+Todo contorno que possua participantes além da guardiã, deve possuir também uma representante, exceto o contorno maior, a organização em si.
 
 A representante não pode ser a mesma pessoa que exerce a função de guardiã.
 Além de ser participante do contorno em que foi nomeada, a representante também se torna participante do contorno externo.
@@ -224,7 +235,9 @@ A estratégia é declarada pela guardiã do contorno, **alinhada com a estratég
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
 
 É previsto que cada contorno defina um processo mínimo e simplificado para sua operação, identificando quais participantes são responsáveis por cada etapa.
-O processo é de responsabilidade da guardiã porém adaptações devem passar por decisão integrativa com as participantes do contorno, caso existam.
+O processo é de responsabilidade da guardiã, porém adaptações devem passar por decisão integrativa com as participantes do contorno, caso existam.
+
+Um processo pode cuidar apenas do que diz respeito ao próprio contorno, cuidando para não definir algo que esteja dentro do escopo de contornos internos.
 
 ## 6.5 Elementos de controle exclusivo (’Como?’)
 Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as participantes do contorno que detém o controle exclusivo.
