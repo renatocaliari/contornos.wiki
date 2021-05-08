@@ -12,4 +12,4 @@
 - (2) é possível definir novas funções, como facilitadora e secretária, instalando plugins relacionados a isso ou criando um acordo próprio para isso.
 - (3) é possível utilizar padrões previstos como representante, facilitadora e secretária.
 - (4) é possível definir reuniões instalando plugins relacionados a isso ou criando um acordo próprio para isso.
-- (5) é possível utilizar padrões previstos.
+- (5) é possível utilizar padrões disponíveis.
