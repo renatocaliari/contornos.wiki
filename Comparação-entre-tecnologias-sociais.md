@@ -1,7 +1,7 @@
 |  . | Contornos | Organizações Orgânicas (O2) | Sociocracia | Sociocracia 3.0 | Holacracia |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Limites de escopo  | Contornos  | Círculos e papéis  | Círculos e papéis  | Círculos e papéis  | Círculos e papéis  |
-| Estratégia  | sim  | sim  | não(1)  | sim | sim  |
+| Estratégia  | sim  | sim  | não(1)  | não(1) | sim  |
 | Processo operacional | sim  | não(1)  | não(1)  | não(1) | não(1) |
 | Extensão da tecnologia | [plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) | [padrões](https://o2.targetteal.com/biblioteca/padroes) | não | [padrões](https://illustrations.sociocracy30.org/img/en/framework/pattern-map.png) | [apps](https://www.holacracy.org/apps) |
 | Funções ou papéis de sistema em um escopo  | Guardiã, Representante e Agente(2)  | Elo externo, elo interno, facilitadora, secretária  | Elo externo, elo interno, facilitadora, secretária  | elos(3) | Elo externo, elo interno, facilitadora, secretária  |
