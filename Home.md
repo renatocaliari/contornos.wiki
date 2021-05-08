@@ -1,4 +1,4 @@
-# [Versão: 0.1.10]
+# [Versão: 0.1.11]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -34,25 +34,26 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [4.2 Cuidado com foco e tempo](#42-cuidado-com-foco-e-tempo)
   * [4.3 Reavaliação de alocação](#43-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o)
   * [4.4 Processo de nomeação de uma pessoa para um contorno](#42-processo-de-nomeação-de-uma-pessoa-para-um-contorno)
-- [5. Atributos dos contornos](#5-atributos-dos-contornos)
-  * [5.1 Razão de existir (’Por quê?’)](#51-razão-de-existir-por-quê)
-  * [5.2 Responsabilidades (’Como?’)](#53-responsabilidades-como)
-  * [5.3 Estratégia (’Como?’)](#53-estratégia-como)
-  * [5.4 Processo (’Como?’)](#54-processo-como)
-  * [5.5 Elementos de controle exclusivo (’Como?’)](#55-elementos-de-controle-exclusivo-como)
-  * [5.6 Projetos (’O quê?’) ー Quadro de projetos e progresso](#56-projetos-o-quê-ー-quadro-de-projetos-e-progresso)
-  * [5.7 Indicadores de prosperidade](#57-indicadores-de-prosperidade)
-  * [5.8 Quem define o quê?](#58-quem-define-o-qu%C3%AA)
-- [6. Acordos](#6-acordos)
-  * [6.1 Estruturais](#61-estruturais)
-  * [6.2 Pessoais](#62-pessoais)
-- [7. Questões pessoais, operacionais e estruturais](#7-quest%C3%B5es-pessoais-operacionais-e-estruturais)
-  * [7.1 Questões pessoais](#71-questões-pessoais)
-  * [7.2 Questões operacionais (ações, projetos e tarefas)](#72-quest%C3%B5es-operacionais-a%C3%A7%C3%B5es-projetos-e-tarefas)
+- [5. Saída de um contorno](#5-saída-de-um-contorno)
+- [6. Atributos dos contornos](#5-atributos-dos-contornos)
+  * [6.1 Razão de existir (’Por quê?’)](#51-razão-de-existir-por-quê)
+  * [6.2 Responsabilidades (’Como?’)](#53-responsabilidades-como)
+  * [6.3 Estratégia (’Como?’)](#53-estratégia-como)
+  * [6.4 Processo (’Como?’)](#54-processo-como)
+  * [6.5 Elementos de controle exclusivo (’Como?’)](#55-elementos-de-controle-exclusivo-como)
+  * [6.6 Projetos (’O quê?’) ー Quadro de projetos e progresso](#56-projetos-o-quê-ー-quadro-de-projetos-e-progresso)
+  * [6.7 Indicadores de prosperidade](#57-indicadores-de-prosperidade)
+  * [6.8 Quem define o quê?](#58-quem-define-o-qu%C3%AA)
+- [7. Acordos](#6-acordos)
+  * [7.1 Estruturais](#61-estruturais)
+  * [7.2 Pessoais](#62-pessoais)
+- [8. Questões pessoais, operacionais e estruturais](#7-quest%C3%B5es-pessoais-operacionais-e-estruturais)
+  * [8.1 Questões pessoais](#71-questões-pessoais)
+  * [8.2 Questões operacionais (ações, projetos e tarefas)](#72-quest%C3%B5es-operacionais-a%C3%A7%C3%B5es-projetos-e-tarefas)
     * [Pedidos por projetos e tarefas](#721-pedido-por-projetos-e-tarefas)
-  * [7.3 Questões estruturais](#73-questões-estruturais)
-- [8. Decisões integrativas](#8-decisões-integrativas)
-- [9. Ações pessoais fora dos acordos](#9-ações-pessoais-fora-dos-acordos)
+  * [8.3 Questões estruturais](#73-questões-estruturais)
+- [9. Decisões integrativas](#8-decisões-integrativas)
+- [10. Ações pessoais fora dos acordos](#9-ações-pessoais-fora-dos-acordos)
 
 ---
 
@@ -102,14 +103,13 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
   * _todas responsabilidades definidas no contorno_.
   * trazer informações do contorno externo para todas participantes do seu contorno.
   * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas.
-  * avaliar e realizar o que é necessário para que o contorno prospere.
   * compartilhar indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
   * definir estratégia (prioridades ou regras de priorização) do contorno mantendo alinhada com a estratégia e propósito do contorno externo.
-  * definir processo mínimo simplificado para operação do contorno.
+  * definir processo mínimo simplificado para a operação do contorno.
+  * convidar e propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
   * compartilhar sobre o progresso dos projetos com o contorno externo, na frequência sugerida pelo contorno externo, informando como isso se conecta à estratégia e proppósito do contorno externo.
   * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
   * compartilhar projeções sobre projetos ou tarefas quando perguntarem, sem compromisso com data exata, a não ser se acordado de outra forma.
-  * convidar e propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
 
 ### Não tem autoridade
  **Não** tem autoridade para adaptar:
@@ -149,7 +149,6 @@ Manter e evoluir o contorno.
 ### Responsabilidades
 * _todas responsabilidades definidas no contorno_.
 * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
-
 
 # 4. Alocação de pessoas em contornos
 A alocação de pessoas é diferente dependendo da função exercida no contorno. 
@@ -200,31 +199,31 @@ Além disso, qualquer pessoa pode optar por sair de um contorno.
 Caso ela não tenha mais participação em qualquer contorno ou esteja em contornos que não utilize o tempo acordado na contratação da pessoa, ela deve levar essa questão ao contorno mais externo da organização, pedindo para saber sobre contornos que ela poderia participar ou, caso seja intenção dela, pedindo para encerrar sua parceria.
 Também é possível instalar o [plugin 'Aconselhamento de Alocação'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o) que cuide desse processo, ajudando a pessoa descobrir outros contornos.
 
-# 5. Atributos dos contornos
+# 6. Atributos dos contornos
 Os atributos iniciais abaixo são ligados pelas perguntas 'Por quê' faremos algo? -> 'Como' faremos algo? -> 'O quê' faremos?.
 
-## 5.1 Razão de existir (’Por quê?’)
+## 6.1 Razão de existir (’Por quê?’)
 Esse atributo informa o motivo de um contorno existir. Os contornos são aninhados por essa razão.
 A razão de existir de um contorno é decidida pelo contorno externo através de decisão integrativa. 
 
 Em vez de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), as razões de existir aninhadas entre contornos juntamente com as estratégias dos mesmos permitem resolver boa parte do que se desejaria com metas, sem os perigos que elas trazem.
 
-## 5.2 Responsabilidades (’Como?’)
+## 6.2 Responsabilidades (’Como?’)
 Responsabilidades são as principais ações recorrentes que as pessoas do contorno precisam realizar. Porém, a autonomia das pessoas não está limitada por essa lista. **Elas podem e devem fazer o que for necessário para expressar a razão de existir de um contorno**, sem necessidade de aprovação de outras pessoas de fora de seu contorno, aplicando a estratégia, respeitando os acordos do contorno e o controle exclusivo de outros contornos.
 
 A lista de responsabilidades deixa explícita qualquer coisa que não é facilmente deduzida ao ler a razão de existir.  
 
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
-## 5.3 Estratégia (’Como?’)
+## 6.3 Estratégia (’Como?’)
 A estratégia é uma declaração explícita de prioridades, práticas ou renúncias que fornecem direcionamento e limites de segurança para realizar o que for necessário relacionado à razão de existir.
 
 A estratégia é declarada pela guardiã do contorno, **alinhada com a estratégia do contorno externo**. Se desejado, a guardiã pode criar um acordo para que a definição de estratégia seja através de decisão integrativa, abrindo mão do controle exclusivo deste elemento.
 
-## 5.4 Processo (’Como?’)
+## 6.4 Processo (’Como?’)
 [Em desenvolvimento]
 
-## 5.5 Elementos de controle exclusivo (’Como?’)
+## 6.5 Elementos de controle exclusivo (’Como?’)
 Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as participantes do contorno que detém o controle exclusivo.
 
 Os contornos internos herdam os elementos de controle exclusivo do contorno externo.
@@ -235,22 +234,21 @@ Para algum contorno ter controle exclusivo sobre algum elemento é necessário d
 
 Se um contorno tem controle exclusivo sobre elementos da organização como um todo (ex: processo de contratação ou ferramentas oficiais), ele pode tomar decisões sem necessidade de decisão integrativa dos contornos impactado. Porém, é recomendado pedir reações sobre possíveis mudanças quando algo impactar muitos contornos ou quando existir um grande risco.
 
-
-## 5.6 Projetos (’O quê?’) ー Quadro de projetos e progresso
+## 6.6 Projetos (’O quê?’) ー Quadro de projetos e progresso
 É sugerido que todo contorno tenha seu próprio quadro de projetos onde possa dar visibilidade do progresso de seus projetos.
 
 Os projetos têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno do projeto compartilha os principais pontos de progresso, além de referenciar como isso se conecta à estratégia do círculo externo.
 
 Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーestratégia + responsabilidades + controle exclusivo ー que se conecta com o “por quê” ー razão de existir.
 
-## 5.7 Indicadores de prosperidade
+## 6.7 Indicadores de prosperidade
 Cada contorno possui seus próprios indicadores de prosperidade e esses indicadores podem ser compartilhados por mais de um contorno.
 
 A escolha dos indicadores é feita pelo contorno externo que criou esse contorno através de decisão integrativa.
 
 Os indicadores  têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno compartilha o último resultado dos indicadores.
 
-## 5.8 Quem define o quê?
+## 6.8 Quem define o quê?
 As participantes do contorno externo são responsáveis por decidirem de forma integrativa pelos seguintes atributos de um contorno interno direto que está em definição ou adaptação:
 * Razão de existir.
 * Responsabilidades.
@@ -264,7 +262,7 @@ A guardiã de um contorno tem a responsabilidade para definir e controle exclusi
 As participantes de um contorno juntamente com a guardiã e representante do contorno externo fazem decisão integrativa de:
 * Frequência de avaliação da guardiã do contorno.
 
-# 6. Acordos
+# 7. Acordos
 Essas regras básicas dos Contornos garantem uma estrutura mínima de acordo para o desenvolvimento da estrutura organizacional.
 
 Porém, a partir daí podem ser necessários novos acordos.
@@ -286,20 +284,20 @@ Há dois tipos de acordos: estruturais e pessoais. Ambos podem ser adaptados, e 
 
 É indicado que acordos tenham definido o tempo para reavaliação. E quando a data chegar, o acordo é avaliado para entender se ainda faz sentido no novo contexto e passa por decisão integrativa para continuar válido.
 
-## 6.1 Estruturais
+## 7.1 Estruturais
 Acordos estruturais são relacionados à estrutura organizacional e seus contornos, não criando expectativas sobre pessoas.
 Criação ou adaptação de contornos, atributos de contornos, protocolos, restrições para orientação do trabalho, processos, cerimônias e até mesmo o próprio sistema [Contornos] são acordos estruturais.
 
 Crie e adapte novos acordos estruturais conforme necessidade.
 
-## 6.2 Pessoais
+## 7.2 Pessoais
 Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
-# 7. Questões pessoais, operacionais e estruturais
-## 7.1 Questões pessoais
+# 8. Questões pessoais, operacionais e estruturais
+## 8.1 Questões pessoais
 É indicado que as pessoas tratem questões pessoais diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
  
-## 7.2 Questões operacionais (ações, projetos e tarefas)
+## 8.2 Questões operacionais (ações, projetos e tarefas)
 Questões operacionais são todas ações ou questões envolvendo a realização de projetos e tarefas.
 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
@@ -309,7 +307,7 @@ Se a uma decisão sobre ações e questões operacionais:
 - É arriscada e reversível, é recomendado que a participante do contorno se aconselhe com mais pessoas, mas ainda tendo autoridade sobre a decisão. Ou seja, ela não precisa tentar agradar, adaptar ou justificar sua decisão. A intenção é que ela possua mais conhecimento e perspectivas sobre o assunto e contexto antes de tomar uma decisão.
 - É irreversível e arriscada, é recomendado que a participante do contorno tome uma [decisão integrativa](#8-decisões-integrativas) com as demais participantes do contorno.
 
-### 7.2.1 Pedido por projetos e tarefas
+### 8.2.1 Pedido por projetos e tarefas
 Qualquer pessoa da organização pode realizar pedidos por projetos e tarefas para a guardiã que está em um contorno responsável por aquele escopo. 
 
 A guardiã do contorno que receber a questão buscará entender melhor qual é o pedido e registrará em sua lista de projetos do contorno para atender essa necessidade. Caso exista alguma objeção com o pedido, deve ser tratado com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
@@ -324,12 +322,12 @@ A guardiã não tem o dever de dar ou informar alguma data de entrega específic
 
 Veja as responsabilidades da guardiã sobre projeções e compartilhamento de progresso, no tópico mais acima.
 
-## 7.3 Questões estruturais
+## 8.3 Questões estruturais
 São questões relacionadas à criação ou modificação de acordos estruturais deve ser tratada dentro do contorno que possui razão de existir e responsabilidades relacionados a esse escopo, incluindo criação e modificação de contornos ou instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos).
 
 Qualquer participante desse contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
 
-# 8. Decisões integrativas
+# 9. Decisões integrativas
 Decisão integrativa é um tipo de decisão **em consentimento** envolvendo participantes do contorno onde a decisão precisa ser tomada.
 Uma decisão integrativa, por padrão, é realizada para questões estruturais.
 
@@ -344,7 +342,7 @@ Duas perguntas para ajudar encontrar objeções com uma proposta: é boa o sufic
 Se houver objeções, a pessoa que fez a proposta deve adaptá-ça para integrar as objeções. Se não for possivel, a proposta não continua.
 Se houver adaptação, é necessário consentir sobre a alteração com as participantes do contorno.
 
-# 9. Ações pessoais fora dos acordos
+# 10. Ações pessoais fora dos acordos
 É previsto que possam ocorrer ações pessoais fora dos acordos, em caráter excepcional, caso essas precisem ser tomadas o quanto antes pois envolve um grande risco a um contorno, até mesmo a organização como um todo, e não há contorno que cuide dessa questão ou a pessoa do contorno não está disponível ou não há tempo para adaptar algum acordo que tenha uma restrição. 
 Ou seja, essas são ações que estão fora do escopo de algum contorno ou viola temporariamente algum aspecto da estrutura.
 
