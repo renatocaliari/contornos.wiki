@@ -212,6 +212,7 @@ Também é possível instalar o [plugin 'Aconselhamento de Alocação'](https://
 
 # 6. Atributos dos contornos
 Os atributos iniciais abaixo são ligados pelas perguntas 'Por quê' faremos algo? -> 'Como' faremos algo? -> 'O quê' faremos?.
+Para qualquer alteração de atributo de um contorno é necessário notificar o contorno externo e os contornos internos. 
 
 ## 6.1 Razão de existir (’Por quê?’)
 Esse atributo informa o motivo de um contorno existir. Os contornos são aninhados por essa razão.
@@ -231,12 +232,14 @@ A estratégia é uma declaração explícita de prioridades, práticas ou renún
 
 A estratégia é declarada pela guardiã do contorno, **alinhada com a estratégia do contorno externo**. Se desejado, a guardiã pode criar um acordo para que a definição de estratégia seja através de decisão integrativa, abrindo mão do controle exclusivo deste elemento.
 
+Quando uma estratégia é alterada, é necessário rever os indicadores. 
+
 ## 6.4 Processo (’Como?’)
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
 
 É previsto que os contornos definam um processo mínimo e simplificado de operação, identificando como os contornos internos se conectam e quais são responsáveis por cada etapa. Caso alguns contornos internos não tenham alguma conexão de etapas, deixá-los agrupados e separados no processo.
 
-Entregas (_hand-over_) entre contornos que não estejam no mesmo contorno externo, devem ser declaradas no processo dos contornos envolvidos com decisão integrativa entre guardiãs e representantes dos contornos sobre a parte que envolve atuação dos mesmos.
+Entregas (_handover_ ou _handoff_) entre contornos que não estejam no mesmo contorno externo, devem ser declaradas no processo dos contornos envolvidos com decisão integrativa entre guardiãs e representantes dos contornos sobre a parte que envolve atuação dos mesmos.
 
 O processo é de responsabilidade da guardiã, porém é necessário decisão integrativa para utilizá-lo.
 
@@ -260,10 +263,11 @@ Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーes
 
 ## 6.7 Indicadores de prosperidade
 Cada contorno possui seus próprios indicadores de prosperidade e esses indicadores podem ser compartilhados por mais de um contorno.
+É recomendado que os indicadores reflitam aspectos de qualidade e quantidade da saúde do contorno com relação à razão de existir e estratégia.
 
 A escolha dos indicadores é feita pelo contorno externo que criou esse contorno através de decisão integrativa.
 
-Os indicadores  têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno compartilha o último resultado dos indicadores.
+Os indicadores têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno compartilha o último resultado dos indicadores.
 
 ## 6.8 Quem define o quê?
 As participantes do contorno externo são responsáveis por decidirem de forma integrativa pelos seguintes atributos de um contorno interno direto que está em definição ou adaptação:
