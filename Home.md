@@ -1,4 +1,4 @@
-# [Versão: 0.2.7]
+# [Versão: 0.2.8]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -104,7 +104,7 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
   * trazer informações do contorno externo para todas participantes do seu contorno.
   * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas.
   * definir estratégia (prioridades ou regras de priorização) do contorno mantendo alinhada com a estratégia e propósito do contorno externo.
-  * definir processo mínimo simplificado para a operação do contorno, apenas no que diz respeito ao próprio contorno e cuidando para não definir algo que esteja dentro do escopo de contornos internos.
+  * propôr processo mínimo para a operação do contorno.
   * compartilhar indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
   * compartilhar sobre o progresso dos projetos com o contorno externo, na frequência sugerida pelo contorno externo, informando como isso se conecta à estratégia e proppósito do contorno externo.
   * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
@@ -123,12 +123,11 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
     * além de uma conversa individual, se a intenção é saber o progresso do que está sendo feito ou direcionar sobre algo, tente utilizar algum espaço comum do contorno -- seja em reunião síncrona ou compartilhamento assíncrono em canal específico. 
     * se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, veja sobre ["Contornos especiais" em plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
 
-
 ### Responsabilidades para guardiã do maior contorno, a organização em si
   * _todas responsabilidades definidas no contorno_.
   * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas.
   * definir estratégia (prioridades ou regras de priorização) do contorno.
-  * definir processo mínimo simplificado para a operação do contorno, apenas no que diz respeito ao próprio contorno e cuidando para não definir algo que esteja dentro do escopo de contornos internos.
+  * propôr processo mínimo para a operação do contorno.
   * compartilhar indicadores com a organização.
   * compartilhar sobre o progresso dos projetos com a organização.
   * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
@@ -237,7 +236,7 @@ Quando uma estratégia é alterada, é necessário rever os indicadores.
 ## 6.4 Processo (’Como?’)
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
 
-É previsto que os contornos definam um processo mínimo de operação, na perspectiva da demanda - quem pede, precisa ou receberá o resultado do trabalho e será impactada, com a intenção de manter um nível de qualidade e menos ambiguidade, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_), identificando como os contornos interagem e quais são responsáveis pelas etapas e ações.
+É previsto que, logo que possível, os contornos definam um processo mínimo de operação, na perspectiva da demanda - quem pede, precisa ou receberá o resultado do trabalho e será impactada, com a intenção de manter um nível de qualidade e menos ambiguidade, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_), identificando como os contornos interagem e quais são responsáveis pelas etapas e ações.
 
 Isso pode ser feito através de diagramas ou de forma escrita.
 
