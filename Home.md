@@ -1,4 +1,4 @@
-# [Versão: 0.2.6]
+# [Versão: 0.2.7]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -237,11 +237,13 @@ Quando uma estratégia é alterada, é necessário rever os indicadores.
 ## 6.4 Processo (’Como?’)
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
 
-É previsto que os contornos definam e disponibilize um processo mínimo e simplificado de operação com a intenção de ter um nível de qualidade em suas ações e interações, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_) entre contornos, identificando como os contornos internos se conectam e quais são responsáveis por cada etapa. Caso alguns contornos internos não tenham qualquer conexão, deixe-os separados.
+É previsto que os contornos definam um processo mínimo de operação, na perspectiva da demanda - quem pede, precisa ou receberá o resultado do trabalho e será impactada, com a intenção de manter um nível de qualidade e menos ambiguidade, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_), identificando como os contornos interagem e quais são responsáveis pelas etapas e ações.
 
-O processo deve tomar cuidado para não prever etapas ou ações exatas para cenários complexos, devido a imprevisibilidade, e para não definir algo desnecessário: a intenção nesse caso é permitir que cada participante do contorno tenha espaço para agir com criatividade conforme informações e desafios do momento, ainda se mantendo alinhada com a razão de existir e estratégia do contorno.
+Isso pode ser feito através de diagramas ou de forma escrita.
 
-Entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_) entre contornos que não estejam no mesmo contorno externo, devem ser declaradas no processo dos contornos envolvidos com decisão integrativa entre guardiãs e representantes dos contornos sobre a parte que envolve atuação dos mesmos.
+O processo deve tomar cuidado para não prever etapas ou ações exatas para cenários complexos, devido a imprevisibilidade, e para não definir algo desnecessário: nesse caso a intenção é permitir que cada participante do contorno tenha espaço para agir com criatividade conforme informações e desafios do momento, ainda se mantendo alinhada com a razão de existir e estratégia do contorno.
+
+Entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_) entre contornos que não estejam no mesmo contorno externo, devem ser declaradas no processo de cada contorno envolvido com decisão integrativa entre guardiãs e representantes desses contornos sobre a parte que envolve atuação dos mesmos.
 
 O processo é de responsabilidade da guardiã, porém é necessário decisão integrativa.
 
