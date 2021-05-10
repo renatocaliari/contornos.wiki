@@ -1,4 +1,4 @@
-# [Versão: 0.2.8]
+# [Versão: 0.2.9]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -227,20 +227,20 @@ A lista de responsabilidades deixa explícita qualquer coisa que não é facilme
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
 ## 6.3 Estratégia (’Como?’)
-A estratégia é uma declaração explícita de prioridades, práticas ou renúncias que fornecem direcionamento e limites de segurança para realizar o que for necessário relacionado à razão de existir.
+A estratégia é uma declaração explícita de prioridades, práticas ou renúncias que fornecem direcionamento e limites para realizar o que for necessário relacionado à razão de existir de um contorno.
 
 A estratégia é declarada pela guardiã do contorno, **alinhada com a estratégia do contorno externo**. Se desejado, a guardiã pode criar um acordo para que a definição de estratégia seja através de decisão integrativa, abrindo mão do controle exclusivo deste elemento.
 
-Quando uma estratégia é alterada, é necessário rever os indicadores. 
+Quando uma estratégia é alterada, é necessário rever os indicadores para que além de trazer informação relacionada à razão de existir do contorno, também possa contemplar a nova estratégia. 
 
 ## 6.4 Processo (’Como?’)
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
 
-É previsto que, logo que possível, os contornos definam um processo mínimo de operação, na perspectiva da demanda - quem pede, precisa ou receberá o resultado do trabalho e será impactada, com a intenção de manter um nível de qualidade e menos ambiguidade, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_), identificando como os contornos interagem e quais são responsáveis pelas etapas e ações.
+É previsto que, logo que possível, os contornos definam um processo mínimo de operação, na perspectiva de demanda e valor entregue - quem pede, precisa ou receberá o resultado do trabalho - , com a intenção de minimizar ambiguidade, alinhar expectativas e manter nível de qualidade, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_), identificando como os contornos interagem e quais são responsáveis pelas etapas e ações.
 
 Isso pode ser feito através de diagramas ou de forma escrita.
 
-O processo deve tomar cuidado para não prever etapas ou ações exatas para cenários complexos, devido a imprevisibilidade, e para não definir algo desnecessário: nesse caso a intenção é permitir que cada participante do contorno tenha espaço para agir com criatividade conforme informações e desafios do momento, ainda se mantendo alinhada com a razão de existir e estratégia do contorno.
+O processo não deve prever etapas ou ações exatas para cenários complexos, devido à imprevisibilidade, e nem definir algo desnecessário: cada participante do contorno precisa de espaço e autonomia para agir com criatividade conforme informações e desafios do momento, ainda se mantendo alinhada com a razão de existir e estratégia do contorno.
 
 Entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_) entre contornos que não estejam no mesmo contorno externo, devem ser declaradas no processo de cada contorno envolvido com decisão integrativa entre guardiãs e representantes desses contornos sobre a parte que envolve atuação dos mesmos.
 
