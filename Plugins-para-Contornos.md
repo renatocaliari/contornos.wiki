@@ -49,12 +49,12 @@ Segue um processo:
 ### Comunicação
 
 #### Declarar Intenção
-Ao abrir um tópico em um grupo, explicite qual é sua intenção:
-- Avisar sobre algo
-- Receber reações (opiniões)
-- Decidir (se for necessário, explicite quem tem autoridade para decidir ou de quem é esperada a decisão)
-- Ser compreendida (reflexões simples e complexas, perguntas abertas, sumário)
-- Discutir pontos de vista
+Ao abrir um tópico com alguém, explicite qual é sua intenção:
+- **Avisar** sobre algo
+- Receber **reações** (opiniões)
+- **Decidir** (se for necessário, explicite quem tem autoridade para decidir ou de quem é esperada a decisão)
+- **Compreensão**: ser compreendida através de uma escuta ativa. Exemplos de ferramentas: [reflexões](https://nelianafiglie.com.br/blog/tipos-de-reflexao-2/), perguntas abertas ou sumário.
+- **Discutir** pontos de vista
 
 #### Rodadas de fala
 Utilize rodadas de fala para oferecer maior equivalência ao grupo e evitar que pessoas mais extrovertidas ou influentes tenham mais poder, ou tempo de fala.
