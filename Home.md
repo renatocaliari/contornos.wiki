@@ -1,4 +1,4 @@
-# [Versão: 0.2.9]
+# [Versão: 0.2.10]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -323,6 +323,8 @@ Ao abrir um tópico, é sugerido [declarar a intenção](https://github.com/rena
 
 ## 8.1 Tópicos pessoais
 É indicado que as pessoas tratem tópicos pessoais diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+
+Caso um tópico pessoal envolva definir expectativas de comportamentos entre pessoas que participam de um contorno, é necessário a criação de [acordos pessoais](#72-acordos-pessoais).  
  
 ## 8.2 Tópicos operacionais (projetos e tarefas)
 Tópicos operacionais são todos aqueles relacionados a possíveis ações - projetos ou tarefas - dentro do escopo de um contorno.
