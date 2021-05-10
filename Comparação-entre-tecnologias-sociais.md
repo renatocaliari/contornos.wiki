@@ -4,7 +4,7 @@
 | Funções de sistema para algum escopo  | Guardiã, Representante e Agente  | Elo externo, elo interno, facilitadora, secretária  | Elo externo, elo interno, facilitadora, secretária  | Elos | Elo externo, elo interno, facilitadora, secretária  |
 | Decisão integrativa para tópicos estruturais | sim | sim | sim | sim | sim |
 | Estratégia  | sim  | sim  | X  | X | sim  |
-| Processo mínimo operacional | sim  | X  | X  | X | X |
+| Processo operacional | sim  | X  | X  | X | X |
 | Reuniões obrigatórias | X  | Reuniões de círculo (4 modos flexíveis)  | Reunião de círculo (governança + operacional)  | X | Reunião de governança e reunião operacional  |
 | Extensão da tecnologia | [plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) | [padrões](https://o2.targetteal.com/biblioteca/padroes) | X | [padrões](https://illustrations.sociocracy30.org/img/en/framework/pattern-map.png) | [apps](https://www.holacracy.org/apps) |
 
