@@ -315,7 +315,7 @@ Criação ou adaptação de contornos, atributos de contornos, instalação de [
 Crie e adapte novos acordos estruturais conforme necessidade.
 
 ## 7.2 Acordos pessoais
-Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
+Acordos pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
 # 8. Tópicos pessoais, operacionais e estruturais
 Tópicos são quaiquer assuntos abertos entre as pessoas.
