@@ -51,7 +51,7 @@ Segue um processo:
 #### Declarar Intenção
 Ao abrir um tópico com alguém, explicite qual é sua intenção:
 - **Aviso** sobre algo.
-- **Compreensão**. Exemplos de ferramentas para apoiar: perguntas abertas, sumário ou [reflexões](https://nelianafiglie.com.br/blog/tipos-de-reflexao-2/).
+- **Compreensão**. Uma pessoa deseja ser compreendida por outras. Exemplos de ferramentas para apoiar: perguntas abertas, sumário ou [reflexões](https://nelianafiglie.com.br/blog/tipos-de-reflexao-2/).
 - **Reação** (reações emocionais, opiniões ou ideias): não é esperado respostas às reações.
 - **Discussão** de pontos de vista.
 - **Decisão** (se for necessário, explicite quem tem autoridade para decidir ou de quem é esperada a decisão)
