@@ -2,8 +2,8 @@
 - Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre acordos pessoais.
 - Evite responsabilidades que são esperadas de qualquer pessoa da organização.
 - Comece com verbo no infinitivo: Corrigir, Definir, Realizar, etc.
-- Na responsabilidade descreva qual é a sua participação ativa em uma atividade.
 - Explicite e esepcifique o que é ambíguo
+- Na responsabilidade descreva é a sua participação ativa em uma atividade.
 
 Evite esses verbos:
 * Aprovar → não use esse verbo ou espere esse tipo de responsabilidade. Responsabilidades não limitam outros contornos. Se deseja limitar o tipo de interação com qualquer artefato organizacional, então utilize-se de "elementos de controle exclusivo", "processo" ou "acordos estruturais" do contorno.
