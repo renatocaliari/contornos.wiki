@@ -7,9 +7,9 @@
 
 Evite esses verbos:
 * Aprovar → não use esse verbo ou espere esse tipo de responsabilidade. Responsabilidades não limitam outros contornos. Se deseja limitar o tipo de interação com qualquer artefato organizacional, então utilize-se de [elementos de controle exclusivo](https://github.com/renatoac/contornos/wiki#65-elementos-de-controle-exclusivo-como), [processo](https://github.com/renatoac/contornos/wiki#64-processo-como) ou [acordos estruturais](https://github.com/renatoac/contornos/wiki#71-acordos-estruturais).
-* Alinhar → alinhamento é ambíguo. O que era esperado com o alinhamento? Se aconselhar ou aconselhar alguém? Consultar? Prestar contas? Aprovar? Compartilhar informação?
+* Alinhar → alinhamento é ambíguo. O que é esperado com o alinhamento? Se aconselhar ou aconselhar alguém? Consultar? Prestar contas? Compartilhar informação?
 * Colaborar / Responder pessoas (ou mensagens de pessoas) → já é esperado que elas colaborem e se comuniquem. O que mais é esperado especificamente na colaboração?
-* Garantir / Assegurar → como deseja garantir e assegurar algo para chegar em algo mais específico e prático?
-* Gerenciar pessoas → responsabilidades não podem prever esse tipo de autoridade e poder.
+* Garantir / Assegurar → em vez disso explicite como deseja garantir ou assegurar algo para chegar em algo mais específico e prático?
 * Reunir → descubra o que a reunião deseja resolver ou decidir e quais as responsabilidades específicas nisso.
+* Gerenciar pessoas → responsabilidades não podem prever esse tipo de autoridade e poder. O que deseja com gerenciar? Aconselhar, mentorar, treinar? Veja mais sobre [contornos especiais em plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
 
