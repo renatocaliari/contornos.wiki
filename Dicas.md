@@ -1,5 +1,5 @@
 # Definição de responsabilidades
-- Não faça expectativas de comportamento em responsabilidades. Para isso veja sobre acordos pessoais.
+- Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre acordos pessoais.
 - Evite responsabilidades que são esperadas de qualquer pessoa da organização.
 - Comece com verbo no infinitivo: Corrigir, Definir, Realizar, etc.
 - Na responsabilidade descreva qual é a sua participação ativa em uma atividade.
