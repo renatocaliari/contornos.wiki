@@ -352,7 +352,7 @@ A guardiã não tem o dever de dar ou informar alguma data de entrega específic
 Veja as responsabilidades da guardiã sobre projeções e compartilhamento de progresso, no tópico mais acima.
 
 ## 8.3 Tópicos estruturais
-Tópicos estruturais são aqueles que podem resultar em possíveis [acordos estruturais](#71-acordos-estruturais)] ou adaptação de acordos estruturais já existentes.
+Tópicos estruturais são aqueles que podem resultar em possíveis [acordos estruturais](#71-acordos-estruturais) ou adaptação de acordos estruturais já existentes.
 Devem ser tratados dentro do contorno que possui razão de existir e responsabilidades relacionados ao escopo do tópico.
 
 Qualquer participante de um contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
