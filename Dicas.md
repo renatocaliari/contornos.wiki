@@ -1,14 +1,14 @@
 # Definição de responsabilidades
-- Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre acordos pessoais.
+- Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#72-acordos-pessoais).
 - Evite responsabilidades que são esperadas de qualquer pessoa da organização.
 - Comece com verbo no infinitivo: Corrigir, Definir, Realizar, etc.
 - Explicite e esepcifique o que é ambíguo
 - Na responsabilidade descreva é a sua participação ativa em uma atividade.
 
 Evite esses verbos:
-* Aprovar → não use esse verbo ou espere esse tipo de responsabilidade. Responsabilidades não limitam outros contornos. Se deseja limitar o tipo de interação com qualquer artefato organizacional, então utilize-se de "elementos de controle exclusivo", "processo" ou "acordos estruturais" do contorno.
+* Aprovar → não use esse verbo ou espere esse tipo de responsabilidade. Responsabilidades não limitam outros contornos. Se deseja limitar o tipo de interação com qualquer artefato organizacional, então utilize-se de [elementos de controle exclusivo](https://github.com/renatoac/contornos/wiki#65-elementos-de-controle-exclusivo-como), [processo](https://github.com/renatoac/contornos/wiki#64-processo-como) ou [acordos estruturais](https://github.com/renatoac/contornos/wiki#71-acordos-estruturais).
 * Alinhar → alinhamento é ambíguo. O que era esperado com o alinhamento? Se aconselhar ou aconselhar alguém? Consultar? Prestar contas? Aprovar? Compartilhar informação?
-* Colaborar / Responder pessoas (ou mensagens de pessoas) → já é esperado que as pessoas colaborem e se comuniquem. O que mais é esperado especificamente na colaboração?
+* Colaborar / Responder pessoas (ou mensagens de pessoas) → já é esperado que elas colaborem e se comuniquem. O que mais é esperado especificamente na colaboração?
 * Garantir / Assegurar → como deseja garantir e assegurar algo para chegar em algo mais específico e prático?
 * Gerenciar pessoas → responsabilidades não podem prever esse tipo de autoridade e poder.
 * Reunir → descubra o que a reunião deseja resolver ou decidir e quais as responsabilidades específicas nisso.
