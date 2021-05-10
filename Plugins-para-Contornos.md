@@ -9,6 +9,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Processo para propostas de decisões integrativas](#processo-para-propostas-de-decis%C3%B5es-integrativas)
 - [Colaboração](#colabora%C3%A7%C3%A3o)
   - [Comunicação](#comunica%C3%A7%C3%A3o)
+    - [Declarar intenção](#declarar-inten%C3%A7%C3%A3o)
     - [Rodadas de fala](#rodadas-de-fala)
   - [Cerimônias](#cerim%C3%B4nias)
   - [Fluxos](#fluxos)
