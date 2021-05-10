@@ -45,8 +45,8 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [6.7 Indicadores de prosperidade](#67-indicadores-de-prosperidade)
   * [6.8 Quem define o quê?](#68-quem-define-o-qu%C3%AA)
 - [7. Acordos](#7-acordos)
-  * [7.1 Estruturais](#71-estruturais)
-  * [7.2 Pessoais](#72-pessoais)
+  * [7.1 Acordos estruturais](#71-acordos-estruturais)
+  * [7.2 Acordos pessoais](#72-acordos-pessoais)
 - [8. Tópicos pessoais, operacionais e estruturais](#8-tópicos-pessoais-operacionais-e-estruturais)
   * [8.1 Tópicos pessoais](#81-tópicos-pessoais)
   * [8.2 Tópicos operacionais (projetos e tarefas)](#82-t%C3%B3picos-operacionais-projetos-e-tarefas)
@@ -308,21 +308,24 @@ Há dois tipos de acordos: estruturais e pessoais. Ambos podem ser adaptados, e 
 
 É indicado que acordos tenham definido o tempo para reavaliação. E quando a data chegar, o acordo é avaliado para entender se ainda faz sentido no novo contexto e passa por decisão integrativa para continuar válido.
 
-## 7.1 Estruturais
+## 7.1 Acordos estruturais
 Acordos estruturais são relacionados à estrutura organizacional e seus contornos, não criando expectativas sobre pessoas.
-Criação ou adaptação de contornos, atributos de contornos, protocolos, restrições para orientação do trabalho, processos, cerimônias e até mesmo o próprio sistema [Contornos] são acordos estruturais.
+Criação ou adaptação de contornos, atributos de contornos, instalação de ['plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos), protocolos, restrições para orientação do trabalho, processos, cerimônias e até mesmo o próprio sistema [Contornos] são acordos estruturais.
 
 Crie e adapte novos acordos estruturais conforme necessidade.
 
-## 7.2 Pessoais
+## 7.2 Acordos pessoais
 Acordo pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
 # 8. Tópicos pessoais, operacionais e estruturais
+Tópicos são quaiquer assuntos abertos entre as pessoas.
+Ao abrir um tópico, é sugerido [declarar a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o).
+
 ## 8.1 Tópicos pessoais
 É indicado que as pessoas tratem tópicos pessoais diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
  
 ## 8.2 Tópicos operacionais (projetos e tarefas)
-Tópicos operacionais são todas ações que envolvem a realização de projetos e tarefas.
+Tópicos operacionais são todos aqueles relacionados a possíveis ações - projetos ou tarefas - dentro do escopo de um contorno.
 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
 
@@ -349,9 +352,10 @@ A guardiã não tem o dever de dar ou informar alguma data de entrega específic
 Veja as responsabilidades da guardiã sobre projeções e compartilhamento de progresso, no tópico mais acima.
 
 ## 8.3 Tópicos estruturais
-São pedidos relacionados à criação ou modificação de acordos estruturais. Devem ser tratados dentro do contorno que possui razão de existir e responsabilidades relacionados a esse escopo, incluindo criação e modificação de contornos ou instalação de ['Plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos).
+Tópicos estruturais são aqueles que podem resultar em possíveis [acordos estruturais](#71-acordos-estruturais)] ou adaptação de acordos estruturais já existentes.
+Devem ser tratados dentro do contorno que possui razão de existir e responsabilidades relacionados ao escopo do tópico.
 
-Qualquer participante desse contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
+Qualquer participante de um contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
 
 # 9. Decisões integrativas
 Decisão integrativa é um tipo de decisão **em consentimento** envolvendo participantes do contorno onde a decisão precisa ser tomada.
