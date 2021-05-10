@@ -1,4 +1,4 @@
-# [Versão: 0.2.10]
+# [Versão: 0.2.11]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -219,10 +219,10 @@ A razão de existir de um contorno é decidida pelo contorno externo através de
 
 Em vez de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), as razões de existir aninhadas entre contornos juntamente com as estratégias dos mesmos permitem resolver boa parte do que se desejaria com metas, sem os perigos que elas trazem.
 
-## 6.2 Responsabilidades (’Como?’)
-Responsabilidades são as principais ações recorrentes que as pessoas do contorno precisam realizar. Porém, a autonomia das pessoas não está limitada por essa lista. **Elas podem e devem fazer o que for necessário para expressar a razão de existir de um contorno**, sem necessidade de aprovação de outras pessoas de fora de seu contorno, aplicando a estratégia, respeitando os acordos do contorno e o controle exclusivo de outros contornos.
+## 6.2 Responsabilidades (’Como?’) - Autoridade para agir
+Responsabilidades são as principais ações recorrentes que as pessoas do contorno precisam cuidar e realizar. Elas deixam explícitas quaisquers coisa que não são facilmente deduzidas ao ler a razão de existir.  
 
-A lista de responsabilidades deixa explícita qualquer coisa que não é facilmente deduzida ao ler a razão de existir.  
+As pessoas têm **autoridade para agir** e fazer o que for necessário para expressar a razão de existir de um contorno, mesmo que algo não esteja listado nas responsabilidades, sem necessidade de aprovação de outras pessoas de fora de seu contorno, sendo necessário respeitar a estratégia, acordos, processo e controle exclusivo de outros contornos.
 
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
@@ -246,7 +246,7 @@ Entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_) entre c
 
 O processo é de responsabilidade da guardiã, porém é necessário decisão integrativa.
 
-## 6.5 Elementos de controle exclusivo (’Como?’)
+## 6.5 Elementos de controle exclusivo (’Como?’) - Autoridade para controlar
 Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as participantes do contorno que detém o controle exclusivo.
 
 Os contornos internos herdam os elementos de controle exclusivo do contorno externo.
