@@ -172,14 +172,19 @@ Você pode utilizar essa avaliação semestralmente. Peça para as guardiãs e r
 Afirmações para darem uma nota de 1 a 5:
 - dado o que eu sei percebo sobre o desempenho da pessoa, e se fosse meu dinheiro, eu sempre recontrataria essa pessoa com a remuneração mais alta em sua faixa. (1–5)
 - eu sempre escolheria esta pessoa para trabalhar junto a mim. (1-5)
-- dado os princípios da organização, para mim essa pessoa é um exemplo perfeito do que é esperado. (ler princípios* da empresa) (1-5)
+- dado os princípios da organização, para mim essa pessoa é um exemplo perfeito do que é esperado. (ler os princípios da empresa) (1-5)
 
-As palavras acima foram selecionadas intencionalmente para favorecer confiabilidade e causar variância nos dados. 
+Cuidados:
+- Princípios pode ser algo perigoso, ambíguo e confuso. Utilize apenas se forem regras simples, explícitas, específicas e com exemplos.
+
+Aviso:
+- As palavras acima foram selecionadas intencionalmente para favorecer confiabilidade e causar variância nos dados. 
 Saiba mais sobre essas informações [no artigo sobre avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3).
 
 #### Acordos
 Ao instalar o plugin (importar o acordo), descreva os detalhes desejados e necessários:
 - qual a média mínima esperada de todas as pessoas, independente do contorno ou função.
+- como a média será calculada: entre as 3 perguntas?
 - o resultado da avaliação estará atrelada a manutenção de parceria (encerramento, promoção, ou variação de bônus)?
 - qual o mínimo de respostas de uma avaliação por pessoa para considerar na média? ex: "só serão calculadas médias que tiverem ao menos 3 respostas por avaliação de pessoa. Caso tenha menos respostas, considerar a média mínima acordada como média da avaliação da pessoa".
 
@@ -189,7 +194,8 @@ Caso decida atrelar a avaliação à mentoria, manutenção de parceria ou varia
 - a média global do resultado da avaliação da organização, servirá como norteadora para variação da bônus. 
 - a % da diferença da média pessoal para a média global da empresa, será a variação do bônus, para cima ou para baixo.
 
-(*princípios pode ser algo perigoso, ambíguo e confuso. Utilize apenas se forem regras simples, explícitas, específicas e com exemplos).
+Cuidados:
+- Caso perceba que a média da maior parte das pessoas costuma ser baixa com relação aos princípios da organização, se questione sobre os princípios e sobre a compreensão dos mesmos.
 
 ### Avaliação com reações para plano de desenvolvimento
 
