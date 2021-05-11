@@ -126,12 +126,7 @@ Modelo inspirado e adaptado [daqui](https://medium.com/manuelkublbock/user-manua
 - b
 - c
 
-**Outras curiosidades sobre mim:**
-- a
-- b
-- c
-
-**Outras coisas para saber sobre mim:**
+**Outras coisas que vale saber sobre mim:**
 - a
 - b
 - c
