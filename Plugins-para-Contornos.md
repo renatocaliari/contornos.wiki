@@ -78,53 +78,53 @@ Processo:
 ### Compreensão das pessoas
 #### Manual da pessoa
 Esse plugin prevê que cada pessoa preencha seu próprio manual baseado nos itens a seguir.
-Se inspire aqui: https://medium.com/manuelkublbock/user-manual-3e93277ea4d1
+Se inspire [aqui](https://medium.com/manuelkublbock/user-manual-3e93277ea4d1). 
 
-##### Modelo:
+##### Modelo do plugin:
 
-Foto que me representa ❤️ 
-
-Forças e fraquezas em questões relacionadas ao que você desempenha no trabalho
+**Foto que me representa ❤️**
+- 
+`Forças e fraquezas em questões relacionadas ao que você desempenha no trabalho`
 `Uma força não é algo que você é boa em fazer e uma fraqueza não é algo que você é ruim em fazer. Uma força é uma atividade que te fortalece. Isso atrai você, faz o tempo voar enquanto você está fazendo isso e faz você se sentir forte. [veja mais sobre isso aqui](https://www.marcusbuckingham.com/defining-strengths/). E uma fraqueza, é o inverso disso.`
-Forças:
-- 
-- 
--
-Fraquezas:
-- 
-- 
-- 
 
-O que desafia minha paciência
+**Forças:**
+- 
+- 
+-
+**Fraquezas:**
 - 
 - 
 - 
-Como você pode me ajudar (meu pedido sobre condições que não atuo bem)
+**O que desafia minha paciência**
+- 
+- 
+- 
+**Como você pode me ajudar (meu pedido sobre condições que não atuo bem)**
 -
 -
 -
-O que as pessoas entendem mal sobre mim
+**O que as pessoas entendem mal sobre mim**
 -
 -
 -
-O que eu valorizo e máximas que direcionam minhas ações
+**O que eu valorizo e máximas que direcionam minhas ações**
 -
 -
 -
-O que os testes dizem sobre mim (lembre-se os resultados não me aprisionam e nem são exatos)
+**O que os testes dizem sobre mim (lembre-se, os resultados não me aprisionam e não são exatos)**
 - [16personalities](https://www.16personalities.com/):
 - [Gift of standout](https://www.marcusbuckingham.com/gift-of-standout/):
 - [The 5 Love Languages](https://www.5lovelanguages.com/):
 
-Hábitos que mantenho intencionalmente
+**Hábitos que mantenho intencionalmente:**
 - 
 - 
 -
-Outras curiosidades sobre mim
+**Outras curiosidades sobre mim:**
 -
 -
 -
-Outras coisas para saber sobre mim
+**Outras coisas para saber sobre mim:**
 -
 -
 -
