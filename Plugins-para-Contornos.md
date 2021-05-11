@@ -1,5 +1,5 @@
 # O que são plugins
-São acordos estruturais prontos para resolver algumas necessidades não contempladas, intencionalmente, no sistema operacional [[Contornos]](https://github.com/renatoac/contornos/wiki).
+São [acordos estruturais](https://github.com/renatoac/contornos/wiki#71-acordos-estruturais) prontos para resolver algumas necessidades não contempladas, intencionalmente, no sistema operacional [[Contornos]](https://github.com/renatoac/contornos/wiki).
 Um plugin pode ter dependência de outros plugins, caso seja especificado.
 
 # Como utilizar os plugins
