@@ -13,8 +13,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
     - [Rodadas de fala](#rodadas-de-fala)
   - [Cerimônias](#cerim%C3%B4nias)
   - [Fluxos](#fluxos)
-  - [Compreensão das pessoas](#compreens%C3%A3o-das-pessoas)
-    - [Manual da pessoa](#manual-da-pessoa)
+  - [Manual da pessoa](#manual-da-pessoa)
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Cuidar das pessoas](#cuidar-das-pessoas)
 - [Mentoria de Aprendizes](#mentoria-de-aprendizes)
@@ -75,12 +74,11 @@ Processo:
   - Fluxo para propostas e decisões. [A ser desenvolvido]
   - Fluxo para tratamento de questões. [A ser desenvolvido]
 
-### Compreensão das pessoas
-#### Manual da pessoa
+### Manual da pessoa
 Esse plugin prevê que cada pessoa preencha seu próprio manual baseado nos itens a seguir.
 Se inspire [aqui](https://medium.com/manuelkublbock/user-manual-3e93277ea4d1). 
 
-##### Modelo do plugin
+#### Modelo do plugin
 
 **Foto que me representa ❤️**
 
@@ -91,38 +89,47 @@ Se inspire [aqui](https://medium.com/manuelkublbock/user-manual-3e93277ea4d1).
 - a
 - b
 - c
+
 **Fraquezas:**
 - a
 - b
 - c
+
 **O que desafia minha paciência**
 - a
 - b
 - c
+
 **Como você pode me ajudar (meu pedido sobre condições que não atuo bem)**
 - a
 - b
 - c
+
 **O que as pessoas entendem mal sobre mim**
 - a
 - b
 - c
+
 **O que eu valorizo e máximas que direcionam minhas ações**
 - a
 - b
 - c
+
 **O que os testes dizem sobre mim (lembre-se, os resultados não me aprisionam e não são exatos)**
 - [16personalities](https://www.16personalities.com/):
 - [Gift of standout](https://www.marcusbuckingham.com/gift-of-standout/):
 - [The 5 Love Languages](https://www.5lovelanguages.com/):
+
 **Hábitos que mantenho intencionalmente:**
 - a
 - b
 - c
+
 **Outras curiosidades sobre mim:**
 - a
 - b
 - c
+
 **Outras coisas para saber sobre mim:**
 - a
 - b
