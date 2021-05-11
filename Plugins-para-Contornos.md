@@ -289,7 +289,7 @@ Contorno com pessoas com intenção de fazer escuta empática, sem aconselhament
 [A ser desenvolvido]
 
 Há várias maneiras de remunerar alguém.
-A remuneração pode ser por horas fixas pré-definidas na contratação, por horas registradas mensalmente sob demanda do trabalho, por projetos entregues, por resultados alcançados ou por avaliações subjetivas (veja .
+A remuneração pode ser por horas fixas pré-definidas na contratação, por horas registradas mensalmente sob demanda do trabalho, por projetos entregues, por resultados alcançados ou por avaliações subjetivas ([veja aqui um exemplo](#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus)).
 
 ### Remuneração baseada no contorno de "foco" ou "especialidade" que uma pessoa participa.  
 
