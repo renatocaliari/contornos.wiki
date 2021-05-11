@@ -13,8 +13,9 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
     - [Rodadas de fala](#rodadas-de-fala)
   - [Cerimônias](#cerim%C3%B4nias)
   - [Fluxos](#fluxos)
+  - [Compreensão sobre as pessoas]()
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
-- [Cuidado com pessoas](#cuidado-com-pessoas)
+- [Cuidar das pessoas](#cuidar-das-pessoas)
 - [Mentoria de Aprendizes](#mentoria-de-aprendizes)
 - [Avaliação de pessoas](#avalia%C3%A7%C3%A3o-de-pessoas)
   * [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus)
@@ -73,6 +74,60 @@ Processo:
   - Fluxo para propostas e decisões. [A ser desenvolvido]
   - Fluxo para tratamento de questões. [A ser desenvolvido]
 
+### Compreensão sobre as pessoas
+#### Manual da pessoa
+Esse plugin prevê que cada pessoa preencha seu próprio manual baseado nos itens a seguir.
+Se inspire aqui: https://medium.com/manuelkublbock/user-manual-3e93277ea4d1
+
+##### Modelo:
+
+Foto que me representa ❤️ 
+
+Forças e fraquezas em questões relacionadas ao que você desempenha no trabalho
+`Uma força não é algo que você é boa em fazer e uma fraqueza não é algo que você é ruim em fazer. Uma força é uma atividade que te fortalece. Isso atrai você, faz o tempo voar enquanto você está fazendo isso e faz você se sentir forte. [veja mais sobre isso aqui](https://www.marcusbuckingham.com/defining-strengths/). E uma fraqueza, é o inverso disso.`
+Forças:
+- 
+- 
+-
+Fraquezas:
+- 
+- 
+- 
+
+O que desafia minha paciência
+- 
+- 
+- 
+Como você pode me ajudar (meu pedido sobre condições que não atuo bem)
+-
+-
+-
+O que as pessoas entendem mal sobre mim
+-
+-
+-
+O que eu valorizo e máximas que direcionam minhas ações
+-
+-
+-
+O que os testes dizem sobre mim (lembre-se os resultados não me aprisionam e nem são exatos)
+- [16personalities](https://www.16personalities.com/):
+- [Gift of standout](https://www.marcusbuckingham.com/gift-of-standout/):
+- [The 5 Love Languages](https://www.5lovelanguages.com/):
+
+Hábitos que mantenho intencionalmente
+- 
+- 
+-
+Outras curiosidades sobre mim
+-
+-
+-
+Outras coisas para saber sobre mim
+-
+-
+-
+
 ## Tipo de energia em contorno
 Uma pessoa pode ter um ou mais tipos de energia em um contorno.
 
@@ -88,7 +143,7 @@ Abaixo estão os tipos que uma pessoa pode ter em um contorno:
   - Voluntariado
     > Este é um contorno que não possui guardiã e me voluntario a assumir. Talvez não tenha nada a ver com minha paixão e propósito. Quero  ajudar a organização enquanto precisar ou eu puder.
 
-### Cuidado com pessoas
+### Cuidar das pessoas
   - Comunicação Não-Violenta
   - Escuta empática
   - Mediação de conflitos
