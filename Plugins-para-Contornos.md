@@ -75,8 +75,8 @@ Processo:
   - Fluxo para tratamento de questões. [A ser desenvolvido]
 
 ### Manual da pessoa
-Esse plugin prevê que cada pessoa preencha seu próprio manual baseado nos itens a seguir.
-Se inspire [aqui](https://medium.com/manuelkublbock/user-manual-3e93277ea4d1). 
+Esse plugin prevê que cada pessoa preencha seu próprio manual baseada nos itens a seguir.
+Modelo inspirado e adaptado [daqui](https://medium.com/manuelkublbock/user-manual-3e93277ea4d1). 
 
 #### Modelo do plugin
 
