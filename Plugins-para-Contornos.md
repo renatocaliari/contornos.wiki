@@ -303,7 +303,7 @@ Cada nível poderia exigir não só evidências de trabalho mas também uma perm
 
 Tanto a trilha de progressão quanto as medalhas poderiam ter tempo de validade das evidência, pedindo reaplicação de tanto em tanto tempo.
 ### Mistura de opções
-Além de poder misturar as opções acima para criar um acordo, vocês também podem utilizar e misturar com a opção de [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus) porém adaptando para variar o salário, se for possível (levar em conta se é contratação PJ ou CLT). Lembre-se de acordar isso com as pessoas previamente.
+Além de poder misturar as opções acima para criar um acordo, vocês também podem utilizar e misturar com a opção de [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus), porém, adaptando para variar o salário, se for possível (levar em conta se é contratação PJ ou CLT). Lembre-se de acordar isso com as pessoas previamente.
 
 ## Processo seletivo
 [A ser desenvolvido]
