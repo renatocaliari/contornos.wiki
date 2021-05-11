@@ -116,7 +116,7 @@ Modelo inspirado e adaptado [daqui](https://medium.com/manuelkublbock/user-manua
 - b
 - c
 
-**O que os testes dizem sobre mim (lembre-se, os resultados não me aprisionam e não são exatos)**
+**O que os testes dizem sobre mim (lembre-se, os resultados não dizem quem sou; mantenha sua curiosidade ativa)**
 - [16personalities](https://www.16personalities.com/):
 - [Gift of standout](https://www.marcusbuckingham.com/gift-of-standout/):
 - [The 5 Love Languages](https://www.5lovelanguages.com/):
