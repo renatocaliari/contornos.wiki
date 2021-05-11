@@ -14,8 +14,8 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   - [Cerimônias](#cerim%C3%B4nias)
   - [Fluxos](#fluxos)
   - [Manual da pessoa](#manual-da-pessoa)
-- [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Cuidar das pessoas](#cuidar-das-pessoas)
+- [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Mentoria de Aprendizes](#mentoria-de-aprendizes)
 - [Avaliação de pessoas](#avalia%C3%A7%C3%A3o-de-pessoas)
   * [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus)
@@ -135,6 +135,11 @@ Modelo inspirado e adaptado [daqui](https://medium.com/manuelkublbock/user-manua
 - b
 - c
 
+## Cuidar das pessoas
+  - Comunicação Não-Violenta
+  - Escuta empática
+  - Mediação de conflitos
+
 ## Tipo de energia em contorno
 Uma pessoa pode ter um ou mais tipos de energia em um contorno.
 
@@ -149,11 +154,6 @@ Abaixo estão os tipos que uma pessoa pode ter em um contorno:
     > Participar deste contorno pode me ajudar a desenvolver, praticar, refletir e melhorar continuamente minhas habilidades. Este papel me ajuda a sair da minha zona de conforto e me desafiar. Pode me ajudar a explorar outros caminhos.
   - Voluntariado
     > Este é um contorno que não possui guardiã e me voluntario a assumir. Talvez não tenha nada a ver com minha paixão e propósito. Quero  ajudar a organização enquanto precisar ou eu puder.
-
-### Cuidar das pessoas
-  - Comunicação Não-Violenta
-  - Escuta empática
-  - Mediação de conflitos
 
 ## Mentoria de Aprendizes
 Pessoas com tipo de energia 'Desenvolvimento' precisam se aconselhar com alguma pessoa do contorno de 'Mentoria' relacionado ao seu escopo para tomadas de decisões e direcionamento.
