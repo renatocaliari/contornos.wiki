@@ -14,7 +14,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   - [Cerimônias](#cerim%C3%B4nias)
   - [Fluxos](#fluxos)
   - [Compreensão das pessoas](#compreens%C3%A3o-das-pessoas)
-    - [Manual da pessoa]((#manual-da-pessoa)
+    - [Manual da pessoa](#manual-da-pessoa)
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Cuidar das pessoas](#cuidar-das-pessoas)
 - [Mentoria de Aprendizes](#mentoria-de-aprendizes)
