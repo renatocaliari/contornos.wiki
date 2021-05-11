@@ -201,7 +201,7 @@ Pessoas oferecerão reações subjetivas para uma determinada pessoa com quem co
 * a guardiã e representante de um contorno pedem avaliação para guardiã e representante do contorno externo, além de pedir para participantes do contorno em que possuem a função. E também pode pedir para qualquer outra participante de um contorno que tenha interação recorrente.
 * as agentes pdem avaliação para as participantes do contorno que desejam avaliação e mais qualquer outra participante de contorno que tenha interação.
 
-### Processo
+#### Processo
 * Decida para quais contornos deseja reações.
 * Convide as pessoas indicadas acima.
 * Compartilhe as razão de existir, responsabilidades e indicadores do contorno para qual deseja avaliação.
