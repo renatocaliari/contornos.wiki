@@ -13,7 +13,8 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
     - [Rodadas de fala](#rodadas-de-fala)
   - [Cerimônias](#cerim%C3%B4nias)
   - [Fluxos](#fluxos)
-  - [Compreensão sobre as pessoas]()
+  - [Compreensão das pessoas](#compreens%C3%A3o-das-pessoas)
+    - [Manual da pessoa]((#manual-da-pessoa)
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Cuidar das pessoas](#cuidar-das-pessoas)
 - [Mentoria de Aprendizes](#mentoria-de-aprendizes)
@@ -74,7 +75,7 @@ Processo:
   - Fluxo para propostas e decisões. [A ser desenvolvido]
   - Fluxo para tratamento de questões. [A ser desenvolvido]
 
-### Compreensão sobre as pessoas
+### Compreensão das pessoas
 #### Manual da pessoa
 Esse plugin prevê que cada pessoa preencha seu próprio manual baseado nos itens a seguir.
 Se inspire aqui: https://medium.com/manuelkublbock/user-manual-3e93277ea4d1
