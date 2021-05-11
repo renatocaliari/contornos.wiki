@@ -140,6 +140,8 @@ Modelo inspirado e adaptado [daqui](https://medium.com/manuelkublbock/user-manua
   - Escuta empática
   - Mediação de conflitos
 
+[A ser desenvolvido]
+
 ## Tipo de energia em contorno
 Uma pessoa pode ter um ou mais tipos de energia em um contorno.
 
