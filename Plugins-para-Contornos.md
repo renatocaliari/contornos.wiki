@@ -87,19 +87,48 @@ Se inspire [aqui](https://medium.com/manuelkublbock/user-manual-3e93277ea4d1).
 `Forças e fraquezas em questões relacionadas ao que você desempenha no trabalho`
 `Uma força não é algo que você é boa em fazer e uma fraqueza não é algo que você é ruim em fazer. Uma força é uma atividade que te fortalece. Isso atrai você, faz o tempo voar enquanto você está fazendo isso e faz você se sentir forte. [veja mais sobre isso aqui](https://www.marcusbuckingham.com/defining-strengths/). E uma fraqueza, é o inverso disso.`
 
-**Forças:**
+**Forças:**- a
+- b
+- c
+- a
+- b
+- c
 **Fraquezas:**
+- a
+- b
+- c
 **O que desafia minha paciência**
+- a
+- b
+- c
 **Como você pode me ajudar (meu pedido sobre condições que não atuo bem)**
+- a
+- b
+- c
 **O que as pessoas entendem mal sobre mim**
+- a
+- b
+- c
 **O que eu valorizo e máximas que direcionam minhas ações**
+- a
+- b
+- c
 **O que os testes dizem sobre mim (lembre-se, os resultados não me aprisionam e não são exatos)**
 - [16personalities](https://www.16personalities.com/):
 - [Gift of standout](https://www.marcusbuckingham.com/gift-of-standout/):
 - [The 5 Love Languages](https://www.5lovelanguages.com/):
 **Hábitos que mantenho intencionalmente:**
+- a
+- b
+- c
 **Outras curiosidades sobre mim:**
+- a
+- b
+- c
 **Outras coisas para saber sobre mim:**
+- a
+- b
+- c
 
 ## Tipo de energia em contorno
 Uma pessoa pode ter um ou mais tipos de energia em um contorno.
