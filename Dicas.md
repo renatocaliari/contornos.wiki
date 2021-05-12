@@ -1,3 +1,6 @@
+- [Definição de responsabilidades](#defini%C3%A7%C3%A3o-de-responsabilidades)
+- [Estrutura de contornos](#estrutura-de-contorns)
+
 ## Definição de responsabilidades
 - Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#72-acordos-pessoais).
 - Evite responsabilidades que são esperadas de qualquer pessoa da organização.
@@ -13,7 +16,7 @@ Evite esses verbos:
 * Reunir → descubra o que a reunião deseja resolver ou decidir e quais as responsabilidades específicas nisso.
 * Gerenciar pessoas → responsabilidades não podem prever esse tipo de autoridade e poder. O que deseja com gerenciar? Aconselhar, mentorar, treinar? Veja mais sobre [contornos especiais em plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
 
-## Contornos para organizações
+## Estrutura de contornos
 O desenho de contornos depende e varia do contexto e intenção das pessoas de uma organização.
 Não existe receita de bolo ou algo universal.
 
