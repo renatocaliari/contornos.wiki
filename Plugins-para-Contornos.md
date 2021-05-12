@@ -21,7 +21,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   * [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus)
   * [Avaliação com reações para plano de desenvolvimento](##avalia%C3%A7%C3%A3o-com-rea%C3%A7%C3%B5es-para-plano-de-desenvolvimento)
 - [Contornos especiais](#contornos-especiais)
-  * [Contorno "Norte"](#norte)
+  * [Contorno "Norte"](#contorno-norte)
   * [Contorno "Manutenção de Parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
   * [Contorno "Aconselhamento de Alocação"](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o)
   * [Contorno "Mentoria"](#contorno-mentoria)
@@ -254,16 +254,13 @@ Na próxima avaliação, a pessoa compartilha seu último plano de ação e expl
 **Razão de existir:** 
 - definir o norte da organização
 
-**Definir:**
-- critérios que informem quais pessoas participarão deste contorno. Exemplo: pessoas com mais de X anos na organização + pessoais que investiram acima de X na organização + pessoas convidadas pelas participantes do contorno que passem por decisão integrativa.  
-
 **Responsabilidades**:
 - definir estratégia da organização
 - definir investimentos de empresas ou pessoas terceiras na organização
 - definir financiamentos e empréstimos da organização
 - definir programa, compra e venda de opções de compra de ações ou ações da organização
 
-**Restrições:**
+**Acordo estrutural interno:**
 - todas decisões tomadas no contorno serão por decisão integrativa.
 
 **Elementos de controle exclusivo:**
@@ -271,6 +268,9 @@ Na próxima avaliação, a pessoa compartilha seu último plano de ação e expl
 - investimentos de empresas ou pessoas terceiras na organização
 - financiamentos e empréstimos da organização
 - opções de compra de ações ou ações da organização
+
+**Definir:**
+- critérios que informem quais pessoas participarão deste contorno. Exemplo: pessoas com mais de X anos na organização + pessoais que investiram acima de X na organização + pessoas convidadas pelas participantes do contorno que passem por decisão integrativa.  
 
 ### Contorno "Manutenção de Parceria"
 
@@ -280,7 +280,7 @@ Na próxima avaliação, a pessoa compartilha seu último plano de ação e expl
 **Definir:**
 - quais guardiãs de contornos da organização participam desse contorno.
 
-**Restrições:**
+**Acordo estrutural interno:**
 - decisões deste contorno serão feitas por decisão integrativa.
 - as guardiãs de contornos que serão impactados - seja para uma contratação, encerramento de parceria ou mudança de salário, participarão da decisão integrativa.
 
