@@ -20,7 +20,7 @@
 O desenho de contornos depende e varia do contexto e intenção das pessoas de uma organização.
 Não existe receita de bolo ou algo universal.
 
-Ao mesmo tempo, como exemplo, abaixo está uma possibilidade:
+Ao mesmo tempo, como exemplo, abaixo está uma possibilidade para inspiração:
 
 - Experiência das colaboradoras
 - [Manutenção de parceria](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-manuten%C3%A7%C3%A3o-de-parceria)
