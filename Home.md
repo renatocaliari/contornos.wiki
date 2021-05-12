@@ -122,13 +122,13 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
     * além de uma conversa individual, se a intenção é saber o progresso do que está sendo feito ou direcionar sobre algo, tente utilizar algum espaço comum do contorno -- seja em reunião síncrona ou compartilhamento assíncrono em canal específico. 
     * se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, veja sobre ["Contornos especiais" em plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
 
-### Responsabilidades para guardiã do maior contorno, da organização em si
+### Responsabilidades para guardiã do maior contorno, a organização em si
   * _todas responsabilidades definidas no contorno_.
   * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas e descobrir soluções para realizar.
   * definir estratégia (prioridades ou regras de priorização) do contorno.
   * propôr processo para a operação do contorno.
-  * compartilhar indicadores com a organização, na frequência definida com participantes do contorno maior.
-  * compartilhar sobre o progresso dos projetos com a organização, na frequência definida com participantes do contorno maior.
+  * compartilhar indicadores com a organização, na frequência definida com participantes do maior contorno.
+  * compartilhar sobre o progresso dos projetos com a organização, na frequência definida com participantes do maior contorno.
   * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー, incluindo projeções, quando alguém perguntar, exceto se algo for acordado como confidencial.
   * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
 
