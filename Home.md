@@ -47,11 +47,11 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - [7. Acordos](#7-acordos)
   * [7.1 Acordos estruturais](#71-acordos-estruturais)
   * [7.2 Acordos pessoais](#72-acordos-pessoais)
-- [8. Tópicos pessoais, operacionais e estruturais](#8-tópicos-pessoais-operacionais-e-estruturais)
-  * [8.1 Tópicos pessoais](#81-tópicos-pessoais)
-  * [8.2 Tópicos operacionais (projetos e tarefas)](#82-t%C3%B3picos-operacionais-projetos-e-tarefas)
+- [8. Pendências a tratar](#8-pendências-a-tratar)
+  * [8.1 Pendências pessoais](#81-pendências-pessoais)
+  * [8.2 Pendências operacionais (projetos e tarefas)](#82-pendências-operacionais-projetos-e-tarefas)
     * [8.2.1 Pedido por ações em um contorno (projetos ou tarefas)](#821-pedido-por-ações-em-um-contorno)
-  * [8.3 Tópicos estruturais](#83-tópicos-estruturais)
+  * [8.3 Pendências estruturais](#83-pendências-estruturais)
 - [9. Decisões integrativas](#9-decisões-integrativas)
 - [10. Ações pessoais fora dos acordos](#10-ações-pessoais-fora-dos-acordos)
 
@@ -317,21 +317,22 @@ Crie e adapte novos acordos estruturais conforme necessidade.
 ## 7.2 Acordos pessoais
 Acordos pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
-# 8. Tópicos pessoais, operacionais e estruturais
-Tópicos são quaiquer assuntos abertos entre as pessoas.
-Ao abrir um tópico, é sugerido [declarar a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o).
+# 8. Pendências a tratar
+Pendências a tratar permitem os contornos e organização como um todo aprender e evoluir.
 
-## 8.1 Tópicos pessoais
-É indicado que as pessoas tratem tópicos pessoais diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+Ao abrir uma pendência a tratar, é sugerido [declarar a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o).
 
-Caso um tópico pessoal envolva definir expectativas de comportamentos entre pessoas que participam de um contorno, é necessário a criação de [acordos pessoais](#72-acordos-pessoais).  
+## 8.1 Pendências pessoais
+É indicado que as pessoas tratem pendências pessoais diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+
+Caso uma pendência pessoal envolva definir expectativas de comportamentos entre pessoas que participam de um contorno, é necessário a criação de [acordos pessoais](#72-acordos-pessoais).  
  
-## 8.2 Tópicos operacionais (projetos e tarefas)
-Tópicos operacionais são todos aqueles relacionados a possíveis ações - projetos ou tarefas - dentro do escopo de um contorno.
+## 8.2 Pendências operacionais (projetos e tarefas)
+Pendências operacionais são todas aquelas relacionados a possíveis ações - projetos ou tarefas - dentro do escopo de um contorno.
 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
 
-Se a uma decisão sobre tópicos operacionais:
+Se a uma decisão sobre pendência operacional:
 - É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas. As participantes do contorno já detêm autoridade para decidir. **A maioria das decisões provavelmente se enquadrará aqui. A ideia do sistema [Contornos] é justamente distribuir decisões e autoridade.**
 - É arriscada e reversível, é recomendado que a participante do contorno se aconselhe com mais pessoas, mas ainda tendo autoridade sobre a decisão. Ou seja, ela não precisa tentar agradar, adaptar ou justificar sua decisão. A intenção é que ela possua mais conhecimento e perspectivas sobre o assunto e contexto antes de tomar uma decisão.
 - É irreversível e arriscada, é recomendado que a participante do contorno tome uma [decisão integrativa](#8-decisões-integrativas) com as demais participantes do contorno.
@@ -353,9 +354,9 @@ A guardiã não tem o dever de dar ou informar alguma data de entrega específic
 
 Veja as responsabilidades da guardiã sobre projeções e compartilhamento de progresso, no tópico mais acima.
 
-## 8.3 Tópicos estruturais
-Tópicos estruturais são aqueles que podem resultar em possíveis [acordos estruturais](#71-acordos-estruturais) ou adaptação de acordos estruturais já existentes.
-Devem ser tratados dentro do contorno que possui razão de existir e responsabilidades relacionados ao escopo do tópico.
+## 8.3 Pendências estruturais a tratar
+Pendências estruturais são aquelas que podem resultar em possíveis [acordos estruturais](#71-acordos-estruturais) ou adaptação de acordos estruturais já existentes.
+Devem ser tratadas dentro do contorno que possui razão de existir e responsabilidades relacionados ao escopo da pendência.
 
 Qualquer participante de um contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
 
