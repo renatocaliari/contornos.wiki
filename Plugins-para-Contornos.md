@@ -260,14 +260,14 @@ Na próxima avaliação, a pessoa compartilha seu último plano de ação e expl
 - definir financiamentos e empréstimos da organização
 - definir programa, compra e venda de opções de compra de ações ou ações da organização
 
-**Acordo estrutural interno:**
-- todas decisões tomadas no contorno serão por decisão integrativa.
-
 **Elementos de controle exclusivo:**
 - estratégia da organização
 - investimentos de empresas ou pessoas terceiras na organização
 - financiamentos e empréstimos da organização
 - opções de compra de ações ou ações da organização
+
+**Acordo estrutural interno:**
+- todas decisões tomadas no contorno serão por decisão integrativa.
 
 **Definir:**
 - critérios que informem quais pessoas participarão deste contorno. Exemplo: pessoas com mais de X anos na organização + pessoais que investiram acima de X na organização + pessoas convidadas pelas participantes do contorno que passem por decisão integrativa.  
@@ -277,17 +277,17 @@ Na próxima avaliação, a pessoa compartilha seu último plano de ação e expl
 **Razão de existir:** 
 - cuidar de contratações, encerramentos de contratos e mudanças de salário.
 
-**Definir:**
-- quais guardiãs de contornos da organização participam desse contorno.
+**Elementos de controle exclusivo:**
+- contratações
+- encerramentos de contrato
+- alteração de salário
 
 **Acordo estrutural interno:**
 - decisões deste contorno serão feitas por decisão integrativa.
 - as guardiãs de contornos que serão impactados - seja para uma contratação, encerramento de parceria ou mudança de salário, participarão da decisão integrativa.
 
-**Elementos de controle exclusivo:**
-- contratações
-- encerramentos de contrato
-- alteração de salário
+**Definir:**
+- quais guardiãs de contornos da organização participam desse contorno.
 
 ### Contorno "Aconselhamento de alocação"
 Contorno para aconselhar pessoas que desejam participar de outros contornos ou não estão mais participando de qualquer contorno.
