@@ -23,6 +23,7 @@ Não existe receita de bolo ou algo universal.
 Ao mesmo tempo, como exemplo, abaixo está uma possibilidade:
 
 - Experiência das colaboradoras
+- [Manutenção de parceria](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-manuten%C3%A7%C3%A3o-de-parceria)
 - Financeiro
 - Produto XPTO
   - Atendimento
