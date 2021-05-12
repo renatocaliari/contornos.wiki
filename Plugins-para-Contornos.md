@@ -85,8 +85,6 @@ Modelo inspirado e adaptado [daqui](https://medium.com/manuelkublbock/user-manua
 `Modelo para usar`
 --
 
-**Foto que me representa ❤️**
-
 `Forças e fraquezas em questões relacionadas ao que você desempenha no trabalho`
 `Uma força não é algo que você é boa em fazer e uma fraqueza não é algo que você é ruim em fazer. Uma força é uma atividade que te fortalece. Isso atrai você, faz o tempo voar enquanto você está fazendo isso e faz você se sentir forte. [veja mais sobre isso aqui](https://www.marcusbuckingham.com/defining-strengths/). E uma fraqueza, é o inverso disso.`
 
@@ -99,6 +97,9 @@ Modelo inspirado e adaptado [daqui](https://medium.com/manuelkublbock/user-manua
 - a
 - b
 - c
+
+**Foto que me representa ❤️**
+- []
 
 **O que desafia minha paciência**
 - a
