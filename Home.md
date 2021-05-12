@@ -94,7 +94,7 @@ Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, 
 Uma guardiã é participante do contorno que foi nomeada para ser guardiã além de também participar do contorno externo.
 
 ### Razão de existir
-  * Guardar o espaço do contorno e responder pela razão de existir do mesmo.
+  * guardar o espaço do contorno e responder pela razão de existir do mesmo.
 
 ### Elementos de controle exclusivo:
   * estratégia do próprio contorno.
