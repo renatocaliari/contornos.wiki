@@ -1,5 +1,5 @@
 - [Definição de responsabilidades](#defini%C3%A7%C3%A3o-de-responsabilidades)
-- [Estrutura de contornos](#estrutura-de-contorns)
+- [Estrutura de contornos](#estrutura-de-contornos)
 
 ## Definição de responsabilidades
 - Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#72-acordos-pessoais).
