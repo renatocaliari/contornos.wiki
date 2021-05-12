@@ -1,4 +1,4 @@
-# [Versão: 0.2.13]
+# [Versão: 0.2.14]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -102,14 +102,13 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
 ### Responsabilidades
   * _todas responsabilidades definidas no contorno_.
   * trazer informações do contorno externo para todas participantes do seu contorno.
-  * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas.
-  * definir estratégia (prioridades ou regras de priorização) do contorno mantendo alinhada com a estratégia e propósito do contorno externo.
-  * propôr processo mínimo para a operação do contorno.
+  * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas e descobrir soluções para realizar.
+  * definir estratégia (prioridades ou regras de priorização) do contorno mantendo alinhada com a estratégia e razão de existir do contorno externo.
+  * propôr processo para a operação do contorno.
   * compartilhar indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
-  * compartilhar sobre o progresso dos projetos com o contorno externo, na frequência sugerida pelo contorno externo, informando como isso se conecta à estratégia e proppósito do contorno externo.
-  * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
-  * compartilhar projeções sobre projetos ou tarefas do seu contorno, quando perguntarem, sem compromisso com data exata, a não ser se acordado de outra forma.
-  * convidar e propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
+  * compartilhar sobre o progresso dos projetos com o contorno externo, na frequência sugerida pelo contorno externo, informando como isso se conecta à estratégia e propósito do contorno externo.
+  * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー, incluindo projeções, quando alguém perguntar, exceto se algo for acordado como confidencial.
+  * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
 
 ### Não tem autoridade para
   * adaptar razão de existir e responsabilidades do contorno em que está como guardiã atualmente. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e a representante também fazem parte.
@@ -125,17 +124,16 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
 
 ### Responsabilidades para guardiã do maior contorno, da organização em si
   * _todas responsabilidades definidas no contorno_.
-  * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas.
+  * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas e descobrir soluções para realizar.
   * definir estratégia (prioridades ou regras de priorização) do contorno.
-  * propôr processo mínimo para a operação do contorno.
-  * compartilhar indicadores com a organização.
-  * compartilhar sobre o progresso dos projetos com a organização.
-  * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
-  * compartilhar projeções sobre projetos ou tarefas do seu contorno, quando perguntarem, sem compromisso com data exata, a não ser se acordado de outra forma.
-  * convidar e propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
+  * propôr processo para a operação do contorno.
+  * compartilhar indicadores com a organização, na frequência definida com participantes do contorno maior.
+  * compartilhar sobre o progresso dos projetos com a organização, na frequência definida com participantes do contorno maior.
+  * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー, incluindo projeções, quando alguém perguntar, exceto se algo for acordado como confidencial.
+  * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
 
 ## 3.2 Representante do contorno
-Todo contorno que possua participantes além da guardiã, deve possuir também uma representante, exceto o maior contorno, da organização em si. A representante é importante para garantir que as pessoas impactadas por decisões do contorno externro, sejam representadas nessas tomadas de decisões.
+Todo contorno que possua participantes além da guardiã, deve possuir também uma representante, exceto o contorno amior, a organização em si. A representante é importante para garantir que as pessoas impactadas por decisões do contorno externro, sejam representadas nessas tomadas de decisões.
 
 A representante não pode ser a mesma pessoa que exerce a função de guardiã.
 Além de ser participante do contorno em que foi nomeada, a representante também se torna participante do contorno externo.
@@ -154,7 +152,7 @@ Representar necessidades e perspectivas do contorno atual para o contorno extern
 Uma agente é participante apenas do contorno em que foi escolhida, diferente de uma guardiã ou representante que participam também do contorno externo.
 
 ### Razão de existir
-Manter e evoluir o contorno.
+Evoluir o contorno em direção à razão de existir.
 
 ### Responsabilidades
 * _todas responsabilidades definidas no contorno_.
