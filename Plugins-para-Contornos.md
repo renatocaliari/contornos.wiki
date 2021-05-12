@@ -21,6 +21,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   * [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus)
   * [Avaliação com reações para plano de desenvolvimento](##avalia%C3%A7%C3%A3o-com-rea%C3%A7%C3%B5es-para-plano-de-desenvolvimento)
 - [Contornos especiais](#contornos-especiais)
+  * [Contorno "Norte"](#norte)
   * [Contorno "Manutenção de Parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
   * [Contorno "Aconselhamento de Alocação"](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o)
   * [Contorno "Mentoria"](#contorno-mentoria)
@@ -189,8 +190,8 @@ Ao instalar o plugin (importar o acordo), descreva os detalhes desejados e neces
 - qual o mínimo de respostas de uma avaliação por pessoa para considerar na média? ex: "só serão calculadas médias que tiverem ao menos 3 respostas por avaliação de pessoa. Caso tenha menos respostas, considerar a média mínima acordada como média da avaliação da pessoa".
 
 Caso decida atrelar a avaliação à mentoria, manutenção de parceria ou variação de bônus, experimente alguns itens a mais no acordo:
-- a cada vez que uma pessoa ficar abaixo da média mínima, ela será convidada a se aconselhar com o contorno "Mentoria".  
-- abaixo da média por 2 vezes seguidas, uma proposta automática é feita para encerramento de parceria no contorno "Manutenção de parceria" passando por decisão integrativa.   
+- a cada vez que uma pessoa ficar abaixo da média mínima, ela será convidada a se aconselhar com o contorno ["Mentoria"](#mentoria).  
+- abaixo da média por 2 vezes seguidas, uma proposta automática é feita para encerramento de parceria no contorno ["Manutenção de parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria) passando por decisão integrativa.   
 - a média global do resultado da avaliação da organização, servirá como norteadora para variação da bônus. 
 - a % da diferença da média pessoal para a média global da empresa, será a variação do bônus, para cima ou para baixo.
 
@@ -249,6 +250,28 @@ Na próxima avaliação, a pessoa compartilha seu último plano de ação e expl
 
 
 ## Contornos especiais
+### Contorno "Norte"
+**Razão de existir:** 
+- definir o norte da organização
+
+**Definir:**
+- critérios que informem quais pessoas participarão deste contorno. Exemplo: pessoas com mais de X anos na organização + pessoais que investiram acima de X na organização + pessoas convidadas pelas participantes do contorno que passem por decisão integrativa.  
+
+**Responsabilidades**:
+- definir estratégia da organização
+- definir investimentos de empresas ou pessoas terceiras na organização
+- definir financiamentos e empréstimos da organização
+- definir programa, compra e venda de opções de compra de ações ou ações da organização
+
+**Restrições:**
+- todas decisões tomadas no contorno serão por decisão integrativa.
+
+**Elementos de controle exclusivo:**
+- estratégia da organização
+- investimentos de empresas ou pessoas terceiras na organização
+- financiamentos e empréstimos da organização
+- opções de compra de ações ou ações da organização
+
 ### Contorno "Manutenção de Parceria"
 
 **Razão de existir:** 
