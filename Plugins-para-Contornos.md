@@ -79,6 +79,9 @@ Processo:
 Esse plugin prevê que cada pessoa preencha seu próprio manual baseada nos itens a seguir.
 Modelo inspirado e adaptado [daqui](https://medium.com/manuelkublbock/user-manual-3e93277ea4d1). 
 
+**Razão de existir**:
+- compartilhar percepções de si entre as pessoas para aumentar empatia
+
 `Modelo para usar`
 --
 
