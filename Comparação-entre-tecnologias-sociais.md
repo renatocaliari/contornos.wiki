@@ -2,6 +2,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Delimitação de escopo  | Contornos  | Círculos e papéis  | Círculos e papéis  | Círculos e papéis  | Círculos e papéis  |
 | Funções de sistema para algum escopo  | Guardiã, Representante e Agente  | Elo externo, elo interno, facilitadora, secretária  | Elo externo, elo interno, facilitadora, secretária  | Elos | Elo externo, elo interno, facilitadora, secretária  |
+| Evolução a partir de | impulsionador | tensão | tópico de agenda ou tensão | [tensão](https://patterns.sociocracy30.org/navigate-via-tension.html) | tensão |
 | Decisão integrativa para tópicos estruturais | sim | sim | sim | sim | sim |
 | Estratégia  | sim  | sim  | -  | - | sim  |
 | Processo operacional | sim  | - | -  | - | - |
