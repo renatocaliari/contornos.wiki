@@ -255,7 +255,7 @@ Na próxima avaliação, a pessoa compartilha seu último plano de ação e expl
 
 ## Contornos especiais
 ### Contorno "Norte"
-Ao instalar esse plugin, a guardião do maior contorno, a organização em si, deixa de ter a estratégia da organização como um elemento exclusivo de controle e também deixa de ter a responsabilidade de definir a estratégia da organização.
+Ao instalar esse plugin, a guardiã do maior contorno, a organização em si, e também a guardiã deste contorno "Norte" deixam de ter a estratégia da organização como um elemento exclusivo de controle e também deixam de ter a responsabilidade de definir a estratégia da organização.
 
 **Razão de existir:** 
 - definir o norte da organização
