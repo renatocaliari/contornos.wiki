@@ -1,4 +1,4 @@
-# [Versão: 0.2.11]
+# [Versão: 0.2.12]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -123,7 +123,7 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
     * além de uma conversa individual, se a intenção é saber o progresso do que está sendo feito ou direcionar sobre algo, tente utilizar algum espaço comum do contorno -- seja em reunião síncrona ou compartilhamento assíncrono em canal específico. 
     * se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, veja sobre ["Contornos especiais" em plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
 
-### Responsabilidades para guardiã do maior contorno, a organização em si
+### Responsabilidades para guardiã do maior contorno, da organização em si
   * _todas responsabilidades definidas no contorno_.
   * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas.
   * definir estratégia (prioridades ou regras de priorização) do contorno.
@@ -135,7 +135,7 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
   * convidar e propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
 
 ## 3.2 Representante do contorno
-Todo contorno que possua participantes além da guardiã, deve possuir também uma representante, exceto o maior contorno, a organização em si.
+Todo contorno que possua participantes além da guardiã, deve possuir também uma representante, exceto o maior contorno, da organização em si. A representante é importante para garantir que as pessoas impactadas por decisões do contorno externro, sejam representadas nessas tomadas de decisões.
 
 A representante não pode ser a mesma pessoa que exerce a função de guardiã.
 Além de ser participante do contorno em que foi nomeada, a representante também se torna participante do contorno externo.
