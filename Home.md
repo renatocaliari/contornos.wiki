@@ -53,7 +53,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
     * [8.2.1 Pedido por ações em um contorno (projetos ou tarefas)](#821-pedido-por-ações-em-um-contorno)
   * [8.3 Pendências estruturais](#83-pendências-estruturais)
 - [9. Decisões integrativas](#9-decisões-integrativas)
-- [10. Ações pessoais fora dos acordos](#10-ações-pessoais-fora-dos-acordos)
+- [10. Ações pessoais não previstas em acordos](#10-ações-pessoais-não-previstas-em-acordos)
 
 ---
 
@@ -375,7 +375,7 @@ Duas perguntas para ajudar encontrar objeções com uma proposta: é boa o sufic
 Se houver objeções, a pessoa que fez a proposta deve adaptá-ça para integrar as objeções. Se não for possivel, a proposta não continua.
 Se houver adaptação, é necessário consentir sobre a alteração com as participantes do contorno.
 
-# 10. Ações pessoais fora dos acordos
+# 10. Ações pessoais não previstas em acordos
 É previsto que possam ocorrer ações pessoais fora dos acordos, em caráter excepcional, caso essas precisem ser tomadas o quanto antes pois envolve um grande risco a um contorno, até mesmo a organização como um todo, e não há contorno que cuide dessa questão ou a pessoa do contorno não está disponível ou não há tempo para adaptar algum acordo que tenha uma restrição. 
 Ou seja, essas são ações que estão fora do escopo de algum contorno ou viola temporariamente algum aspecto da estrutura.
 
