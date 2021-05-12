@@ -1,4 +1,4 @@
-# [Versão: 0.2.12]
+# [Versão: 0.2.13]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -238,7 +238,7 @@ Quando uma estratégia é alterada, é necessário rever os indicadores para que
 ## 6.4 Processo (’Como?’)
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
 
-É previsto que, logo que possível, os contornos definam um processo mínimo de operação, na perspectiva de demanda e valor entregue - quem pede, precisa ou receberá o resultado do trabalho - , com a intenção de minimizar ambiguidade, alinhar expectativas e manter nível de qualidade, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_), identificando como os contornos interagem e quais são responsáveis pelas etapas e ações.
+É previsto que, logo que possível, os contornos definam um processo mínimo de operação, na perspectiva de demanda e valor entregue - quem pede, precisa ou receberá o resultado do trabalho - , com a intenção de minimizar ambiguidade, alinhar expectativas, minimizar fatiga por decisões e manter o nível de qualidade, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_), identificando como os contornos interagem e quais são responsáveis pelas etapas e ações.
 
 Isso pode ser feito através de diagramas ou de forma escrita.
 
