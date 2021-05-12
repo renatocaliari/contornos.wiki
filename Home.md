@@ -219,12 +219,14 @@ A razão de existir de um contorno é decidida pelo contorno externo através de
 
 Em vez de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), as razões de existir aninhadas entre contornos juntamente com as estratégias dos mesmos permitem resolver boa parte do que se desejaria com metas, sem os perigos que elas trazem.
 
-## 6.2 Responsabilidades (’Como?’) - Autoridade para agir
-Responsabilidades são as principais ações recorrentes que as pessoas do contorno precisam cuidar e realizar. Elas deixam explícitas quaisquers coisa que não são facilmente deduzidas ao ler a razão de existir.  
+## 6.2 Responsabilidades (’Como?’)
+Responsabilidades são as principais ações recorrentes que as pessoas do contorno precisam cuidar e realizar. Elas deixam explícitas quaisquer coisas que não são facilmente deduzidas ao ler a razão de existir.  
 
 As pessoas têm **autoridade para agir** e fazer o que for necessário para expressar a razão de existir de um contorno, mesmo que algo não esteja listado nas responsabilidades, sem necessidade de aprovação de outras pessoas de fora de seu contorno, sendo necessário respeitar a estratégia, acordos, processo e controle exclusivo de outros contornos.
 
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
+
+[Veja dicas aqui de como definir responsabilidades](https://github.com/renatoac/contornos/wiki/Dicas#defini%C3%A7%C3%A3o-de-responsabilidades).
 
 ## 6.3 Estratégia (’Como?’)
 A estratégia é uma declaração explícita de prioridades, práticas ou renúncias que fornecem direcionamento e limites para realizar o que for necessário relacionado à razão de existir de um contorno.
