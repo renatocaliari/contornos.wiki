@@ -1,4 +1,4 @@
-# [Versão: 0.2.16]
+# [Versão: 0.2.17]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -140,6 +140,9 @@ Além de ser participante do contorno em que foi nomeada, a representante també
 
 ### Razão de existir
 Representar necessidades e perspectivas do contorno atual para o contorno externo.
+
+### Tempo de mandato para novo processo de nomeação
+  * 6 meses
 
 ### Responsabilidades
 * _todas responsabilidades definidas no contorno_.
