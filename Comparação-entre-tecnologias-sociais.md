@@ -6,7 +6,7 @@
 | Decisão integrativa para tópicos estruturais | sim | sim | sim | sim | sim |
 | Estratégia  | sim  | sim  | -  | - | sim  |
 | Processo operacional | sim  | - | -  | - | - |
-| Reuniões obrigatórias | - | Reuniões de círculo (4 modos de uso flexível)  | Reunião de círculo (governança + operacional)  | - | Reunião de governança e reunião operacional  |
+| Reuniões obrigatórias | - | [Reuniões de círculo (4 modos de uso flexível)](https://o2.targetteal.com/meta-acordos#3-reunioes-de-circulo)  | Reunião de círculo (governança + operacional)  | - | Reunião de governança e reunião operacional  |
 | Extensão da tecnologia | [plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) | [padrões](https://o2.targetteal.com/biblioteca/padroes) | - | [padrões](https://illustrations.sociocracy30.org/img/en/framework/pattern-map.png) | [apps](https://www.holacracy.org/apps) |
 
 É importante lembrar que todos esses elementos e características podem ser alterados através de decisão integrativa, adicionando ou removendo. Aliás, a própria decisão integrativa pode mudar o processo de decisão.
