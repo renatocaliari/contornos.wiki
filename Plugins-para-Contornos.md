@@ -122,6 +122,7 @@ Modelo inspirado e adaptado [daqui](https://medium.com/manuelkublbock/user-manua
 - c
 
 **O que os testes dizem sobre mim**
+
 _Lembre-se, os resultados não dizem quem sou. Mantenha sua curiosidade ativa_
 
 - [Gift of standout](https://www.marcusbuckingham.com/gift-of-standout/):
