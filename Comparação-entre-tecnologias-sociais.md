@@ -10,6 +10,6 @@
 | extensão da tecnologia | [plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) | [padrões](https://o2.targetteal.com/biblioteca/padroes) | - | [padrões](https://illustrations.sociocracy30.org/img/en/framework/pattern-map.png) | [apps](https://www.holacracy.org/apps) |
 
 ---
-
+## Importante
 
 É importante lembrar que todos esses elementos e características podem ser alterados através de decisão integrativa, adicionando ou removendo. Aliás, a própria decisão integrativa pode mudar o processo de decisão.
