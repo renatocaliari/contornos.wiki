@@ -6,7 +6,7 @@ Essa tabela não traz informações contextuais para quem não conhece tais tecn
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | delimitação de escopo  | contornos | círculos e papéis operacionais  | círculos e papéis operacionais  | círculos e papéis operacionais | círculos e papéis operacionais |
 | funções em contorno (papéis de círculo nas outras tecnologias) | guardiã, representante e agente  | elo externo, elo interno, facilitadora e secretária  | elo externo, elo interno, facilitadora e secretária  | elos | elo externo, elo interno, facilitadora e secretária  |
-| sentir e responder | [impulsionador](https://github.com/renatoac/contornos/wiki#8-impulsionadores) | tensão | tópico de agenda ou tensão | [tensão](https://patterns.sociocracy30.org/navigate-via-tension.html) | tensão |
+| facilitador para sentir e responder | [impulsionador](https://github.com/renatoac/contornos/wiki#8-impulsionadores) | tensão | tópico de agenda ou tensão | [tensão](https://patterns.sociocracy30.org/navigate-via-tension.html) | tensão |
 | decisão integrativa para acordos estruturais | sim | sim | sim | sim | sim |
 | [estratégia](https://github.com/renatoac/contornos/wiki#63-estrat%C3%A9gia-como)  | sim  | sim  | -  | - | sim  |
 | [processo operacional](https://github.com/renatoac/contornos/wiki#64-processo-como) | sim  | - | -  | - | - |
