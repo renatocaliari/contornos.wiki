@@ -321,7 +321,7 @@ Crie e adapte novos acordos estruturais conforme necessidade.
 Acordos pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
 # 8. Impulsionadores
-Impulsionadores permitem aos contornos e a organização como um todo aprender, adaptar e evoluir.
+Impulsionadores permitem aos contornos e a organização como um todo aprender e adaptar.
 
 Ao perceber um impulso, é sugerido compartilhar e [declarar a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o).
 
