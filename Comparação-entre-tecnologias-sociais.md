@@ -1,3 +1,6 @@
+Essa tabela não traz informações contextuais para quem não conhece tais tecnologias. É apenas uma tentativa arriscada e simplista para as pessoas que já conhecem as demais tecnologias poderem ter uma noção superficial de comparação.
+---
+
 |  [elementos previstos no núcleo da tecnologia] | [Contornos](https://github.com/renatoac/contornos/wiki) | [Organizações Orgânicas (O2)](https://o2.targetteal.com/) | [Sociocracia](https://www.sociocracyforall.org/) | [Sociocracia 3.0](https://sociocracy30.org/) | [Holacracia](https://www.holacracy.org/) |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | delimitação de escopo  | contornos  | círculos e papéis  | círculos e papéis  | círculos e papéis  | círculos e papéis  |
