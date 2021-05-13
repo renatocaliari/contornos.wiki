@@ -17,15 +17,15 @@
 * Gerenciar pessoas → responsabilidades não podem prever esse tipo de autoridade e poder. O que deseja com gerenciar? Aconselhar, mentorar, treinar? Veja mais sobre [contornos especiais em plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
 
 ## Estrutura de contornos
-O desenho de contornos depende e varia do contexto e intenção das pessoas de uma organização.
-Não existe receita de bolo ou algo universal.
+O desenho de contornos depende e varia do contexto e intenção das pessoas de uma organização. 
+Existem inúmeras possibilidades. Não existe receita de bolo ou algo universal.
 
-Ao mesmo tempo, como exemplo, abaixo está uma possibilidade para inspiração:
+Ainda assim, como exemplo, abaixo está uma possibilidade para inspiração:
 
 - Experiência das colaboradoras
 - [Manutenção de parceria](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-manuten%C3%A7%C3%A3o-de-parceria)
 - Financeiro
-- Produto XPTO
+- Produto ou Serviço XPTO
   - Atendimento
   - Vendas e Marketing
   - Pesquisa
