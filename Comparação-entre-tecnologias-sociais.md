@@ -1,4 +1,4 @@
-Essa tabela não traz informações contextuais para quem não conhece tais tecnologias. É apenas uma tentativa arriscada e simplista para as pessoas que já conhecem as demais tecnologias poderem ter uma noção superficial de comparação.
+Essa tabela não traz informações contextuais para quem não conhece tais tecnologias. É apenas uma tentativa arriscada e simplista para que as pessoas que já conhecem as demais tecnologias possam ter uma noção superficial de comparação.
 
 ---
 
