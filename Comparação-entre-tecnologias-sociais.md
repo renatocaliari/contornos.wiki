@@ -3,7 +3,7 @@
 | delimitação de escopo  | contornos  | círculos e papéis  | círculos e papéis  | círculos e papéis  | círculos e papéis  |
 | funções de sistema para algum escopo  | guardiã, representante e agente  | elo externo, elo interno, facilitadora, secretária  | elo externo, elo interno, facilitadora, secretária  | elos | elo externo, elo interno, facilitadora, secretária  |
 | elemento que permite evolução | impulsionador | tensão | tópico de agenda ou tensão | [tensão](https://patterns.sociocracy30.org/navigate-via-tension.html) | tensão |
-| decisão integrativa para tópicos estruturais | sim | sim | sim | sim | sim |
+| decisão integrativa para acordos estruturais | sim | sim | sim | sim | sim |
 | estratégia  | sim  | sim  | -  | - | sim  |
 | processo operacional | sim  | - | -  | - | - |
 | reuniões obrigatórias | - | [reunião de círculo (4 modos de uso flexível)](https://o2.targetteal.com/meta-acordos#3-reunioes-de-circulo)  | reunião de círculo (governança + operacional)  | - | reunião de governança e reunião operacional  |
