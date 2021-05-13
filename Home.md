@@ -152,7 +152,7 @@ Representar necessidades e perspectivas do contorno atual para o contorno extern
 Uma agente é participante apenas do contorno em que foi escolhida, diferente de uma guardiã ou representante que participam também do contorno externo.
 
 ### Razão de existir
-Evoluir o contorno em direção à razão de existir.
+- evoluir o contorno em direção à razão de existir.
 
 ### Responsabilidades
 * _todas responsabilidades definidas no contorno_.
@@ -318,7 +318,7 @@ Crie e adapte novos acordos estruturais conforme necessidade.
 Acordos pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
 # 8. Impulsionadores
-Impulsionadores permitem aos contornos e a organização como um todo aprender e evoluir.
+Impulsionadores permitem aos contornos e a organização como um todo aprender, adaptar e evoluir.
 
 Ao perceber um impulso, é sugerido compartilhar e [declarar a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o).
 
