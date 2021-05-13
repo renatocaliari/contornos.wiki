@@ -121,10 +121,12 @@ Modelo inspirado e adaptado [daqui](https://medium.com/manuelkublbock/user-manua
 - b
 - c
 
-**O que os testes dizem sobre mim (lembre-se, os resultados não dizem quem sou; mantenha sua curiosidade ativa)**
-- [16personalities](https://www.16personalities.com/):
+**O que os testes dizem sobre mim**
+_Lembre-se, os resultados não dizem quem sou. Mantenha sua curiosidade ativa_
+
 - [Gift of standout](https://www.marcusbuckingham.com/gift-of-standout/):
 - [The 5 Love Languages](https://www.5lovelanguages.com/):
+- [16personalities](https://www.16personalities.com/):
 
 **Hábitos que mantenho intencionalmente:**
 - a
