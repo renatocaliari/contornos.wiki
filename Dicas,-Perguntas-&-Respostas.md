@@ -5,7 +5,7 @@
 - [O que faço se alguma pessoa me mandar fazer algo?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fa%C3%A7o-se-alguma-pessoa-me-mandar-fazer-algo)
 - [O que fazer com discussões sem fim, sejam síncronas - em reuniões ao vivo - ou assíncronas - por ferramentas digitais?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fazer-com-discuss%C3%B5es-sem-fim-sejam-s%C3%ADncronas---em-reuni%C3%B5es-ao-vivo---ou-ass%C3%ADncronas---por-ferramentas-digitais)
 
---
+----
 
 ## Definição de responsabilidades
 - Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#72-acordos-pessoais).
