@@ -1,6 +1,5 @@
 - [Início](https://github.com/renatoac/contornos/wiki)
 - [Plugins para Contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)
-- [Dicas](https://github.com/renatoac/contornos/wiki/Dicas)
-- [Perguntas e Respostas](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas)
+- [Dicas, Perguntas & Respostas](https://github.com/renatoac/contornos/wiki/Dicas,-Perguntas-&-Respostas)
 - [Comparação entre tecnologias sociais](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais)
 - [Ferramentas digitais](https://github.com/renatoac/contornos/wiki/Ferramentas-digitais)
