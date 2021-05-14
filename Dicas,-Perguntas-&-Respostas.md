@@ -1,5 +1,11 @@
 - [Definição de responsabilidades](#defini%C3%A7%C3%A3o-de-responsabilidades)
 - [Estrutura de contornos](#estrutura-de-contornos)
+- [O que fazer se desejamos tomar todas decisões de um contorno de forma integrativa?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fazer-se-desejamos-tomar-todas-decis%C3%B5es-de-um-contorno-de-forma-integrativa)
+- [O que faço se me sentir insegura para tomar uma decisão, mesmo sabendo que o contorno que participo tem autoridade para a decisão?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fa%C3%A7o-se-me-sentir-insegura-para-tomar-uma-decis%C3%A3o-mesmo-sabendo-que-o-contorno-que-participo-tem-autoridade-para-a-decis%C3%A3o)
+- [O que faço se alguma pessoa me mandar fazer algo?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fa%C3%A7o-se-alguma-pessoa-me-mandar-fazer-algo)
+- [O que fazer com discussões sem fim, sejam síncronas - em reuniões ao vivo - ou assíncronas - por ferramentas digitais?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fazer-com-discuss%C3%B5es-sem-fim-sejam-s%C3%ADncronas---em-reuni%C3%B5es-ao-vivo---ou-ass%C3%ADncronas---por-ferramentas-digitais)
+
+--
 
 ## Definição de responsabilidades
 - Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#72-acordos-pessoais).
