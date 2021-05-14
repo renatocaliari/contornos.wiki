@@ -29,10 +29,10 @@ Existem inúmeras possibilidades. Não existe receita de bolo ou algo universal.
 Ainda assim, como exemplo, abaixo está uma possibilidade para inspiração:
 
 - Experiência e sistemas
-  - design org & service
-  - mediação de conflitos
-  - escuta
-  - facilitação
+  - Design Org & Design Service
+  - Mediação de conflitos
+  - Escuta
+  - Facilitação
 - [Manutenção de parceria](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-manuten%C3%A7%C3%A3o-de-parceria)
 - Financeiro
 - Produto ou Serviço XPTO
