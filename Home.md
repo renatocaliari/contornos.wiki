@@ -1,4 +1,4 @@
-# [Versão: 0.2.17]
+# [Versão: 0.3.0]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -96,19 +96,16 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
 ### Razão de existir
   * guardar o espaço do contorno e responder pela razão de existir do mesmo.
 
-### Elementos de controle exclusivo:
-  * estratégia do próprio contorno.
-
 ### Responsabilidades
   * _todas responsabilidades definidas no contorno_.
   * trazer informações do contorno externo para todas participantes do seu contorno.
   * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas e descobrir soluções para realizar.
-  * definir estratégia (prioridades ou regras de priorização) do contorno mantendo alinhada com a estratégia e razão de existir do contorno externo.
+  * propôr estratégia do contorno mantendo alinhada com a estratégia e razão de existir do contorno externo.
   * propôr processo para a operação do contorno.
+  * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
   * compartilhar indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
   * compartilhar sobre o progresso dos projetos com o contorno externo, na frequência sugerida pelo contorno externo, informando como isso se conecta à estratégia e propósito do contorno externo.
   * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー, incluindo projeções, quando alguém perguntar, exceto se algo for acordado como confidencial.
-  * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
 
 ### Não tem autoridade para
   * adaptar razão de existir e responsabilidades do contorno em que está como guardiã atualmente. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e a representante também fazem parte.
@@ -125,12 +122,12 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
 ### Responsabilidades para guardiã do maior contorno, a organização em si
   * _todas responsabilidades definidas no contorno_.
   * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas e descobrir soluções para realizar.
-  * definir estratégia (prioridades ou regras de priorização) do contorno.
+  * propôr estratégia do contorno.
   * propôr processo para a operação do contorno.
+  * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
   * compartilhar indicadores com a organização, na frequência definida com participantes do maior contorno.
   * compartilhar sobre o progresso dos projetos com a organização, na frequência definida com participantes do maior contorno.
   * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー, incluindo projeções, quando alguém perguntar, exceto se algo for acordado como confidencial.
-  * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
 
 ## 3.2 Representante do contorno
 Todo contorno que possua participantes além da guardiã, deve possuir também uma representante, exceto o contorno amior, a organização em si. A representante é importante para garantir que as pessoas impactadas por decisões do contorno externo, sejam representadas nessas tomadas de decisões.
@@ -232,22 +229,23 @@ As responsabilidades de um contorno são decididas pelo contorno externo atravé
 ## 6.3 Estratégia (’Como?’)
 A estratégia é uma declaração explícita de prioridades, práticas ou renúncias que fornecem direcionamento e limites para realizar o que for necessário relacionado à razão de existir de um contorno.
 
-A estratégia é declarada pela guardiã do contorno, **alinhada com a estratégia do contorno externo**. Se desejado, a guardiã pode criar um acordo para que a definição de estratégia seja através de decisão integrativa, abrindo mão do controle exclusivo deste elemento.
+A estratégia é proposta pela guardiã do contorno, **alinhada com a estratégia do contorno externo** e definida em decisão integrativa com a representante do contorno, caso exista.
 
 Quando uma estratégia é alterada, é necessário rever os indicadores para que além de trazer informação relacionada à razão de existir do contorno, também possa contemplar a nova estratégia. 
 
 ## 6.4 Processo (’Como?’)
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
 
-É previsto que, logo que possível, os contornos definam um processo mínimo de operação, na perspectiva de demanda e valor entregue - quem pede, precisa ou receberá o resultado do trabalho - , com a intenção de minimizar ambiguidade, alinhar expectativas, minimizar fatiga por decisões e manter o nível de qualidade, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_), identificando como os contornos interagem e quais são responsáveis pelas etapas e ações.
+Contornos que tenham processamento de demandas com expectativa de etapas a seguir, devem explicitar isso em forma de processo.
+Um processo nada mais é que um acordo estrutural, por isso precisando de decisão integrativa. Contudo, ele é um atributo próprio e específico no contorno.
 
-Isso pode ser feito através de diagramas ou de forma escrita.
+O processo deve ser feito na perspectiva da demanda e do valor entregue - quem pede, precisa ou receberá o resultado do trabalho - , com a intenção de minimizar ambiguidade e desperdício, alinhar expectativas, minimizar fatiga por decisões e manter o nível de qualidade, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_), identificando como os contornos interagem e quais são responsáveis pelas etapas e ações.
 
-O processo não deve prever etapas ou ações exatas para cenários complexos, devido à imprevisibilidade, e nem definir algo desnecessário: cada participante do contorno precisa de espaço e autonomia para agir com criatividade conforme informações e desafios do momento, ainda se mantendo alinhada com a razão de existir e estratégia do contorno.
+Isso pode ser feito de forma escrita ou em diagrama.
 
-Entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_) entre contornos que não estejam no mesmo contorno externo, devem ser declaradas no processo de cada contorno envolvido com decisão integrativa entre guardiãs e representantes desses contornos sobre a parte que envolve atuação dos mesmos.
+Uma regra simples é capturar todas as etapas necessárias em um fluxo mas não ir a um nível de prever pequenas tarefas. Comece com a pergunta: qual a primeira coisa que é feito ou precisa ser feito quando uma demanda chega? E depois, pergunta: qual a próxima coisa? Continue com essa pergunta até responder a pergunta: o que precisa ser concluído para entregar o resultado?
 
-O processo é de responsabilidade da guardiã, porém é necessário decisão integrativa.
+A proposta de processo é de responsabilidade da guardiã, porém é necessário decisão integrativa.
 
 ## 6.5 Elementos de controle exclusivo (’Como?’) - Autoridade para controlar
 Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as participantes do contorno que detém o controle exclusivo.
