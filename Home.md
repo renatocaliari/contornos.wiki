@@ -1,4 +1,4 @@
-# [Versão: 0.3.1]
+# [Versão: 0.3.2]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
