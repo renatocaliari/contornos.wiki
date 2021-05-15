@@ -10,7 +10,7 @@ Ela tabela não traz informações contextuais para quem não conhece tais tecno
 | facilitador para sentir e responder | [impulsionador](https://github.com/renatoac/contornos/wiki#8-impulsionadores) | tensão | tópico de agenda ou tensão | [tensão](https://patterns.sociocracy30.org/navigate-via-tension.html) | tensão |
 | [decisão integrativa](https://github.com/renatoac/contornos/wiki#9-decis%C3%B5es-integrativas) para acordos estruturais | [sim](https://github.com/renatoac/contornos/wiki#9-decis%C3%B5es-integrativas) | sim | sim | sim | sim |
 | [estratégia](https://github.com/renatoac/contornos/wiki#63-estrat%C3%A9gia-como)  | [sim](https://github.com/renatoac/contornos/wiki#63-estrat%C3%A9gia-como)  | sim  | -  | - | sim  |
-| [processo operacional](https://github.com/renatoac/contornos/wiki#64-processo-como) | [sim](https://github.com/renatoac/contornos/wiki#64-processo-como)  | - | -  | - | - |
+| [processo](https://github.com/renatoac/contornos/wiki#64-processo-como) | [sim](https://github.com/renatoac/contornos/wiki#64-processo-como)  | - | -  | - | - |
 | reuniões obrigatórias | - | [reunião de círculo (4 modos de uso flexível)](https://o2.targetteal.com/meta-acordos#3-reunioes-de-circulo)  | reunião de círculo (governança + operacional)  | - | reunião de governança e reunião operacional  |
 | extensão da tecnologia | [plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) | [padrões](https://o2.targetteal.com/biblioteca/padroes) | - | [padrões](https://illustrations.sociocracy30.org/img/en/framework/pattern-map.png) | [apps](https://www.holacracy.org/apps) |
 
