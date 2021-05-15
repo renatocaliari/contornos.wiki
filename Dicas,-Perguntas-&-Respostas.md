@@ -1,4 +1,5 @@
 - [Definição de responsabilidades](#defini%C3%A7%C3%A3o-de-responsabilidades)
+- [Referências sobre estratégias](#refer%C3%AAncias-sobre-estrat%C3%A9gias)
 - [Estrutura de contornos](#estrutura-de-contornos)
 - [O que fazer se desejamos tomar todas decisões de um contorno de forma integrativa?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fazer-se-desejamos-tomar-todas-decis%C3%B5es-de-um-contorno-de-forma-integrativa)
 - [O que faço se me sentir insegura para tomar uma decisão, mesmo sabendo que o contorno que participo tem autoridade para a decisão?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fa%C3%A7o-se-me-sentir-insegura-para-tomar-uma-decis%C3%A3o-mesmo-sabendo-que-o-contorno-que-participo-tem-autoridade-para-a-decis%C3%A3o)
@@ -30,7 +31,7 @@ Abaixo estão algumas formas de estratégia.
 * [Even Overs: How to Write a Strategy Your Team Will Actually Remember](https://academy.nobl.io/how-to-write-a-strategy-your-team-will-remember/)
 * [Holacracy® Basics: Understanding Strategies](https://blog.holacracy.org/holacracy-basics-understanding-strategies-f1e244a01df7)
 
-### práticas
+### Práticas
 * [Systems vs. Goals](https://medium.com/@flaviorump/systems-vs-goals-a67fcd937370)
 
 ### Regras simples
