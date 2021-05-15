@@ -175,7 +175,7 @@ Além disso, essas pessoas precisam definir uma frequência de encontros individ
 A intenção desse processo é reconhecer e avaliar a participação de pessoas em contornos.
 
 ### Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus
-Você pode utilizar essa avaliação semestralmente. Peça para as guardiãs e representantes dos contornos em que cada pessoa trabalha, e todas agentes que desejarem, avaliarem sua própria percepção em relação a uma pessoa. 
+Peça para as guardiãs e representantes dos contornos em que cada pessoa trabalha, e todas agentes que desejarem, avaliarem sua própria percepção em relação a uma pessoa. 
 
 Afirmações para darem uma nota de 1 a 5:
 - dado o que eu sei percebo sobre o desempenho da pessoa, e se fosse meu dinheiro, eu sempre recontrataria essa pessoa com a remuneração mais alta em sua faixa. (1–5)
@@ -191,6 +191,7 @@ Saiba mais sobre essas informações [no artigo sobre avaliação de desempenho]
 
 #### Acordos
 Ao instalar o plugin (importar o acordo), descreva os detalhes desejados e necessários:
+- qual a frequência dessa avaliação. Exemplo: bimestral. 
 - qual a média mínima esperada de todas as pessoas, independente do contorno ou função.
 - como a média será calculada: entre as 3 perguntas?
 - o resultado da avaliação estará atrelada a manutenção de parceria (encerramento, promoção, ou variação de bônus)?
@@ -198,8 +199,8 @@ Ao instalar o plugin (importar o acordo), descreva os detalhes desejados e neces
 
 Caso decida atrelar a avaliação à mentoria, manutenção de parceria ou variação de bônus, experimente alguns itens a mais no acordo:
 - a cada vez que uma pessoa ficar abaixo da média mínima, ela será convidada a se aconselhar com o contorno ["Mentoria"](#mentoria).  
-- abaixo da média por 2 vezes seguidas, uma proposta automática é feita para encerramento de parceria no contorno ["Manutenção de parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria) passando por decisão integrativa.   
-- a média global do resultado da avaliação da organização, servirá como norteadora para variação da bônus. 
+- abaixo da média por 2 vezes seguidas, uma proposta automática é feita para encerramento de parceria no contorno ["Manutenção de parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria) passando por decisão integrativa.
+- a média global do resultado da avaliação da organização, servirá como norteadora para variação do bônus. 
 - a % da diferença da média pessoal para a média global da empresa, será a variação do bônus, para cima ou para baixo.
 
 Cuidados:
