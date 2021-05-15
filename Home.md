@@ -364,18 +364,18 @@ Qualquer participante de um contorno pode fazer uma proposta para as participant
 # 9. Decisões integrativas
 Decisão integrativa é um tipo de decisão **em consentimento** envolvendo todas as participantes de uma decisão, em geral participantes de um mesmo contorno, ou entre participantes previstas em algum acordo ou regra, como no caso da [estratégia](https://github.com/renatoac/contornos/wiki#63-estrat%C3%A9gia-como), onde a decisão integrativa é apenas entre guardiã e representante, caso exista.
 
-Uma decisão integrativa, por padrão, é realizada para acordos estruturais.
-
-Estabeleça um processo para propostas. Se desejar, instale o plugin [processo para propostas de decisões integrativas](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#processo-para-propostas-de-decis%C3%B5es-integrativas).
- 
-Caso uma decisão impacta outros contornos é indicado que compartilhe a proposta para reações das pessoas dos contornos impactados, e apenas depois realizar decisão integrativa no contorno que criou a proposta.
-
 Consentimento não é questão de preferência pessoal e sim de saber se há objeções: algo que coloque em risco os atributos do contorno ou contornos externos (razão de existir, responsabilidades, controle exclusivo)?
 
-Duas perguntas para ajudar encontrar objeções com uma proposta: é boa o suficiente por agora e segura o suficiente para experimentar?
+Duas perguntas para ajudar encontrar objeções para uma proposta: é boa o suficiente por agora e segura o suficiente para experimentar?
 
 Se houver objeções, a pessoa que fez a proposta deve adaptá-ça para integrar as objeções. Se não for possivel, a proposta não continua.
 Se houver adaptação, é necessário consentir sobre a alteração com as participantes do contorno.
+
+Uma decisão integrativa, por padrão, é realizada para acordos estruturais.
+
+É recomendado que se estabeleça um processo para propostas. Para isso, se desejar, instale o plugin [processo para propostas de decisões integrativas](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#processo-para-propostas-de-decis%C3%B5es-integrativas).
+ 
+Caso uma decisão impacte outros contornos é indicado que compartilhe a proposta para reações das pessoas dos contornos impactados, e apenas depois realizar decisão integrativa no contorno que criou a proposta.
 
 # 10. Ações pessoais não previstas em acordos
 É previsto que possam ocorrer ações pessoais fora dos acordos, em caráter excepcional, caso essas precisem ser tomadas o quanto antes pois envolve um grande risco a um contorno, até mesmo a organização como um todo, e não há contorno que cuide dessa questão ou a pessoa do contorno não está disponível ou não há tempo para adaptar algum acordo que tenha uma restrição. 
