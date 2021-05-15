@@ -1,4 +1,4 @@
-# [Versão: 0.3.0]
+# [Versão: 0.3.1]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -362,8 +362,9 @@ Devem ser tratadas dentro do contorno que possui razão de existir e responsabil
 Qualquer participante de um contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
 
 # 9. Decisões integrativas
-Decisão integrativa é um tipo de decisão **em consentimento** envolvendo participantes do contorno onde a decisão precisa ser tomada.
-Uma decisão integrativa, por padrão, é realizada para tratamento de impulsionadores estruturais.
+Decisão integrativa é um tipo de decisão **em consentimento** envolvendo todas participantes do contorno onde a decisão precisa ser tomada, ou apenas entre participantes previstas de forma diferenciada em alguma regra do sistema Contornos, como no caso da [estratégia](https://github.com/renatoac/contornos/wiki#63-estrat%C3%A9gia-como), onde a decisão integrativa é entre guardiã e representante, caso exista.
+
+Uma decisão integrativa, por padrão, é realizada para acordos estruturais.
 
 Estabeleça um processo para propostas. Se desejar, instale o plugin [processo para propostas de decisões integrativas](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#processo-para-propostas-de-decis%C3%B5es-integrativas).
  
