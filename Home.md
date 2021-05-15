@@ -266,8 +266,9 @@ Os projetos têm frequência de compartilhamento sobre atualização definida pe
 Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーestratégia + responsabilidades + controle exclusivo ー que se conecta com o “por quê” ー razão de existir.
 
 ## 6.7 Indicadores de prosperidade
-Cada contorno possui seus próprios indicadores de prosperidade e esses indicadores podem ser compartilhados por mais de um contorno.
-É recomendado que os indicadores reflitam aspectos de qualidade e quantidade da saúde do contorno com relação à razão de existir e estratégia.
+Cada contorno possui indicadores de prosperidade e esses indicadores podem ser compartilhados por mais de um contorno.
+É recomendado que os indicadores reflitam aspectos de qualidade e quantidade da saúde do contorno com relação à razão de existir, estratégia e em como o resultado do trabalho tem ajudado possíveis clientes do contorno (interno ou externo).
+
 
 A escolha dos indicadores é feita pelo contorno externo que criou esse contorno através de decisão integrativa.
 
