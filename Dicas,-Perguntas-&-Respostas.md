@@ -1,12 +1,38 @@
+- [Como iniciar]
 - [Definição de responsabilidades](#defini%C3%A7%C3%A3o-de-responsabilidades)
 - [Referências sobre estratégias](#refer%C3%AAncias-sobre-estrat%C3%A9gias)
 - [Estrutura de contornos](#estrutura-de-contornos)
-- [O que fazer se desejamos tomar todas decisões de um contorno de forma integrativa?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fazer-se-desejamos-tomar-todas-decis%C3%B5es-de-um-contorno-de-forma-integrativa)
+- [O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fazer-se-desejamos-tomar-todas-as-decis%C3%B5es-de-um-contorno-de-forma-integrativa)
 - [O que faço se me sentir insegura para tomar uma decisão, mesmo sabendo que o contorno que participo tem autoridade para a decisão?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fa%C3%A7o-se-me-sentir-insegura-para-tomar-uma-decis%C3%A3o-mesmo-sabendo-que-o-contorno-que-participo-tem-autoridade-para-a-decis%C3%A3o)
 - [O que faço se alguma pessoa me mandar fazer algo?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fa%C3%A7o-se-alguma-pessoa-me-mandar-fazer-algo)
 - [O que fazer com discussões sem fim, sejam síncronas - em reuniões ao vivo - ou assíncronas - por ferramentas digitais?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fazer-com-discuss%C3%B5es-sem-fim-sejam-s%C3%ADncronas---em-reuni%C3%B5es-ao-vivo---ou-ass%C3%ADncronas---por-ferramentas-digitais)
 
 ----
+
+## Como iniciar
+### Como tomar a decisão
+[em desenvolvimento]
+
+Abaixo estão possibilidades, não exaustivas, ainda em desenvolvimento.
+
+#### Organização inteira
+1. O jeito mais fácil é ter a aprovação e participação de diretores. 
+2. Convide a primeira camada da hierarquia abaixo do direto. 
+3. Compartilhe sobre o sistema [Contornos] com essas pessoas e faça uma sessão descrevendo a motivação e espaço para perguntas e respostas.
+4. Faça [uma proposta com decisão integrativa](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#processo-para-propostas-de-decis%C3%B5es-integrativas).
+5. Caso decidam avançar, repita o passo 3, porém com a organização inteira.
+6. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que a para continuar terá que ter aprovação de 70% das pessoas.
+7. Defina as guardiãs dos contornos internos ao contorno maior da organização e aloque representantes nesses contornos. Como previsto em suas responsabilidades, elas se tornarão participantes do contorno externo aos seus.
+8. Inicie experimentando nesse contorno maior da organização.
+9. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. E com o tempo vá desdobrando para os outros contornos mais internos.
+
+#### Grupo local
+1. Faça uma proposta e tome uma decisão integrativa com todas as pessoas que utilizarão o sistema. O ideal é começar com um time de pessoas que trabalham ou trabalharão juntas.
+
+### Como mapear os contornos
+#### Opções 
+- Mapear processo e fluxo de valor do contorno maior em relação à razão de existir da organização.
+- Mapear atividades que as pessoas fazem atualmente e converter em responsabilidades. Após isso, definir os contornos e todos seus atributos.
 
 ## Definição de responsabilidades
 - Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#72-acordos-pessoais).
@@ -64,7 +90,7 @@ Ainda assim, como exemplo, abaixo está uma possibilidade para inspiração:
     - Design
     - Implementação
 
-## O que fazer se desejamos tomar todas decisões de um contorno de forma integrativa?
+## O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?
 Crie um acordo estrutural no contorno, informando que todas decisões serão tomadas de forma integrativa entre as participantes do contorno.
 
 ## O que faço se me sentir insegura para tomar uma decisão, mesmo sabendo que o contorno que participo tem autoridade para a decisão?
