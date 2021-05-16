@@ -229,8 +229,8 @@ Os atributos iniciais abaixo são ligados pelas perguntas 'Por quê' faremos alg
 Para qualquer alteração de atributo de um contorno é necessário notificar o contorno externo e os contornos internos. 
 
 ## 6.1 Razão de existir (’Por quê?’)
-Esse atributo informa o motivo de um contorno existir. Os contornos são alinhados e aninhados por essa razão.
-A razão de existir de um contorno é decidida pelo contorno externo através de decisão integrativa. 
+A razão de existir informa o motivo de um contorno existir. Ela é decidida pelo contorno externo através de decisão integrativa. 
+Os contornos são alinhados e aninhados pela razão de existir.
 
 ## 6.2 Responsabilidades (’Como?’)
 Responsabilidades são as principais ações recorrentes que as pessoas do contorno precisam cuidar e realizar. Elas deixam explícitas quaisquer coisas que não são facilmente deduzidas ao ler a razão de existir.  
