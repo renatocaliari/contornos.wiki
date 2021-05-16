@@ -1,7 +1,10 @@
 - Trabalhar levando em conta todo o sistema organizacional e os fluxos de valor. 
 - Amplificar 'loops de feedback'.
 - Experimentar e aprender continuamente. 
-- Descentralizar decisões. Quando necessário decidir em mais de uma pessoa, decidir em poucas pessoas que representem grupos impactados.
+- Descentralizar decisões. 
+  - Quando necessário decidir em mais de uma pessoa, decidir em poucas pessoas que representem grupos impactados.
+  - Pedir por reações das pessoas impactadas.
+  - Pedir por conselhos de pessoas com mais experiência e conhecimento no contexto da decisão.
 - Disponibilizar e tornar compreensível as informações para todas as pessoas. 
 - Ser intencional com os artefatos organizacionais utilizados.
 ---
