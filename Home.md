@@ -212,7 +212,7 @@ Os atributos iniciais abaixo são ligados pelas perguntas 'Por quê' faremos alg
 Para qualquer alteração de atributo de um contorno é necessário notificar o contorno externo e os contornos internos. 
 
 ## 6.1 Razão de existir (’Por quê?’)
-Esse atributo informa o motivo de um contorno existir. Os contornos são aninhados por essa razão.
+Esse atributo informa o motivo de um contorno existir. Os contornos são alinhados e aninhados por essa razão.
 A razão de existir de um contorno é decidida pelo contorno externo através de decisão integrativa. 
 
 Em vez de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), as razões de existir aninhadas entre contornos juntamente com as estratégias dos mesmos permitem resolver boa parte do que se desejaria com metas, sem os perigos que elas trazem.
