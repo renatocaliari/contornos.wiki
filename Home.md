@@ -124,7 +124,7 @@ Qualquer participante de contornos terão essas **responsabilidades em comum**:
   * compartilhar sobre o progresso dos projetos com o contorno externo, na frequência sugerida pelo contorno externo, informando como isso se conecta à estratégia e propósito do contorno externo.
 
 ### Não tem autoridade para
-  * adaptar razão de existir e responsabilidades do contorno em que está como guardiã atualmente. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e a representante também fazem parte.
+  * adaptar razão de existir e responsabilidades do contorno em que está como guardiã. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e a representante também fazem parte.
   * contratatar novas pessoas para a organização ou demitir pessoas. 
     * para resolver ambos os casos pode existir um contorno especial para isso. Veja mais sobre ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
   * microgerenciar ou violar controle exclusivo de outro contorno, inclusive contornos internos.
