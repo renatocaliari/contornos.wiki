@@ -338,7 +338,7 @@ Um impulsionador operacional é puxado por qualquer participante que tenha respo
 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
 
-Se a uma decisão sobre um impulsionador operacional:
+Se uma decisão sobre um impulsionador operacional de um contorno:
 - É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas. As participantes do contorno já detêm autoridade para decidir. **A maioria das decisões provavelmente se enquadrará aqui. A ideia do sistema [Contornos] é justamente distribuir decisões e autoridade.**
 - É arriscada e reversível, é recomendado que a participante do contorno se aconselhe com mais pessoas, mas ainda tendo autoridade sobre a decisão. Ou seja, ela não precisa tentar agradar, adaptar ou justificar sua decisão. A intenção é que ela possua mais conhecimento e perspectivas sobre o assunto e contexto antes de tomar uma decisão.
 - É irreversível e arriscada, é recomendado que a participante do contorno tome uma [decisão integrativa](#8-decisões-integrativas) com as demais participantes do contorno.
