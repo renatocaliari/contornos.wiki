@@ -219,11 +219,9 @@ Para um processo de nomeação não é necessário convergência ou consenso ini
 - Proposta e decisão integrativa: a guardiã faz uma proposta levando em consideração os nomes e razões que as outras pessoas trouxeram nas nomeações. As participantes fazem uma decisão integrativa por consentimento.
 
 # 5. Saída de um contorno
-Qualquer pessoa pode sugerir que uma pessoa saia de um contorno, porém precisando de decisão integrativa no mesmo.
+Qualquer pessoa pode optar por sair de um contorno e qualquer pessoa pode sugerir que uma pessoa saia de um contorno, porém, nesse caso, precisando de decisão integrativa no mesmo.
 
-Além disso, qualquer pessoa pode optar por sair de um contorno. 
-
-Caso ela não tenha mais participação em qualquer contorno ou esteja em contornos que não utilize o tempo acordado na contratação da pessoa, ela deve levar essa questão ao contorno mais externo da organização, pedindo para saber sobre contornos que ela poderia participar ou, caso seja intenção dela, pedindo para encerrar sua parceria.
+Caso uma pessoa não participe de nenhum outro contorno ou esteja em contornos que não utilize o tempo acordado na contratação da pessoa, ela deve levar essa questão ao maior contorno da organização, pedindo para saber sobre contornos que ela poderia participar ou, caso seja intenção dela, pedindo para encerrar sua parceria.
 Também é possível instalar o [plugin 'Aconselhamento de Alocação'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o) que cuide desse processo, ajudando a pessoa descobrir outros contornos.
 
 # 6. Atributos dos contornos
