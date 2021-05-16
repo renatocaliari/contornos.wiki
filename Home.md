@@ -128,9 +128,8 @@ Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, 
     * se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, veja sobre ["Contornos especiais" em plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
 
 ----
-Guardiã do maior contorno, a organização em si
 
-### Responsabilidades para guardiã do maior contorno, a organização em si
+### Responsabilidades da guardiã do maior contorno, a organização em si
   * _todas responsabilidades definidas no contorno_.
   * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas e descobrir soluções para realizar.
   * propôr estratégia do contorno.
