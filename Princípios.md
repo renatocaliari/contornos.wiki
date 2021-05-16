@@ -3,6 +3,6 @@
   - Amplificar loops de feedback
   - Experimentar e aprender continuamente 
 - Distribuir o poder entre as pessoas: todas as pessoas com influência no escopo que participa.
-- Decidir em poucas pessoas, pegar informações com muitas pessoas.
-- Disponibilizar e facilitar compreensão das informações. 
-- Ser intencional com todos os artefatos organizacionais.
+- Decidir em poucas pessoas, pegar informações com muitas.
+- Disponibilizar e facilitar compreensão das informações para todas as pessoas. 
+- Ser intencional com todos os artefatos.
