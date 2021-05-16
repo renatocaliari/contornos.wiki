@@ -1,4 +1,4 @@
-# [Versão: 0.3.3]
+# [Versão: 0.3.4]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -52,7 +52,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [8.2 Impulsionadores operacionais (projetos e tarefas)](#82-impulsionadores-operacionais-projetos-e-tarefas)
     * [8.2.1 Pedido por ações em um contorno (projetos ou tarefas)](#821-pedido-por-ações-em-um-contorno)
   * [8.3 Impulsionadores estruturais](#83-impulsionadores-estruturais)
-- [9. Decisões integrativas](#9-decisões-integrativas)
+- [9. Decisão integrativa](#9-decisão-integrativa)
 - [10. Ações pessoais não previstas em acordos](#10-ações-pessoais-não-previstas-em-acordos)
 
 ---
@@ -364,8 +364,8 @@ Devem ser tratadas dentro do contorno que possui razão de existir e responsabil
 
 Qualquer participante de um contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
 
-# 9. Decisões integrativas
-Decisão integrativa é um tipo de decisão **em consentimento** envolvendo todas as participantes de uma decisão, em geral participantes de um mesmo contorno, ou entre participantes previstas em algum acordo ou regra, como no caso da [estratégia](https://github.com/renatoac/contornos/wiki#63-estrat%C3%A9gia-como), onde a decisão integrativa é apenas entre guardiã e representante, caso exista.
+# 9. Decisão integrativa
+Decisão integrativa é um tipo de decisão **em consentimento** envolvendo todas as participantes de uma decisão. Quando não especificado, uma decisão integrativa envolve todas participantes de um contorno.
 
 Consentimento não é questão de preferência pessoal e sim de saber se há objeções: algo que coloque em risco os atributos do contorno ou contornos externos (razão de existir, responsabilidades, controle exclusivo)?
 
