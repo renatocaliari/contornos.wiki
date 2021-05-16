@@ -321,9 +321,10 @@ As participantes de um contorno juntamente com a guardiã e representante do con
 * Frequência de avaliação da guardiã do contorno.
 
 # 7. Impulsionadores
-Impulsionadores permitem aos contornos e a organização como um todo aprender e adaptar.
+Impulsionadores é tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
 
-Ao perceber um impulso, é responsabilidade compartilhar com as pessoas e [declarar a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o).
+Qualquer participante de um contorno tem a responsabilidade de perceber e compartilhar impulsionadores e de gerar ações sobre eles.
+É recomendado [declarar a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o).
 
 ## 7.1 Impulsionadores estruturais
 Impulsionadores estruturais são aqueles que podem resultar em possíveis [acordos estruturais](#71-acordos-estruturais) ou adaptação de acordos estruturais já existentes.
@@ -389,15 +390,10 @@ Há dois tipos de acordos: estruturais e pessoais. Ambos podem ser adaptados, e 
 ## 8.1 Acordos estruturais
 Acordos estruturais são relacionados à estrutura organizacional e seus contornos, não criando expectativas sobre pessoas. 
 
-Exemplo, criação ou adaptação de:
-- contornos
-- atributos de contornos
-- ['plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)
-- protocolos
-- estratégia
-- processos
-- cerimônias
-- e até mesmo o próprio sistema [Contornos] são acordos estruturais.
+Exemplos de acordos estruturais: 
+- criação ou adaptação de contornos, atributos de contornos, protocolos, estratégia, processos, cerimônias
+- [plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)
+- e até mesmo o próprio sistema [Contornos].
 
 Crie e adapte novos acordos estruturais quando for necessário, conforme impulsionadores estruturais.
 
