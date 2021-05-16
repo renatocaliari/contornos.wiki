@@ -25,7 +25,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - [2. Contornos](#2-contornos)
   * [2.1 Quando criar novos contornos?](#21-quando-criar-novos-contornos)
   * [2.2 Como adaptar ou remover um contorno?](#22-como-adaptar-ou-remover-um-contorno)
-- [3. Funções em contorno](#3-funções-em-contorno)
+- [3. Partipação em contornos](#3-participação-em-contornos)
   * [3.1 Guardiã do contorno](#31-guardiã-do-contorno)
   * [3.2 Representante do contorno](#32-representante-do-contorno)
   * [3.3 Agente do contorno](#33-agente-do-contorno)
@@ -91,16 +91,15 @@ A qualquer momento que alguém perceber que um contorno precisa ser adaptado, se
 
 Para remoção de um contorno, é necessário decisão integrativa pelo contorno externo. Para adaptação do contorno, é necessário identificar qual é o atributo e quem tem autoridade para adaptá-lo.
 
-# 3. Funções em contorno
-Os contornos contêm pessoas em 3 funções básicas: guardiã, representante ou agente.
+# 3. Participação em contornos
+A participação em contornos acontece por meio de alocação de pessoas em uma das três funções básicas: guardiã, representante ou agente.
 Necessariamente, todo contorno terá uma guardiã.
 
 Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, e se torna **necessário** que alguma agente seja alocada na função de representante. A função de guardiã e representante **não** pode ser exercida pela mesma pessoa.
 
-As pessoas em qualquer uma dessas três funções terão essas **responsabilidades em comum**:
+Qualquer participante de contornos terão essas **responsabilidades em comum**:
 * perceber e compartilhar impulsionadores e gerar ações sobre eles.
 * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
-
 
 ## 3.1 Guardiã do contorno
 
