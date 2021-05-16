@@ -98,7 +98,7 @@ Necessariamente, todo contorno terá uma guardiã.
 Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, e se torna **necessário** que alguma agente seja alocada na função de representante. A função de guardiã e representante **não** pode ser exercida pela mesma pessoa.
 
 As pessoas em qualquer uma dessas três funções terão essas **responsabilidades em comum**:
-* perceber e compartilhar impulsionadores com participantes do contorno e gerar ações sobre eles.
+* perceber e compartilhar impulsionadores e gerar ações sobre eles.
 * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
 
 
