@@ -42,7 +42,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [6.4 Processo (’Como?’)](#64-processo-como)
   * [6.5 Elementos de controle exclusivo (’Como?’)](#65-elementos-de-controle-exclusivo-como)
   * [6.6 Projetos (’O quê?’)](#66-projetos-o-quê)
-  * [6.7 Indicadores de prosperidade](#67-indicadores-de-prosperidade)
+  * [6.7 Indicadores](#67-indicadores)
   * [6.8 Quem define o quê?](#68-quem-define-o-qu%C3%AA)
 - [7. Acordos](#7-acordos)
   * [7.1 Acordos estruturais](#71-acordos-estruturais)
@@ -273,12 +273,13 @@ Os projetos têm frequência de compartilhamento sobre atualização definida pe
 
 Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーestratégia + responsabilidades + controle exclusivo ー que se conecta com o “por quê” ー razão de existir.
 
-## 6.7 Indicadores de prosperidade
-Cada contorno possui indicadores de prosperidade e esses indicadores podem ser compartilhados por mais de um contorno.
-É recomendado que os indicadores reflitam aspectos de qualidade e quantidade da saúde do contorno com relação à razão de existir, estratégia e em como o resultado do trabalho tem ajudado possíveis clientes do contorno (interno ou externo).
+## 6.7 Indicadores
+Cada contorno possui indicadores, que podem ser compartilhados por mais de um contorno.
+É recomendado que os indicadores: 
+- sejam baseado no resultado de algo e não baseado em atividades (outcome-based e não activity-based).
+- reflitam aspectos de qualidade e quantidade da saúde do contorno com relação à razão de existir, estratégia e resultado gerado ao público  do contorno (interno ou externo).
 
-
-A escolha dos indicadores é feita pelo contorno externo que criou esse contorno através de decisão integrativa.
+A escolha dos indicadores para um determinado contorno é feita através de decisão integrativa pelo contorno externo, no qual também tem como participantes a guardiã e representante do contorno que assumirão os indicadores.
 
 Os indicadores têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno compartilha o último resultado dos indicadores.
 
