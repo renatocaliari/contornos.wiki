@@ -20,7 +20,7 @@ O sistema operacional é este documento com conjunto de regras a serem aplicadas
 Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizando uma decisão integrativa para aplicação deste acordo como sistema operacional.
 
 ### Índice
-- [0. Versão alpha - Bugs no sistema](#0-vers%C3%A3o-alpha-e-bugs-no-sistema)
+- [0. Versão alpha](#0-vers%C3%A3o-alpha)
 - [1. Estrutura organizacional](#1-estrutura-organizacional)
 - [2. Contornos](#2-contornos)
   * [2.1 Quando criar novos contornos?](#21-quando-criar-novos-contornos)
@@ -57,8 +57,8 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 
 ---
 
-# 0. Versão alpha e bugs no sistema
-Se você encontrar qualquer 'bug' (falha), [entre em contato](renatocaliari.com/).
+# 0. Versão alpha
+Se você encontrar erros de digitação, conceitos conflitantes ou qualquer outra falha, por favor, [entre em contato](renatocaliari.com/).
 
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
