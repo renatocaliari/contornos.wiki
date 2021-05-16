@@ -27,7 +27,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - [2. Contornos](#2-contornos)
   * [2.1 Quando criar novos contornos?](#21-quando-criar-novos-contornos)
   * [2.2 Como adaptar ou remover um contorno?](#22-como-adaptar-ou-remover-um-contorno)
-- [3. Partipação em contornos](#3-participação-em-contornos)
+- [3. Participação em contornos](#3-participação-em-contornos)
   * [3.1 Guardiã do contorno](#31-guardiã-do-contorno)
   * [3.2 Representante do contorno](#32-representante-do-contorno)
   * [3.3 Agente do contorno](#33-agente-do-contorno)
