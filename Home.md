@@ -7,7 +7,7 @@
 Ele torna desnecessário, e incompatível, organogramas hierárquicos e rígidos onde pessoas têm **poder sobre** as outras e cargos que se tornam pesados e difíceis para manter e adaptar. 
 Neste sistema, criamos uma hierarquia de especificidade de escopos através de contornos, onde pessoas têm **poder com** as outras.
 
-Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), que permite você importar ou desenvolver '[plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)' (funcionalidades extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
+Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), que permite você importar ou desenvolver [plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) (funcionalidades extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
 O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), por todos os perigos que elas trazem, sendo ele mesmo também uma alternativa pela sua própria estrutura, dinâmica e princípios.
 
