@@ -62,7 +62,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 ---
 
 # 0. Princípios
-- Trabalhar levando em conta todo o sistema organizacional e fluxos de valor. 
+- Trabalhar levando em conta todo o sistema e fluxos de valor. 
 - Amplificar 'loops de feedback'.
 - Experimentar e aprender continuamente. 
 - Descentralizar decisões. 
