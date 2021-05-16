@@ -111,8 +111,8 @@ As pessoas em qualquer uma dessas três funções terão essas **responsabilidad
   * Uma guardiã é participante do contorno em que foi nomeada e também do contorno externo.
 
 ### Responsabilidades
-  * _todas responsabilidades do próprio contorno_.
   * _todas responsabilidades de qualquer participante de contorno_.
+  * _todas responsabilidades do próprio contorno_.
   * trazer informações do contorno externo para todas participantes do seu contorno.
   * perceber e compartilhar impulsionadores com participantes do contorno e gerar ações sobre eles.
   * resolver, notificar ou encaminhar demanda ou problema operacional sem evolução, respeitando regras e acordos.
@@ -137,8 +137,8 @@ As pessoas em qualquer uma dessas três funções terão essas **responsabilidad
 ----
 
 ### Responsabilidades da guardiã do maior contorno, a organização em si
-  * _todas responsabilidades do próprio contorno_.
   * _todas responsabilidades de qualquer participante de contorno_.
+  * _todas responsabilidades do próprio contorno_.
   * perceber e compartilhar impulsionadores com participantes do contorno e gerar ações sobre eles.
   * resolver, notificar ou encaminhar demanda ou problema operacional sem evolução, respeitando regras e acordos.
   * propôr estratégia do contorno.
@@ -160,8 +160,8 @@ Representar necessidades e perspectivas do contorno atual para o contorno extern
   * 6 meses
 
 ### Responsabilidades
-* _todas responsabilidades do próprio contorno_.
-* _todas responsabilidades de qualquer participante de contorno_.
+  * _todas responsabilidades de qualquer participante de contorno_.
+  * _todas responsabilidades do próprio contorno_.
 * compartilhar perspectivas do contorno atual para o contorno externo.
 * participar de decisões integrativas do contorno externo, buscando decisões que funcionem bem para o contorno interno.
 
@@ -173,8 +173,8 @@ Uma agente é participante apenas do contorno em que foi escolhida, diferente de
 - evoluir o contorno em direção à razão de existir.
 
 ### Responsabilidades
-* _todas responsabilidades do próprio contorno_.
-* _todas responsabilidades de qualquer participante de contorno_.
+  * _todas responsabilidades de qualquer participante de contorno_.
+  * _todas responsabilidades do próprio contorno_.
 
 # 4. Alocação de pessoas em contornos
 A alocação de pessoas é diferente dependendo da função exercida no contorno. 
