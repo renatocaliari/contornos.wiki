@@ -53,7 +53,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [7.2 Impulsionadores operacionais (projetos e tarefas)](#72-impulsionadores-operacionais-projetos-e-tarefas)
     * [7.2.1 Pedido por ações em um contorno (projetos ou tarefas)](#721-pedido-por-ações-em-um-contorno)
   * [7.3 Impulsionadores pessoais](#73-impulsionadores-pessoais)
-- [8. Acordos](#7-acordos)
+- [8. Acordos](#8-acordos)
   * [8.1 Acordos estruturais](#81-acordos-estruturais)
   * [8.2 Acordos pessoais](#82-acordos-pessoais)
 - [9. Decisão integrativa](#9-decisão-integrativa)
