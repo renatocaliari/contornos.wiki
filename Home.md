@@ -9,6 +9,8 @@ Neste sistema, criamos uma hierarquia de especificidade de escopos através de c
 
 Pense nisso como um sistema operacional  enxuto 'open-source' (código aberto), que permite você importar ou desenvolver '[Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)' (funcionalidades extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
+O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), por todos os perigos que elas trazem, sendo ele mesmo também uma alternativa pela sua própria estrutura, dinâmica e princípios.
+
 [Contornos] foi inspirado em vários conceitos existentes e experiência prática, além de tecnologias sociais existentes e validadas como [Organizações Orgânicas](https://o2.targetteal.com/), [Sociocracia](https://www.sociocracyforall.org/) e [Sociocracia 3.0](https://sociocracy30.org/). [Veja uma comparação rápida entre as tecnologias sociais](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais).
 
 ### Contato
@@ -231,8 +233,6 @@ Para qualquer alteração de atributo de um contorno é necessário notificar o 
 ## 6.1 Razão de existir (’Por quê?’)
 Esse atributo informa o motivo de um contorno existir. Os contornos são alinhados e aninhados por essa razão.
 A razão de existir de um contorno é decidida pelo contorno externo através de decisão integrativa. 
-
-Em vez de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), as razões de existir aninhadas entre contornos juntamente com as estratégias dos mesmos permitem resolver boa parte do que se desejaria com metas, sem os perigos que elas trazem.
 
 ## 6.2 Responsabilidades (’Como?’)
 Responsabilidades são as principais ações recorrentes que as pessoas do contorno precisam cuidar e realizar. Elas deixam explícitas quaisquer coisas que não são facilmente deduzidas ao ler a razão de existir.  
