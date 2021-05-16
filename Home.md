@@ -13,6 +13,8 @@ O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.c
 
 [Contornos] foi inspirado em vários conceitos existentes, experiência prática e [tecnologias sociais já existentes e validadas](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais).
 
+Se você encontrar erros de digitação, conceitos conflitantes ou qualquer outra falha, por favor, [entre em contato](renatocaliari.com/).
+
 ### Contato
 Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Se você deseja ajuda para experimentar ou implementar, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
 
@@ -22,7 +24,7 @@ O sistema operacional é este documento com conjunto de regras a serem aplicadas
 Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizando uma decisão integrativa para aplicação deste acordo como sistema operacional.
 
 ### Índice
-- [0. Versão alpha](#0-vers%C3%A3o-alpha)
+- [0. Princípios](#0-princípios)
 - [1. Estrutura organizacional](#1-estrutura-organizacional)
 - [2. Contornos](#2-contornos)
   * [2.1 Quando criar novos contornos?](#21-quando-criar-novos-contornos)
@@ -59,8 +61,18 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 
 ---
 
-# 0. Versão alpha
-Se você encontrar erros de digitação, conceitos conflitantes ou qualquer outra falha, por favor, [entre em contato](renatocaliari.com/).
+# 0. Princípios
+- Trabalhar levando em conta todo o sistema organizacional e os fluxos de valor. 
+- Amplificar 'loops de feedback'.
+- Experimentar e aprender continuamente. 
+- Descentralizar decisões. 
+  - Quando necessário decidir em mais de uma pessoa, decidir em poucas pessoas que representem escopos impactados e perspectivas diversas.
+- Disponibilizar e tornar compreensível as informações para todas as pessoas. 
+- Ser intencional com os artefatos organizacionais utilizados.
+---
+
+Curiosidade:
+- os três primeiros princípios foram inspirados nos [Three Ways (DevOps)](https://itrevolution.com/the-three-ways-principles-underpinning-devops/).
 
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
