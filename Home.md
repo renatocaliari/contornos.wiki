@@ -66,7 +66,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - Amplificar 'loops de feedback'.
 - Experimentar e aprender continuamente. 
 - Descentralizar decisões. 
-  - Quando necessário decidir em mais de uma pessoa, decidir em poucas pessoas que representem escopos impactados e perspectivas diversas.
+  - Quando necessário decidir em mais de uma pessoa, decidir em poucas pessoas que representem os escopos impactados.
 - Disponibilizar e tornar compreensível as informações para todas as pessoas. 
 ---
 
