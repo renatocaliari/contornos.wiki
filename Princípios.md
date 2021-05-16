@@ -1,5 +1,5 @@
 - [Three Ways (DevOps)](https://itrevolution.com/the-three-ways-principles-underpinning-devops/):
-  - Trabalhar levando em conta o sistema inteiro e os fluxos de valor 
+  - Trabalhar levando em conta todo o sistema da organização e os fluxos de valor 
   - Amplificar loops de feedback
   - Experimentar e aprender continuamente 
 - Distribuir o poder entre as pessoas: todas as pessoas com influência no escopo que participa.
