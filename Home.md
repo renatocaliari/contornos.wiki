@@ -1,4 +1,4 @@
-# [Versão: 0.3.7]
+# [Versão: 0.3.8]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -94,7 +94,13 @@ Para remoção de um contorno, é necessário decisão integrativa pelo contorno
 # 3. Funções em contorno
 Os contornos contêm pessoas em 3 funções básicas: guardiã, representante ou agente.
 Necessariamente, todo contorno terá uma guardiã.
-Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, e se torna necessário que alguma agente seja alocada na função de representante. A função de guardiã e representante não pode ser exercida pela mesma pessoa.
+
+Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, e se torna **necessário** que alguma agente seja alocada na função de representante. A função de guardiã e representante **não** pode ser exercida pela mesma pessoa.
+
+As pessoas em qualquer uma dessas três funções terão essas **responsabilidades em comum**:
+* perceber e compartilhar impulsionadores com participantes do contorno e gerar ações sobre eles.
+* compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
+
 
 ## 3.1 Guardiã do contorno
 
@@ -105,15 +111,16 @@ Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, 
   * Uma guardiã é participante do contorno em que foi nomeada e também do contorno externo.
 
 ### Responsabilidades
-  * _todas responsabilidades definidas no contorno_.
+  * _todas responsabilidades do próprio contorno_.
+  * _todas responsabilidades de qualquer participante de contorno_.
   * trazer informações do contorno externo para todas participantes do seu contorno.
-  * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas e descobrir soluções para realizar.
+  * perceber e compartilhar impulsionadores com participantes do contorno e gerar ações sobre eles.
+  * resolver, notificar ou encaminhar demanda ou problema operacional sem evolução, respeitando regras e acordos.
   * propôr estratégia do contorno mantendo alinhada com a estratégia e razão de existir do contorno externo.
-  * propôr processo para a operação do contorno.
   * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
+  * mapear processo para a operação do contorno.
   * compartilhar indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
   * compartilhar sobre o progresso dos projetos com o contorno externo, na frequência sugerida pelo contorno externo, informando como isso se conecta à estratégia e propósito do contorno externo.
-  * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー, incluindo projeções, quando alguém perguntar, exceto se algo for acordado como confidencial.
 
 ### Não tem autoridade para
   * adaptar razão de existir e responsabilidades do contorno em que está como guardiã atualmente. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e a representante também fazem parte.
@@ -130,14 +137,15 @@ Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, 
 ----
 
 ### Responsabilidades da guardiã do maior contorno, a organização em si
-  * _todas responsabilidades definidas no contorno_.
-  * avaliar se há algo operacional que não esteja sendo realizado para lidar com as responsabilidades delegadas e descobrir soluções para realizar.
+  * _todas responsabilidades do próprio contorno_.
+  * _todas responsabilidades de qualquer participante de contorno_.
+  * perceber e compartilhar impulsionadores com participantes do contorno e gerar ações sobre eles.
+  * resolver, notificar ou encaminhar demanda ou problema operacional sem evolução, respeitando regras e acordos.
   * propôr estratégia do contorno.
-  * propôr processo para a operação do contorno.
   * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
+  * mapear processo para a operação do contorno.
   * compartilhar indicadores com a organização, na frequência definida com participantes do maior contorno.
   * compartilhar sobre o progresso dos projetos com a organização, na frequência definida com participantes do maior contorno.
-  * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー, incluindo projeções, quando alguém perguntar, exceto se algo for acordado como confidencial.
 
 ## 3.2 Representante do contorno
 Todo contorno que possua participantes além da guardiã, deve possuir também uma representante, exceto o contorno amior, a organização em si. A representante é importante para garantir que as pessoas impactadas por decisões do contorno externo, sejam representadas nessas tomadas de decisões.
@@ -152,10 +160,10 @@ Representar necessidades e perspectivas do contorno atual para o contorno extern
   * 6 meses
 
 ### Responsabilidades
-* _todas responsabilidades definidas no contorno_.
-* participar de decisões integrativas do contorno externo, buscando decisões que funcionem bem para o contorno interno.
+* _todas responsabilidades do próprio contorno_.
+* _todas responsabilidades de qualquer participante de contorno_.
 * compartilhar perspectivas do contorno atual para o contorno externo.
-* compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
+* participar de decisões integrativas do contorno externo, buscando decisões que funcionem bem para o contorno interno.
 
 ## 3.3 Agente do contorno
 
@@ -165,8 +173,8 @@ Uma agente é participante apenas do contorno em que foi escolhida, diferente de
 - evoluir o contorno em direção à razão de existir.
 
 ### Responsabilidades
-* _todas responsabilidades definidas no contorno_.
-* compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
+* _todas responsabilidades do próprio contorno_.
+* _todas responsabilidades de qualquer participante de contorno_.
 
 # 4. Alocação de pessoas em contornos
 A alocação de pessoas é diferente dependendo da função exercida no contorno. 
@@ -346,7 +354,7 @@ São todas questões pessoais entre as pessoas. É indicado que as pessoas trate
 Caso um impulsionador pessoal envolva definir expectativas de comportamentos entre pessoas que participam de um contorno, é necessário a criação de [acordos pessoais](#72-acordos-pessoais).  
  
 ## 8.2 Impulsionadores operacionais (projetos e tarefas)
-Impulsionadores operacionais são todas aqueles relacionados a possíveis ações - projetos ou tarefas - dentro do escopo de um contorno.
+Impulsionadores operacionais são todos aqueles relacionados a possíveis ações - projetos ou tarefas - dentro do escopo de um contorno.
 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
 
