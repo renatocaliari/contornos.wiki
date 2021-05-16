@@ -1,4 +1,4 @@
-- [Como iniciar]
+- [Como iniciar](#como-iniciar)
 - [Definição de responsabilidades](#defini%C3%A7%C3%A3o-de-responsabilidades)
 - [Referências sobre estratégias](#refer%C3%AAncias-sobre-estrat%C3%A9gias)
 - [Estrutura de contornos](#estrutura-de-contornos)
@@ -16,8 +16,8 @@
 Abaixo estão possibilidades, não exaustivas, ainda em desenvolvimento.
 
 #### Organização inteira
-1. O jeito mais fácil é ter a aprovação e participação de diretores. 
-2. Convide a primeira camada da hierarquia abaixo do direto. 
+1. Obtenha a aprovação da liderança no nível mais alto da hierarquia. 
+2. Convide a primeira camada da hierarquia abaixo dessa liderança. 
 3. Compartilhe sobre o sistema [Contornos] com essas pessoas e faça uma sessão descrevendo a motivação e espaço para perguntas e respostas.
 4. Faça [uma proposta com decisão integrativa](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#processo-para-propostas-de-decis%C3%B5es-integrativas).
 5. Caso decidam avançar, repita o passo 3, porém com a organização inteira.
