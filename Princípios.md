@@ -4,7 +4,7 @@
 - Distribuir o poder entre as pessoas: as pessoas podem influenciar o escopo em que participa.
 - Decidir em poucas pessoas, pegar informações com muitas.
 - Disponibilizar e tornar compreensível as informações para todas as pessoas. 
-- Ser intencional com todos os artefatos.
+- Ser intencional com os artefatos organizacionais utilizados.
 
 ---
 
