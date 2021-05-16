@@ -76,6 +76,8 @@ Uma pessoa pode estar em vários contornos e um contorno pode conter várias pes
 ## 2.1 Quando criar novos contornos?
 Um contorno evita decidir a todo momento o que é necessário fazer e quem fará algo. Por isso, crie contornos quando perceber alguns padrões recorrentes para potencializar eficácia e compreensão compartilhada.
 
+Uma forma que pode ajudar descobrir a necessidade de contornos internos é desenhar o [processo existente ou necessário no contorno](#64-processo-como).
+
 Com o tempo pode ser necessário ou desejado criar novos contornos internos para delegar parte das responsabilidades e elementos de controle exclusivo. 
 
 Por exemplo, o contorno “Implementação de Funcionalidades” poderia criar um contorno interno chamado “Implementação Backend”, no qual teriam responsabilidades e elementos de controle exclusivos mais específicos.
