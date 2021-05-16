@@ -237,13 +237,15 @@ Quando uma estratégia é alterada, é necessário rever os indicadores para que
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
 
 Contornos que tenham processamento de demandas com expectativa de etapas a seguir, devem explicitar isso em forma de processo.
-Um processo nada mais é que um acordo estrutural, por isso precisando de decisão integrativa. Contudo, ele é um atributo próprio e específico no contorno.
+Um processo nada mais é que um acordo estrutural, por isso precisando de decisão integrativa. Contudo, ele é um atributo próprio previsto no contorno.
+
+Entender as demandas e etapas auxiliará saber que tipo de outros contornos internos serão necessários para dar vazão ao trabalho e entregar o resultado.
 
 O processo deve ser feito na perspectiva da demanda e do valor entregue - quem pede, precisa ou receberá o resultado do trabalho - , com a intenção de minimizar ambiguidade e desperdício, alinhar expectativas, minimizar fatiga por decisões e manter o nível de qualidade, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_), identificando como os contornos interagem e quais são responsáveis pelas etapas e ações.
 
 Isso pode ser feito de forma escrita ou em diagrama.
 
-Uma regra simples é capturar todas as etapas necessárias em um fluxo mas não ir a um nível de prever pequenas tarefas. Comece com a pergunta: qual a primeira coisa que é feito ou precisa ser feito quando uma demanda chega? E depois, pergunta: qual a próxima coisa? Continue com essa pergunta até responder a pergunta: o que precisa ser concluído para entregar o resultado?
+Uma regra simples é capturar todas as etapas necessárias em um fluxo mas não ir a um nível de prever pequenas tarefas. Comece com a pergunta: qual a primeira coisa que é feito ou precisa ser feita quando uma demanda chega? E depois, pergunta: qual a próxima coisa? Continue com essa pergunta até responder a pergunta: o que precisa ser concluído para entregar o resultado?
 
 A proposta de processo é de responsabilidade da guardiã, porém é necessário decisão integrativa.
 
