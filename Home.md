@@ -1,4 +1,4 @@
-# [Versão: 0.3.10]
+# [Versão: 0.3.11]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -48,14 +48,14 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [6.6 Projetos (’O quê?’)](#66-projetos-o-quê)
   * [6.7 Indicadores](#67-indicadores)
   * [6.8 Quem define o quê?](#68-quem-define-o-qu%C3%AA)
-- [7. Acordos](#7-acordos)
-  * [7.1 Acordos estruturais](#71-acordos-estruturais)
-  * [7.2 Acordos pessoais](#72-acordos-pessoais)
-- [8. Impulsionadores](#8-impulsionadores)
-  * [8.1 Impulsionadores pessoais](#81-impulsionadores-pessoais)
-  * [8.2 Impulsionadores operacionais (projetos e tarefas)](#82-impulsionadores-operacionais-projetos-e-tarefas)
-    * [8.2.1 Pedido por ações em um contorno (projetos ou tarefas)](#821-pedido-por-ações-em-um-contorno)
-  * [8.3 Impulsionadores estruturais](#83-impulsionadores-estruturais)
+- [7. Impulsionadores](#8-impulsionadores)
+  * [7.1 Impulsionadores estruturais](#71-impulsionadores-estruturais)
+  * [7.2 Impulsionadores operacionais (projetos e tarefas)](#72-impulsionadores-operacionais-projetos-e-tarefas)
+    * [7.2.1 Pedido por ações em um contorno (projetos ou tarefas)](#721-pedido-por-ações-em-um-contorno)
+  * [7.3 Impulsionadores pessoais](#73-impulsionadores-pessoais)
+- [8. Acordos](#7-acordos)
+  * [8.1 Acordos estruturais](#81-acordos-estruturais)
+  * [8.2 Acordos pessoais](#82-acordos-pessoais)
 - [9. Decisão integrativa](#9-decisão-integrativa)
 - [10. Ações pessoais não previstas em acordos](#10-ações-pessoais-não-previstas-em-acordos)
 
@@ -320,7 +320,51 @@ A guardiã de um contorno tem a responsabilidade para definir e controle exclusi
 As participantes de um contorno juntamente com a guardiã e representante do contorno externo fazem decisão integrativa de:
 * Frequência de avaliação da guardiã do contorno.
 
-# 7. Acordos
+# 7. Impulsionadores
+Impulsionadores permitem aos contornos e a organização como um todo aprender e adaptar.
+
+Ao perceber um impulso, é responsabilidade compartilhar com as pessoas e [declarar a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o).
+
+## 7.1 Impulsionadores estruturais
+Impulsionadores estruturais são aqueles que podem resultar em possíveis [acordos estruturais](#71-acordos-estruturais) ou adaptação de acordos estruturais já existentes.
+Devem ser tratadas dentro do contorno que possui razão de existir e responsabilidades relacionados ao escopo do impulso.
+
+Qualquer participante de um contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
+ 
+## 7.2 Impulsionadores operacionais (projetos e tarefas)
+Impulsionadores operacionais são todos aqueles relacionados a possíveis ações - projetos ou tarefas - dentro do escopo de um contorno.
+Um impulsionador operacional é puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador.
+
+![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
+
+Se a uma decisão sobre um impulsionador operacional:
+- É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas. As participantes do contorno já detêm autoridade para decidir. **A maioria das decisões provavelmente se enquadrará aqui. A ideia do sistema [Contornos] é justamente distribuir decisões e autoridade.**
+- É arriscada e reversível, é recomendado que a participante do contorno se aconselhe com mais pessoas, mas ainda tendo autoridade sobre a decisão. Ou seja, ela não precisa tentar agradar, adaptar ou justificar sua decisão. A intenção é que ela possua mais conhecimento e perspectivas sobre o assunto e contexto antes de tomar uma decisão.
+- É irreversível e arriscada, é recomendado que a participante do contorno tome uma [decisão integrativa](#8-decisões-integrativas) com as demais participantes do contorno.
+
+### 7.2.1 Pedido por ações em um contorno (projetos ou tarefas)
+Qualquer pessoa da organização pode realizar pedidos por ações para a guardiã que está em um contorno responsável por aquele escopo. 
+
+A guardiã do contorno que receber o pedido buscará entender melhor a necessidade e se isso é do escopo do seu contorno.
+Caso seja, ela registrará na lista de projetos do contorno para atender essa necessidade. 
+Caso ela tenha alguma objeção com o pedido, ela deve ser tratar com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
+
+- Pergunte à pessoa: O que você precisa?
+- Pergunte a si mesma: Isto está dentro de algum contorno que faço parte ー razão de existir, responsabilidades ou controle exclusivo? Qual?
+Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente qual contorno tem esse escopo?
+
+A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, levando em conta a estratégia de seu contorno, não tendo o dever de priorizar por vontade ou critério de uma pessoa externa. Ao mesmo tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
+
+A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim uma projeção quando perguntada, pois a priorização dos projetos e tarefas é dinâmica, conforme necessidade contextual. Uma exceção é possível, caso se crie algum acordo estrutural que defina um processo diferente.
+
+Veja as responsabilidades da guardiã sobre projeções e compartilhamento de progresso, no tópico mais acima.
+
+## 7.3 Impulsionadores pessoais
+São todas questões pessoais entre as pessoas. É indicado que as pessoas tratem diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+
+Caso um impulsionador pessoal envolva definir expectativas de comportamentos entre pessoas que participam de um contorno, é necessário a criação de [acordos pessoais](#72-acordos-pessoais).  
+
+# 8. Acordos
 Essas regras básicas de [Contornos] garantem uma estrutura mínima de acordo para o desenvolvimento da estrutura organizacional.
 
 Porém, a partir daí podem ser necessários novos acordos.
@@ -342,57 +386,23 @@ Há dois tipos de acordos: estruturais e pessoais. Ambos podem ser adaptados, e 
 
 É indicado que acordos tenham definido o tempo para reavaliação. E quando a data chegar, o acordo é avaliado para entender se ainda faz sentido no novo contexto e passa por decisão integrativa para continuar válido.
 
-## 7.1 Acordos estruturais
-Acordos estruturais são relacionados à estrutura organizacional e seus contornos, não criando expectativas sobre pessoas.
-Criação ou adaptação de contornos, atributos de contornos, instalação de ['plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos), protocolos, restrições para orientação do trabalho, processos, cerimônias e até mesmo o próprio sistema [Contornos] são acordos estruturais.
+## 8.1 Acordos estruturais
+Acordos estruturais são relacionados à estrutura organizacional e seus contornos, não criando expectativas sobre pessoas. 
 
-Crie e adapte novos acordos estruturais conforme necessidade.
+Exemplo, criação ou adaptação de:
+- contornos
+- atributos de contornos
+- ['plugins'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)
+- protocolos
+- estratégia
+- processos
+- cerimônias
+- e até mesmo o próprio sistema [Contornos] são acordos estruturais.
 
-## 7.2 Acordos pessoais
+Crie e adapte novos acordos estruturais quando for necessário, conforme impulsionadores estruturais.
+
+## 8.2 Acordos pessoais
 Acordos pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
-
-# 8. Impulsionadores
-Impulsionadores permitem aos contornos e a organização como um todo aprender e adaptar.
-
-Ao perceber um impulso, é sugerido compartilhar e [declarar a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o).
-
-## 8.1 Impulsionadores pessoais
-São todas questões pessoais entre as pessoas. É indicado que as pessoas tratem diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
-
-Caso um impulsionador pessoal envolva definir expectativas de comportamentos entre pessoas que participam de um contorno, é necessário a criação de [acordos pessoais](#72-acordos-pessoais).  
- 
-## 8.2 Impulsionadores operacionais (projetos e tarefas)
-Impulsionadores operacionais são todos aqueles relacionados a possíveis ações - projetos ou tarefas - dentro do escopo de um contorno.
-
-![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
-
-Se a uma decisão sobre um impulsionador operacional:
-- É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas. As participantes do contorno já detêm autoridade para decidir. **A maioria das decisões provavelmente se enquadrará aqui. A ideia do sistema [Contornos] é justamente distribuir decisões e autoridade.**
-- É arriscada e reversível, é recomendado que a participante do contorno se aconselhe com mais pessoas, mas ainda tendo autoridade sobre a decisão. Ou seja, ela não precisa tentar agradar, adaptar ou justificar sua decisão. A intenção é que ela possua mais conhecimento e perspectivas sobre o assunto e contexto antes de tomar uma decisão.
-- É irreversível e arriscada, é recomendado que a participante do contorno tome uma [decisão integrativa](#8-decisões-integrativas) com as demais participantes do contorno.
-
-### 8.2.1 Pedido por ações em um contorno (projetos ou tarefas)
-Qualquer pessoa da organização pode realizar pedidos por ações para a guardiã que está em um contorno responsável por aquele escopo. 
-
-A guardiã do contorno que receber o pedido buscará entender melhor a necessidade e se isso é do escopo do seu contorno.
-Caso seja, ela registrará na lista de projetos do contorno para atender essa necessidade. 
-Caso ela tenha alguma objeção com o pedido, ela deve ser tratar com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
-
-- Pergunte à pessoa: O que você precisa?
-- Pergunte a si mesma: Isto está dentro de algum contorno que faço parte ー razão de existir, responsabilidades ou controle exclusivo? Qual?
-Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente qual contorno tem esse escopo?
-
-A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, levando em conta a estratégia de seu contorno, não tendo o dever de priorizar por vontade ou critério de uma pessoa externa. Ao mesmo tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
-
-A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim uma projeção quando perguntada, pois a priorização dos projetos e tarefas é dinâmica, conforme necessidade contextual. Uma exceção é possível, caso se crie algum acordo estrutural que defina um processo diferente.
-
-Veja as responsabilidades da guardiã sobre projeções e compartilhamento de progresso, no tópico mais acima.
-
-## 8.3 Impulsionadores estruturais
-Impulsionadores estruturais são aqueles que podem resultar em possíveis [acordos estruturais](#71-acordos-estruturais) ou adaptação de acordos estruturais já existentes.
-Devem ser tratadas dentro do contorno que possui razão de existir e responsabilidades relacionados ao escopo do impulso.
-
-Qualquer participante de um contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
 
 # 9. Decisão integrativa
 Decisão integrativa é um tipo de decisão **em consentimento** envolvendo todas as participantes de uma decisão. Quando não especificado, uma decisão integrativa envolve todas participantes de um contorno.
