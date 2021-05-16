@@ -97,10 +97,12 @@ Necessariamente, todo contorno terá uma guardiã.
 Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, e se torna necessário que alguma agente seja alocada na função de representante. A função de guardiã e representante não pode ser exercida pela mesma pessoa.
 
 ## 3.1 Guardiã do contorno
-Uma guardiã é participante do contorno que foi nomeada para ser guardiã além de também participar do contorno externo.
 
 ### Razão de existir
   * guardar o espaço do contorno e responder pela razão de existir do mesmo.
+
+### Participação
+  * Uma guardiã é participante do contorno em que foi nomeada e também do contorno externo.
 
 ### Responsabilidades
   * _todas responsabilidades definidas no contorno_.
@@ -124,6 +126,9 @@ Uma guardiã é participante do contorno que foi nomeada para ser guardiã além
   * exigir reuniões um-para-um (1+1) com pessoas do contorno. Qualquer pessoa pode voluntariamente combinar conversar com outras, sem autoridade para criar obrigatoriedade. É possível criar um acordo estrutural em um contorno para definir algo entre as participantes. 
     * além de uma conversa individual, se a intenção é saber o progresso do que está sendo feito ou direcionar sobre algo, tente utilizar algum espaço comum do contorno -- seja em reunião síncrona ou compartilhamento assíncrono em canal específico. 
     * se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, veja sobre ["Contornos especiais" em plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+
+----
+Guardiã do maior contorno, a organização em si
 
 ### Responsabilidades para guardiã do maior contorno, a organização em si
   * _todas responsabilidades definidas no contorno_.
