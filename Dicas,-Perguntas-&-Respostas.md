@@ -9,33 +9,30 @@
 
 ----
 
-## Como iniciar
-### Como tomar a decisão
+# Como iniciar
+## Como tomar a decisão
 [em desenvolvimento]
 
 Abaixo estão possibilidades, não exaustivas, ainda em desenvolvimento.
 
-#### Organização inteira
+### Organização inteira
 1. Obtenha a aprovação da liderança no nível mais alto da hierarquia. 
-1. Obtenha a aprovação da liderança no nível mais alto da hierarquia. 
-2. Convide a primeira camada da hierarquia abaixo dessa liderança. 
-3. Compartilhe sobre o sistema [Contornos] com essas pessoas e faça uma sessão descrevendo a motivação e espaço para perguntas e respostas.
-4. Faça [uma proposta com decisão integrativa](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#processo-para-propostas-de-decis%C3%B5es-integrativas).
-5. Caso decidam avançar, repita o passo 3, porém com a organização inteira.
-6. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que a para continuar terá que ter aprovação de 70% das pessoas.
-7. Defina as guardiãs dos contornos internos ao contorno maior da organização e aloque representantes nesses contornos. Como previsto em suas responsabilidades, elas se tornarão participantes do contorno externo aos seus.
-8. Inicie experimentando nesse contorno maior da organização.
+2. Convide o público desejado. 
+3. Compartilhe sobre o sistema [Contornos] com essae público e faça uma sessão descrevendo a motivação e espaço para perguntas e respostas.
+4. Faça [uma proposta com decisão integrativa](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#processo-para-propostas-de-decis%C3%B5es-integrativas) para utilizar [Contornos] entre esse público apenas.
+5. Caso decidam avançar, repita o passo 3, porém com a organização inteira, dando tempo para estudarem.
+6. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que para continuar terá que ter aprovação de 70% das pessoas.
+7. Defina as guardiãs dos contornos internos ao contorno que foi convidado e aloque representantes nesses contornos. Como previsto em suas responsabilidades, elas se tornarão participantes do contorno externo aos seus.
+8. Inicie experimentando nesse contorno.
 9. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. E com o tempo vá desdobrando para os outros contornos mais internos.
-
- 
 
 #### de fora para dentro
 Passo 2 do convite: Convide um time que tenha o contato mais direto com o público externo: atendimento, desenvolvimento de produto, vendas, etc.
 
 #### de cima para baixo
-Passo 2 do convite: Convide a primeira camada da hierarquia abaixo dessa liderança. 
+Passo 2 do convite: Convide a primeira camada da hierarquia. 
 
-#### Grupo local
+### Grupo local
 1. Faça uma proposta e tome uma decisão integrativa com todas as pessoas que utilizarão o sistema. O ideal é começar com um time de pessoas que trabalham ou trabalharão juntas.
 
 ### Como mapear os contornos
