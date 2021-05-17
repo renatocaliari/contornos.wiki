@@ -52,11 +52,12 @@ Segue um processo:
 
 #### Declarar Intenção
 Ao abrir um tópico com alguém, explicite qual é sua intenção:
-- **Aviso** sobre algo.
-- **Compreensão**. Uma pessoa deseja ser compreendida por outras. Exemplos de ferramentas para apoiar: perguntas abertas, sumário ou [reflexões](https://nelianafiglie.com.br/blog/tipos-de-reflexao-2/).
-- **Reação**: é esperado reações emocionais, opiniões ou ideias, mas não é esperado respostas às reações.
-- **Discussão** de pontos de vista.
-- **Decisão** (se for necessário, explicite quem tem autoridade para decidir ou de quem é esperada a decisão)
+- **Aviso**: quando deseja apenas avisar sobre algo.
+- **Informação**: quando deseja alguma informação ou entender algo.
+- **Escuta**: quando uma pessoa deseja ser escutada ou compreendida por outras. Exemplos de ferramentas para apoiar: perguntas abertas, sumário ou [reflexões](https://nelianafiglie.com.br/blog/tipos-de-reflexao-2/).
+- **Reação** (feedback): quando algueḿ deseja reações emocionais, opiniões ou ideias, mas não é esperado necessariamente respostas às reações.
+- **Discussão**: quando deseja discutir ideias e pontos de vista.
+- **Decisão**: quando há algo a ser decidido. Se for necessário, explicite qual contorno tem autoridade para decidir ou de qual contorno é esperada a decisão.
 
 #### Rodadas de fala
 Utilize rodadas de fala para oferecer maior equivalência ao grupo e evitar que pessoas mais extrovertidas ou influentes tenham mais poder, ou tempo de fala.
