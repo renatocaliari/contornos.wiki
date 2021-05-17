@@ -1,4 +1,4 @@
-# [Versão: 0.3.11]
+# [Versão: 0.3.12]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -253,7 +253,7 @@ As responsabilidades de um contorno são decididas pelo contorno externo atravé
 [Veja dicas aqui de como definir responsabilidades](https://github.com/renatoac/contornos/wiki/Dicas#defini%C3%A7%C3%A3o-de-responsabilidades).
 
 ## 6.3 Estratégia (’Como?’)
-A estratégia é uma declaração explícita de diretrizes, práticas recorrentes, regras simples ou renúncias que fornecem **direcionamento e limites** para realizar o que for necessário relacionado à razão de existir de um contorno.
+A estratégia é uma declaração explícita de **limites de segurança** que facilitem tomadas de decisões, priorizações e experimentos relacionados à razão de existir de um contorno. Nela é possível conter [regras simples, renúncias ou práticas recorrentes](https://github.com/renatoac/contornos/wiki/Dicas,-Perguntas-&-Respostas#refer%C3%AAncias-sobre-estrat%C3%A9gias).
 
 A estratégia é proposta pela guardiã do contorno, **alinhada com a estratégia do contorno externo** e definida em decisão integrativa com a representante do contorno, caso exista.
 
