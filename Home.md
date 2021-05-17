@@ -297,9 +297,8 @@ Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーes
 Cada contorno possui indicadores, que podem ser compartilhados por mais de um contorno.
 
 É recomendado que os indicadores: 
+- sejam relacionados a aspectos de qualidade e quantidade com relação à razão de existir, estratégia e resultado gerado na perspectiva dos clientes do contorno.
 - sejam baseados em resultado e não em atividades (outcome-based e não activity-based).
-- reflitam aspectos de qualidade e quantidade com relação à razão de existir, estratégia e resultado gerado.
-- capturem o que é importante para clientes do contorno.
 - sejam compostos por indicadores iniciais (leading) e atrasados (lagging). Indicadores iniciais nos dizem sobre tendências e sinais preditivos. Indicadores atrasados confirmam uma tendência em andamento, tendo relação com medição de rendimento ("throughput"). Isso inclui, por exemplo, informações se um contorno está resolvendo suas demandas.  
 
 A escolha dos indicadores para um determinado contorno é feita através de decisão integrativa pelo contorno externo, no qual também tem como participantes a guardiã e representante do contorno que assumirão os indicadores.
