@@ -52,17 +52,17 @@ Abaixo estão possibilidades, não exaustivas, ainda em desenvolvimento.
 ## Referências sobre estratégias
 Abaixo estão algumas formas de estratégia.
 
-### "Mesmo acima de" ("even over")
+### Regras simples
+* [Simple Rules for a Complex World](https://webcache.googleusercontent.com/search?q=cache%3Ahttps%3A%2F%2Fhbr.org%2F2012%2F09%2Fsimple-rules-for-a-complex-world&rlz=1CAWOMZ_enBR877&oq=cache%3Ahttps%3A%2F%2Fhbr.org%2F2012%2F09%2Fsimple-rules-for-a-complex-world&aqs=chrome..69i64j69i60l4j69i65l2j69i57.4691j0j4&sourceid=chrome&ie=UTF-8)
+* [Creating Simple Rules for Complex Decisions](https://webcache.googleusercontent.com/search?q=cache%3Ahttps%3A%2F%2Fhbr.org%2F2017%2F04%2Fcreating-simple-rules-for-complex-decisions&rlz=1CAWOMZ_enBR877&oq=cache%3Ahttps%3A%2F%2Fhbr.org%2F2017%2F04%2Fcreating-simple-rules-for-complex-decisions&aqs=chrome..69i64j0j69i65j0i457j0l4.2717j0j4&sourceid=chrome&ie=UTF-8)
+
+### Renúncias: "mesmo acima de" ("even over")
 * [Even over statements: The prioritization tool that brings your strategy to life](https://medium.com/the-ready/even-overs-the-prioritization-tool-that-brings-your-strategy-to-life-e4f28f2949ac)
 * [Even Overs: How to Write a Strategy Your Team Will Actually Remember](https://academy.nobl.io/how-to-write-a-strategy-your-team-will-remember/)
 * [Holacracy® Basics: Understanding Strategies](https://blog.holacracy.org/holacracy-basics-understanding-strategies-f1e244a01df7)
 
-### Práticas
+### Práticas recorrentes ou sistema
 * [Systems vs. Goals](https://medium.com/@flaviorump/systems-vs-goals-a67fcd937370)
-
-### Regras simples
-* [Simple Rules for a Complex World](https://webcache.googleusercontent.com/search?q=cache%3Ahttps%3A%2F%2Fhbr.org%2F2012%2F09%2Fsimple-rules-for-a-complex-world&rlz=1CAWOMZ_enBR877&oq=cache%3Ahttps%3A%2F%2Fhbr.org%2F2012%2F09%2Fsimple-rules-for-a-complex-world&aqs=chrome..69i64j69i60l4j69i65l2j69i57.4691j0j4&sourceid=chrome&ie=UTF-8)
-* [Creating Simple Rules for Complex Decisions](https://webcache.googleusercontent.com/search?q=cache%3Ahttps%3A%2F%2Fhbr.org%2F2017%2F04%2Fcreating-simple-rules-for-complex-decisions&rlz=1CAWOMZ_enBR877&oq=cache%3Ahttps%3A%2F%2Fhbr.org%2F2017%2F04%2Fcreating-simple-rules-for-complex-decisions&aqs=chrome..69i64j0j69i65j0i457j0l4.2717j0j4&sourceid=chrome&ie=UTF-8)
 
 ## Estrutura de contornos
 O desenho de contornos depende e varia do contexto e intenção das pessoas de uma organização. 
