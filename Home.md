@@ -1,4 +1,4 @@
-# [Versão: 0.3.12]
+# [Versão: 0.3.13]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -40,6 +40,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - [6. Atributos dos contornos](#6-atributos-dos-contornos)
   * [6.1 Razão de existir (’Por quê?’)](#61-razão-de-existir-por-quê)
   * [6.2 Responsabilidades (’Como?’)](#62-responsabilidades-como)
+    * [6.2.1 Decisções operacionais](#621-decisões-operacionais))
   * [6.3 Estratégia (’Como?’)](#63-estratégia-como)
   * [6.4 Processo (’Como?’)](#64-processo-como)
   * [6.5 Elementos de controle exclusivo (’Como?’)](#65-elementos-de-controle-exclusivo-como)
@@ -48,8 +49,8 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [6.8 Quem define o quê?](#68-quem-define-o-qu%C3%AA)
 - [7. Impulsionadores](#8-impulsionadores)
   * [7.1 Impulsionadores estruturais](#71-impulsionadores-estruturais)
-  * [7.2 Impulsionadores operacionais (projetos e tarefas)](#72-impulsionadores-operacionais-projetos-e-tarefas)
-    * [7.2.1 Pedido por ações em um contorno (projetos ou tarefas)](#721-pedido-por-a%C3%A7%C3%B5es-em-um-contorno-projetos-ou-tarefas)
+  * [7.2 Impulsionadores operacionais](#72-impulsionadores-operacionais)
+    * [7.2.1 Pedido operacional: projetos ou tarefas](#721-pedido-operacional-projetos-ou-tarefas)
   * [7.3 Impulsionadores pessoais](#73-impulsionadores-pessoais)
 - [8. Acordos](#8-acordos)
   * [8.1 Acordos estruturais](#81-acordos-estruturais)
@@ -250,6 +251,17 @@ As responsabilidades de um contorno são decididas pelo contorno externo atravé
 
 [Veja dicas aqui de como definir responsabilidades](https://github.com/renatoac/contornos/wiki/Dicas#defini%C3%A7%C3%A3o-de-responsabilidades).
 
+### 6.2.1 Decisções operacioanais
+
+Decisões relacionadas às responsabilidades de um contorno são interpretadas como decisões operacionais.
+
+![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
+
+Se uma decisão operacional de um contorno...
+- É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas. As participantes do contorno já detêm autoridade para decidir. **A maioria das decisões provavelmente se enquadrará aqui. A ideia do sistema [Contornos] é justamente distribuir decisões e autoridade.**
+- É arriscada e reversível, é recomendado que a participante do contorno se aconselhe com mais pessoas, mas ainda tendo autoridade sobre a decisão. Ou seja, ela não precisa tentar agradar, adaptar ou justificar sua decisão. A intenção é que ela possua mais conhecimento e perspectivas sobre o assunto e contexto antes de tomar uma decisão.
+- É irreversível e arriscada, é recomendado que a participante do contorno tome uma [decisão integrativa](#8-decisões-integrativas) com as demais participantes do contorno.
+
 ## 6.3 Estratégia (’Como?’)
 A estratégia é uma declaração explícita de **limites de segurança** que facilitem tomadas de decisões, priorizações e experimentos relacionados à razão de existir de um contorno. Nela é possível conter [regras simples, renúncias ou práticas recorrentes](https://github.com/renatoac/contornos/wiki/Dicas,-Perguntas-&-Respostas#refer%C3%AAncias-sobre-estrat%C3%A9gias).
 
@@ -318,10 +330,10 @@ As participantes de um contorno juntamente com a guardiã e representante do con
 * Frequência de avaliação da guardiã do contorno.
 
 # 7. Impulsionadores
-Impulsionadores é tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
+Impulsionadores são tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
 
 Qualquer participante de um contorno tem a responsabilidade de perceber e compartilhar impulsionadores e de gerar ações sobre eles.
-É recomendado [declarar a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o) do compartilhamento.
+Registre todos impulsionadores, exceto os pessoais, em algum banco de dados compartilhado na organização e [declare a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o) de cada um.
 
 ## 7.1 Impulsionadores estruturais
 Impulsionadores estruturais são aqueles que podem resultar em possíveis [acordos estruturais](#71-acordos-estruturais) ou adaptação de acordos estruturais já existentes.
@@ -329,19 +341,12 @@ Devem ser tratadas dentro do contorno que possui razão de existir e responsabil
 
 Qualquer participante de um contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
  
-## 7.2 Impulsionadores operacionais (projetos e tarefas)
+## 7.2 Impulsionadores operacionais
 Impulsionadores operacionais são todos aqueles relacionados a possíveis ações - projetos ou tarefas - dentro do escopo de um contorno.
 Um impulsionador operacional é puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador.
 
-![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
-
-Se uma decisão sobre um impulsionador operacional de um contorno:
-- É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas. As participantes do contorno já detêm autoridade para decidir. **A maioria das decisões provavelmente se enquadrará aqui. A ideia do sistema [Contornos] é justamente distribuir decisões e autoridade.**
-- É arriscada e reversível, é recomendado que a participante do contorno se aconselhe com mais pessoas, mas ainda tendo autoridade sobre a decisão. Ou seja, ela não precisa tentar agradar, adaptar ou justificar sua decisão. A intenção é que ela possua mais conhecimento e perspectivas sobre o assunto e contexto antes de tomar uma decisão.
-- É irreversível e arriscada, é recomendado que a participante do contorno tome uma [decisão integrativa](#8-decisões-integrativas) com as demais participantes do contorno.
-
-### 7.2.1 Pedido por ações em um contorno (projetos ou tarefas)
-Qualquer pessoa da organização pode realizar pedidos por ações para a guardiã que está em um contorno responsável por aquele escopo. 
+### 7.2.1 Pedido operacional: projetos ou tarefas
+Qualquer pessoa da organização pode criar um impulsionador para pedir por projetos ou tarefas para a guardiã que está em um contorno responsável por aquele escopo. 
 
 A guardiã do contorno que receber o pedido buscará entender melhor a necessidade e se isso é do escopo do seu contorno.
 Caso seja, ela registrará na lista de projetos do contorno para atender essa necessidade. 
