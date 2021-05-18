@@ -346,7 +346,7 @@ Impulsionadores operacionais são todos aqueles relacionados a possíveis açõe
 Um impulsionador operacional é puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador.
 
 ### 7.2.1 Pedido operacional: projetos ou tarefas
-Qualquer pessoa da organização pode criar um impulsionador para pedir por projetos ou tarefas para a guardiã que está em um contorno responsável por aquele escopo. 
+Qualquer pessoa da organização pode criar um impulsionador operacional para pedir por projetos ou tarefas para a guardiã que está em um contorno responsável por aquele escopo. 
 
 A guardiã do contorno que receber o pedido buscará entender melhor a necessidade e se isso é do escopo do seu contorno.
 Caso seja, ela registrará na lista de projetos do contorno para atender essa necessidade. 
