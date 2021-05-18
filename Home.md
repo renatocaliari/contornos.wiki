@@ -35,7 +35,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [4.1 Alocação de guardiã, representante e agente](#41-alocação-de-guardiãs-representantes-e-agentes)
   * [4.2 Cuidado com foco e tempo](#42-cuidado-com-foco-e-tempo)
   * [4.3 Reavaliação de alocação](#43-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o)
-  * [4.4 Processo de nomeação de uma pessoa para um contorno](#42-processo-de-nomeação-de-uma-pessoa-para-um-contorno)
+  * [4.4 Nomeação de uma pessoa para um contorno](#44-nomeação-de-uma-pessoa-para-um-contorno)
 - [5. Saída de um contorno](#5-saída-de-um-contorno)
 - [6. Atributos dos contornos](#6-atributos-dos-contornos)
   * [6.1 Razão de existir (’Por quê?’)](#61-razão-de-existir-por-quê)
@@ -195,7 +195,7 @@ A alocação de pessoas é diferente dependendo da função exercida no contorno
 ### Guardiã
 Uma guardiã para um **novo** contorno **interno** é nomeada por decisão integrativa por todas participantes do contorno **externo**.
 
-Assim que o novo contorno tiver outras participantes, qualquer uma delas pode pedir um processo de nomeação (4.4) para alocar uma nova guardiã com decisão integrativa. Nesse caso uma adaptação é feita ao processo de nomeação:
+Assim que o novo contorno tiver outras participantes, qualquer uma delas pode pedir a realização de [um processo de nomeação](#44-nomeação-de-uma-pessoa-para-um-contorno) para alocar uma nova guardiã com decisão integrativa. Nesse caso uma adaptação é feita ao processo de nomeação:
 - em vez da guardiã propôr um nome ao final do processo, a representante terá essa responsabilidade.
 - além das participantes do contorno atual, participarão também a guardiã e representante do contorno externo.
 
@@ -220,7 +220,7 @@ Guardiãs, representantes ou agentes terão sua participação avaliada periodic
 
 Caso a reavaliação seja sobre guardiãs ou representantes de algum contorno (um acordo estrutural), é necessário processo de nomeação novamente.  Caso seja reavaliação de agentes, apenas passa por decisão integrativa para se manter no contorno.
 
-## 4.4 Processo de nomeação de uma pessoa para um contorno interno
+## 4.4 Nomeação de uma pessoa para um contorno interno
 Caberá à guardiã de um contorno decidir se deseja fazer uma proposta direta para decisão integrativa ou se desejará fazer um processo de nomeação anterior para alocar pessoas como **agentes**.
 
 Para um processo de nomeação não é necessário convergência ou consenso inicial. Veja os passos para nomeação:
