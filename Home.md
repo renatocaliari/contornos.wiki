@@ -125,7 +125,7 @@ Qualquer participante de contornos terão essas **responsabilidades em comum**:
   * guardar o espaço do contorno e responder pela razão de existir do mesmo.
 
 ### Participação
-  * além de participar como guardiã no contorno em que foi nomeada ela também se torna agente do contorno externo.
+  * além de participar como guardiã no contorno em que foi nomeada ela também participa como agente no contorno externo.
 
 ### Responsabilidades
   * _todas responsabilidades gerais de participantes de contorno_.
