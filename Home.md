@@ -246,7 +246,7 @@ Responsabilidades são acordos de expectativas sobre as principais ações recor
 As pessoas têm autoridade para agir e fazer o que for necessário para expressar a razão de existir de um contorno, mesmo que algo não esteja listado nas responsabilidades, sem necessidade de aprovação de outras pessoas de fora de seu contorno, sendo necessário respeitar a estratégia, acordos, processo e elementos de controle exclusivo de outros contornos.
 
 É importante saber que as responsabilidades **não impedem que outros contornos realizem algo descrito nas responsabilidades**.
-Para impedir intencionalmente, é possível criar um [acordo](#8-acordos) estrutural que impeça que outros contornos façam algo ou atribuir [elementos de controle exclusivo](65-elementos-de-controle-exclusivo-como---autoridade-exclusiva-para-controlar) ao próprio contorno.
+Para impedir intencionalmente, é possível criar um [acordo](#8-acordos) estrutural que impeça que outros contornos façam algo ou atribuir [elementos de controle exclusivo](#65-elementos-de-controle-exclusivo-como---autoridade-exclusiva-para-controlar) ao próprio contorno.
 
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
