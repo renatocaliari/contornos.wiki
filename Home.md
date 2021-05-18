@@ -1,4 +1,4 @@
-# [Versão: 0.3.14]
+# [Versão: 0.3.15]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -66,7 +66,8 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - Experimentar e aprender continuamente. 
 - Descentralizar decisões. 
   - E quando necessário decidir em mais de uma pessoa, decidir em poucas pessoas que representem os escopos impactados.
-- Disponibilizar e tornar compreensível as informações para todas as pessoas. 
+- Disponibilizar e tornar compreensível as informações para todas as pessoas.
+- Tudo é permitido desde que não seja explicitamente proibido.
 ---
 
 Curiosidade:
@@ -74,6 +75,8 @@ Curiosidade:
 
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
+
+O sistema começa com a máxima de que _“tudo é permitido desde que não seja explicitamente proibido”_ em algum [acordo](#8-acordos) contendo restrição ou definindo [elementos de controle exclusivo](#65-elementos-de-controle-exclusivo-como---autoridade-exclusiva-para-controlar) de algum contorno em vez do inverso de que _“tudo é proibido desde que seja explicitamente permitido”_. 
 
 ## Exemplo de uma estrutura de contornos
 ![exemplo de contornos](https://github.com/renatoac/contornos/blob/main/exemplo%20contornos.png)
@@ -245,8 +248,8 @@ Responsabilidades são acordos de expectativas sobre as principais ações recor
 
 As pessoas têm autoridade para agir e fazer o que for necessário para expressar a razão de existir de um contorno, mesmo que algo não esteja listado nas responsabilidades, sem necessidade de aprovação de outras pessoas de fora de seu contorno, sendo necessário respeitar a estratégia, acordos, processo e elementos de controle exclusivo de outros contornos.
 
-É importante saber que as responsabilidades **não impedem que outros contornos realizem algo descrito nas responsabilidades**.
-Para impedir intencionalmente, é possível criar um [acordo](#8-acordos) estrutural que impeça que outros contornos façam algo ou atribuir [elementos de controle exclusivo](#65-elementos-de-controle-exclusivo-como---autoridade-exclusiva-para-controlar) ao próprio contorno.
+É importante saber que, intencionalmente, as responsabilidades **não impedem que outros contornos realizem algo descrito nas responsabilidades**.
+Para impedir que isso ocorra é necessário criar um [acordo](#8-acordos) estrutural que impeça que outros contornos façam algo ou atribuir [elementos de controle exclusivo](#65-elementos-de-controle-exclusivo-como---autoridade-exclusiva-para-controlar) ao próprio contorno.
 
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
@@ -379,8 +382,6 @@ Porém, a partir daí podem ser necessários novos acordos.
 Crie acordos quando surgirem questões recorrentes que precisem do mesmo tipo de decisão e não tentando prever algo sem evidência ou conhecimento. Acordos são realizados para definir expectativas estruturais ou pessoais a serem cumpridas.
 
 Quanto mais acordos e mais especificidades, a tendência é ter menos flexibilidade, autonomia e espaço para adaptar a estrutura com fluidez e as pessoas florescerem.
-
-Comece com a máxima de que _“tudo é permitido desde que não seja explicitamente proibido”_ em algum acordo contendo restrição ou definindo elementos de controle exclusivo de algum contorno em vez de começar com o inverso de que _“tudo é proibido desde que seja explicitamente permitido”_. 
 
 Um acordo deve ser criado apenas com decisão integrativa entre as participantes do contorno.
 Os acordos só podem restringir ou criar expectativas dentro do seu próprio contorno, e contornos internos, e desde que não viole o controle exclusivo de outros contornos externos.
