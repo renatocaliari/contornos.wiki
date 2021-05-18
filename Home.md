@@ -1,4 +1,4 @@
-# [Versão: 0.3.13]
+# [Versão: 0.3.14]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -40,10 +40,10 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - [6. Atributos dos contornos](#6-atributos-dos-contornos)
   * [6.1 Razão de existir (’Por quê?’)](#61-razão-de-existir-por-quê)
   * [6.2 Responsabilidades (’Como?’)](#62-responsabilidades-como)
-    * [6.2.1 Decisções operacionais](#621-decisões-operacionais))
+    * [6.2.1 Decisões operacionais](#621-decisões-operacionais))
   * [6.3 Estratégia (’Como?’)](#63-estratégia-como)
   * [6.4 Processo (’Como?’)](#64-processo-como)
-  * [6.5 Elementos de controle exclusivo (’Como?’) - Autoridade exclusiva para controlar](#65-elementos-de-controle-exclusivo-como-autoridade-exclusiva-para-controlar)
+  * [6.5 Elementos de controle exclusivo (’Como?’) - Autoridade exclusiva para controlar](#65-elementos-de-controle-exclusivo-como---autoridade-exclusiva-para-controlar)
   * [6.6 Projetos (’O quê?’)](#66-projetos-o-quê)
   * [6.7 Indicadores](#67-indicadores)
   * [6.8 Quem define o quê?](#68-quem-define-o-qu%C3%AA)
@@ -246,7 +246,7 @@ Responsabilidades são acordos de expectativas sobre as principais ações recor
 As pessoas têm autoridade para agir e fazer o que for necessário para expressar a razão de existir de um contorno, mesmo que algo não esteja listado nas responsabilidades, sem necessidade de aprovação de outras pessoas de fora de seu contorno, sendo necessário respeitar a estratégia, acordos, processo e elementos de controle exclusivo de outros contornos.
 
 É importante saber que as responsabilidades **não impedem que outros contornos realizem algo descrito nas responsabilidades**.
-Para impedir intencionalmente, é possível criar um [acordo](#8-acordos) estrutural que impeça que outros contornos façam algo ou atribuir [elementos de controle exclusivo](#65-elementos-de-controle-exclusivo-como-autoridade-exclusiva-para-controlar) ao próprio contorno.
+Para impedir intencionalmente, é possível criar um [acordo](#8-acordos) estrutural que impeça que outros contornos façam algo ou atribuir [elementos de controle exclusivo](65-elementos-de-controle-exclusivo-como---autoridade-exclusiva-para-controlar) ao próprio contorno.
 
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
