@@ -76,7 +76,7 @@ Curiosidade:
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
 
-O sistema começa com a máxima de que _“tudo é permitido desde que não seja explicitamente proibido”_ em algum [acordo](#8-acordos) contendo restrição ou definindo [elementos de controle exclusivo](#65-elementos-de-controle-exclusivo-como---autoridade-exclusiva-para-controlar) de algum contorno em vez do inverso de que _“tudo é proibido desde que seja explicitamente permitido”_. 
+O sistema começa com a máxima de que _“tudo é permitido desde que não seja explicitamente proibido”_ em algum [acordo](#8-acordos) contendo restrição ou definido como [elementos de controle exclusivo](#65-elementos-de-controle-exclusivo-como---autoridade-exclusiva-para-controlar) de algum contorno em vez do inverso comum em muitas organizações de que _“tudo é proibido desde que seja explicitamente permitido”_. 
 
 ## Exemplo de uma estrutura de contornos
 ![exemplo de contornos](https://github.com/renatoac/contornos/blob/main/exemplo%20contornos.png)
