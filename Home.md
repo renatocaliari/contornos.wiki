@@ -131,7 +131,7 @@ Qualquer participante de contornos terão essas **responsabilidades em comum**:
   * resolver, notificar ou encaminhar demanda ou problema operacional sem evolução, respeitando regras e acordos.
   * propôr estratégia do contorno mantendo alinhada com a estratégia e razão de existir do contorno externo.
   * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
-  * mapear processo para a operação do contorno.
+  * mapear processo operacional do contorno.
   * compartilhar indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
   * compartilhar sobre o progresso dos projetos com o contorno externo, na frequência sugerida pelo contorno externo, informando como isso se conecta à estratégia e propósito do contorno externo.
 
@@ -155,7 +155,7 @@ Qualquer participante de contornos terão essas **responsabilidades em comum**:
   * resolver, notificar ou encaminhar demanda ou problema operacional sem evolução, respeitando regras e acordos.
   * propôr estratégia do contorno.
   * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
-  * mapear processo para a operação do contorno.
+  * mapear processo operacional do contorno.
   * compartilhar indicadores com a organização, na frequência definida com participantes do maior contorno.
   * compartilhar sobre o progresso dos projetos com a organização, na frequência definida com participantes do maior contorno.
 
