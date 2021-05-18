@@ -1,4 +1,4 @@
-# [Versão: 0.3.18]
+# [Versão: 0.3.19]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -431,14 +431,15 @@ Uma decisão integrativa, por padrão, é realizada para acordos estruturais.
  
 Caso uma decisão impacte outros contornos é indicado que compartilhe a proposta para reações das pessoas dos contornos impactados, e apenas depois realizar decisão integrativa no contorno que criou a proposta.
 
-# 10. Ações pessoais não previstas em acordos
-É previsto que possam ocorrer ações pessoais fora dos acordos, em caráter excepcional, caso essas precisem ser tomadas o quanto antes pois envolve um grande risco a um contorno, até mesmo a organização como um todo, e não há contorno que cuide dessa questão ou a pessoa do contorno não está disponível ou não há tempo para adaptar algum acordo que tenha uma restrição. 
-Ou seja, essas são ações que estão fora do escopo de algum contorno ou viola temporariamente algum aspecto da estrutura.
+# 10. Ações pessoais
+É previsto que possam ocorrer ações não previstas nas responsabilidades de algum contorno ou violando algum acordo, em caráter excepcional, caso elas precisem ser tomadas o quanto antes pois acarretam em riscos a algum contorno, não dando tempo de tratar um impulsionador estrutural para adaptação de contornos ou acordos.
 
-Essas ações atendem duas necessidades:
+Ou seja, são ações que estão fora do escopo de algum contorno ou viola temporariamente algum aspecto da estrutura.
+
+Essas ações atendem a duas necessidades:
 * resolve um risco pontual.
 * traz luz sobre limitações da estrutura atual.
 
-Alguém que tome uma ação pessoal, ignorando a estrutura, tem as responsabilidades de:
-* revelar essa ação pessoal para as guardiãs dos contornos impactados.
-* sugerir adaptações nos contornos (modificação ou criação) ou em acordos, caso isso resolva a questão quando algo semelhante surgir novamente.
+Alguém que tome uma ação pessoal tem as responsabilidades de:
+* revelar essa ação pessoal para as guardiãs de contornos impactados.
+* sugerir adaptações em contornos (modificação ou criação) ou acordos, caso isso resolva a questão quando algo semelhante surgir novamente.
