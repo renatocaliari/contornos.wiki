@@ -1,4 +1,4 @@
-# [Versão: 0.3.17]
+# [Versão: 0.3.18]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -113,7 +113,7 @@ Necessariamente, todo contorno terá uma guardiã.
 
 Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, e se torna **necessário** que alguma agente seja alocada na função de representante. 
 
-A função de guardiã e representante **não** pode ser exercida pela mesma pessoa.
+As funções de guardiã e representante **não** podem ser exercidas pela mesma pessoa.
 
 Qualquer participante de contornos terão essas **responsabilidades em comum**:
 * perceber e tratar impulsionadores de seu contorno.
@@ -125,7 +125,7 @@ Qualquer participante de contornos terão essas **responsabilidades em comum**:
   * guardar o espaço do contorno e responder pela razão de existir do mesmo.
 
 ### Participação
-  * além de participar como guardiã no contorno em que foi nomeada ela também participa como agente no contorno externo.
+  * toda guardiã de um contorno, também é participante do contorno externo, lidando com impulsionadores operacionais do escopo de seu contorno, além de impulsionadores estruturais e pessoais no contorno como guardiã e no contorno externo.
 
 ### Responsabilidades
   * _todas responsabilidades gerais de participantes de contorno_.
@@ -169,33 +169,34 @@ A guardiã não pode:
 ## 3.2 Representante do contorno
 Todo contorno que possua participantes além da guardiã, deve possuir também uma representante, exceto o contorno amior, a organização em si. A representante é importante para garantir que as pessoas impactadas por decisões do contorno externo, sejam representadas nessas tomadas de decisões.
 
-A representante já deve ser participante do contorno e não pode ser a mesma pessoa que exerce a função de guardiã.
+A representante deve ser agente do contorno e não pode ser a mesma pessoa que exerce a função de guardiã.
 
 ### Razão de existir
-Representar necessidades e perspectivas do contorno atual para o contorno externo.
+  * representar necessidades e perspectivas do contorno atual para o contorno externo.
 
 ### Tempo de mandato para novo processo de nomeação
   * 6 meses
 
 ### Participação
-  * além de ser agente do contorno atual ela se torna participante do contorno externo para tratar impulsionadores estruturais e pessoais, não herdando responsabilidades operacionais do contorno externo e nem tratando impulsionadores operacionais no contorno externo.
+  * além de ser agente do contorno atual ela se torna participante do contorno externo para tratar impulsionadores estruturais e pessoais, não herdando responsabilidades operacionais do contorno externo e nem tratando impulsionadores operacionais do contorno externo.
 
 ### Responsabilidades
   * _todas responsabilidades gerais de participante de contorno_.
   * _todas responsabilidades do próprio contorno_.
-* compartilhar perspectivas do contorno atual para o contorno externo.
-* participar de decisões integrativas do contorno externo, buscando decisões que funcionem bem para o contorno interno.
+  * compartilhar perspectivas do contorno atual para o contorno externo.
+  * participar de decisões integrativas do contorno externo, buscando decisões que funcionem bem para o contorno interno.
 
 ## 3.3 Agente do contorno
 
-Uma agente é participante apenas do contorno em que foi escolhida, diferente de uma guardiã ou representante que participam também do contorno externo.
-
 ### Razão de existir
-- evoluir o contorno em direção à razão de existir.
+  * evoluir o contorno em direção à razão de existir.
+
+### Participação
+  * uma agente é participante apenas do contorno em que foi escolhida.
 
 ### Responsabilidades
-  * _todas responsabilidades gerais participante de contorno_.
-  * _todas responsabilidades do próprio contorno_.
+  * _todas responsabilidades gerais de participante de contorno_.
+  * _todas responsabilidades do próprio contorno_ que não estejam delegadas a contornos internos.
 
 # 4. Alocação de pessoas em contornos
 A alocação de pessoas é diferente dependendo da função exercida no contorno. 
