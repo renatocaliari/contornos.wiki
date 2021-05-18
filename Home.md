@@ -43,7 +43,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
     * [6.2.1 Decisões operacionais](#621-decisões-operacionais)
   * [6.3 Estratégia (’Como?’)](#63-estratégia-como)
   * [6.4 Processo (’Como?’)](#64-processo-como)
-  * [6.5 Elementos de controle exclusivo (’Como?’)(#65-elementos-de-controle-exclusivo-como)
+  * [6.5 Elementos de controle exclusivo (’Como?’)](#65-elementos-de-controle-exclusivo-como)
   * [6.6 Projetos (’O quê?’)](#66-projetos-o-quê)
   * [6.7 Indicadores](#67-indicadores)
   * [6.8 Quem define o quê?](#68-quem-define-o-qu%C3%AA)
