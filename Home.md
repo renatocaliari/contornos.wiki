@@ -129,7 +129,7 @@ Qualquer participante de contornos terão essas **responsabilidades em comum**:
 
 ### Responsabilidades
   * _todas responsabilidades gerais de participantes de contorno_.
-  * _todas responsabilidades do próprio contorno_. que não estejam delegadas a contornos internos.
+  * _todas responsabilidades do próprio contorno_ que não estejam delegadas a contornos internos.
   * trazer informações do contorno externo para todas participantes do seu contorno.
   * notificar ou encaminhar demanda ou problema operacional sem evolução, respeitando regras e acordos.
   * propôr estratégia do contorno mantendo alinhada com a estratégia e razão de existir do contorno externo.
