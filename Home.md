@@ -205,7 +205,7 @@ A alocação de pessoas é diferente dependendo da função exercida no contorno
 ### Guardiã
 Uma guardiã para um **novo** contorno **interno** é nomeada por decisão integrativa por todas participantes do contorno **externo**.
 
-Assim que o novo contorno tiver outras participantes, qualquer uma delas pode pedir a realização de [um processo de nomeação](#44-nomeação-de-uma-pessoa-para-um-contorno) para alocar uma nova guardiã com decisão integrativa. Nesse caso uma adaptação é feita ao processo de nomeação:
+Assim que o novo contorno tiver outras participantes, qualquer uma delas pode pedir a realização do [processo de nomeação](#44-nomeação-de-uma-pessoa-para-um-contorno) para alocar uma nova guardiã com decisão integrativa. Nesse caso uma adaptação é feita ao processo de nomeação:
 - em vez da guardiã propôr um nome ao final do processo, a representante terá essa responsabilidade.
 - além das participantes do contorno atual, participarão também a guardiã e representante do contorno externo.
 
