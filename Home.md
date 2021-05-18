@@ -333,7 +333,7 @@ As participantes de um contorno juntamente com a guardiã e representante do con
 Impulsionadores são tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
 
 Qualquer participante de um contorno tem a responsabilidade de perceber e compartilhar impulsionadores e de gerar ações sobre eles.
-Registre todos impulsionadores, exceto os pessoais, em algum banco de dados compartilhado na organização e [declare a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o) de cada um.
+Registre todos impulsionadores, exceto os pessoais, em algum banco de dados compartilhado e [declare a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o) de cada um.
 
 ## 7.1 Impulsionadores estruturais
 Impulsionadores estruturais são aqueles que podem resultar em possíveis [acordos estruturais](#71-acordos-estruturais) ou adaptação de acordos estruturais já existentes.
@@ -353,14 +353,14 @@ Caso seja, ela registrará na lista de projetos do contorno para atender essa ne
 Caso ela tenha alguma objeção com o pedido, ela deve ser tratar com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
 
 - Pergunte à pessoa: O que você precisa?
-- Pergunte a si mesma: Isto está dentro de algum contorno que faço parte ー razão de existir, responsabilidades ou controle exclusivo? Qual?
-Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente qual contorno tem esse escopo?
+- Pergunte a si mesma: Isto está dentro de algum contorno que faço parte ー razão de existir, responsabilidades ou elementos de controle exclusivo? Qual? 
+
+Caso esteja, ela deve registrar o projeto ou tarefa em algum banco de dados compartilhado. 
+Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente qual contorno tem esse escopo? A pessoa que fez o pedido deve levá-lo ao contorno responsável.
 
 A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, levando em conta a estratégia de seu contorno, não tendo o dever de priorizar por vontade ou critério de uma pessoa externa. Ao mesmo tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
 
 A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim uma projeção quando perguntada, pois a priorização dos projetos e tarefas é dinâmica, conforme necessidade contextual. Uma exceção é possível, caso se crie algum acordo estrutural que defina um processo diferente.
-
-Veja as responsabilidades da guardiã sobre projeções e compartilhamento de progresso, no tópico mais acima.
 
 ## 7.3 Impulsionadores pessoais
 São todas questões pessoais entre as pessoas. É indicado que as pessoas tratem diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
