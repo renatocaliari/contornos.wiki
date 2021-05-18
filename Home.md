@@ -291,8 +291,6 @@ Entender as demandas e etapas auxiliará saber que tipo de outros contornos inte
 
 O processo deve ser feito na perspectiva da demanda e do valor entregue - quem pede, precisa ou receberá o resultado do trabalho - , com a intenção de minimizar ambiguidade e desperdício, alinhar expectativas, minimizar fatiga por decisões e manter o nível de qualidade, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_), identificando como os contornos interagem e quais são responsáveis pelas etapas e ações.
 
-Isso pode ser feito de forma escrita ou em diagrama.
-
 Uma regra simples é capturar todas as etapas necessárias em um fluxo mas não ir a um nível de prever pequenas tarefas. Comece com a pergunta: qual a primeira coisa que é feito ou precisa ser feita quando uma demanda chega? E depois, pergunta: qual a próxima coisa? Continue com essa pergunta até responder a pergunta: o que precisa ser concluído para entregar o resultado?
 
 A proposta de processo é de responsabilidade da guardiã, porém é necessário decisão integrativa.
