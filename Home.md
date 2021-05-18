@@ -1,4 +1,4 @@
-# [Versão: 0.3.19]
+# [Versão: 0.3.20]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -45,12 +45,12 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
   * [6.4 Processo (’Como?’)](#64-processo-como)
   * [6.5 Elementos de controle exclusivo (’Como?’)](#65-elementos-de-controle-exclusivo-como)
   * [6.6 Projetos (’O quê?’)](#66-projetos-o-quê)
+    * [6.6.1 Pedido por projetos ou tarefas](#661-pedido-por-projetos-ou-tarefas)
   * [6.7 Indicadores](#67-indicadores)
   * [6.8 Quem define o quê?](#68-quem-define-o-qu%C3%AA)
-- [7. Impulsionadores](#8-impulsionadores)
+- [7. Impulsionadores](#7-impulsionadores)
   * [7.1 Impulsionadores estruturais](#71-impulsionadores-estruturais)
   * [7.2 Impulsionadores operacionais](#72-impulsionadores-operacionais)
-    * [7.2.1 Pedido operacional: projetos ou tarefas](#721-pedido-operacional-projetos-ou-tarefas)
   * [7.3 Impulsionadores pessoais](#73-impulsionadores-pessoais)
 - [8. Acordos](#8-acordos)
   * [8.1 Acordos estruturais](#81-acordos-estruturais)
@@ -116,7 +116,7 @@ Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, 
 As funções de guardiã e representante **não** podem ser exercidas pela mesma pessoa.
 
 Qualquer participante de contornos terão essas **responsabilidades em comum**:
-* perceber e tratar impulsionadores de seu contorno.
+* perceber e tratar [impulsionadores](#7-impulsionadores) de seu contorno.
 * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
 
 ## 3.1 Guardiã do contorno
@@ -125,7 +125,7 @@ Qualquer participante de contornos terão essas **responsabilidades em comum**:
   * guardar o espaço do contorno e responder pela razão de existir do mesmo.
 
 ### Participação
-  * toda guardiã de um contorno, também é participante do contorno externo, lidando com impulsionadores operacionais do escopo de seu contorno, além de impulsionadores estruturais e pessoais no contorno como guardiã e no contorno externo.
+  * toda guardiã de um contorno, também é participante do contorno externo, lidando com [impulsionadores operacionais](#72-impulsionadores-operacionais) do escopo de seu contorno, além de [impulsionadores estruturais](#71-impulsionadores-estruturais) e [pessoais](#73-impulsionadores-pessoais) no contorno como guardiã e no contorno externo.
 
 ### Responsabilidades
   * _todas responsabilidades gerais de participantes de contorno_.
@@ -178,7 +178,7 @@ A representante deve ser agente do contorno e não pode ser a mesma pessoa que e
   * 6 meses
 
 ### Participação
-  * além de ser agente do contorno atual ela se torna participante do contorno externo para tratar impulsionadores estruturais e pessoais, não herdando responsabilidades operacionais do contorno externo e nem tratando impulsionadores operacionais do contorno externo.
+  * além de ser agente do contorno atual ela se torna participante do contorno externo para tratar [impulsionadores estruturais](#71-impulsionadores-estruturais) e [pessoais](#73-impulsionadores-pessoais), não herdando responsabilidades operacionais do contorno externo e nem tratando impulsionadores operacionais do contorno externo.
 
 ### Responsabilidades
   * _todas responsabilidades gerais de participante de contorno_.
@@ -313,6 +313,27 @@ Os projetos têm frequência de compartilhamento sobre atualização definida pe
 
 Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーestratégia + responsabilidades + controle exclusivo ー que se conecta com o “por quê” ー razão de existir.
 
+### 6.6.1 Pedido por projetos ou tarefas
+Qualquer pessoa da organização pode criar um [impulsionador operacional](#72-impulsionadores-operacionais) para pedir por projetos ou tarefas para a guardiã do contorno responsável por determinado escopo.
+
+Não é necessário perguntar se a pessoa quer, tem tempo ou acha importante, e nem se preocupar se está incomodando ao fazer um pedido. O contorno já prevê essas responsabilidades, então a pessoa que está como guardiã está ali para servir. Ela não está fazendo um favor, mas apenas o trabalho combinado.
+
+A guardiã do contorno que receber o pedido buscará entender melhor a necessidade e se isso é do escopo do seu contorno.
+
+- Pergunte à pessoa que fez o pedido: O que você precisa?
+- Pergunte à si mesma: Isto está dentro de algum contorno que faço parte ー razão de existir, responsabilidades ou elementos de controle exclusivo? Qual? 
+
+Caso esteja, ela registrará o projeto ou tarefa em um banco de dados compartilhado. 
+
+Caso ela tenha alguma objeção com o pedido, ela deve tratar com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
+
+Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente qual contorno tem esse escopo? A pessoa que fez o pedido deve levá-lo ao contorno responsável.
+
+A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, levando em conta a estratégia de seu contorno, não tendo o dever de priorizar por vontade ou critério de uma pessoa externa. Ao mesmo tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
+
+A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim, caso perguntada, apenas uma projeção, pois a priorização dos projetos e tarefas é dinâmica, conforme o contexto. Uma exceção pode existir caso se crie algum acordo estrutural que defina um processo diferente.
+
+
 ## 6.7 Indicadores
 Cada contorno possui indicadores, que podem ser compartilhados por mais de um contorno.
 
@@ -352,28 +373,9 @@ Devem ser tratadas dentro do contorno que possui razão de existir e responsabil
 Qualquer participante de um contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
  
 ## 7.2 Impulsionadores operacionais
-Impulsionadores operacionais são todos aqueles relacionados a possíveis ações - projetos ou tarefas - dentro do escopo de um contorno.
+Impulsionadores operacionais são todos aqueles relacionados a possíveis [projetos ou tarefas](#66-projetos-o-quê) dentro do escopo de um contorno.
+
 Um impulsionador operacional é puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador.
-
-### 7.2.1 Pedido operacional: projetos ou tarefas
-Qualquer pessoa da organização pode criar um impulsionador operacional para pedir por projetos ou tarefas para a guardiã do contorno responsável por determinado escopo. 
-
-Não é necessário perguntar se a pessoa quer, tem tempo ou acha importante, e nem se preocupar se está incomodando ao fazer um pedido. O contorno já prevê essas responsabilidades, então a pessoa que está como guardiã está ali para servir. Ela não está fazendo um favor, mas apenas o trabalho combinado.
-
-A guardiã do contorno que receber o pedido buscará entender melhor a necessidade e se isso é do escopo do seu contorno.
-
-- Pergunte à pessoa que fez o pedido: O que você precisa?
-- Pergunte à si mesma: Isto está dentro de algum contorno que faço parte ー razão de existir, responsabilidades ou elementos de controle exclusivo? Qual? 
-
-Caso esteja, ela registrará o projeto ou tarefa em um banco de dados compartilhado. 
-
-Caso ela tenha alguma objeção com o pedido, ela deve tratar com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
-
-Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente qual contorno tem esse escopo? A pessoa que fez o pedido deve levá-lo ao contorno responsável.
-
-A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, levando em conta a estratégia de seu contorno, não tendo o dever de priorizar por vontade ou critério de uma pessoa externa. Ao mesmo tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
-
-A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim, caso perguntada, apenas uma projeção, pois a priorização dos projetos e tarefas é dinâmica, conforme o contexto. Uma exceção pode existir caso se crie algum acordo estrutural que defina um processo diferente.
 
 ## 7.3 Impulsionadores pessoais
 São todas questões pessoais entre as pessoas. É indicado que as pessoas tratem diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
