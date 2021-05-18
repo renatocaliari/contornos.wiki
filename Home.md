@@ -361,10 +361,14 @@ As participantes de um contorno juntamente com a guardiã e representante do con
 * Frequência de avaliação da guardiã do contorno.
 
 # 7. Impulsionadores
-Impulsionadores são tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
+Impulsionadores é tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
 
 Qualquer participante de um contorno tem a responsabilidade de perceber e tratar impulsionadores relativos ao seu contorno.
-Registre todos impulsionadores, exceto os pessoais, em algum banco de dados compartilhado e [declare a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o) de cada um.
+Registre os impulsionadores em algum banco de dados compartilhado e [declare a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o) de cada um para processamento.
+
+Exemplos:
+- Imagine que há uma reunião recorrente acordada que não parece fazer mais sentido para o contorno. Crie um impulsionador estrutural para tratar isso e quem sabe criar uma proposta para modificar a reunião ou eliminá-la.
+- Imagine que alguém precisa fazer uma integração entre dois sistemas da empresa. Se há algum contorno que cuida de integrações ou tecnologia da empresa, crie um impulsionador operacional para esse contorno pedindo um projeto para isso. Se não há algum contorno que cuida disso, você pode criar um impulsionador estrutural propondo a criação de um.
 
 ## 7.1 Impulsionadores estruturais
 Impulsionadores estruturais são aqueles que podem resultar em possíveis [acordos estruturais](#71-acordos-estruturais) ou adaptação de acordos estruturais já existentes.
