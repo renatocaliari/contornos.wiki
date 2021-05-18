@@ -277,7 +277,7 @@ Se uma decisão operacional de um contorno...
 ## 6.3 Estratégia (’Como?’)
 A estratégia é uma declaração explícita de **limites de segurança** que facilitem tomadas de decisões, priorizações e experimentos relacionados à razão de existir de um contorno. Nela é possível conter [regras simples, renúncias ou práticas recorrentes](https://github.com/renatoac/contornos/wiki/Dicas,-Perguntas-&-Respostas#refer%C3%AAncias-sobre-estrat%C3%A9gias).
 
-A estratégia é proposta pela guardiã do contorno, **alinhada com a estratégia do contorno externo** e definida em decisão integrativa com a representante do contorno, caso exista.
+A estratégia é proposta pela guardiã do contorno, **alinhada com a estratégia do contorno externo** e definida em decisão integrativa no próprio contorno.
 
 Quando uma estratégia é alterada, é necessário rever os indicadores para que além de trazer informação relacionada à razão de existir do contorno, também possa contemplar a nova estratégia. 
 
@@ -416,7 +416,7 @@ Crie e adapte novos acordos estruturais quando for necessário, conforme impulsi
 Acordos pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
 # 9. Decisão integrativa
-Decisão integrativa é um tipo de decisão **em consentimento** envolvendo todas as participantes de uma decisão. Quando não especificado, uma decisão integrativa envolve todas participantes de um contorno.
+Decisão integrativa é um tipo de decisão **em consentimento** envolvendo todas as participantes de uma decisão. Quando não especificado, por padrão, uma decisão integrativa envolve todas participantes de um contorno.
 
 Consentimento não é questão de preferência pessoal e sim de saber se há objeções: algo que coloque em risco os atributos do contorno ou contornos externos (razão de existir, responsabilidades, controle exclusivo)?
 
