@@ -170,7 +170,6 @@ A guardiã não pode:
 Todo contorno que possua participantes além da guardiã, deve possuir também uma representante, exceto o contorno amior, a organização em si. A representante é importante para garantir que as pessoas impactadas por decisões do contorno externo, sejam representadas nessas tomadas de decisões.
 
 A representante já deve ser participante do contorno e não pode ser a mesma pessoa que exerce a função de guardiã.
-Além de ser participante do contorno em que foi nomeada, a representante também se torna participante do contorno externo.
 
 ### Razão de existir
 Representar necessidades e perspectivas do contorno atual para o contorno externo.
@@ -179,7 +178,7 @@ Representar necessidades e perspectivas do contorno atual para o contorno extern
   * 6 meses
 
 ### Participação
-  * além de ser agente do contorno atual ela se representante do contorno atual no contorno externo, não herdando responsabilidades operacionais do contorno externo.
+  * além de ser agente do contorno atual ela se torna participante do contorno externo para tratar impulsionadores estruturais e pessoais, não herdando responsabilidades operacionais do contorno externo e nem tratando impulsionadores operacionais no contorno externo.
 
 ### Responsabilidades
   * _todas responsabilidades gerais de participante de contorno_.
