@@ -40,7 +40,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
 - [6. Atributos dos contornos](#6-atributos-dos-contornos)
   * [6.1 Razão de existir (’Por quê?’)](#61-razão-de-existir-por-quê)
   * [6.2 Responsabilidades (’Como?’)](#62-responsabilidades-como)
-    * [6.2.1 Decisões operacionais](#621-decisões-operacionais))
+    * [6.2.1 Decisões operacionais](#621-decisões-operacionais)
   * [6.3 Estratégia (’Como?’)](#63-estratégia-como)
   * [6.4 Processo (’Como?’)](#64-processo-como)
   * [6.5 Elementos de controle exclusivo (’Como?’) - Autoridade exclusiva para controlar](#65-elementos-de-controle-exclusivo-como---autoridade-exclusiva-para-controlar)
@@ -252,7 +252,7 @@ As responsabilidades de um contorno são decididas pelo contorno externo atravé
 
 [Veja dicas aqui de como definir responsabilidades](https://github.com/renatoac/contornos/wiki/Dicas#defini%C3%A7%C3%A3o-de-responsabilidades).
 
-### 6.2.1 Decisões operacioanais
+### 6.2.1 Decisões operacionais
 
 Decisões relacionadas às responsabilidades de um contorno são interpretadas como decisões operacionais.
 
