@@ -3,7 +3,7 @@ Ela tabela não traz informações contextuais para quem não conhece tais tecno
 
 ---
 
-|  [elementos previstos no núcleo da tecnologia] | [Contornos](https://github.com/renatoac/contornos/wiki) | [Organizações Orgânicas (O2)](https://o2.targetteal.com/) | [Sociocracia](https://www.sociocracyforall.org/) | [Sociocracia 3.0](https://sociocracy30.org/) | [Holacracia](https://www.holacracy.org/) |
+|  previsto no núcleo da tecnologia | [Contornos](https://github.com/renatoac/contornos/wiki) | [Organizações Orgânicas (O2)](https://o2.targetteal.com/) | [Sociocracia](https://www.sociocracyforall.org/) | [Sociocracia 3.0](https://sociocracy30.org/) | [Holacracia](https://www.holacracy.org/) |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | delimitação de escopo  | [contornos](https://github.com/renatoac/contornos/wiki#2-contornos) | círculos e papéis operacionais  | círculos e papéis operacionais  | círculos e papéis operacionais | círculos e papéis operacionais |
 | [funções em contorno](https://github.com/renatoac/contornos/wiki#3-fun%C3%A7%C3%B5es-em-contorno) (ou, _papéis de círculo_ nas outras tecnologias) | [guardiã, representante e agente](https://github.com/renatoac/contornos/wiki#3-fun%C3%A7%C3%B5es-em-contorno)  | elo externo, elo interno, facilitadora e secretária  | elo externo, elo interno, facilitadora e secretária  | elos | elo externo, elo interno, facilitadora e secretária  |
