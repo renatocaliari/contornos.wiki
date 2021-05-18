@@ -244,7 +244,7 @@ A razão de existir informa o motivo de um contorno existir. Ela é decidida pel
 Os contornos são alinhados e aninhados pela razão de existir.
 
 ## 6.2 Responsabilidades (’Como?’)
-Responsabilidades são acordos de expectativas sobre as principais ações recorrentes que as pessoas de um contorno cuidarão. Elas deixam explícitas quaisquer coisas que não são facilmente deduzidas ao ler a razão de existir.
+[Responsabilidades](https://github.com/renatoac/contornos/wiki/Dicas#defini%C3%A7%C3%A3o-de-responsabilidades) são acordos de expectativas sobre as principais ações recorrentes que as pessoas de um contorno cuidarão. Elas deixam explícitas quaisquer coisas que não são facilmente deduzidas ao ler a razão de existir.
 
 As pessoas têm autoridade para agir e fazer o que for necessário para expressar a razão de existir de um contorno, mesmo que algo não esteja listado nas responsabilidades, sem necessidade de aprovação de outras pessoas de fora de seu contorno, sendo necessário respeitar a estratégia, acordos, processo e elementos de controle exclusivo de outros contornos.
 
@@ -252,8 +252,6 @@ As pessoas têm autoridade para agir e fazer o que for necessário para expressa
 Para impedir que isso ocorra é necessário criar um [acordo](#8-acordos) estrutural que impeça que outros contornos façam algo ou atribuir [elementos de controle exclusivo](#65-elementos-de-controle-exclusivo-como---autoridade-exclusiva-para-controlar) ao próprio contorno.
 
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
-
-[Veja dicas aqui de como definir responsabilidades](https://github.com/renatoac/contornos/wiki/Dicas#defini%C3%A7%C3%A3o-de-responsabilidades).
 
 ### 6.2.1 Decisões operacionais
 
