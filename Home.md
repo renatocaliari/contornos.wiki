@@ -346,21 +346,24 @@ Impulsionadores operacionais são todos aqueles relacionados a possíveis açõe
 Um impulsionador operacional é puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador.
 
 ### 7.2.1 Pedido operacional: projetos ou tarefas
-Qualquer pessoa da organização pode criar um impulsionador operacional para pedir por projetos ou tarefas para a guardiã que está em um contorno responsável por aquele escopo. 
+Qualquer pessoa da organização pode criar um impulsionador operacional para pedir por projetos ou tarefas para a guardiã do contorno responsável por determinado escopo. 
+
+Não é necessário perguntar se a pessoa quer, tem tempo ou acha importante, e nem se preocupar se está incomodando ao fazer um pedido. O contorno já prevê essas responsabilidades, então a pessoa que está como guardiã está ali para servir. Ela não está fazendo um favor, mas apenas o trabalho combinado.
 
 A guardiã do contorno que receber o pedido buscará entender melhor a necessidade e se isso é do escopo do seu contorno.
-Caso seja, ela registrará na lista de projetos do contorno para atender essa necessidade. 
-Caso ela tenha alguma objeção com o pedido, ela deve ser tratar com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
 
-- Pergunte à pessoa: O que você precisa?
-- Pergunte a si mesma: Isto está dentro de algum contorno que faço parte ー razão de existir, responsabilidades ou elementos de controle exclusivo? Qual? 
+- Pergunte à pessoa que fez o pedido: O que você precisa?
+- Pergunte à si mesma: Isto está dentro de algum contorno que faço parte ー razão de existir, responsabilidades ou elementos de controle exclusivo? Qual? 
 
-Caso esteja, ela deve registrar o projeto ou tarefa em algum banco de dados compartilhado. 
+Caso esteja, ela registrará o projeto ou tarefa em um banco de dados compartilhado. 
+
+Caso ela tenha alguma objeção com o pedido, ela deve tratar com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
+
 Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente qual contorno tem esse escopo? A pessoa que fez o pedido deve levá-lo ao contorno responsável.
 
 A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, levando em conta a estratégia de seu contorno, não tendo o dever de priorizar por vontade ou critério de uma pessoa externa. Ao mesmo tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
 
-A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim uma projeção quando perguntada, pois a priorização dos projetos e tarefas é dinâmica, conforme necessidade contextual. Uma exceção é possível, caso se crie algum acordo estrutural que defina um processo diferente.
+A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim, caso perguntada, apenas uma projeção, pois a priorização dos projetos e tarefas é dinâmica, conforme o contexto. Uma exceção pode existir caso se crie algum acordo estrutural que defina um processo diferente.
 
 ## 7.3 Impulsionadores pessoais
 São todas questões pessoais entre as pessoas. É indicado que as pessoas tratem diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
