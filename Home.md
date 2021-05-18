@@ -43,7 +43,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
     * [6.2.1 Decisões operacionais](#621-decisões-operacionais)
   * [6.3 Estratégia (’Como?’)](#63-estratégia-como)
   * [6.4 Processo (’Como?’)](#64-processo-como)
-  * [6.5 Elementos de controle exclusivo (’Como?’) - Autoridade exclusiva para controlar](#65-elementos-de-controle-exclusivo-como---autoridade-exclusiva-para-controlar)
+  * [6.5 Elementos de controle exclusivo (’Como?’)(#65-elementos-de-controle-exclusivo-como)
   * [6.6 Projetos (’O quê?’)](#66-projetos-o-quê)
   * [6.7 Indicadores](#67-indicadores)
   * [6.8 Quem define o quê?](#68-quem-define-o-qu%C3%AA)
@@ -76,7 +76,7 @@ Curiosidade:
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
 
-O sistema começa com a máxima de que _“tudo é permitido desde que não seja explicitamente proibido”_ em algum [acordo](#8-acordos) contendo restrição ou definido como [elementos de controle exclusivo](#65-elementos-de-controle-exclusivo-como---autoridade-exclusiva-para-controlar) de algum contorno em vez do inverso comum em muitas organizações de que _“tudo é proibido desde que seja explicitamente permitido”_. 
+O sistema começa com a máxima de que _“tudo é permitido desde que não seja explicitamente proibido”_ em algum [acordo](#8-acordos) contendo restrição ou definido como [elementos de controle exclusivo](#65-elementos-de-controle-exclusivo-como) de algum contorno em vez do inverso comum em muitas organizações de que _“tudo é proibido desde que seja explicitamente permitido”_. 
 
 ## Exemplo de uma estrutura de contornos
 ![exemplo de contornos](https://github.com/renatoac/contornos/blob/main/exemplo%20contornos.png)
@@ -259,7 +259,7 @@ Os contornos são alinhados e aninhados pela razão de existir.
 As pessoas têm autoridade para agir e fazer o que for necessário para expressar a razão de existir de um contorno, mesmo que algo não esteja listado nas responsabilidades, sem necessidade de aprovação de outras pessoas de fora de seu contorno, sendo necessário respeitar a estratégia, acordos, processo e elementos de controle exclusivo de outros contornos.
 
 É importante saber que, intencionalmente, as responsabilidades **não impedem que outros contornos realizem algo descrito nas responsabilidades**.
-Para impedir que isso ocorra é necessário criar um [acordo](#8-acordos) estrutural que impeça que outros contornos façam algo ou atribuir [elementos de controle exclusivo](#65-elementos-de-controle-exclusivo-como---autoridade-exclusiva-para-controlar) ao próprio contorno.
+Para impedir que isso ocorra é necessário criar um [acordo](#8-acordos) estrutural que impeça que outros contornos façam algo ou atribuir [elementos de controle exclusivo](#65-elementos-de-controle-exclusivo-como) ao próprio contorno.
 
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
@@ -295,7 +295,7 @@ Uma regra simples é capturar todas as etapas necessárias em um fluxo mas não 
 
 A proposta de processo é de responsabilidade da guardiã, porém é necessário decisão integrativa.
 
-## 6.5 Elementos de controle exclusivo (’Como?’) - Autoridade exclusiva para controlar
+## 6.5 Elementos de controle exclusivo (’Como?’)
 Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as participantes do contorno que detém o controle exclusivo.
 
 Os contornos internos herdam os elementos de controle exclusivo do contorno externo.
