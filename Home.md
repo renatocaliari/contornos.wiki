@@ -1,4 +1,4 @@
-# [Versão: 0.3.15]
+# [Versão: 0.3.16]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -107,10 +107,13 @@ A qualquer momento que alguém perceber que um contorno precisa ser adaptado, se
 Para remoção de um contorno, é necessário decisão integrativa pelo contorno externo. Para adaptação do contorno, é necessário identificar qual é o atributo e quem tem autoridade para adaptá-lo.
 
 # 3. Participação em contornos
-A participação em contornos acontece por meio de alocação de pessoas em uma das três funções básicas: guardiã, representante ou agente.
+A participação em contornos acontece por meio de alocação de pessoas em uma das três funções básicas de contornos: guardiã, representante ou agente.
+
 Necessariamente, todo contorno terá uma guardiã.
 
-Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, e se torna **necessário** que alguma agente seja alocada na função de representante. A função de guardiã e representante **não** pode ser exercida pela mesma pessoa.
+Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, e se torna **necessário** que alguma agente seja alocada na função de representante. 
+
+A função de guardiã e representante **não** pode ser exercida pela mesma pessoa.
 
 Qualquer participante de contornos terão essas **responsabilidades em comum**:
 * perceber e tratar impulsionadores de seu contorno.
@@ -122,24 +125,28 @@ Qualquer participante de contornos terão essas **responsabilidades em comum**:
   * guardar o espaço do contorno e responder pela razão de existir do mesmo.
 
 ### Participação
-  * Uma guardiã é participante do contorno em que foi nomeada e também do contorno externo.
+  * além de participar como guardiã no contorno em que foi nomeada ela também se torna agente do contorno externo.
 
 ### Responsabilidades
-  * _todas responsabilidades de qualquer participante de contorno_.
-  * _todas responsabilidades do próprio contorno_.
+  * _todas responsabilidades gerais de participantes de contorno_.
+  * _todas responsabilidades do próprio contorno_. que não estejam delegadas a contornos internos.
   * trazer informações do contorno externo para todas participantes do seu contorno.
-  * resolver, notificar ou encaminhar demanda ou problema operacional sem evolução, respeitando regras e acordos.
+  * notificar ou encaminhar demanda ou problema operacional sem evolução, respeitando regras e acordos.
   * propôr estratégia do contorno mantendo alinhada com a estratégia e razão de existir do contorno externo.
   * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
   * mapear processo operacional do contorno.
   * compartilhar indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
   * compartilhar sobre o progresso dos projetos com o contorno externo, na frequência sugerida pelo contorno externo, informando como isso se conecta à estratégia e propósito do contorno externo.
 
-### Não tem autoridade para
-  * adaptar razão de existir e responsabilidades do contorno em que está como guardiã. Esses atributos são decididos de forma integrativa pelo contorno externo, no qual a guardiã e a representante também fazem parte.
+### É possível
+É possível remover responsabilidades da guardiã de um contorno desde que sejam delegadas a outros contornos internos por decisão integrativa.
+
+### Não pode
+A guardiã não pode:
+  * adicionar responsabilidades. Para isso crie um contorno interno que lide com as responsabilidades desejadas.
   * contratatar novas pessoas para a organização ou demitir pessoas. 
     * para resolver ambos os casos pode existir um contorno especial para isso. Veja mais sobre ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
-  * microgerenciar ou violar controle exclusivo de outro contorno, inclusive contornos internos.
+  * microgerenciar ou violar acordos ou elemetos de controle exclusivo de outro contorno, inclusive contornos internos.
   * exigir relatório detalhado exclusivo de alguém sobre tarefas.
     * se a intenção de alguma pessoa, incluindo quem está na função de guardiã, é ter atualizações, informações específicas ou projeções de algo sob demanda, ela pode perguntar essas questões a qualquer pessoa diretamente.
     * se o contorno desejar, é possível criar um acordo estrutural sobre rituais de compartilhamento em grupo, seja em reuniões ou através de alguma ferramenta, determinando a frequência para ser realizado.
@@ -150,9 +157,9 @@ Qualquer participante de contornos terão essas **responsabilidades em comum**:
 ----
 
 ### Responsabilidades da guardiã do maior contorno, a organização em si
-  * _todas responsabilidades de qualquer participante de contorno_.
-  * _todas responsabilidades do próprio contorno_.
-  * resolver, notificar ou encaminhar demanda ou problema operacional sem evolução, respeitando regras e acordos.
+  * _todas responsabilidades gerais de participantes de contorno_.
+  * _todas responsabilidades do próprio contorno_. que não estejam delegadas a contornos internos.
+  * notificar ou encaminhar demanda ou problema operacional sem evolução, respeitando regras e acordos.
   * propôr estratégia do contorno.
   * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
   * mapear processo operacional do contorno.
@@ -171,8 +178,11 @@ Representar necessidades e perspectivas do contorno atual para o contorno extern
 ### Tempo de mandato para novo processo de nomeação
   * 6 meses
 
+### Participação
+  * além de ser agente do contorno atual ela se representante do contorno atual no contorno externo, não herdando responsabilidades operacionais do contorno externo.
+
 ### Responsabilidades
-  * _todas responsabilidades de qualquer participante de contorno_.
+  * _todas responsabilidades gerais de participante de contorno_.
   * _todas responsabilidades do próprio contorno_.
 * compartilhar perspectivas do contorno atual para o contorno externo.
 * participar de decisões integrativas do contorno externo, buscando decisões que funcionem bem para o contorno interno.
@@ -185,7 +195,7 @@ Uma agente é participante apenas do contorno em que foi escolhida, diferente de
 - evoluir o contorno em direção à razão de existir.
 
 ### Responsabilidades
-  * _todas responsabilidades de qualquer participante de contorno_.
+  * _todas responsabilidades gerais participante de contorno_.
   * _todas responsabilidades do próprio contorno_.
 
 # 4. Alocação de pessoas em contornos
