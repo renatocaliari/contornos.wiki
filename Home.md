@@ -131,7 +131,7 @@ Qualquer participante de contornos terão essas **responsabilidades em comum**:
   * _todas responsabilidades gerais de participantes de contorno_.
   * _todas responsabilidades do próprio contorno_ que não estejam delegadas a contornos internos.
   * trazer informações do contorno externo para todas participantes do seu contorno.
-  * notificar ou encaminhar demanda ou problema operacional sem evolução, respeitando regras e acordos.
+  * notificar ou encaminhar demanda ou problema operacional sem evolução.
   * propôr estratégia do contorno mantendo alinhada com a estratégia e razão de existir do contorno externo.
   * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
   * mapear processo operacional do contorno.
@@ -159,7 +159,7 @@ A guardiã não pode:
 ### Responsabilidades da guardiã do maior contorno, a organização em si
   * _todas responsabilidades gerais de participantes de contorno_.
   * _todas responsabilidades do próprio contorno_. que não estejam delegadas a contornos internos.
-  * notificar ou encaminhar demanda ou problema operacional sem evolução, respeitando regras e acordos.
+  * notificar ou encaminhar demanda ou problema operacional sem evolução.
   * propôr estratégia do contorno.
   * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
   * mapear processo operacional do contorno.
