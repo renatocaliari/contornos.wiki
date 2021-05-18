@@ -43,7 +43,7 @@ Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizan
     * [6.2.1 Decisções operacionais](#621-decisões-operacionais))
   * [6.3 Estratégia (’Como?’)](#63-estratégia-como)
   * [6.4 Processo (’Como?’)](#64-processo-como)
-  * [6.5 Elementos de controle exclusivo (’Como?’)](#65-elementos-de-controle-exclusivo-como)
+  * [6.5 Elementos de controle exclusivo (’Como?’) - Autoridade exclusiva para controlar](#65-elementos-de-controle-exclusivo-como-autoridade-exclusiva-para-controlar)
   * [6.6 Projetos (’O quê?’)](#66-projetos-o-quê)
   * [6.7 Indicadores](#67-indicadores)
   * [6.8 Quem define o quê?](#68-quem-define-o-qu%C3%AA)
@@ -110,7 +110,7 @@ Necessariamente, todo contorno terá uma guardiã.
 Caso sejam alocadas mais pessoas nesses mesmo contorno, elas se tornam agentes, e se torna **necessário** que alguma agente seja alocada na função de representante. A função de guardiã e representante **não** pode ser exercida pela mesma pessoa.
 
 Qualquer participante de contornos terão essas **responsabilidades em comum**:
-* perceber e compartilhar impulsionadores e gerar ações sobre eles.
+* perceber e tratar impulsionadores de seu contorno.
 * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
 
 ## 3.1 Guardiã do contorno
@@ -125,7 +125,6 @@ Qualquer participante de contornos terão essas **responsabilidades em comum**:
   * _todas responsabilidades de qualquer participante de contorno_.
   * _todas responsabilidades do próprio contorno_.
   * trazer informações do contorno externo para todas participantes do seu contorno.
-  * perceber e compartilhar impulsionadores com participantes do contorno e gerar ações sobre eles.
   * resolver, notificar ou encaminhar demanda ou problema operacional sem evolução, respeitando regras e acordos.
   * propôr estratégia do contorno mantendo alinhada com a estratégia e razão de existir do contorno externo.
   * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
@@ -150,7 +149,6 @@ Qualquer participante de contornos terão essas **responsabilidades em comum**:
 ### Responsabilidades da guardiã do maior contorno, a organização em si
   * _todas responsabilidades de qualquer participante de contorno_.
   * _todas responsabilidades do próprio contorno_.
-  * perceber e compartilhar impulsionadores com participantes do contorno e gerar ações sobre eles.
   * resolver, notificar ou encaminhar demanda ou problema operacional sem evolução, respeitando regras e acordos.
   * propôr estratégia do contorno.
   * propôr pessoas para apoiar o contorno, seja como agentes ou criação de novos contornos internos.
@@ -243,15 +241,18 @@ A razão de existir informa o motivo de um contorno existir. Ela é decidida pel
 Os contornos são alinhados e aninhados pela razão de existir.
 
 ## 6.2 Responsabilidades (’Como?’)
-Responsabilidades são as principais ações recorrentes que as pessoas do contorno precisam cuidar e realizar. Elas deixam explícitas quaisquer coisas que não são facilmente deduzidas ao ler a razão de existir.  
+Responsabilidades são acordos de expectativas sobre as principais ações recorrentes que as pessoas de um contorno cuidarão. Elas deixam explícitas quaisquer coisas que não são facilmente deduzidas ao ler a razão de existir.
 
-As pessoas têm **autoridade para agir** e fazer o que for necessário para expressar a razão de existir de um contorno, mesmo que algo não esteja listado nas responsabilidades, sem necessidade de aprovação de outras pessoas de fora de seu contorno, sendo necessário respeitar a estratégia, acordos, processo e controle exclusivo de outros contornos.
+As pessoas têm autoridade para agir e fazer o que for necessário para expressar a razão de existir de um contorno, mesmo que algo não esteja listado nas responsabilidades, sem necessidade de aprovação de outras pessoas de fora de seu contorno, sendo necessário respeitar a estratégia, acordos, processo e elementos de controle exclusivo de outros contornos.
+
+É importante saber que as responsabilidades **não impedem que outros contornos realizem algo descrito nas responsabilidades**.
+Para impedir intencionalmente, é possível criar um [acordo](#8-acordos) estrutural que impeça que outros contornos façam algo ou atribuir [elementos de controle exclusivo](#65-elementos-de-controle-exclusivo-como-autoridade-exclusiva-para-controlar) ao próprio contorno.
 
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
 [Veja dicas aqui de como definir responsabilidades](https://github.com/renatoac/contornos/wiki/Dicas#defini%C3%A7%C3%A3o-de-responsabilidades).
 
-### 6.2.1 Decisções operacioanais
+### 6.2.1 Decisões operacioanais
 
 Decisões relacionadas às responsabilidades de um contorno são interpretadas como decisões operacionais.
 
@@ -285,7 +286,7 @@ Uma regra simples é capturar todas as etapas necessárias em um fluxo mas não 
 
 A proposta de processo é de responsabilidade da guardiã, porém é necessário decisão integrativa.
 
-## 6.5 Elementos de controle exclusivo (’Como?’) - Autoridade para controlar
+## 6.5 Elementos de controle exclusivo (’Como?’) - Autoridade exclusiva para controlar
 Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as participantes do contorno que detém o controle exclusivo.
 
 Os contornos internos herdam os elementos de controle exclusivo do contorno externo.
@@ -332,7 +333,7 @@ As participantes de um contorno juntamente com a guardiã e representante do con
 # 7. Impulsionadores
 Impulsionadores são tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
 
-Qualquer participante de um contorno tem a responsabilidade de perceber e compartilhar impulsionadores e de gerar ações sobre eles.
+Qualquer participante de um contorno tem a responsabilidade de perceber e tratar impulsionadores relativos ao seu contorno.
 Registre todos impulsionadores, exceto os pessoais, em algum banco de dados compartilhado e [declare a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o) de cada um.
 
 ## 7.1 Impulsionadores estruturais
@@ -379,9 +380,9 @@ Crie acordos quando surgirem questões recorrentes que precisem do mesmo tipo de
 
 Quanto mais acordos e mais especificidades, a tendência é ter menos flexibilidade, autonomia e espaço para adaptar a estrutura com fluidez e as pessoas florescerem.
 
-Comece com a máxima de que “tudo é permitido desde que não seja explicitamente proibido” em algum acordo contendo restrição ou definindo elementos de controle exclusivo de algum contorno em vez de começar com o inverso de que “tudo é proibido desde que seja explicitamente permitido”. 
+Comece com a máxima de que _“tudo é permitido desde que não seja explicitamente proibido”_ em algum acordo contendo restrição ou definindo elementos de controle exclusivo de algum contorno em vez de começar com o inverso de que _“tudo é proibido desde que seja explicitamente permitido”_. 
 
-Um acordo (ex: novo contorno) deve ser criado apenas com decisão integrativa entre as participantes do contorno.
+Um acordo deve ser criado apenas com decisão integrativa entre as participantes do contorno.
 Os acordos só podem restringir ou criar expectativas dentro do seu próprio contorno, e contornos internos, e desde que não viole o controle exclusivo de outros contornos externos.
 
 Se uma proposta de acordo também está relacionada à razão de existir, responsabilidades ou controle exclusivo de outros contornos, é indicado que exista uma avaliação da proposta com as guardiãs e representantes desses outros contornos e seja feita uma decisão integrativa. 
