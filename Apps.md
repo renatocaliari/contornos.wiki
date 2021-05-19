@@ -67,9 +67,9 @@ Ao abrir um tópico com alguém, explicite qual é sua intenção:
 - **Aviso**: quando deseja apenas avisar sobre algo.
 - **Mais Informação**: quando deseja mais alguma informação ou entender algo.
 - **Escuta**: quando uma pessoa deseja ser escutada ou compreendida por outras. Exemplos de ferramentas para apoiar: perguntas abertas, sumário ou [reflexões](https://nelianafiglie.com.br/blog/tipos-de-reflexao-2/).
-- **Reação** (feedback): quando algueḿ deseja reações emocionais, opiniões ou ideias, mas não é esperado necessariamente respostas às reações.
+- **Reação** (feedback): quando alguém deseja reações emocionais, opiniões ou ideias, mas não é esperado necessariamente respostas às reações.
 - **Discussão**: quando deseja discutir ideias e pontos de vista.
-- **Criação de proposta**: quando é deseja fazer [ideação em grupo e criar uma proposta](#ideação-e-criação-de-proposta).
+- **Criação de proposta**: quando deseja fazer uma [ideação em grupo e criar uma proposta](#ideação-e-criação-de-proposta).
 - **Decisão**: quando há uma proposta a ser decidida. Se for necessário, explicite qual contorno tem autoridade para decidir ou de qual contorno é esperada a decisão.
 
 #### Rodadas de fala
