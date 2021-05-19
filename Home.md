@@ -14,7 +14,7 @@ O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.c
 [Contornos] foi inspirado em vários conceitos existentes, experiência prática e [tecnologias sociais já existentes e validadas](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais).
 
 ### Contato
-Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Se você deseja ajuda para experimentar ou implementar, ou avisar sobre erros de português ou conceitos conflitantes, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
+Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Se você deseja ajuda para experimentar ou implementar, avisar sobre erros de português ou conceitos conflitantes, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
 
 ### Como utilizar e iniciar
 O sistema operacional é este documento com conjunto de regras a serem aplicadas.
