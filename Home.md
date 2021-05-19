@@ -363,7 +363,7 @@ Registre os impulsionadores em algum banco de dados compartilhado e [declare a i
 
 Exemplos:
 - Imagine que há uma reunião recorrente acordada que não parece fazer mais sentido para o contorno. Crie um impulsionador estrutural com [intenção de decisão](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) com uma proposta para modificar a reunião ou para eliminá-la.
-- Imagine que alguém precisa fazer uma integração entre dois softwares da empresa. Se há algum contorno que cuida de integrações ou tecnologia da empresa, crie um impulsionador operacional para esse contorno com a [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) pedindo um projeto para isso. Se não há algum contorno que cuida disso, você pode criar um impulsionador estrutural com a [intenção de decisão](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) propondo a criação de um.
+- Imagine que alguém precisa fazer uma integração entre dois softwares da empresa. Se há algum contorno que cuida de integrações ou tecnologia da empresa, crie um impulsionador operacional para esse contorno com a [intenção de pedido](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) por um projeto para isso. Se não há algum contorno que cuida disso, você pode criar um impulsionador estrutural com a [intenção de decisão](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) propondo a criação de um.
 
 As possibilidades de impulsionadores são quase que infinitas, surgindo a todo momento na complexidade do dia-a-dia.
 
