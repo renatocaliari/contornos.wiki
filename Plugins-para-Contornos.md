@@ -6,7 +6,9 @@ Um plugin pode ter dependência de outros plugins, caso seja especificado.
 Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos acordos estruturais. 
 
 # Plugins
-- [Processo para propostas de decisões integrativas](#processo-para-propostas-de-decis%C3%B5es-integrativas)
+- [Processo para propostas](#processo-para-propostas-de-decis%C3%B5es-integrativas)
+  - [Ideação de proposta](#criação-de-proposta)
+  - [Decisão integrativa de proposta](#decisão-integrativa-de-proposta) 
 - [Colaboração](#colabora%C3%A7%C3%A3o)
   - [Comunicação](#comunica%C3%A7%C3%A3o)
     - [Declarar intenção](#declarar-inten%C3%A7%C3%A3o)
@@ -33,10 +35,20 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Processo de produto](#processo-de-produto)
 
 ## Processo para propostas de decisões integrativas
-### Criação de propostas
-[A ser desenvolvido]
+### Ideação de proposta
+Para a criação de uma proposa colaborativa, considere esse processo:
 
-### Apresentação e decisão
+- Apresentação do impulsionador com contexto
+- Rodada de Perguntas
+- Reações
+- Seleção de critérios: quais critérios são necessários levar em consideração? (ex: orçamento, tempo, nível de divertimento, horário, desenho de telas, fluxo)
+- Ideação em critérios: que alternativas imaginam para critério? As ideias podem ser contraditórias. A intenção é criar alternativas.
+- Definição que quais pessoas irão elabora a proposta: quem trouxe o impulsionador, nomeia de 1 a 3 pessoas para elaborar a proposta e passa isso por decisão integrativa. Caso ela deseje ela pode delegar essa proposta de pessoas a outra pessoa.
+- Elaboração de proposta: momento no qual a(s) pessoa(s) nomeadas buscam inspiração no que foi ideado e elaboram uma proposta. É possível escolher algumas ideias, renunciar outras e inventar outras.
+
+Após a elaboração, é necessário passar por [decisão integrativa de proposta](#decisão-integrativa-de-proposta).
+
+### Decisão integrativa de proposta
 Ao criar uma proposta, é importante considerar um processo mínimo para lidar com ela.
 
 Segue um processo:
