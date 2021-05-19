@@ -65,7 +65,7 @@ Segue um processo:
 #### Declarar Intenção
 Ao abrir um tópico com alguém, explicite qual é sua intenção:
 - **Aviso**: quando deseja apenas avisar sobre algo.
-- **Informação**: quando deseja alguma informação ou entender algo.
+- **Mais Informação**: quando deseja mais alguma informação ou entender algo.
 - **Escuta**: quando uma pessoa deseja ser escutada ou compreendida por outras. Exemplos de ferramentas para apoiar: perguntas abertas, sumário ou [reflexões](https://nelianafiglie.com.br/blog/tipos-de-reflexao-2/).
 - **Reação** (feedback): quando algueḿ deseja reações emocionais, opiniões ou ideias, mas não é esperado necessariamente respostas às reações.
 - **Discussão**: quando deseja discutir ideias e pontos de vista.
