@@ -12,7 +12,7 @@ Ela tabela não traz informações contextuais para quem não conhece tais tecno
 | [estratégia](https://github.com/renatoac/contornos/wiki#63-estrat%C3%A9gia-como)  | [sim, por decisão integrativa](https://github.com/renatoac/contornos/wiki#63-estrat%C3%A9gia-como)  | sim, decidida por elo externo  | -  | - | sim, decidida pelo elo externo  |
 | [processo](https://github.com/renatoac/contornos/wiki#64-processo-como) | [sim, por decisão integrativa](https://github.com/renatoac/contornos/wiki#64-processo-como)  | - | -  | - | - |
 | reuniões obrigatórias | - | [reunião de círculo (4 modos de uso flexível)](https://o2.targetteal.com/meta-acordos#3-reunioes-de-circulo)  | reunião de círculo (governança + operacional)  | - | reunião de governança e reunião operacional  |
-| extensão da tecnologia | [plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) | [padrões](https://o2.targetteal.com/biblioteca/padroes) | - | [padrões](https://illustrations.sociocracy30.org/img/en/framework/pattern-map.png) | [apps](https://www.holacracy.org/apps) |
+| extensão da tecnologia | [apps](https://github.com/renatoac/contornos/wiki/Apps-para-Contornos) | [padrões](https://o2.targetteal.com/biblioteca/padroes) | - | [padrões](https://illustrations.sociocracy30.org/img/en/framework/pattern-map.png) | [apps](https://www.holacracy.org/apps) |
 
 ---
 ## Importante
