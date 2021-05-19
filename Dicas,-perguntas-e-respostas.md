@@ -11,12 +11,11 @@
 
 # Como iniciar
 ## Como tomar a decisão
-[em desenvolvimento]
 
 Abaixo estão possibilidades, não exaustivas, ainda em desenvolvimento.
 
 ### Organização inteira
-1. Obtenha a aprovação da liderança no nível mais alto da hierarquia. 
+1. Obtenha a aprovação da pessoa na liderança do nível mais alto da hierarquia. 
 2. Convide o público desejado. 
 3. Compartilhe sobre o sistema [Contornos] com essae público e faça uma sessão descrevendo a motivação e espaço para perguntas e respostas.
 4. Faça [uma proposta com decisão integrativa](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#processo-para-propostas-de-decis%C3%B5es-integrativas) para utilizar [Contornos] entre esse público apenas.
@@ -33,6 +32,7 @@ Passo 2 do convite: Convide um time que tenha o contato mais direto com o públi
 Passo 2 do convite: Convide a primeira camada da hierarquia. 
 
 ### Grupo local
+Se você deseja implementar em um grupo local da organização:
 1. Faça uma proposta e tome uma decisão integrativa com todas as pessoas que utilizarão o sistema. O ideal é começar com um time de pessoas que trabalham ou trabalharão juntas.
 
 ### Como mapear os contornos
