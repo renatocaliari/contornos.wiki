@@ -2,14 +2,14 @@
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
-[Contornos] é um acordo contendo regras básicas que cuida de aspectos organizacionais para distribuição de decisões e criação de novos acordos, tornando explicitos os contornos de escopo e autoridade, facilitando a adaptações locais em qualquer nível da organização com gestão participatória.
+[Contornos] é um sistema contendo regras básicas que cuida de aspectos organizacionais para distribuição de decisões e adaptação organizacional, tornando explicitos os contornos de escopo.
 
 Ele torna desnecessário, e incompatível, organogramas hierárquicos e rígidos onde pessoas têm **poder sobre** as outras e cargos que se tornam pesados e difíceis para manter e adaptar. 
-Neste sistema, criamos uma hierarquia de especificidade de escopos através de contornos, onde pessoas têm **poder com** as outras.
+Neste sistema, há uma hierarquia de escopos através de contornos, onde pessoas têm **poder com** as outras em uma gestão distribuída.
 
 Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), que permite você importar ou desenvolver [apps](https://github.com/renatoac/contornos/wiki/apps) (aplicações extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
-O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), por todos os perigos que elas trazem, sendo ele mesmo também uma alternativa pela sua própria estrutura, dinâmica e princípios.
+O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), por todos os perigos que elas trazem, sendo ele mesmo uma alternativa pela sua própria estrutura, dinâmica e princípios.
 
 [Contornos] foi inspirado em vários conceitos existentes, experiência prática e [tecnologias sociais já existentes e validadas](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais).
 
