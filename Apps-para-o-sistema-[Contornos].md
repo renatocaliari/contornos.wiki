@@ -1,11 +1,11 @@
-# O que são plugins
+# O que são apps
 São [acordos estruturais](https://github.com/renatoac/contornos/wiki#71-acordos-estruturais) prontos para resolver algumas necessidades não contempladas, intencionalmente, no sistema operacional [[Contornos]](https://github.com/renatoac/contornos/wiki).
-Um plugin pode ter dependência de outros plugins, caso seja especificado.
+Um app pode ter dependência de outros app, caso seja especificado.
 
-# Como utilizar os plugins
+# Como utilizar os apps
 Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos acordos estruturais. 
 
-# Plugins
+# Apps
 - [Processo para propostas](#processo-para-propostas-de-decis%C3%B5es-integrativas)
   - [Ideação de proposta](#ideação-de-proposta)
   - [Decisão integrativa de proposta](#decisão-integrativa-de-proposta) 
@@ -25,7 +25,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Contornos especiais](#contornos-especiais)
   * [Contorno "Norte"](#contorno-norte)
   * [Contorno "Manutenção de Parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
-  * [Contorno "Aconselhamento de Alocação"](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o)
+  * [Contorno "Aconselhamento de Alocação"](https://github.com/renatoac/contornos/wiki/Apps-para-Contornos#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o)
   * [Contorno "Mentoria"](#contorno-mentoria)
   * [Contorno "Mediação de conflitos"](#contorno-media%C3%A7%C3%A3o-de-conflitos)
   * [Contorno "Escuta"](#contorno-escuta)
@@ -89,7 +89,7 @@ Processo:
   - Fluxo para tratamento de questões. [A ser desenvolvido]
 
 ### Manual da pessoa
-Esse plugin prevê que cada pessoa preencha seu próprio manual baseada nos itens a seguir.
+Esse app prevê que cada pessoa preencha seu próprio manual baseada nos itens a seguir.
 Modelo inspirado e adaptado [daqui](https://medium.com/manuelkublbock/user-manual-3e93277ea4d1). 
 
 **Razão de existir**:
@@ -179,7 +179,7 @@ Pessoas com tipo de energia 'Desenvolvimento' precisam se aconselhar com alguma 
 
 Além disso, essas pessoas precisam definir uma frequência de encontros individuais ou em grupo com alguma pessoa de 'Mentoria'.
 
-**Dependência de plugins:**
+**Dependência de apps:**
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Contorno 'Mentoria'](#contorno-mentoria)
 
@@ -203,7 +203,7 @@ Aviso:
 Saiba mais sobre essas informações [no artigo sobre avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3).
 
 #### Acordos
-Ao instalar o plugin (importar o acordo), descreva os detalhes desejados e necessários:
+Ao instalar o app (importar o acordo), descreva os detalhes desejados e necessários:
 - qual a frequência dessa avaliação. Exemplo: bimestral. 
 - qual a média mínima esperada de todas as pessoas, independente do contorno ou função.
 - como a média será calculada: entre as 3 perguntas?
@@ -265,14 +265,14 @@ Esse plano pode ser criado durante ou após a dinâmica.
 
 * A própria pessoa pode decidir pelo seu próprio plano de ação.
 * Realizar decisão integrativa com o contorno em que a pessoa trabalha.
-* Realizar decisão integrativa com alguém de um [contorno especial como "Mentoria"](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-mentoria).
+* Realizar decisão integrativa com alguém de um [contorno especial como "Mentoria"](https://github.com/renatoac/contornos/wiki/Apps-para-Contornos#contorno-mentoria).
 
 Na próxima avaliação, a pessoa compartilha seu último plano de ação e explora o que conseguiu aplicar dele.
 
 
 ## Contornos especiais
 ### Contorno "Norte"
-Ao instalar esse plugin, a guardiã do maior contorno, a organização em si, e também a guardiã deste contorno "Norte" deixam de ter a estratégia da organização como um elemento exclusivo de controle e também deixam de ter a responsabilidade de definir a estratégia da organização.
+Ao instalar esse app, a guardiã do maior contorno, a organização em si, e também a guardiã deste contorno "Norte" deixam de ter a estratégia da organização como um elemento exclusivo de controle e também deixam de ter a responsabilidade de definir a estratégia da organização.
 
 **Razão de existir:** 
 - definir o norte da organização
@@ -349,7 +349,7 @@ Cada nível poderia exigir não só evidências de trabalho mas também uma perm
 
 Tanto a trilha de progressão quanto as medalhas poderiam ter tempo de validade das evidência, pedindo reaplicação de tanto em tanto tempo.
 ### Mistura de opções
-Além de poder misturar as opções acima para criar um acordo, vocês também podem utilizar e misturar com a opção de [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus), porém, adaptando para variar o salário, se for possível (levar em conta se é contratação PJ ou CLT). Lembre-se de acordar isso com as pessoas previamente.
+Além de poder misturar as opções acima para criar um acordo, vocês também podem utilizar e misturar com a opção de [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](https://github.com/renatoac/contornos/wiki/Apps-para-Contornos#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus), porém, adaptando para variar o salário, se for possível (levar em conta se é contratação PJ ou CLT). Lembre-se de acordar isso com as pessoas previamente.
 
 ## Processo seletivo
 [A ser desenvolvido]
