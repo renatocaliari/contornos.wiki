@@ -194,10 +194,7 @@ Peça para as guardiãs e representantes dos contornos em que cada pessoa trabal
 Afirmações para darem uma nota de 1 a 5:
 - dado o que eu sei percebo sobre o desempenho da pessoa, e se fosse meu dinheiro, eu sempre recontrataria essa pessoa com a remuneração mais alta em sua faixa. (1–5)
 - eu sempre escolheria esta pessoa para trabalhar junto a mim. (1-5)
-- dado os princípios da organização, para mim essa pessoa é um exemplo perfeito do que é esperado. (ler os princípios da empresa) (1-5)
-
-Cuidados:
-- Princípios pode ser algo perigoso, ambíguo e confuso. Utilize apenas se forem regras simples, explícitas, específicas e com exemplos.
+- dado o que é esperado de comportamentos dentro na organização, para mim essa pessoa é um exemplo perfeito do que é esperado. (1-5)
 
 Aviso:
 - As palavras acima foram selecionadas intencionalmente para favorecer confiabilidade e causar variância nos dados. 
