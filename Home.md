@@ -363,7 +363,7 @@ Registre os impulsionadores em algum banco de dados compartilhado e [declare a i
 
 É necessário que os impulsionadores sejam tratados um a um, com foco no assunto e intenção da pessoa que abriu o impulsionador. 
 
-Logo que alguém perceber que o foco saiu do impulsionador da pessoa, desviou do assunto  ou saiu da intenção do impulsionador ou começaram a agregar impulsionadores próprios no impulsionador da pessoa que compartilhou, **é obrigatório avisar e interromper para que o foco volte para o assunto, intenção e pessoa que compartilhou o impulsionador**.
+A tratar um impulsionador, logo que alguém perceber que o foco saiu desse impulsionador ou da pessoa que o trouxe, desviou do assunto, saiu da intenção do impulsionador ou começaram a agregar impulsionadores próprios no impulsionador da pessoa que compartilhou, **é obrigatório avisar e interromper para que o foco volte para o assunto, intenção e pessoa que compartilhou o impulsionador**.
 
 Exemplos de casos de impulsionadores:
 - Imagine que há uma reunião recorrente acordada que não parece fazer mais sentido para o contorno. Poderia criar um impulsionador estrutural com [intenção de decisão](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) com uma proposta para modificar a reunião ou para eliminá-la.
