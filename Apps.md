@@ -7,7 +7,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 
 # Apps
 - [Processo para propostas](#processo-para-propostas-de-decis%C3%B5es-integrativas)
-  - [Ideação de proposta](#ideação-de-proposta)
+  - [Ideação e criação de proposta](#ideação-e-criação-de-proposta)
   - [Decisão integrativa de proposta](#decisão-integrativa-de-proposta) 
 - [Colaboração](#colabora%C3%A7%C3%A3o)
   - [Comunicação](#comunica%C3%A7%C3%A3o)
@@ -35,7 +35,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Processo de produto](#processo-de-produto)
 
 ## Processo para propostas de decisões integrativas
-### Ideação de proposta
+### Ideação e criação de proposta
 Para a criação de uma proposa colaborativa, considere esse processo:
 
 - **Apresentação do impulsionador com contexto**
@@ -43,7 +43,7 @@ Para a criação de uma proposa colaborativa, considere esse processo:
 - **Reações**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para oferecer qualquer reação sobre a proposta ou sugestão que possam ajudar a melhorar a proposta. A pessoa proponente escuta todas reações mas não responde a elas.
 - **Ideação de critérios**: faça uma rodada para as pessoas poderem compartilhar critérios que consideram necessários levar em consideração. (ex: orçamento, tempo, nível de divertimento, horário, desenho de telas, fluxo)
 - **Seleção de critérios**: a pessoa que trouxe o impulsionador seleciona critérios e faz uma decisão integrativa. Caso ela deseje, pode delegar essa seleção de critérios a outra pessoa.
-- **Ideação**: faça uma rodada onde cada pessoa apresente ideias para qualquer um dos critérios selecionados. As ideias podem ser contraditórias. A intenção é criar opções.
+- **Ideação de alternativas para critérios selecionados**: faça uma rodada onde cada pessoa apresente ideias para qualquer um dos critérios selecionados. As ideias podem ser contraditórias. A intenção é criar opções.
 - **Nomeação de pessoas elaborar a proposta**: quem trouxe o impulsionador, nomeia de 1 a 3 pessoas para elaborar a proposta e faz uma decisão integrativa. Caso ela deseje, pode delegar essa nomeação de pessoas a outra pessoa.
 - **Elaboração de proposta**: momento no qual a(s) pessoa(s) nomeadas buscam inspiração no que foi ideado e elaboram uma proposta. É possível escolher algumas ideias, renunciar outras e inventar outras.
 - **[Decisão integrativa de proposta](#decisão-integrativa-de-proposta)**
@@ -69,7 +69,8 @@ Ao abrir um tópico com alguém, explicite qual é sua intenção:
 - **Escuta**: quando uma pessoa deseja ser escutada ou compreendida por outras. Exemplos de ferramentas para apoiar: perguntas abertas, sumário ou [reflexões](https://nelianafiglie.com.br/blog/tipos-de-reflexao-2/).
 - **Reação** (feedback): quando algueḿ deseja reações emocionais, opiniões ou ideias, mas não é esperado necessariamente respostas às reações.
 - **Discussão**: quando deseja discutir ideias e pontos de vista.
-- **Decisão**: quando há algo a ser decidido. Se for necessário, explicite qual contorno tem autoridade para decidir ou de qual contorno é esperada a decisão.
+- **Criação de proposta**: quando é deseja fazer [ideação em grupo e criar uma proposta](#ideação-e-criação-de-proposta).
+- **Decisão**: quando há uma proposta a ser decidida. Se for necessário, explicite qual contorno tem autoridade para decidir ou de qual contorno é esperada a decisão.
 
 #### Rodadas de fala
 Utilize rodadas de fala para oferecer maior equivalência ao grupo e evitar que pessoas mais extrovertidas ou influentes tenham mais poder, ou tempo de fala.
