@@ -1,4 +1,4 @@
-# [Versão: 0.3.21]
+# [Versão: 0.3.22]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -7,7 +7,7 @@
 Ele torna desnecessário, e incompatível, organogramas hierárquicos e rígidos onde pessoas têm **poder sobre** as outras e cargos que se tornam pesados e difíceis para manter e adaptar. 
 Neste sistema, criamos uma hierarquia de especificidade de escopos através de contornos, onde pessoas têm **poder com** as outras.
 
-Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), que permite você importar ou desenvolver [plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos) (funcionalidades extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
+Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), que permite você importar ou desenvolver [apps](https://github.com/renatoac/contornos/wiki/apps) (aplicações extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
 O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), por todos os perigos que elas trazem, sendo ele mesmo também uma alternativa pela sua própria estrutura, dinâmica e princípios.
 
@@ -145,14 +145,14 @@ Qualquer participante de um contorno terá essas **responsabilidades em comum**:
 A guardiã não pode:
   * adicionar responsabilidades. Para isso crie um contorno interno que lide com as responsabilidades desejadas.
   * contratatar novas pessoas para a organização ou demitir pessoas. 
-    * para resolver ambos os casos pode existir um contorno especial para isso. Veja mais sobre ["Contornos especiais" em Plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+    * para resolver ambos os casos pode existir um [contorno especial](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais) para isso.
   * microgerenciar ou violar acordos ou elemetos de controle exclusivo de outro contorno, inclusive contornos internos.
   * exigir relatório detalhado exclusivo de alguém sobre tarefas.
     * se a intenção de alguma pessoa, incluindo quem está no papel estrutural de guardiã, é ter atualizações, informações específicas ou projeções de algo sob demanda, ela pode perguntar essas questões a qualquer pessoa diretamente.
     * se o contorno desejar, é possível criar um acordo estrutural sobre rituais de compartilhamento em grupo, seja em reuniões ou através de alguma ferramenta, determinando a frequência para ser realizado.
   * exigir reuniões um-para-um (1+1) com pessoas do contorno. Qualquer pessoa pode voluntariamente combinar conversar com outras, sem autoridade para criar obrigatoriedade. É possível criar um acordo estrutural em um contorno para definir algo entre as participantes. 
     * além de uma conversa individual, se a intenção é saber o progresso do que está sendo feito ou direcionar sobre algo, tente utilizar algum espaço comum do contorno -- seja em reunião síncrona ou compartilhamento assíncrono em canal específico. 
-    * se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, veja sobre ["Contornos especiais" em plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+    * se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, crie [contornos especiais](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais) para isso.
 
 ----
 
@@ -243,7 +243,7 @@ Para um processo de nomeação não é necessário convergência ou consenso ini
 Qualquer pessoa pode optar por sair de um contorno e qualquer pessoa pode sugerir que uma pessoa saia de um contorno, porém, nesse caso, precisando de decisão integrativa no mesmo.
 
 Caso uma pessoa não participe de nenhum outro contorno ou esteja em contornos que não utilize o tempo acordado na contratação da pessoa, ela deve levar essa questão ao maior contorno da organização, pedindo para saber sobre contornos que ela poderia participar ou, caso seja intenção dela, pedindo para encerrar sua parceria.
-Também é possível instalar o [plugin 'Aconselhamento de Alocação'](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o) que cuide desse processo, ajudando a pessoa descobrir outros contornos.
+Também é possível instalar o [app 'Aconselhamento de Alocação'](https://github.com/renatoac/contornos/wiki/Apps#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o) que cuide desse processo, ajudando a pessoa descobrir outros contornos.
 
 # 6. Atributos dos contornos
 Os atributos iniciais abaixo são ligados pelas perguntas 'Por quê' faremos algo? -> 'Como' faremos algo? -> 'O quê' faremos?.
@@ -364,11 +364,11 @@ As participantes de um contorno juntamente com a guardiã e representante do con
 Impulsionadores é tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
 
 Qualquer participante de um contorno tem a responsabilidade de perceber e tratar impulsionadores relativos ao seu contorno.
-Registre os impulsionadores em algum banco de dados compartilhado e [declare a intenção](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o) de cada um para processamento.
+Registre os impulsionadores em algum banco de dados compartilhado e [declare a intenção](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) de cada impulsionador para processamento.
 
 Exemplos:
-- Imagine que há uma reunião recorrente acordada que não parece fazer mais sentido para o contorno. Crie um impulsionador estrutural com [intenção de decisão](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o) com uma proposta para modificar a reunião ou para eliminá-la.
-- Imagine que alguém precisa fazer uma integração entre dois softwares da empresa. Se há algum contorno que cuida de integrações ou tecnologia da empresa, crie um impulsionador operacional para esse contorno com a [intenção de aviso](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o) pedindo um projeto para isso. Se não há algum contorno que cuida disso, você pode criar um impulsionador estrutural com a [intenção de decisão](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#declarar-inten%C3%A7%C3%A3o) propondo a criação de um.
+- Imagine que há uma reunião recorrente acordada que não parece fazer mais sentido para o contorno. Crie um impulsionador estrutural com [intenção de decisão](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) com uma proposta para modificar a reunião ou para eliminá-la.
+- Imagine que alguém precisa fazer uma integração entre dois softwares da empresa. Se há algum contorno que cuida de integrações ou tecnologia da empresa, crie um impulsionador operacional para esse contorno com a [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) pedindo um projeto para isso. Se não há algum contorno que cuida disso, você pode criar um impulsionador estrutural com a [intenção de decisão](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) propondo a criação de um.
 
 As possibilidades de impulsionadores são quase que infinitas, surgindo a todo momento na complexidade do dia-a-dia.
 
@@ -384,7 +384,7 @@ Impulsionadores operacionais são todos aqueles relacionados a possíveis [proje
 Um impulsionador operacional é puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador.
 
 ## 7.3 Impulsionadores pessoais
-São todas questões pessoais entre as pessoas. É indicado que as pessoas tratem diretamente entre si. É possível existir contornos especiais que apoiem isso. [Veja mais em plugins para contornos](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#contornos-especiais).
+São todas questões pessoais entre as pessoas. É indicado que as pessoas tratem diretamente entre si. É possível existir [contornos especiais](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais) que apoiem isso.
 
 Caso um impulsionador pessoal envolva definir expectativas de comportamentos entre pessoas que participam de um contorno, é necessário a criação de [acordos pessoais](#72-acordos-pessoais).  
 
@@ -413,7 +413,7 @@ Acordos estruturais são relacionados à estrutura organizacional e seus contorn
 
 Exemplos de acordos estruturais: 
 - criação ou adaptação de contornos, atributos de contornos, protocolos, estratégia, processos, cerimônias
-- [plugins](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos)
+- [apps](https://github.com/renatoac/contornos/wiki/Apps)
 - e até mesmo o próprio sistema [Contornos].
 
 Crie e adapte novos acordos estruturais quando for necessário, conforme impulsionadores estruturais.
@@ -433,7 +433,7 @@ Se houver adaptação, é necessário consentir sobre a alteração com as parti
 
 Uma decisão integrativa, por padrão, é realizada para acordos estruturais.
 
-É recomendado que se estabeleça um processo para propostas. Para isso, se desejar, instale o plugin [processo para propostas de decisões integrativas](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#processo-para-propostas-de-decis%C3%B5es-integrativas).
+É recomendado que utilize o app de [decisão integrativa de proposta](https://github.com/renatoac/contornos/wiki/Apps#decisão-integrativa-de-proposta).
  
 Caso uma decisão impacte outros contornos é indicado que compartilhe a proposta para reações das pessoas dos contornos impactados, e apenas depois realizar decisão integrativa no contorno que criou a proposta.
 
