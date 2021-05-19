@@ -44,7 +44,7 @@ Para a criação de uma proposa colaborativa, considere esse processo:
 - **Descoberta de critérios**: faça uma rodada para as pessoas poderem compartilhar critérios que consideram necessários levar em consideração. (ex: orçamento, tempo, nível de divertimento, horário, desenho de telas, fluxo)
 - **Seleção de critérios**: a pessoa que trouxe o impulsionador seleciona os critérios que considera importantes e faz uma decisão integrativa. Caso ela deseje, pode delegar essa seleção de critérios a outra pessoa.
 - **Ideação para os critérios selecionados**: faça uma rodada onde cada pessoa apresente ideias para qualquer um dos critérios selecionados. As ideias podem ser contraditórias. A intenção é criar opções.
-- **Nomeação de pessoas elaborar a proposta**: quem trouxe o impulsionador, nomeia de 1 a 3 pessoas para elaborar a proposta e faz uma decisão integrativa. Caso ela deseje, pode delegar essa nomeação de pessoas a outra pessoa.
+- **Nomeação de proponentes**: quem trouxe o impulsionador, nomeia de 1 a 3 pessoas para elaborar a proposta e faz uma decisão integrativa. Ela pode se voluntariar. Caso ela deseje, pode delegar essa nomeação de pessoas a outra pessoa.
 - **Elaboração de proposta**: momento no qual a(s) pessoa(s) nomeadas buscam inspiração no que foi ideado e elaboram uma proposta. É possível escolher algumas ideias, renunciar outras e inventar outras.
 - **[Decisão integrativa de proposta](#decisão-integrativa-de-proposta)**
 
