@@ -107,7 +107,7 @@ A qualquer momento que alguém perceber que um contorno precisa ser adaptado, se
 Para remoção de um contorno, é necessário decisão integrativa pelo contorno externo. Para adaptação do contorno, é necessário identificar qual é o atributo e quem tem autoridade para adaptá-lo.
 
 # 3. Participação em contornos
-A participação em contornos acontece por meio de alocação de pessoas em uma dos três papéis estruturais de contornos: guardiã, representante ou agente.
+A participação em contornos acontece por meio de alocação de pessoas em um dos três papéis estruturais de contornos: guardiã, representante ou agente.
 
 Necessariamente, todo contorno terá uma guardiã.
 
