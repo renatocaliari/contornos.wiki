@@ -16,11 +16,6 @@ O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.c
 ### Contato
 Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Se você deseja ajuda para experimentar ou implementar, avisar sobre erros de português ou conceitos conflitantes, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
 
-### Como utilizar e iniciar
-O sistema operacional é este documento com conjunto de regras a serem aplicadas.
-
-Ele pode ser iniciado compartilhando com as pessoas que o utilizarão e realizando uma decisão integrativa para aplicação deste acordo como sistema operacional.
-
 ### Índice
 - [0. Princípios](#0-princípios)
 - [1. Estrutura organizacional](#1-estrutura-organizacional)
