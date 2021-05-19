@@ -64,7 +64,8 @@ Segue um processo:
 
 #### Declarar Intenção
 Ao abrir um tópico com alguém, explicite qual é sua intenção:
-- **Aviso**: quando deseja apenas avisar algo.
+- **Aviso**: quando deseja avisar algo sem necessariamente esperar por reações.
+- **Celebração**: quando deseja celebrar algo.
 - **Pedido**: quando deseja pedir algo a um contorno ou alguém.
 - **Mais Informação**: quando deseja mais alguma informação ou entender algo.
 - **Escuta**: quando uma pessoa deseja ser escutada ou compreendida por outras. Exemplos de ferramentas para apoiar: perguntas abertas, sumário ou [reflexões](https://nelianafiglie.com.br/blog/tipos-de-reflexao-2/).
