@@ -361,7 +361,9 @@ Impulsionadores é tudo aquilo que impulsiona o aprendizado ou adaptação da or
 Qualquer participante de um contorno tem a responsabilidade de perceber e tratar impulsionadores relativos ao seu contorno.
 Registre os impulsionadores em algum banco de dados compartilhado e [declare a intenção](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) de cada impulsionador para processamento.
 
-Exemplos:
+É necessário que os impulsionadores sejam tratados um a um, com foco no assunto e intenção da pessoa que abriu o impulsionador. Assim que alguém perceber que outro assunto está sendo tratado, ou saiu da intenção do impulsionador ou alguém está tentando tratar seu próprio impulsionador no impulsionador de alguma pessoa, **é necessário avisar e interromper para que o foco volte para o assunto, intenção e pessoa que compartilhou o impulsionador**.
+
+Exemplos de casos de impulsionadores:
 - Imagine que há uma reunião recorrente acordada que não parece fazer mais sentido para o contorno. Poderia criar um impulsionador estrutural com [intenção de decisão](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) com uma proposta para modificar a reunião ou para eliminá-la.
 - Imagine que alguém precisa fazer uma integração entre dois softwares da empresa. Se houvesse contorno que cuidasse de integrações ou tecnologia da empresa, poderia criar um impulsionador operacional para esse contorno com a [intenção de pedido](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) por um projeto para isso. Se não houvesse contorno que cuidasse disso, poderia criar um impulsionador estrutural com a [intenção de decisão](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) propondo a criação de um.
 - Imagine que alguém saiu do contorno e gostaria de avisar o contorno. Poderia criar um impulsionador estrutural com a [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
