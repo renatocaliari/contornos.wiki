@@ -11,7 +11,7 @@ Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), q
 
 O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), por todos os perigos que elas trazem, sendo ele mesmo uma alternativa pela sua própria estrutura, dinâmica e princípios.
 
-[Contornos] foi inspirado em vários conceitos existentes, experiência prática e [tecnologias sociais já existentes e validadas](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais).
+[Contornos] foi inspirado em vários conceitos existentes, experiência prática e [tecnologias sociais validadas](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais).
 
 ### Contato
 Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Se você deseja ajuda para experimentar ou implementar, avisar sobre erros de português ou conceitos conflitantes, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
