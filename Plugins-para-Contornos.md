@@ -39,11 +39,12 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 Para a criação de uma proposa colaborativa, considere esse processo:
 
 - **Apresentação do impulsionador com contexto**
-- **Rodada de Perguntas**
-- **Reações**
-- **Seleção de critérios**: quais critérios são necessários levar em consideração? (ex: orçamento, tempo, nível de divertimento, horário, desenho de telas, fluxo)
-- **Ideação em critérios**: que alternativas imaginam para critério? As ideias podem ser contraditórias. A intenção é criar alternativas.
-- **Nomeação de pessoas elaborar a proposta**: quem trouxe o impulsionador, nomeia de 1 a 3 pessoas para elaborar a proposta e passa isso por decisão integrativa. Caso ela deseje ela pode delegar essa proposta de pessoas a outra pessoa.
+- **Esclarecimento**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para fazer perguntas para entender à fundo a proposta. Uma pergunta por vez. Assim que surgem perguntas, a pessoa que propõe pode ir respondendo. Se alguma pessoa der opinião ou sugestão, informe-a para salvar isso para o próximo passo. A etapa é apenas para esclarecimento.
+- **Reações**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para oferecer qualquer reação sobre a proposta ou sugestão que possam ajudar a melhorar a proposta. A pessoa proponente escuta todas reações mas não responde a elas.
+- **Ideação de critérios**: faça uma rodada para as pessoas poderem compartilhar critérios que consideram necessários levar em consideração. (ex: orçamento, tempo, nível de divertimento, horário, desenho de telas, fluxo)
+- **Seleção de critérios**: a pessoa que trouxe o impulsionador seleciona critérios e faz uma decisão integrativa. Caso ela deseje, pode delegar essa seleção de critérios a outra pessoa.
+- **Ideação em critérios**: faça uma rodada onde cada pessoa apresente ideias para qualquer um dos critérios selecionados. As ideias podem ser contraditórias. A intenção é criar opções.
+- **Nomeação de pessoas elaborar a proposta**: quem trouxe o impulsionador, nomeia de 1 a 3 pessoas para elaborar a proposta e faz uma decisão integrativa. Caso ela deseje, pode delegar essa nomeação de pessoas a outra pessoa.
 - **Elaboração de proposta**: momento no qual a(s) pessoa(s) nomeadas buscam inspiração no que foi ideado e elaboram uma proposta. É possível escolher algumas ideias, renunciar outras e inventar outras.
 - **[Decisão integrativa de proposta](#decisão-integrativa-de-proposta)**
 
@@ -52,9 +53,9 @@ Ao criar uma proposta, é importante considerar um processo mínimo para lidar c
 
 Segue um processo:
 - **Proposta**: uma proposta escrita é criada para lidar com alguma questão.
-- **Esclarecimento**: Faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para fazer perguntas para entender à fundo a proposta. Uma pergunta por vez. Assim que surgem perguntas, a pessoa que propõe pode ir respondendo. Se alguma pessoa der opinião ou sugestão, informe-a para salvar isso para o próximo passo. Agora é apenas para esclarecimento.
-- **Reação**: Faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para oferecer qualquer reação sobre a proposta ou sugestão que possam ajudar a melhorar a proposta. A pessoa proponente escuta todas reações mas não responde a elas.
-- **Ajuste**: Baseada nas perguntas e reações, a pessoa proponente pode alterar a proposta (ou não) e esclarecer qualquer coisas que ainda não estava explícita e específica.
+- **Esclarecimento**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para fazer perguntas para entender à fundo a proposta. Uma pergunta por vez. Assim que surgem perguntas, a pessoa que propõe pode ir respondendo. Se alguma pessoa der opinião ou sugestão, informe-a para salvar isso para o próximo passo. A etapa é apenas para esclarecimento.
+- **Reação**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para oferecer qualquer reação sobre a proposta ou sugestão que possam ajudar a melhorar a proposta. A pessoa proponente escuta todas reações mas não responde a elas.
+- **Ajuste**: baseada nas perguntas e reações, a pessoa proponente pode alterar a proposta (ou não) e esclarecer qualquer coisas que ainda não estava explícita e específica.
 - **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#9-decis%C3%A3o-integrativa)**: consentimento + integração de objeções. 
 
 ## Colaboração
