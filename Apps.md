@@ -86,7 +86,7 @@ Para conseguir fluidez no processo assíncrono de decisão integrativa:
   * **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#9-decis%C3%A3o-integrativa)**: 72h.
     * critérios:
        * 70% de pessoas do contorno precisam declarar que não possuem objeção, desde que 70% equivalha no mínimo a 5 pessoas. 
-       * caso contrário, é necessária a participação de 100% das pessoas nessa etapa.
+       * caso contrário, é necessária a participação de 100% das pessoas nessa etapa e a proposta fica aguardando até vencer os 30 dias.
 
 ## Colaboração
 
