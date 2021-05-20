@@ -213,7 +213,7 @@ Após um contorno ter outras participantes além da guardiã, qualquer nova [nom
 Uma representante é nomeada por decisão integrativa pelas participantes do contorno em que ela será alocada.
 
 ### Agente
-Agentes são propostas diretamente pela guardiã ou após processo de nomeação, porém é necessário decisão integrativa entre participantes do contorno.
+Agentes são propostas diretamente pela guardiã ou em processo de nomeação, caso a guardiã opte por isso, porém é necessário decisão integrativa entre participantes do contorno.
 
 Qualquer pessoa pode se candidatar como agente de um contorno a qualquer momento, levando a questão para a guardiã do mesmo. A guardiã do contorno pode negar o pedido ou trazer para decisão integrativa do contorno, caso considere a inclusão da pessoa.
 
@@ -231,13 +231,11 @@ Guardiãs, representantes ou agentes terão sua participação avaliada periodic
 Caso a reavaliação seja sobre guardiãs ou representantes de algum contorno, é necessário processo de nomeação novamente. Caso seja reavaliação de agentes, apenas passa por decisão integrativa para se manter no contorno.
 
 ## 4.4 Nomeação de uma pessoa para alocação
-Caberá à guardiã de um contorno decidir se deseja fazer uma proposta direta para decisão integrativa ou se desejará fazer um processo de nomeação anterior para alocar pessoas como **agentes**.
-
 Para um processo de nomeação não é necessário convergência ou consenso inicial. Veja os passos para nomeação:
 - Cada pessoa escreve em privado quem nomeia para determinado contorno e papel estrutural: eu nomeio PESSOA X para atuar nesse contorno como [Guardiã | Representante | Agente]. Lembre a todas as pessoas que cada uma delas pode se auto nomear.
 - Rodada de anúncio das nomeações: em uma rodada, peça para cada pessoa anunciar sua nomeação e suas razões de forma breve.
 - Rodada de alterações: em uma rodada, ofereça oportunidade das pessoas mudarem sua nomeação. Se alguma pessoa alterar sua nomeação, pergunte se ela deseja compartilhar o que levou a essa mudança.
-- Proposta e decisão integrativa: a guardiã faz uma proposta levando em consideração os nomes e razões que as outras pessoas trouxeram nas nomeações. As participantes fazem uma decisão integrativa por consentimento.
+- Proposta e decisão integrativa: a guardiã - ou representante caso o processo de nomeração seja para a guardiã - faz uma proposta levando em consideração os nomes e razões que as outras pessoas trouxeram nas nomeações. As participantes fazem uma [decisão integrativa](#9-decisão-integrativa).
 
 # 5. Retirada de pessoas de contornos
 Qualquer pessoa pode optar por sair de um contorno, comunicando antecipadamente às participantes do contorno. 
