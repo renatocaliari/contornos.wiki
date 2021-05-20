@@ -1,4 +1,4 @@
-# [Versão: 0.3.30]
+# [Versão: 0.3.31]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -164,7 +164,7 @@ A guardiã não pode:
   * compartilhar sobre o progresso dos projetos com a organização, na frequência definida com participantes do maior contorno.
 
 ## 3.2 Representante do contorno
-Todo contorno que possua participantes além da guardiã, deve possuir também uma representante, exceto o contorno amior, a organização em si. A representante é importante para garantir que as pessoas impactadas por decisões do contorno externo, sejam representadas nessas tomadas de decisões.
+Todo contorno que possua participantes além da guardiã, deve possuir também uma representante, exceto o contorno amior, a organização em si. A representante é importante para garantir que as pessoas impactadas por decisões do contorno externo, sejam representadas por mais uma pessoa nessas tomadas de decisões.
 
 A representante deve ser participante do contorno e não pode ser a mesma pessoa alocada no papel estrutural de guardiã.
 
