@@ -1,4 +1,4 @@
-# [Versão: 0.3.23]
+# [Versão: 0.3.24]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -51,7 +51,7 @@ Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.co
   * [8.1 Acordos estruturais](#81-acordos-estruturais)
   * [8.2 Acordos pessoais](#82-acordos-pessoais)
 - [9. Decisão integrativa](#9-decisão-integrativa)
-- [10. Ações pessoais não previstas em acordos](#10-ações-pessoais-não-previstas-em-acordos)
+- [10. Ações pessoais não previstas em acordos](#10-ações-pessoais)
 
 ---
 
@@ -102,7 +102,7 @@ A qualquer momento que alguém perceber que um contorno precisa ser adaptado, se
 Para remoção de um contorno, é necessário decisão integrativa pelo contorno externo. Para adaptação do contorno, é necessário identificar qual é o atributo e quem tem autoridade para adaptá-lo.
 
 # 3. Participação em contornos
-A participação em contornos acontece por meio de alocação de pessoas em um dos três papéis estruturais de contornos: guardiã, representante ou agente.
+A participação em contornos acontece por meio de alocação de pessoas em um dos três papéis estruturais: guardiã, representante ou agente.
 
 Necessariamente, todo contorno terá uma guardiã.
 
@@ -110,8 +110,9 @@ Caso um contorno tenha outras participantes além da guardiã, se torna **necess
 
 Os papéis estruturais de guardiã e representante **não** podem ter uma mesma pessoa alocada.
 
-Qualquer participante de um contorno terá essas **responsabilidades em comum**:
+Qualquer participante de um contorno possui essas **responsabilidades em comum**:
 * perceber e tratar [impulsionadores](#7-impulsionadores) de seu contorno.
+* priorizar projetos e tarefas de acordo com razão de existir e estratégia dos contornos em que participa. 
 * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
 
 ## 3.1 Guardiã do contorno
@@ -194,7 +195,7 @@ A representante deve ser participante do contorno e não pode ser a mesma pessoa
   * _todas responsabilidades do próprio contorno_ que não estejam delegadas a contornos internos.
 
 # 4. Alocação de pessoas em contornos
-A alocação de pessoas é diferente dependendo do papel estrutural exercido no contorno. 
+A alocação de pessoas se diferencia dependendo do papel estrutural exercido no contorno. 
 
 ## 4.1 Alocação de guardiãs, representantes e agentes
 ### Guardiã
@@ -235,9 +236,10 @@ Para um processo de nomeação não é necessário convergência ou consenso ini
 - Proposta e decisão integrativa: a guardiã faz uma proposta levando em consideração os nomes e razões que as outras pessoas trouxeram nas nomeações. As participantes fazem uma decisão integrativa por consentimento.
 
 # 5. Saída de um contorno
-Qualquer pessoa pode optar por sair de um contorno e qualquer pessoa pode sugerir que uma pessoa saia de um contorno, porém, nesse caso, precisando de decisão integrativa no mesmo.
+Qualquer pessoa pode optar por sair de um contorno, comunicando antecipadamente às participantes do contorno. 
+E qualquer pessoa pode sugerir que uma pessoa saia de um contorno, porém, nesse caso, precisando de decisão integrativa no mesmo.
 
-Caso uma pessoa não participe de nenhum outro contorno ou esteja em contornos que não utilize o tempo acordado na contratação da pessoa, ela deve levar essa questão ao maior contorno da organização, pedindo para saber sobre contornos que ela poderia participar ou, caso seja intenção dela, pedindo para encerrar sua parceria.
+Caso uma pessoa não participe mais de nenhum outro contorno ou esteja em contornos que não utilize o tempo acordado na contratação da pessoa, ela deve levar essa questão ao maior contorno da organização, pedindo para saber sobre contornos que ela poderia participar ou, caso seja intenção dela, pedindo para encerrar sua parceria.
 Também é possível instalar o [app 'Aconselhamento de Alocação'](https://github.com/renatoac/contornos/wiki/Apps#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o) que cuide desse processo, ajudando a pessoa descobrir outros contornos.
 
 # 6. Atributos dos contornos
@@ -260,7 +262,7 @@ As responsabilidades de um contorno são decididas pelo contorno externo atravé
 
 ### 6.2.1 Decisões operacionais
 
-Decisões relacionadas às responsabilidades de um contorno são interpretadas como decisões operacionais.
+Decisões relacionadas às responsabilidades de um contorno ou responsabilidades de participantes de qualquer contorno são interpretadas como decisões operacionais.
 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
 
@@ -366,9 +368,9 @@ Registre os impulsionadores em algum banco de dados compartilhado e [declare a i
 A tratar um impulsionador, logo que alguém perceber que o foco saiu desse impulsionador ou da pessoa que o trouxe, desviou do assunto, saiu da intenção do impulsionador ou começaram a agregar impulsionadores próprios no impulsionador da pessoa que compartilhou, **é obrigatório avisar e interromper para que o foco volte para o assunto, intenção e pessoa que compartilhou o impulsionador**.
 
 Exemplos de casos de impulsionadores:
-- Imagine que há uma reunião recorrente acordada que não parece fazer mais sentido para o contorno. Poderia criar um [impulsionador estrutural](#71-impulsionadores-estruturais) com [intenção de decisão](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) com uma proposta para modificar a reunião ou para eliminá-la.
+- Imagine que há uma reunião recorrente acordada que não faz mais sentido para o contorno. Poderia criar um [impulsionador estrutural](#71-impulsionadores-estruturais) com [intenção de decisão](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) com uma proposta para modificar a reunião ou para eliminá-la.
 - Imagine que alguém precisa fazer uma integração entre dois softwares da empresa. Se houvesse contorno que cuidasse de integrações ou tecnologia da empresa, poderia criar um [impulsionador operacional](#72-impulsionadores-operacionais) para esse contorno com a [intenção de pedido](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) por um projeto para isso. Se não houvesse contorno que cuidasse disso, poderia criar um [impulsionador estrutural](#71-impulsionadores-estruturais) com a [intenção de decisão](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) propondo a criação de um.
-- Imagine que alguém saiu do contorno e gostaria de avisar o contorno. Poderia criar um [impulsionador estrutural](#71-impulsionadores-estruturais) com a [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
+- Imagine que alguém saiu do contorno e gostaria de avisar o contorno. Poderia criar um [impulsionador operacional](#72-impulsionadores-operacionais) com a [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
 - Imagine que alguém ganhou um filho e gostaria de compartilhar com os contornos que participa. Poderia criar um [impulsionador pessoal](#73-impulsionadores-pessoais) com a [intenção de celebração](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
 
 As possibilidades de impulsionadores são quase que infinitas, surgindo a todo momento na complexidade do dia-a-dia.
@@ -380,9 +382,13 @@ Devem ser tratadas dentro do contorno que possui razão de existir e responsabil
 Qualquer participante de um contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
  
 ## 7.2 Impulsionadores operacionais
-Impulsionadores operacionais são todos aqueles relacionados a possíveis [projetos ou tarefas](#66-projetos-o-quê) dentro do escopo de um contorno.
+Impulsionadores operacionais são todos aqueles que não afetam os acordos, ou seja, que não afetam contornos ou seus atributos, acordos estruturais ou pessoais, ou o próprio sistema [Contornos]. Em resumo, são impulsionadores relacionados à possíveis [projetos ou tarefas](#66-projetos-o-quê) dentro do escopo de um contorno ou à alocação de pessoas em contornos ou saída delas, pois não mexem na estrutura dos mesmos.
 
-Um impulsionador operacional é puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador.
+Um impulsionador operacional é puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador. 
+
+Caso não exista um contorno responsável pelo impulsionador operacional, há dois caminhos:
+* **padrão**: decisão integrativa pelas pessoas do contorno que mais abrange o impulsionador, em último caso sendo o maior contorno da organização.
+* ou, [ações pessoais](#10-ações-pessoais) caso exista urgência e envolva riscos.
 
 ## 7.3 Impulsionadores pessoais
 São todas questões pessoais entre as pessoas. É indicado que as pessoas tratem diretamente entre si. É possível existir [contornos especiais](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais) que apoiem isso.
