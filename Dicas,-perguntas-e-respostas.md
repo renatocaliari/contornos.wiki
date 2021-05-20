@@ -35,12 +35,12 @@ Passo 2 do convite: Convide a primeira camada da hierarquia.
 Se você deseja implementar em um grupo local da organização:
 1. Faça uma proposta e tome uma decisão integrativa com todas as pessoas que utilizarão o sistema. O ideal é começar com um time de pessoas que trabalham ou trabalharão juntas.
 
-### Como mapear os contornos
+## Como mapear os contornos
 #### Opções 
 - Mapear processo e fluxo de valor do contorno maior em relação à razão de existir da organização.
 - Mapear atividades que as pessoas fazem atualmente e converter em responsabilidades. Após isso, definir os contornos e todos seus atributos.
 
-## Definição de responsabilidades
+# Definição de responsabilidades
 - Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#82-acordos-pessoais).
 - Evite responsabilidades que são esperadas de qualquer pessoa da organização.
 - Comece com verbo no infinitivo: Corrigir, Definir, Realizar, etc.
@@ -55,22 +55,22 @@ Se você deseja implementar em um grupo local da organização:
 * Reunir → descubra o que a reunião deseja resolver ou decidir e quais as responsabilidades específicas nisso.
 * Gerenciar pessoas → responsabilidades não podem prever esse tipo de autoridade e poder. O que deseja com gerenciar? Aconselhar, mentorar, treinar? Veja mais sobre [contornos especiais em Apps](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais).
 
-## Referências sobre estratégias
+# Referências sobre estratégias
 Abaixo estão algumas formas de estratégia.
 
-### Regras simples
+## Regras simples
 * [Simple Rules for a Complex World](https://webcache.googleusercontent.com/search?q=cache%3Ahttps%3A%2F%2Fhbr.org%2F2012%2F09%2Fsimple-rules-for-a-complex-world&rlz=1CAWOMZ_enBR877&oq=cache%3Ahttps%3A%2F%2Fhbr.org%2F2012%2F09%2Fsimple-rules-for-a-complex-world&aqs=chrome..69i64j69i60l4j69i65l2j69i57.4691j0j4&sourceid=chrome&ie=UTF-8)
 * [Creating Simple Rules for Complex Decisions](https://webcache.googleusercontent.com/search?q=cache%3Ahttps%3A%2F%2Fhbr.org%2F2017%2F04%2Fcreating-simple-rules-for-complex-decisions&rlz=1CAWOMZ_enBR877&oq=cache%3Ahttps%3A%2F%2Fhbr.org%2F2017%2F04%2Fcreating-simple-rules-for-complex-decisions&aqs=chrome..69i64j0j69i65j0i457j0l4.2717j0j4&sourceid=chrome&ie=UTF-8)
 
-### Renúncias: "mesmo acima de" ("even over")
+## Renúncias: "mesmo acima de" ("even over")
 * [Even over statements: The prioritization tool that brings your strategy to life](https://medium.com/the-ready/even-overs-the-prioritization-tool-that-brings-your-strategy-to-life-e4f28f2949ac)
 * [Even Overs: How to Write a Strategy Your Team Will Actually Remember](https://academy.nobl.io/how-to-write-a-strategy-your-team-will-remember/)
 * [Holacracy® Basics: Understanding Strategies](https://blog.holacracy.org/holacracy-basics-understanding-strategies-f1e244a01df7)
 
-### Práticas recorrentes ou sistema
+## Práticas recorrentes ou sistema
 * [Systems vs. Goals](https://medium.com/@flaviorump/systems-vs-goals-a67fcd937370)
 
-## Estrutura de contornos
+# Estrutura de contornos
 O desenho de contornos depende e varia do contexto e intenção das pessoas de uma organização. 
 Existem inúmeras possibilidades. Não existe receita de bolo ou algo universal.
 
@@ -96,18 +96,18 @@ Ainda assim, como exemplo, abaixo está uma possibilidade para inspiração:
     - Design
     - Implementação
 
-## O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?
+# O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?
 Crie um acordo estrutural no contorno, informando que todas decisões serão tomadas de forma integrativa entre as participantes do contorno.
 
-## O que faço se me sentir insegura para tomar uma decisão, mesmo sabendo que o contorno que participo tem autoridade para a decisão?
+# O que faço se me sentir insegura para tomar uma decisão, mesmo sabendo que o contorno que participo tem autoridade para a decisão?
 A qualquer momento você pode se aconselhar com as pessoas que parecem ter conhecimento sobre o assunto ou que mais se engajam com o assunto.
 
 Leia sobre [impulsionadores operacionais](https://github.com/renatoac/contornos/wiki#82-impulsionadores-operacionais-projetos-e-tarefas).
 
-## O que faço se alguma pessoa me mandar fazer algo?
+# O que faço se alguma pessoa me mandar fazer algo?
 Lembre-a dos seus contornos e que neles constam sobre o que você tem responsabilidade e autoridade para decidir, e sua autonomia em  priorizar conforme a estratégia do contorno. 
 
-## O que fazer com discussões sem fim, sejam síncronas - em reuniões ao vivo - ou assíncronas - por ferramentas digitais?
+# O que fazer com discussões sem fim, sejam síncronas - em reuniões ao vivo - ou assíncronas - por ferramentas digitais?
 
 Quando uma discussão começa a estender sem parecer chegar a algum lugar, pergunte o que se deseja resolver e qual contorno tem responsabilidade mais específica sobre aquilo.
 
