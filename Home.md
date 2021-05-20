@@ -452,6 +452,9 @@ Uma decisão integrativa, por padrão, é realizada para acordos estruturais.
  
 Caso uma decisão impacte outros contornos é indicado que compartilhe a proposta para reações das pessoas dos contornos impactados, e apenas depois realizar decisão integrativa no contorno que criou a proposta.
 
+# 9.1 Decisão integrativa assíncrona
+A decisão integrativa pode ser realizada de forma assíncrona utiizando o [app Decisão integrativa assíncrona de proposta](#decisão-integrativa-assíncrona-de-proposta).
+
 # 10. Ações pessoais
 É previsto que possam ocorrer ações não previstas nas responsabilidades de algum contorno ou violando algum acordo, em caráter excepcional, caso elas precisem ser tomadas o quanto antes pois acarretam em riscos a algum contorno, não dando tempo de tratar um impulsionador estrutural para adaptação de contornos ou acordos.
 
