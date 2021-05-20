@@ -388,7 +388,7 @@ Um impulsionador operacional é puxado por qualquer participante que tenha respo
 
 Caso não exista um contorno responsável pelo impulsionador operacional, há dois caminhos:
 * **padrão**: decisão integrativa pelas pessoas do contorno que mais abrange o impulsionador, em último caso sendo o maior contorno da organização.
-* ou, [ações pessoais](#10-ações-pessoais) caso exista urgência e envolva riscos.
+* ou, [ações pessoais](#10-ações-pessoais) caso exista urgência para mitigar riscos ou aproveitar oportunidades imediatas.
 
 ## 7.3 Impulsionadores pessoais
 São todas questões pessoais entre as pessoas. É indicado que as pessoas tratem diretamente entre si. É possível existir [contornos especiais](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais) que apoiem isso.
