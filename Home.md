@@ -1,4 +1,4 @@
-# [Versão: 0.3.29]
+# [Versão: 0.3.30]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -51,6 +51,7 @@ Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.co
   * [8.1 Acordos estruturais](#81-acordos-estruturais)
   * [8.2 Acordos pessoais](#82-acordos-pessoais)
 - [9. Decisão integrativa](#9-decisão-integrativa)
+  - [9.1 Decisão integrativa assíncrona](#91-decisão-integrativa-assíncrona)
 - [10. Ações pessoais não previstas em acordos](#10-ações-pessoais)
 
 ---
