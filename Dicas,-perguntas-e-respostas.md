@@ -1,6 +1,7 @@
 - [Como iniciar](#como-iniciar)
 - [Definição de responsabilidades](#defini%C3%A7%C3%A3o-de-responsabilidades)
 - [Referências sobre estratégias](#refer%C3%AAncias-sobre-estrat%C3%A9gias)
+- [Referências para tomadas de decisões assíncronas](#referências-sobre-tomada-de-decisões-assíncronas)
 - [Estrutura de contornos](#estrutura-de-contornos)
 - [O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fazer-se-desejamos-tomar-todas-as-decis%C3%B5es-de-um-contorno-de-forma-integrativa)
 - [O que faço se me sentir insegura para tomar uma decisão, mesmo sabendo que o contorno que participo tem autoridade para a decisão?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fa%C3%A7o-se-me-sentir-insegura-para-tomar-uma-decis%C3%A3o-mesmo-sabendo-que-o-contorno-que-participo-tem-autoridade-para-a-decis%C3%A3o)
@@ -70,12 +71,16 @@ Abaixo estão algumas formas de estratégia.
 ## Práticas recorrentes ou sistema
 * [Systems vs. Goals](https://medium.com/@flaviorump/systems-vs-goals-a67fcd937370)
 
+# Referências sobre tomada de decisões assíncronas
+
+* [Enspiral Handbook - Decisions Agreement](https://handbook.enspiral.com/agreements/decisions)
+* [Colony.io - Objections and Disputes](https://colony.io/dev/docs/colonynetwork/whitepaper-tldr-objections-and-disputes)
+
 # Estrutura de contornos
 O desenho de contornos depende e varia do contexto e intenção das pessoas de uma organização. 
 Existem inúmeras possibilidades. Não existe receita de bolo ou algo universal.
 
 Ainda assim, como exemplo, abaixo está uma possibilidade para inspiração:
-
 
 - Sistema Organizacional
   - Design Organizacional & Design de Serviço
