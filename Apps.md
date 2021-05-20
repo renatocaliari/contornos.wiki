@@ -9,6 +9,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Processo para propostas](#processo-para-propostas-de-decis%C3%B5es-integrativas)
   - [Ideação e criação de proposta](#ideação-e-criação-de-proposta)
   - [Decisão integrativa de proposta](#decisão-integrativa-de-proposta) 
+  - [Decisão integrativa assíncrona de proposta](#decisão-integrativa-assíncrona-de-proposta)
 - [Colaboração](#colabora%C3%A7%C3%A3o)
   - [Comunicação](#comunica%C3%A7%C3%A3o)
     - [Declarar intenção](#declarar-inten%C3%A7%C3%A3o)
@@ -57,6 +58,35 @@ Segue um processo:
 - **Reação**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para oferecer qualquer reação sobre a proposta ou sugestão que possam ajudar a melhorar a proposta. A pessoa proponente escuta todas reações mas não responde a elas.
 - **Ajuste**: baseada nas perguntas e reações, a pessoa proponente pode alterar a proposta (ou não) e esclarecer qualquer coisas que ainda não estava explícita e específica.
 - **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#9-decis%C3%A3o-integrativa)**: consentimento + integração de objeções. 
+
+### Decisão integrativa assíncrona de proposta
+
+[A ser desenvolvido]
+
+Uma das dificuldade em decisão integrativa assíncrona é conseguir passar pelo processo de [decisão integrativa de uma proposta](#decisão-integrativa-de-proposta) em um tempo razoável, por isso aqui disponibilizo dois modelos para inspiração.
+
+#### App Modelo 1
+
+Para conseguir fluidez no processo assíncrono de decisão integrativa:
+* determinamos que todas propostas terão validade de 30 dias, após isso ela é arquivada ou reaberta por quem a criou.
+* determinamos o período mínimo de espera em cada etapa:
+  * **Esclarecimento**: 48h.
+  * **Reação**: 48h.
+  * **Ajuste**: 72h.
+  * **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#9-decis%C3%A3o-integrativa)**: o tempo restante antes de vencer os 30 dias. Caso passe os dias de validade a proposta é arquivada.
+
+#### App Modelo 2
+
+Para conseguir fluidez no processo assíncrono de decisão integrativa:
+* determinamos que todas propostas terão validade de 30 dias, após isso ela é arquivada ou reaberta por quem a criou.
+* determinamos o período mínimo de espera em cada etapa:
+  * **Esclarecimento**: 48h.
+  * **Reação**: 48h.
+  * **Ajuste**: 72h.
+  * **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#9-decis%C3%A3o-integrativa)**: 72h.
+    * critérios:
+       * 70% de pessoas do contorno precisam declarar que não possuem objeção, desde que 70% equivalha no mínimo a 5 pessoas. 
+       * caso contrário, é necessária a participação de 100% das pessoas nessa etapa.
 
 ## Colaboração
 
