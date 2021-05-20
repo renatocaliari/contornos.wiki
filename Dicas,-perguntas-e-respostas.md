@@ -105,9 +105,7 @@ A qualquer momento você pode se aconselhar com as pessoas que parecem ter conhe
 Leia sobre [impulsionadores operacionais](https://github.com/renatoac/contornos/wiki#82-impulsionadores-operacionais-projetos-e-tarefas).
 
 ## O que faço se alguma pessoa me mandar fazer algo?
-Lembre-a dos contornos e que neles constam que você tem responsabilidade e autoridade para decidir por algo. 
-
-Leia sobre [impulsionadores operacionais](https://github.com/renatoac/contornos/wiki#82-impulsionadores-operacionais-projetos-e-tarefas).
+Lembre-a dos seus contornos e que neles constam sobre o que você tem responsabilidade e autoridade para decidir, e sua autonomia em  priorizar conforme a estratégia do contorno. 
 
 ## O que fazer com discussões sem fim, sejam síncronas - em reuniões ao vivo - ou assíncronas - por ferramentas digitais?
 
