@@ -1,4 +1,4 @@
-# [Versão: 0.3.24]
+# [Versão: 0.3.26]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -31,7 +31,7 @@ Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.co
   * [4.2 Cuidado com foco e tempo](#42-cuidado-com-foco-e-tempo)
   * [4.3 Reavaliação de alocação](#43-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o)
   * [4.4 Nomeação de uma pessoa para alocação](#44-nomeação-de-uma-pessoa-para-alocação)
-- [5. Saída de um contorno](#5-saída-de-um-contorno)
+- [5. Retirada de pessoas de contornos](#5-retirada-de-pessoas-de-contornos)
 - [6. Atributos dos contornos](#6-atributos-dos-contornos)
   * [6.1 Razão de existir (’Por quê?’)](#61-razão-de-existir-por-quê)
   * [6.2 Responsabilidades (’Como?’)](#62-responsabilidades-como)
@@ -195,7 +195,11 @@ A representante deve ser participante do contorno e não pode ser a mesma pessoa
   * _todas responsabilidades do próprio contorno_ que não estejam delegadas a contornos internos.
 
 # 4. Alocação de pessoas em contornos
-A alocação de pessoas se diferencia dependendo do papel estrutural exercido no contorno. 
+Para poder ser alocada em algum contorno, uma pessoa deve ser parceira da organização, seja qual for a forma: colaboradora contratada, parceira ou outra forma acordada. E para se tornar parceira, é esperado que exista algum contorno com essa responsabilidade, como o [contorno especial de Manutenção de Parceria](https://github.com/renatoac/contornos/wiki/Apps#contorno-manuten%C3%A7%C3%A3o-de-parceria).
+
+Depois de se tornar parceira, as pessoas podem ser alocadas de forma dinâmica em contornos ao longo do tempo.
+
+A alocação de pessoas se diferencia dependendo do papel estrutural que será exercido no contorno. 
 
 ## 4.1 Alocação de guardiãs, representantes e agentes
 ### Guardiã
@@ -235,12 +239,16 @@ Para um processo de nomeação não é necessário convergência ou consenso ini
 - Rodada de alterações: em uma rodada, ofereça oportunidade das pessoas mudarem sua nomeação. Se alguma pessoa alterar sua nomeação, pergunte se ela deseja compartilhar o que levou a essa mudança.
 - Proposta e decisão integrativa: a guardiã faz uma proposta levando em consideração os nomes e razões que as outras pessoas trouxeram nas nomeações. As participantes fazem uma decisão integrativa por consentimento.
 
-# 5. Saída de um contorno
+# 5. Retirada de pessoas de contornos
 Qualquer pessoa pode optar por sair de um contorno, comunicando antecipadamente às participantes do contorno. 
-E qualquer pessoa pode sugerir que uma pessoa saia de um contorno, porém, nesse caso, precisando de decisão integrativa no mesmo.
+E qualquer pessoa pode sugerir que uma pessoa seja retirada de um contorno, porém, nesse caso, precisando de decisão integrativa no mesmo.
 
-Caso uma pessoa não participe mais de nenhum outro contorno ou esteja em contornos que não utilize o tempo acordado na contratação da pessoa, ela deve levar essa questão ao maior contorno da organização, pedindo para saber sobre contornos que ela poderia participar ou, caso seja intenção dela, pedindo para encerrar sua parceria.
-Também é possível instalar o [app 'Aconselhamento de Alocação'](https://github.com/renatoac/contornos/wiki/Apps#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o) que cuide desse processo, ajudando a pessoa descobrir outros contornos.
+Retirar de um contorno é diferente de encerrar contrato de parceria com a organização. Significa apenas que a pessoa sairá de um contorno.
+
+Caso uma pessoa não participe mais de nenhum outro contorno ou esteja em contornos que não utilize o tempo acordado na contratação da pessoa, ela deve levar essa questão a um contorno que tenha responsabilidade de alocação de pessoas em toda organização, como o [contorno especial Aconselhamento de Alocação](https://github.com/renatoac/contornos/wiki/Apps#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o).
+Ou, se a intenção é encerrar a parceria, levar a questão diretamente a um contorno responsável por esse escopo como o [contorno especial de Manutenção de Parceria](https://github.com/renatoac/contornos/wiki/Apps#contorno-manuten%C3%A7%C3%A3o-de-parceria). 
+
+Caso esses contornos especiais não existam, o caso deve ser levado para o contorno maior da organização, pedindo para saber sobre contornos que ela poderia participar ou, caso seja intenção dela, pedindo para encerrar sua parceria.
 
 # 6. Atributos dos contornos
 Os atributos iniciais abaixo são ligados pelas perguntas 'Por quê' faremos algo? -> 'Como' faremos algo? -> 'O quê' faremos?.
@@ -382,7 +390,9 @@ Devem ser tratadas dentro do contorno que possui razão de existir e responsabil
 Qualquer participante de um contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
  
 ## 7.2 Impulsionadores operacionais
-Impulsionadores operacionais são todos aqueles que não afetam os acordos, ou seja, que não afetam contornos ou seus atributos, acordos estruturais ou pessoais, ou o próprio sistema [Contornos]. Em resumo, são impulsionadores relacionados à possíveis [projetos ou tarefas](#66-projetos-o-quê) dentro do escopo de um contorno ou à alocação de pessoas em contornos ou saída delas, pois não mexem na estrutura dos mesmos.
+Impulsionadores operacionais são todos aqueles que não afetam os acordos, ou seja, que não afetam contornos ou seus atributos, acordos estruturais ou pessoais, ou o próprio sistema [Contornos]. 
+
+Em resumo, são impulsionadores relacionados à possíveis [projetos ou tarefas](#66-projetos-o-quê) dentro do escopo de um contorno ou à alocação de pessoas em contornos ou saída delas, pois não mexem na estrutura dos mesmos. Pessoas alocadas em contornos significa escopos sendo cuidados e trabalho realizado. Pessoas saindo de contornos, significa o inverso. Ou seja, são impusionadores relativos à operação. 
 
 Um impulsionador operacional é puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador. 
 
