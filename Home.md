@@ -1,4 +1,4 @@
-# [Versão: 0.3.26]
+# [Versão: 0.3.28]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -205,8 +205,8 @@ A alocação de pessoas se diferencia dependendo do papel estrutural que será e
 ### Guardiã
 Uma guardiã para um **novo** contorno **interno** é nomeada por decisão integrativa por todas participantes do contorno **externo**.
 
-Assim que o novo contorno tiver outras participantes, qualquer uma delas pode pedir a realização do [processo de nomeação](#44-nomeação-de-uma-pessoa-para-alocação) para alocar uma nova guardiã com decisão integrativa. Nesse caso uma adaptação é feita ao processo de nomeação:
-- em vez da guardiã propôr um nome ao final do processo, a representante terá essa responsabilidade.
+Após um contorno ter outras participantes além da guardiã, qualquer participante poderá pedir a realização de um [processo de nomeação](#44-nomeação-de-uma-pessoa-para-alocação) para alocar uma nova guardiã com decisão integrativa. Nesse caso uma adaptação é feita ao processo de nomeação:
+- em vez da guardiã propôr um nome ao final do processo, a representante assumirá essa responsabilidade.
 - além das participantes do contorno atual, participarão também a guardiã e representante do contorno externo.
 
 ### Representante
@@ -274,7 +274,7 @@ Decisões relacionadas às responsabilidades de um contorno ou responsabilidades
 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
 
-Se uma decisão operacional de um contorno...
+Se uma decisão operacional de um contorno:
 - É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas. As participantes do contorno já detêm autoridade para decidir. **A maioria das decisões provavelmente se enquadrará aqui. A ideia do sistema [Contornos] é justamente distribuir decisões e autoridade.**
 - É arriscada e reversível, é recomendado que a participante do contorno se aconselhe com mais pessoas, mas ainda tendo autoridade sobre a decisão. Ou seja, ela não precisa tentar agradar, adaptar ou justificar sua decisão. A intenção é que ela possua mais conhecimento e perspectivas sobre o assunto e contexto antes de tomar uma decisão.
 - É irreversível e arriscada, é recomendado que a participante do contorno tome uma [decisão integrativa](#8-decisões-integrativas) com as demais participantes do contorno.
@@ -396,9 +396,9 @@ Em resumo, são impulsionadores relacionados à possíveis [projetos ou tarefas]
 
 Um impulsionador operacional é puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador. 
 
-Caso não exista um contorno responsável pelo impulsionador operacional, há dois caminhos:
-* **padrão**: decisão integrativa pelas pessoas do contorno que mais abrange o impulsionador, em último caso sendo o maior contorno da organização.
-* ou, [ações pessoais](#10-ações-pessoais) caso exista urgência para mitigar riscos ou aproveitar oportunidades imediatas.
+Caso um impulsionador operacional não esteja dentro do escopo específico de algum contorno da organização, há dois caminhos:
+* padrão: ele será tratado no maior contorno da organização.
+* ou, uma [ação pessoal](#10-ações-pessoais) poderá ser realizada caso exista urgência para mitigar riscos ou aproveitar oportunidades imediatas.
 
 ## 7.3 Impulsionadores pessoais
 São todas questões pessoais entre as pessoas. É indicado que as pessoas tratem diretamente entre si. É possível existir [contornos especiais](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais) que apoiem isso.
