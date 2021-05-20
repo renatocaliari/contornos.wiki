@@ -1,4 +1,4 @@
-# [Versão: 0.3.28]
+# [Versão: 0.3.29]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -205,9 +205,9 @@ A alocação de pessoas se diferencia dependendo do papel estrutural que será e
 ### Guardiã
 Uma guardiã para um **novo** contorno **interno** é nomeada por decisão integrativa por todas participantes do contorno **externo**.
 
-Após um contorno ter outras participantes além da guardiã, qualquer participante poderá pedir a realização de um [processo de nomeação](#44-nomeação-de-uma-pessoa-para-alocação) para alocar uma nova guardiã com decisão integrativa. Nesse caso uma adaptação é feita ao processo de nomeação:
-- em vez da guardiã propôr um nome ao final do processo, a representante assumirá essa responsabilidade.
-- além das participantes do contorno atual, participarão também a guardiã e representante do contorno externo.
+Após um contorno ter outras participantes além da guardiã, qualquer nova [nomeação](#44-nomeação-de-uma-pessoa-para-alocação) de guardiã, seja por pedido de participantes do contorno ou por chegar operíodo de reavaliação, o processo muda:
+- a representante do contorno conduz o [processo de nomeação](#44-nomeação-de-uma-pessoa-para-alocação) e nomeia uma pessoa como guardiã ao final do processo.
+- participarão desse processo as participantes do contorno além da guardiã e representante do contorno externo.
 
 ### Representante
 Uma representante é nomeada por decisão integrativa pelas participantes do contorno em que ela será alocada.
@@ -228,7 +228,7 @@ Ao fazerem uma decisão integrativa de nomeação, se questionem como potenciali
 Ao alocar alguém em um contorno é necessário definir a frequência de reavaliação dessa alocação.
 Guardiãs, representantes ou agentes terão sua participação avaliada periodicamente, conforme a definição de frequência, nos contornos em que participa. 
 
-Caso a reavaliação seja sobre guardiãs ou representantes de algum contorno (um acordo estrutural), é necessário processo de nomeação novamente.  Caso seja reavaliação de agentes, apenas passa por decisão integrativa para se manter no contorno.
+Caso a reavaliação seja sobre guardiãs ou representantes de algum contorno, é necessário processo de nomeação novamente. Caso seja reavaliação de agentes, apenas passa por decisão integrativa para se manter no contorno.
 
 ## 4.4 Nomeação de uma pessoa para alocação
 Caberá à guardiã de um contorno decidir se deseja fazer uma proposta direta para decisão integrativa ou se desejará fazer um processo de nomeação anterior para alocar pessoas como **agentes**.
