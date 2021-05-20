@@ -41,7 +41,7 @@ Se você deseja implementar em um grupo local da organização:
 - Mapear atividades que as pessoas fazem atualmente e converter em responsabilidades. Após isso, definir os contornos e todos seus atributos.
 
 ## Definição de responsabilidades
-- Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#83-acordos-pessoais).
+- Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#82-acordos-pessoais).
 - Evite responsabilidades que são esperadas de qualquer pessoa da organização.
 - Comece com verbo no infinitivo: Corrigir, Definir, Realizar, etc.
 - Explicite e especifique o que é ambíguo
