@@ -93,9 +93,9 @@ Por exemplo, o contorno “Implementação de Funcionalidades” poderia criar u
 
 Regras simples: 
 - desenhe novos contornos a partir de demandas do público, interno ou externo.
-- minimize contornos que dependam de entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_) entre eles, **especialmente** se estiverem em contornos externos diferentes. 
+- minimize a necessidade de criação de contornos que dependam de entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_) entre eles que não estejam dentro do mesmo contorno externo. 
 
-Uma forma que pode ajudar descobrir a necessidade de contornos internos é desenhar o [processo existente ou necessário no contorno](#64-processo-como).
+Uma forma que pode ajudar descobrir a necessidade de contornos internos é mapear [processo existente ou necessário no contorno](#64-processo-como).
 
 ## 2.2 Como adaptar ou remover um contorno?
 A qualquer momento que alguém perceber que um contorno precisa ser adaptado, seja qual for o atributo, ou que não tem mais uma razão de existir própria, uma proposta pode ser feita para a realização dessa alteração ou remoção.
