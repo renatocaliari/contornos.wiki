@@ -14,7 +14,7 @@
   - [Referências sobre estratégias](#refer%C3%AAncias-sobre-estrat%C3%A9gias)
   - [Referências sobre tomadas de decisões assíncronas](#referências-sobre-tomada-de-decisões-assíncronas)
   - [Referências sobre mapeamento de processo](#referências-sobre-mapeamento-de-processo)
-  - [Referências sobre agentes de mudança e experimentação](#referências-sobre-agentes-de-mudanças-e-experimentação)
+  - [Referências sobre agentes de mudança e experimentação](#refer%C3%AAncias-sobre-agentes-de-mudan%C3%A7a-e-experimenta%C3%A7%C3%A3o)
 
 ----
 
