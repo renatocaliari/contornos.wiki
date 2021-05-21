@@ -17,7 +17,8 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   - [Cerimônias](#cerim%C3%B4nias)
   - [Fluxos](#fluxos)
   - [Manual da pessoa](#manual-da-pessoa)
-- [Cuidar das pessoas](#cuidar-das-pessoas)
+- [Cuidar das pessoas](#cuidar-das-pessoas) 
+- [Papel estrutural de Representante](#papel-estrutural-de-representante)
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Mentoria de Aprendizes](#mentoria-de-aprendizes)
 - [Avaliação de pessoas](#avalia%C3%A7%C3%A3o-de-pessoas)
@@ -185,12 +186,42 @@ _Lembre-se, os resultados não dizem quem sou. Mantenha sua curiosidade ativa_
 - b
 - c
 
-## Cuidar das pessoas
+## Cuidar das pessoas (em desenvolvimento)
   - Comunicação Não-Violenta
   - Escuta empática
   - Mediação de conflitos
 
-[A ser desenvolvido]
+## Papel estrutural de Representante
+Todo contorno que possua participantes além da guardiã, possuirá também uma representante, exceto o contorno maior, a organização em si. A representante potencializa mais perspectivas sobre um contorno nas decisões do contorno externo.
+
+A representante deve ser participante do contorno e não pode ser a mesma pessoa alocada no papel estrutural de guardiã.
+
+### Razão de existir
+  * representar necessidades e perspectivas do contorno atual para o contorno externo.
+
+### Tempo de mandato para novo processo de nomeação
+  * 6 meses
+
+### Participação
+  * toda representante de um contorno também é participante do contorno externo.
+
+### Responsabilidades
+  * _todas responsabilidades gerais de participante de contorno_.
+  * _todas responsabilidades do próprio contorno_.
+  * compartilhar perspectivas do contorno atual para o contorno externo.
+  * participar de decisões integrativas do contorno externo, buscando decisões que funcionem bem para o contorno interno.
+
+### Regras simples
+* Caso um contorno tenha outras participantes além da guardiã, se torna **necessário** que alguma participante seja alocada no papel estrutural de representante.
+* O papel estrutural de representante **não** não pode ser preenchido pela pessoa que está como guardiã.
+* Uma representante é nomeada por decisão integrativa pelas participantes do contorno em que ela será alocada.
+* Uma representante terá sua participação avaliada periodicamente, conforme a definição de frequência, nos contornos em que participa. 
+
+### Nomeação
+- Cada pessoa escreve em privado quem nomeia para o papel estrutural de Representante: eu nomeio PESSOA X para atuar nesse contorno como Representante. Lembre a todas as pessoas que cada uma delas pode se auto nomear.
+- Rodada de anúncio das nomeações: em uma rodada, peça para cada pessoa anunciar sua nomeação e suas razões de forma breve.
+- Rodada de alterações: em uma rodada, ofereça oportunidade das pessoas mudarem sua nomeação. Se alguma pessoa alterar sua nomeação, pergunte se ela deseja compartilhar o que levou a essa mudança.
+- Proposta e decisão integrativa: a guardiã faz uma proposta levando em consideração os nomes e razões que as outras pessoas trouxeram nas nomeações. As participantes fazem uma decisão integrativa.
 
 ## Tipo de energia em contorno
 Uma pessoa pode ter um ou mais tipos de energia em um contorno.
