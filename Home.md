@@ -1,4 +1,4 @@
-# [Versão: 0.4.2]
+# [Versão: 0.4.3]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -239,8 +239,12 @@ Os atributos iniciais abaixo são ligados pelas perguntas 'Por quê' faremos alg
 Para qualquer alteração de atributo de um contorno é necessário notificar o contorno externo e os contornos internos. 
 
 ## 6.1 Razão de existir (’Por quê?’)
-A razão de existir informa o motivo de um contorno existir. Ela é decidida pelo contorno externo através de decisão integrativa. 
-Os contornos são alinhados e aninhados pela razão de existir.
+A razão de existir informa o motivo de um contorno existir. Os contornos são alinhados e aninhados por ela.
+
+Regras simples:
+* a declaração deve ser feita da perspectiva a quem o contorno atende e, preferencialmente, mensurável. No caso do maior contorno, a organização, a declaração da razão de existir deve ser feita da perspectiva do público que a organização atende. No caso de outros contornos, podem ser do público externo ou interno, dependendo do contorno.
+* evite palavras amplificadas ou aspirações inalcançáveis que atrapalhem a compreensão e não possam ser medidas.  
+* ela é decidida pelo contorno externo através de decisão integrativa. 
 
 ## 6.2 Responsabilidades (’Como?’)
 [Responsabilidades](https://github.com/renatoac/contornos/wiki/Dicas,-Perguntas-&-Respostas#defini%C3%A7%C3%A3o-de-responsabilidades) são acordos de expectativas sobre as principais ações recorrentes que as pessoas de um contorno cuidarão. Elas deixam explícitas quaisquer coisas que não são facilmente deduzidas ao ler a razão de existir.
