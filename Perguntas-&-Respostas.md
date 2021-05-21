@@ -155,7 +155,7 @@ Apesar das referências abaixo não serem apenas sobre mapeamento de processos, 
 ## Referências sobre salários
 - [Roles, jobs and salaries in sociocracy](https://www.sociocracyforall.org/roles-jobs-pay/)
 - [Time To Experiment: Democratizing Our Budgets](https://corporate-rebels.com/time-to-experiment-democratizing-your-budgets/)
-- [Here’s why our team now chooses their own salaries](https://hanno.co/journal/choose-your-own-salary/]
+- [Here’s why our team now chooses their own salaries](https://hanno.co/journal/choose-your-own-salary/)
 - [Mudando o Jogo: Sabedoria em vez de Inteligência - Ricardo Semler](https://www.youtube.com/watch?v=T1WvMM4GFMY&t=1708s)
 
 ## Referências sobre metas
