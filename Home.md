@@ -1,4 +1,4 @@
-# [Versão: 0.4.1]
+# [Versão: 0.4.2]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -145,7 +145,7 @@ Qualquer participante de um contorno possui essas **responsabilidades em comum**
 ----
 
 ### Adaptação do papel estrutural Guardiã 
-É possível remover responsabilidades da guardiã de um contorno desde que sejam delegadas a outros contornos internos por decisão integrativa.
+É possível remover responsabilidades da guardiã de um contorno desde que sejam delegadas a outros contornos internos por decisão integrativa e registrado como "responsabilidade delegada do papel estrutural Guardiã", para que caso esse contorno seja removido, lembrem de resgatar a responsabilidade para o papel estrutural Guardiã.
 
 ### Restrições do papel estrutural Guardiã
 A guardiã não pode:
@@ -208,7 +208,7 @@ Caso a reavaliação seja sobre guardiãs de algum contorno, é necessário proc
 ### Nomeação de Guardiã
 - convide as participantes do contorno e também a guardiã do contorno externo.
 - a guardiã do contorno externo conduz o processo.
-- secretamente, cada participante nomeia ordena até duas pessoas "primera" opção e "segunda" opção levando em conta os critérios: habilidades, conhecimendo do escopo, tempo para dedicação, integração com as pessoas do contorno e preferência. 
+- cada participante nomeia e ordena até duas pessoas como "primera" e "segunda" opção, secretamente, levando em conta os critérios: habilidades, conhecimendo do escopo, tempo para dedicação, integração com as pessoas do contorno e preferência. 
 - é possível se auto nomear.
 - a condutora do processo contabiliza pontos referentes à ordem das opções, utilizando [dowdall system](https://en.wikipedia.org/wiki/Borda_count#Dowdall_system_(Nauru)):
   - para cada pessoa como primeira opção é contabilizado 1 ponto.
@@ -434,10 +434,10 @@ Consentimento não é questão de preferência pessoal e sim de saber se há obj
 
 Duas perguntas para ajudar encontrar objeções para uma proposta: é boa o suficiente por agora e segura o suficiente para experimentar?
 
-Se houver objeções, a pessoa que fez a proposta deve adaptá-ça para integrar as objeções. Se não for possivel, a proposta não continua.
+Se houver objeções, a pessoa que fez a proposta deve adaptá-la para integrar as objeções. Se não for possivel, a proposta é arquivada.
 Se houver adaptação, é necessário consentir sobre a alteração com as participantes do contorno.
 
-Uma decisão integrativa, por padrão, é realizada para acordos estruturais.
+Uma decisão integrativa, por padrão, é realizada para todos acordos estruturais.
 
 É recomendado que utilize o app de [decisão integrativa de proposta](https://github.com/renatoac/contornos/wiki/Apps#decisão-integrativa-de-proposta).
  
