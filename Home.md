@@ -211,8 +211,8 @@ Caso a reavaliação seja sobre guardiãs de algum contorno, é necessário proc
 - a condutora do processo contabiliza pontos referentes à ordem das opções, utilizando [dowdall system](https://en.wikipedia.org/wiki/Borda_count#Dowdall_system_(Nauru)):
   - para cada pessoa como primeira opção é contabilizado 1 ponto.
   - para cada pessoa como segunda opção é contabilizado 0,5 ponto.
-- a pessoa com pontuação mais alta é nomeada para decisão integrativa. Objeções devem ser integradas. 
-- caso a proposta da primeira pessoa como primeira opção não tenha objeções integradas, a segunda pessoa na ordem é proposta para decisão integrativa. 
+- a pessoa com pontuação mais alta é proposta e passa por decisão integrativa. Objeções devem ser integradas. 
+- caso a proposta da primeira pessoa como primeira opção não tenha objeções integradas, a segunda pessoa na ordem é proposta e passa decisão integrativa. 
 - caso as objeções não sejam integradas nos passos anteriores, a pessoa com maior pontuação é nomeada Guardiã.
 
 Observações:
