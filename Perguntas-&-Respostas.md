@@ -1,4 +1,5 @@
 - [Perguntas & Respostas](#perguntas--respostas)
+  - [De onde surgiu o nome Guardiã?](#de-onde-surgiu-o-nome-guardiã)
   - [Como iniciar com [Contornos]?](#como-iniciar-com-contornos)
     - [Como tomar a decisão?](#como-tomar-a-decisão)
     - [Como mapear os contornos?](#como-mapear-os-contornos)
@@ -22,6 +23,13 @@
 ----
 
 # Perguntas & Respostas
+## De onde surgiu o nome Guardiã?
+Foi inspirado em um comentário da autora Michelle Holliday sobre as guardiãs do Templo da Transição registrado nesse pequeno documentário de 7 minutos: [DEAR GUARDIANS — A Burning Man Short Film](https://www.youtube.com/watch?v=1Rdqven5MZI).
+
+> “‘O Guardião é um papel’, explica o cineasta Ian MacKenzie. ‘Culturas vivas em todo o mundo têm conhecido a importância dos Guardiões — aqueles que garantem o espaço para rituais e ritos de passagem, para a morte e o acolhimento da nova vida.’ No filme, um dos Guardiões do Templo explica: ‘É somente quando as pessoas começam a enchê-lo com sua dor e seu amor que então se torna um templo’.” (pag. 166)
+
+Saiba mais sobre o livro da autora aqui: [Enxergando organizações como sistemas vivos - Compilado do livro The Age Of Thrivability (A Era da Prosperidade)](https://medium.com/tentaculus/organizacoes-como-sistemas-vivos-80d36e1011f3)
+
 ## Como iniciar com [Contornos]?
 
 ### Como tomar a decisão?
