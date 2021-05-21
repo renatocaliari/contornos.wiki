@@ -205,8 +205,8 @@ _Lembre-se, os resultados não dizem quem sou. Mantenha sua curiosidade ativa_
 ### Responsabilidades
   * _todas responsabilidades gerais de participante de contorno_.
   * _todas responsabilidades do próprio contorno_.
-  * compartilhar perspectivas do contorno atual para o contorno externo.
-  * participar de decisões integrativas do contorno externo, buscando decisões que funcionem bem para o contorno interno.
+  * compartilhar perspectivas do contorno atual nos outros contornos em que participar.
+  * participar de decisões integrativas dos contornos em que for participante.
 
 ### Regras simples
 * Todo contorno que possua participantes além da guardiã, possuirá também uma representante, exceto o contorno maior, a organização em si. 
