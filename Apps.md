@@ -192,18 +192,15 @@ _Lembre-se, os resultados não dizem quem sou. Mantenha sua curiosidade ativa_
   - Mediação de conflitos
 
 ## Papel estrutural de Representante
-Todo contorno que possua participantes além da guardiã, possuirá também uma representante, exceto o contorno maior, a organização em si. A representante potencializa mais perspectivas sobre um contorno nas decisões do contorno externo.
-
-A representante deve ser participante do contorno e não pode ser a mesma pessoa alocada no papel estrutural de guardiã.
 
 ### Razão de existir
-  * representar necessidades e perspectivas do contorno atual para o contorno externo.
+  * representar necessidades e perspectivas do contorno atual em outros contornos, além de perceber necessidades dos outros contornos onde tiver participação.
 
 ### Tempo de mandato para novo processo de nomeação
   * 6 meses
 
 ### Participação
-  * toda representante de um contorno também é participante do contorno externo.
+  * a representante de um contorno se torna participante do contorno externo.
 
 ### Responsabilidades
   * _todas responsabilidades gerais de participante de contorno_.
@@ -212,13 +209,19 @@ A representante deve ser participante do contorno e não pode ser a mesma pessoa
   * participar de decisões integrativas do contorno externo, buscando decisões que funcionem bem para o contorno interno.
 
 ### Regras simples
-* Caso um contorno tenha outras participantes além da guardiã, se torna **necessário** que alguma participante seja alocada no papel estrutural de representante.
-* O papel estrutural de representante **não** não pode ser preenchido pela pessoa que está como guardiã.
+* Todo contorno que possua participantes além da guardiã, possuirá também uma representante, exceto o contorno maior, a organização em si. 
+* A representante deve ser participante do contorno e não pode ser a mesma pessoa alocada no papel estrutural de guardiã.
+* A representante se torna participante automática do contorno externo. A representante potencializa mais perspectivas sobre seu contorno nas decisões do contorno externo junto com a guardiã.
 * Uma representante é nomeada por decisão integrativa pelas participantes do contorno em que ela será alocada.
 * Uma representante terá sua participação avaliada periodicamente, conforme a definição de frequência, nos contornos em que participa. 
 
+### Representante em outros contornos da organização
+Qualquer contorno da organização pode gerar um impulsionador estrutural para si e criar um papel estrutural de **Representante do Contorno [nome do contorno]**, onde [nome do contorno] é substituido pelo nome real do contorno. 
+
+Caso o contorno que oferecerá uma representante já tenha uma representante nomeada, ela será alocada automaticamente para esse novo papel estrutural do contorno que gerou o impulsionador estrutural. Caso contrário, o contorno que ofertará uma representante, precisa nomear e alocar uma pessoa nesse papel estrutural.
+
 ### Nomeação
-- Cada pessoa escreve em privado quem nomeia para o papel estrutural de Representante: eu nomeio PESSOA X para atuar nesse contorno como Representante. Lembre a todas as pessoas que cada uma delas pode se auto nomear.
+- Cada pessoa do contorno escreve em privado quem nomeia para o papel estrutural de Representante: eu nomeio PESSOA X para atuar nesse contorno como Representante. Lembre a todas as pessoas que cada uma delas pode se auto nomear.
 - Rodada de anúncio das nomeações: em uma rodada, peça para cada pessoa anunciar sua nomeação e suas razões de forma breve.
 - Rodada de alterações: em uma rodada, ofereça oportunidade das pessoas mudarem sua nomeação. Se alguma pessoa alterar sua nomeação, pergunte se ela deseja compartilhar o que levou a essa mudança.
 - Proposta e decisão integrativa: a guardiã faz uma proposta levando em consideração os nomes e razões que as outras pessoas trouxeram nas nomeações. As participantes fazem uma decisão integrativa.
