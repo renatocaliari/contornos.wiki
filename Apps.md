@@ -1,8 +1,8 @@
-# O que são apps
+# O que são Apps
 São [acordos estruturais](https://github.com/renatoac/contornos/wiki#71-acordos-estruturais) prontos para resolver algumas necessidades não contempladas, intencionalmente, no sistema operacional [[Contornos]](https://github.com/renatoac/contornos/wiki).
 Um app pode ter dependência de outros app, caso seja especificado.
 
-# Como utilizar os apps
+# Como utilizar os Apps
 Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos acordos estruturais. 
 
 # Apps
