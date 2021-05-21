@@ -145,7 +145,7 @@ Qualquer participante de um contorno possui essas **responsabilidades em comum**
   * compartilhar indicadores com a organização, na frequência definida com participantes do maior contorno.
   * compartilhar sobre o progresso dos projetos com a organização, na frequência definida com participantes do maior contorno.
 
---
+----
 
 ### Adaptação do papel estrutural Guardiã 
 É possível remover responsabilidades da guardiã de um contorno desde que sejam delegadas a outros contornos internos por decisão integrativa.
