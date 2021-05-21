@@ -1,4 +1,4 @@
-# [Versão: 0.4.0]
+# [Versão: 0.4.1]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -123,6 +123,7 @@ Qualquer participante de um contorno possui essas **responsabilidades em comum**
   * _todas responsabilidades gerais de participantes de contorno_.
   * _todas responsabilidades do próprio contorno_ que não estejam delegadas a contornos internos.
   * trazer informações do contorno externo para todas participantes do seu contorno.
+  * tomar ação sobre contornos sem participantes: convidar pessoas para eles ou remover, com decisão integrativa.
   * notificar participantes do contorno sobre impulsionadores sem progressão.
   * definir estratégia do contorno, precisando de decisão integrativa.
   * mapear processo do contorno, precisando de decisão integrativa.
@@ -133,6 +134,7 @@ Qualquer participante de um contorno possui essas **responsabilidades em comum**
 ### Responsabilidades da guardiã do maior contorno, a organização em si
   * _todas responsabilidades gerais de participantes de contorno_.
   * _todas responsabilidades do próprio contorno_. que não estejam delegadas a contornos internos.
+  * tomar ação sobre contornos sem participantes: convidar pessoas para eles ou remover, com decisão integrativa.
   * notificar participantes do contorno sobre impulsionadores sem progressão.
   * definir estratégia do contorno, precisando de decisão integrativa.
   * mapear processo do contorno, precisando de decisão integrativa.
