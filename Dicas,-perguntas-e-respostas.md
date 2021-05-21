@@ -46,8 +46,8 @@ Se você deseja implementar em um grupo local da organização:
 
 ### Como mapear os contornos?
 #### Opções 
-- Mapear processo e fluxo de valor do contorno maior em relação à razão de existir da organização.
-- Mapear atividades que as pessoas fazem atualmente e converter em responsabilidades. Após isso, definir os contornos e todos seus atributos.
+- Mapear [processo e fluxo de valor](#refer%C3%AAncias-sobre-mapeamento-de-processo) do contorno maior em relação à razão de existir da organização.
+- Mapear atividades que as pessoas fazem atualmente e [converter em responsabilidades](#defini%C3%A7%C3%A3o-de-responsabilidades). Após isso, definir os contornos e todos seus atributos.
 
 ## O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?
 Crie um acordo estrutural no contorno, informando que todas decisões serão tomadas de forma integrativa entre as participantes do contorno.
