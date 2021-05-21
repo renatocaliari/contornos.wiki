@@ -312,7 +312,10 @@ Os contornos internos herdam os elementos de controle exclusivo do contorno exte
 
 Para algum contorno ter controle exclusivo sobre algum elemento é necessário decisão integrativa pelo contorno externo.
 
-Se um contorno tem controle exclusivo sobre elementos da organização como um todo (ex: processo de contratação ou ferramentas oficiais), ele pode tomar decisões sem necessidade de decisão integrativa dos contornos impactado. Porém, é recomendado pedir reações sobre possíveis mudanças quando algo impactar muitos contornos ou quando existir um grande risco.
+Se um contorno tem controle exclusivo sobre elementos da organização como um todo (ex: processo de contratação ou ferramentas oficiais), ele pode tomar decisões sem necessidade de decisão integrativa dos contornos impactados. Porém, é recomendado pedir reações sobre possíveis mudanças quando algo impactar muitos contornos ou quando existir um grande risco.
+
+Regra simples:
+- favorecer para que os elementos de controle exclusivo pertençam aos contornos que possuam as responsabilidades de cuidar e utilizar os elementos. 
 
 ## 6.6 Projetos (’O quê?’)
 É sugerido que todo contorno tenha seu próprio quadro de projetos onde possa dar visibilidade do progresso de seus projetos.
