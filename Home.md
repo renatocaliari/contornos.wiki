@@ -1,4 +1,4 @@
-# [Versão: 0.3.31]
+# [Versão: 0.3.32]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -128,17 +128,29 @@ Qualquer participante de um contorno possui essas **responsabilidades em comum**
   * _todas responsabilidades gerais de participantes de contorno_.
   * _todas responsabilidades do próprio contorno_ que não estejam delegadas a contornos internos.
   * trazer informações do contorno externo para todas participantes do seu contorno.
-  * notificar ou encaminhar demanda ou problema operacional sem evolução.
-  * propôr estratégia do contorno mantendo alinhada com a estratégia e razão de existir do contorno externo.
+  * notificar participantes do contorno sobre impulsionadores sem progressão.
+  * definir estratégia do contorno, precisando de decisão integrativa.
+  * mapear processo do contorno, precisando de decisão integrativa.
   * propôr pessoas para apoiar o contorno.
-  * mapear processo operacional do contorno.
   * compartilhar indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
   * compartilhar sobre o progresso dos projetos com o contorno externo, na frequência sugerida pelo contorno externo, informando como isso se conecta à estratégia e propósito do contorno externo.
 
-### É possível
+### Responsabilidades da guardiã do maior contorno, a organização em si
+  * _todas responsabilidades gerais de participantes de contorno_.
+  * _todas responsabilidades do próprio contorno_. que não estejam delegadas a contornos internos.
+  * notificar participantes do contorno sobre impulsionadores sem progressão.
+  * definir estratégia do contorno, precisando de decisão integrativa.
+  * mapear processo do contorno, precisando de decisão integrativa.
+  * propôr pessoas para apoiar o contorno.
+  * compartilhar indicadores com a organização, na frequência definida com participantes do maior contorno.
+  * compartilhar sobre o progresso dos projetos com a organização, na frequência definida com participantes do maior contorno.
+
+--
+
+### Adaptação do papel estrutural Guardiã 
 É possível remover responsabilidades da guardiã de um contorno desde que sejam delegadas a outros contornos internos por decisão integrativa.
 
-### Não pode
+### Restrições do papel estrutural Guardiã
 A guardiã não pode:
   * adicionar responsabilidades. Para isso crie um contorno interno que lide com as responsabilidades desejadas.
   * contratatar novas pessoas para a organização ou demitir pessoas. 
@@ -151,17 +163,7 @@ A guardiã não pode:
     * além de uma conversa individual, se a intenção é saber o progresso do que está sendo feito ou direcionar sobre algo, tente utilizar algum espaço comum do contorno -- seja em reunião síncrona ou compartilhamento assíncrono em canal específico. 
     * se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, crie [contornos especiais](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais) para isso.
 
-----
 
-### Responsabilidades da guardiã do maior contorno, a organização em si
-  * _todas responsabilidades gerais de participantes de contorno_.
-  * _todas responsabilidades do próprio contorno_. que não estejam delegadas a contornos internos.
-  * notificar ou encaminhar demanda ou problema operacional sem evolução.
-  * propôr estratégia do contorno.
-  * propôr pessoas para apoiar o contorno.
-  * mapear processo operacional do contorno.
-  * compartilhar indicadores com a organização, na frequência definida com participantes do maior contorno.
-  * compartilhar sobre o progresso dos projetos com a organização, na frequência definida com participantes do maior contorno.
 
 ## 3.2 Representante do contorno
 Todo contorno que possua participantes além da guardiã, deve possuir também uma representante, exceto o contorno amior, a organização em si. A representante é importante para garantir que as pessoas impactadas por decisões do contorno externo, sejam representadas por mais uma pessoa nessas tomadas de decisões.
@@ -288,16 +290,18 @@ Quando uma estratégia é alterada, é necessário rever os indicadores para que
 ## 6.4 Processo (’Como?’)
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
 
-Contornos que tenham processamento de demandas com expectativa de etapas a seguir, devem explicitar isso em forma de processo.
-Um processo nada mais é que um acordo estrutural, por isso precisando de decisão integrativa. Contudo, ele é um atributo próprio previsto no contorno.
+Contornos que tenham processamento de demandas com expectativa de etapas a seguir, devem explicitar como [processo](https://github.com/renatoac/contornos/wiki/perguntas-&-respostas#refer%C3%AAncias-sobre-mapeamento-de-processo).
+Um processo nada mais é que um acordo estrutural, por isso precisando de decisão integrativa. Contudo, ele é um atributo próprio do contorno.
 
 Entender as demandas e etapas auxiliará saber que tipo de outros contornos internos serão necessários para dar vazão ao trabalho e entregar o resultado.
 
 O processo deve ser feito na perspectiva da demanda e do valor entregue - quem pede, precisa ou receberá o resultado do trabalho - , com a intenção de minimizar ambiguidade e desperdício, alinhar expectativas, minimizar fatiga por decisões e manter o nível de qualidade, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_), identificando como os contornos interagem e quais são responsáveis pelas etapas e ações.
 
-Uma regra simples é capturar todas as etapas necessárias em um fluxo mas não ir a um nível de prever pequenas tarefas. Comece com a pergunta: qual a primeira coisa que é feito ou precisa ser feita quando uma demanda chega? E depois, pergunta: qual a próxima coisa? Continue com essa pergunta até responder a pergunta: o que precisa ser concluído para entregar o resultado?
+Regras simples:
+* capturar todas as etapas necessárias em um fluxo sem chegar no nível de prever pequenas tarefas. 
+* comece com a pergunta: qual a primeira coisa que é feito ou precisa ser feita quando uma demanda chega? E depois, pergunta: qual a próxima coisa? Continue com essa pergunta até responder a pergunta: o que precisa ser concluído para entregar o resultado?
 
-A proposta de processo é de responsabilidade da guardiã, porém é necessário decisão integrativa.
+O mapeamento do processo é de responsabilidade da guardiã, porém é necessário decisão integrativa.
 
 ## 6.5 Elementos de controle exclusivo (’Como?’)
 Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as participantes do contorno que detém o controle exclusivo.
@@ -351,18 +355,16 @@ A escolha dos indicadores para um determinado contorno é feita através de deci
 Os indicadores têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno compartilha o último resultado dos indicadores.
 
 ## 6.8 Quem define o quê?
-As participantes do contorno externo são responsáveis por decidirem de forma integrativa pelos seguintes atributos de um contorno interno direto que está em definição ou adaptação:
+As participantes do contorno externo são responsáveis por decidirem de forma integrativa pelos seguintes atributos de um contorno interno direto:
 * Razão de existir.
 * Responsabilidades.
 * Elementos de controle exclusivo.
 * Frequência de compartilhamento de indicadores.
 * Frequência de compartilhamento de progresso dos projetos.
 
-A guardiã de um contorno tem a responsabilidade para definir e controle exclusivo sobre:
-* Estratégia do contorno em que é guardiã, alinhada com a estratégia do contorno externo.
-
-As participantes de um contorno juntamente com a guardiã e representante do contorno externo fazem decisão integrativa de:
-* Frequência de avaliação da guardiã do contorno.
+A guardiã de um contorno tem a responsabilidade para definir e mapear, mas não para controlar exclusivamente:
+* Estratégia do contorno, alinhada com a estratégia do contorno externo.
+* Processo do contorno.
 
 # 7. Impulsionadores
 Impulsionadores é tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
