@@ -1,5 +1,7 @@
 - [Perguntas & Respostas](#perguntas--respostas)
-  - [Como iniciar?](#como-iniciar)
+  - [Como iniciar com [Contornos]?](#como-iniciar-com--contornos---)
+    - [Como tomar a decisão]
+    - [Como mapear os contornos?]
   - [O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fazer-se-desejamos-tomar-todas-as-decis%C3%B5es-de-um-contorno-de-forma-integrativa)
   - [O que faço se me sentir insegura para tomar uma decisão, mesmo sabendo que o contorno que participo tem autoridade para a decisão?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fa%C3%A7o-se-me-sentir-insegura-para-tomar-uma-decis%C3%A3o-mesmo-sabendo-que-o-contorno-que-participo-tem-autoridade-para-a-decis%C3%A3o)
   - [O que faço se alguma pessoa me mandar fazer algo?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#o-que-fa%C3%A7o-se-alguma-pessoa-me-mandar-fazer-algo)
