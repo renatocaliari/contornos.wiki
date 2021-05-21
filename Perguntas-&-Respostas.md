@@ -15,6 +15,9 @@
   - [Referências sobre tomadas de decisões assíncronas](#referências-sobre-tomada-de-decisões-assíncronas)
   - [Referências sobre mapeamento de processo](#referências-sobre-mapeamento-de-processo)
   - [Referências sobre agentes de mudança e experimentação](#refer%C3%AAncias-sobre-agentes-de-mudan%C3%A7a-e-experimenta%C3%A7%C3%A3o)
+  - [Referências sobre salários](#referências-sobre-salários)
+  - [Referências sobre metas](#referências-sobre-metas)
+  - [Referências sobre avaliação de desempenho)(#referências-sobre-avaliação-de-desempenho)
 
 ----
 
@@ -148,3 +151,15 @@ Apesar das referências abaixo não serem apenas sobre mapeamento de processos, 
 
 ## Referências sobre agentes de mudança e experimentação
 - [Sustainable Change Agency - John Cutler](https://drive.google.com/file/d/1eQMpc1gfO2wOxBE9UzwZt1k0GZhcXkj8/view)
+
+## Referências sobre salários
+- [Roles, jobs and salaries in sociocracy](https://www.sociocracyforall.org/roles-jobs-pay/)
+- [Time To Experiment: Democratizing Our Budgets](https://corporate-rebels.com/time-to-experiment-democratizing-your-budgets/)
+- [Here’s why our team now chooses their own salaries](https://hanno.co/journal/choose-your-own-salary/]
+- [Mudando o Jogo: Sabedoria em vez de Inteligência - Ricardo Semler](https://www.youtube.com/watch?v=T1WvMM4GFMY&t=1708s)
+
+## Referências sobre metas
+- [O perigo de utilizar metas nas organizações - E se você descobrir que sua empresa não precisa de metas?](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02)
+
+## Referências sobre avaliação de desempenho
+- [Os perigos da avaliação de desempenho nas organizações - E porque não usar a famosa Nine-Box](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3)
