@@ -17,7 +17,7 @@
   - [Referências sobre agentes de mudança e experimentação](#refer%C3%AAncias-sobre-agentes-de-mudan%C3%A7a-e-experimenta%C3%A7%C3%A3o)
   - [Referências sobre salários](#referências-sobre-salários)
   - [Referências sobre metas](#referências-sobre-metas)
-  - [Referências sobre avaliação de desempenho)(#referências-sobre-avaliação-de-desempenho)
+  - [Referências sobre avaliação de desempenho](#referências-sobre-avaliação-de-desempenho)
 
 ----
 
