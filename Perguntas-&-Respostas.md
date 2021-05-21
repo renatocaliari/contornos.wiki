@@ -14,6 +14,7 @@
   - [Referências sobre estratégias](#refer%C3%AAncias-sobre-estrat%C3%A9gias)
   - [Referências sobre tomadas de decisões assíncronas](#referências-sobre-tomada-de-decisões-assíncronas)
   - [Referências sobre mapeamento de processo](#referências-sobre-mapeamento-de-processo)
+  - [Referências sobre agentes de mudança e experimentação](#referências-sobre-agentes-de-mudanças-e-experimentação)
 
 ----
 
@@ -144,3 +145,6 @@ Apesar das referências abaixo não serem apenas sobre mapeamento de processos, 
 
 ### Freedom Map - Crankset Group
 - [FREEDOM MAPPING - JUMPSTART 2020 - The Practice Leader’s Success Toolkit](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjthszU2NrwAhXFrJUCHeZVB5sQFjABegQIAhAD&url=https%3A%2F%2Fwww.dentalspeakerinstitute.com%2Fwp-content%2Fuploads%2F2020%2F01%2FJumpStart-2020-Freedom-Mapping-Worksheet.pdf&usg=AOvVaw0J9ZM9-FNZNJ2UleNsZDSB)
+
+## Referências sobre agentes de mudança e experimentação
+- [Sustainable Change Agency - John Cutler](https://drive.google.com/file/d/1eQMpc1gfO2wOxBE9UzwZt1k0GZhcXkj8/view)
