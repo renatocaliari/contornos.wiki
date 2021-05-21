@@ -1,4 +1,4 @@
-# [Versão: 0.3.32]
+# [Versão: 0.4.0]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -24,10 +24,9 @@ Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.co
   * [2.2 Como adaptar ou remover um contorno?](#22-como-adaptar-ou-remover-um-contorno)
 - [3. Participação em contornos](#3-participação-em-contornos)
   * [3.1 Guardiã do contorno](#31-guardiã-do-contorno)
-  * [3.2 Representante do contorno](#32-representante-do-contorno)
-  * [3.3 Agente do contorno](#33-agente-do-contorno)
+  * [3.2 Agente do contorno](#32-agente-do-contorno)
 - [4. Alocação de pessoas em contornos](#4-alocação-de-pessoas-em-contornos)
-  * [4.1 Alocação de guardiã, representante e agente](#41-alocação-de-guardiãs-representantes-e-agentes)
+  * [4.1 Alocação de guardiã e agente](#41-alocação-de-guardiãs-e-agentes)
   * [4.2 Cuidado com foco e tempo](#42-cuidado-com-foco-e-tempo)
   * [4.3 Reavaliação de alocação](#43-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o)
   * [4.4 Nomeação de uma pessoa para alocação](#44-nomeação-de-uma-pessoa-para-alocação)
@@ -103,13 +102,9 @@ A qualquer momento que alguém perceber que um contorno precisa ser adaptado, se
 Para remoção de um contorno, é necessário decisão integrativa pelo contorno externo. Para adaptação do contorno, é necessário identificar qual é o atributo e quem tem autoridade para adaptá-lo.
 
 # 3. Participação em contornos
-A participação em contornos acontece por meio de alocação de pessoas em um dos três papéis estruturais: guardiã, representante ou agente.
+A participação em contornos acontece por meio de alocação de pessoas em um dos dois papéis estruturais: guardiã ou agente.
 
 Necessariamente, todo contorno terá uma guardiã.
-
-Caso um contorno tenha outras participantes além da guardiã, se torna **necessário** que alguma participante seja alocada no papel estrutural de representante.
-
-Os papéis estruturais de guardiã e representante **não** podem ter uma mesma pessoa alocada.
 
 Qualquer participante de um contorno possui essas **responsabilidades em comum**:
 * perceber e tratar [impulsionadores](#7-impulsionadores) de seu contorno.
@@ -152,7 +147,7 @@ Qualquer participante de um contorno possui essas **responsabilidades em comum**
 
 ### Restrições do papel estrutural Guardiã
 A guardiã não pode:
-  * adicionar responsabilidades. Para isso crie um contorno interno que lide com as responsabilidades desejadas.
+  * ter responsabilidades adicionadas. Para novas responsabilidades crie um contorno interno.
   * contratatar novas pessoas para a organização ou demitir pessoas. 
     * para resolver ambos os casos pode existir um [contorno especial](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais) para isso.
   * microgerenciar ou violar acordos ou elemetos de controle exclusivo de outro contorno, inclusive contornos internos.
@@ -163,29 +158,7 @@ A guardiã não pode:
     * além de uma conversa individual, se a intenção é saber o progresso do que está sendo feito ou direcionar sobre algo, tente utilizar algum espaço comum do contorno -- seja em reunião síncrona ou compartilhamento assíncrono em canal específico. 
     * se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, crie [contornos especiais](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais) para isso.
 
-
-
-## 3.2 Representante do contorno
-Todo contorno que possua participantes além da guardiã, deve possuir também uma representante, exceto o contorno amior, a organização em si. A representante é importante para garantir que as pessoas impactadas por decisões do contorno externo, sejam representadas por mais uma pessoa nessas tomadas de decisões.
-
-A representante deve ser participante do contorno e não pode ser a mesma pessoa alocada no papel estrutural de guardiã.
-
-### Razão de existir
-  * representar necessidades e perspectivas do contorno atual para o contorno externo.
-
-### Tempo de mandato para novo processo de nomeação
-  * 6 meses
-
-### Participação
-  * toda representante de um contorno também é participante do contorno externo.
-
-### Responsabilidades
-  * _todas responsabilidades gerais de participante de contorno_.
-  * _todas responsabilidades do próprio contorno_.
-  * compartilhar perspectivas do contorno atual para o contorno externo.
-  * participar de decisões integrativas do contorno externo, buscando decisões que funcionem bem para o contorno interno.
-
-## 3.3 Agente do contorno
+## 3.2 Agente do contorno
 
 ### Razão de existir
   * evoluir o contorno em direção à razão de existir.
@@ -204,16 +177,11 @@ Depois de se tornar parceira, as pessoas podem ser alocadas de forma dinâmica e
 
 A alocação de pessoas se diferencia dependendo do papel estrutural que será exercido no contorno. 
 
-## 4.1 Alocação de guardiãs, representantes e agentes
+## 4.1 Alocação de guardiãs e agentes
 ### Guardiã
 Uma guardiã para um **novo** contorno **interno** é nomeada por decisão integrativa por todas participantes do contorno **externo**.
 
-Após um contorno ter outras participantes além da guardiã, qualquer nova [nomeação](#44-nomeação-de-uma-pessoa-para-alocação) de guardiã, seja por pedido de participantes do contorno ou por chegar operíodo de reavaliação, o processo muda:
-- a representante do contorno conduz o [processo de nomeação](#44-nomeação-de-uma-pessoa-para-alocação) e nomeia uma pessoa como guardiã ao final do processo.
-- participarão desse processo as participantes do contorno além da guardiã e representante do contorno externo.
-
-### Representante
-Uma representante é nomeada por decisão integrativa pelas participantes do contorno em que ela será alocada.
+Quando chegar o período de reavaliação, ou quando alguma participante do contorno pedir, é necessário fazer uma nova nomeação de guardiã. 
 
 ### Agente
 Agentes são propostas diretamente pela guardiã ou em processo de nomeação, caso a guardiã opte por isso, porém é necessário decisão integrativa entre participantes do contorno.
@@ -229,16 +197,29 @@ Ao fazerem uma decisão integrativa de nomeação, se questionem como potenciali
 
 ## 4.3 Reavaliação de alocação
 Ao alocar alguém em um contorno é necessário definir a frequência de reavaliação dessa alocação.
-Guardiãs, representantes ou agentes terão sua participação avaliada periodicamente, conforme a definição de frequência, nos contornos em que participa. 
+Guardiãs ou agentes terão sua participação avaliada periodicamente, conforme a definição de frequência, nos contornos em que participa. 
 
-Caso a reavaliação seja sobre guardiãs ou representantes de algum contorno, é necessário processo de nomeação novamente. Caso seja reavaliação de agentes, apenas passa por decisão integrativa para se manter no contorno.
+Caso a reavaliação seja sobre guardiãs de algum contorno, é necessário processo de nomeação novamente. Caso seja reavaliação de agentes, apenas passa por decisão integrativa para se manter no contorno.
 
 ## 4.4 Nomeação de uma pessoa para alocação
-Para um processo de nomeação não é necessário convergência ou consenso inicial. Veja os passos para nomeação:
-- Cada pessoa escreve em privado quem nomeia para determinado contorno e papel estrutural: eu nomeio PESSOA X para atuar nesse contorno como [Guardiã | Representante | Agente]. Lembre a todas as pessoas que cada uma delas pode se auto nomear.
-- Rodada de anúncio das nomeações: em uma rodada, peça para cada pessoa anunciar sua nomeação e suas razões de forma breve.
-- Rodada de alterações: em uma rodada, ofereça oportunidade das pessoas mudarem sua nomeação. Se alguma pessoa alterar sua nomeação, pergunte se ela deseja compartilhar o que levou a essa mudança.
-- Proposta e decisão integrativa: a guardiã - ou representante caso o processo de nomeação seja para guardiã - faz uma proposta levando em consideração os nomes e razões que as outras pessoas trouxeram nas nomeações. As participantes fazem uma [decisão integrativa](#9-decisão-integrativa).
+
+### Nomeação de Guardiã
+- convide as participantes do contorno e também a guardiã do contorno externo.
+- a guardiã do contorno externo conduz o processo.
+- secretamente, cada participante nomeia ordena até duas pessoas "primera" opção e "segunda" opção levando em conta os critérios: habilidades, conhecimendo do escopo, tempo para dedicação, integração com as pessoas do contorno e preferência. 
+- é possível se auto nomear.
+- a condutora do processo contabiliza pontos referentes à ordem das opções, utilizando [dowdall system](https://en.wikipedia.org/wiki/Borda_count#Dowdall_system_(Nauru)):
+  - para cada pessoa como primeira opção é contabilizado 1 ponto.
+  - para cada pessoa como segunda opção é contabilizado 0,5 ponto.
+- a pessoa com pontuação mais alta é nomeada para decisão integrativa. Objeções devem ser integradas. 
+- caso a proposta da primeira pessoa como primeira opção não tenha objeções integradas, a segunda pessoa na ordem é proposta para decisão integrativa. 
+- caso as objeções não sejam integradas nos passos anteriores, a pessoa com maior pontuação é nomeada Guardiã.
+
+Observações:
+- caso a pessoa que era guardiã não for escolhida como guardiã nesse ciclo, ela se torna agente.
+
+### Nomeação de Agente
+- qualquer pessoa pode nomear uma pessoa para o papel estrutural de agente e fazer uma decisão integrativa.
 
 # 5. Retirada de pessoas de contornos
 Qualquer pessoa pode optar por sair de um contorno, comunicando antecipadamente às participantes do contorno. 
@@ -353,7 +334,7 @@ Cada contorno possui indicadores, que podem ser compartilhados por mais de um co
 - sejam baseados em resultado e não em atividades (outcome-based e não activity-based).
 - sejam compostos por indicadores iniciais (leading) e atrasados (lagging). Indicadores iniciais nos dizem sobre tendências e sinais preditivos. Indicadores atrasados confirmam uma tendência em andamento, tendo relação com medição de rendimento ("throughput"). Isso inclui, por exemplo, informações se um contorno está resolvendo suas demandas.  
 
-A escolha dos indicadores para um determinado contorno é feita através de decisão integrativa pelo contorno externo, no qual também tem como participantes a guardiã e representante do contorno que assumirão os indicadores.
+A escolha dos indicadores para um determinado contorno é feita através de decisão integrativa pelo contorno externo, no qual também tem como participante a guardiã do contorno que assumirá os indicadores.
 
 Os indicadores têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno compartilha o último resultado dos indicadores.
 
@@ -421,7 +402,7 @@ Quanto mais acordos e mais especificidades, a tendência é ter menos flexibilid
 Um acordo deve ser criado apenas com decisão integrativa entre as participantes do contorno.
 Os acordos só podem restringir ou criar expectativas dentro do seu próprio contorno, e contornos internos, e desde que não viole o controle exclusivo de outros contornos externos.
 
-Se uma proposta de acordo também está relacionada à razão de existir, responsabilidades ou controle exclusivo de outros contornos, é indicado que exista uma avaliação da proposta com as guardiãs e representantes desses outros contornos e seja feita uma decisão integrativa. 
+Se uma proposta de acordo também está relacionada à razão de existir, responsabilidades ou controle exclusivo de outros contornos, é indicado que exista uma avaliação da proposta com as guardiãs desses outros contornos e seja feita uma decisão integrativa. 
 
 Há dois tipos de acordos: estruturais e pessoais. Ambos podem ser adaptados, e qualquer participante do contorno pode sugerir uma proposta de modificação para uma decisão integrativa.
 
