@@ -160,8 +160,6 @@ Processo:
 - faça quantas rodadas forem necessárias. 
 
 ### Cerimônias
-  - Papel estrutural de Facilitadora do contorno. [A ser desenvolvido]
-  - Papel estrutural de Secretária do contorno. [A ser desenvolvido]
   - Etapas intencionais em cerimônias. [A ser desenvolvido]
  
 ### Fluxos
