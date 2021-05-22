@@ -6,6 +6,10 @@ Um app pode ter dependência de outros app, caso seja especificado.
 Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos acordos estruturais. 
 
 # Apps
+- [Novos papéis estruturais](#novos-papéis-estruturais)
+  - [Papel estrutural de Representante](#papel-estrutural-de-representante)
+  - [Papel estrutural de Facilitadora](#papel-estrutural-de-facilitadora)
+  - [Papel estrutural de Secretária](#papel-estrutural-de-secretária)
 - [Processo para propostas](#processo-para-propostas-de-decis%C3%B5es-integrativas)
   - [Ideação e criação de proposta](#ideação-e-criação-de-proposta)
   - [Decisão integrativa de proposta](#decisão-integrativa-de-proposta) 
@@ -18,7 +22,6 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   - [Fluxos](#fluxos)
   - [Manual da pessoa](#manual-da-pessoa)
 - [Cuidar das pessoas](#cuidar-das-pessoas) 
-- [Papel estrutural de Representante](#papel-estrutural-de-representante)
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Mentoria de Aprendizes](#mentoria-de-aprendizes)
 - [Avaliação de pessoas](#avalia%C3%A7%C3%A3o-de-pessoas)
@@ -35,6 +38,49 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Remuneração e salários](#remunera%C3%A7%C3%A3o-e-sal%C3%A1rios)
 - [Processo seletivo](#processo-seletivo)
 - [Processo de produto](#processo-de-produto)
+
+## Novos papéis estruturais
+### Papel estrutural de Representante
+
+#### Razão de existir
+  * representar necessidades e perspectivas do contorno atual em outros contornos, além de perceber necessidades dos outros contornos onde tiver participação.
+
+#### Tempo de mandato para novo processo de nomeação
+  * 6 meses
+
+#### Participação
+  * a representante de um contorno se torna participante do contorno externo.
+
+#### Responsabilidades
+  * _todas responsabilidades gerais de participante de contorno_.
+  * _todas responsabilidades do próprio contorno_.
+  * compartilhar perspectivas do contorno atual nos outros contornos em que participar.
+  * participar de decisões integrativas dos contornos em que for participante.
+
+#### Regras simples
+* Todo contorno que possua participantes além da guardiã, possuirá também uma representante, exceto o contorno maior, a organização em si. 
+* A representante deve ser participante do contorno e não pode ser a mesma pessoa alocada no papel estrutural de guardiã.
+* A representante se torna participante automática do contorno externo. A representante potencializa mais perspectivas sobre seu contorno nas decisões do contorno externo junto com a guardiã.
+* Uma representante é nomeada por decisão integrativa pelas participantes do contorno em que ela será alocada.
+* Uma representante terá sua participação avaliada periodicamente, conforme a definição de frequência, nos contornos em que participa. 
+
+#### Representante em outros contornos da organização
+- Qualquer contorno pode criar um impulsionador estrutural e gerar uma proposta para o contorno onde deseja ter um papel estrutural de Representante do Contorno, alocando uma pessoa de seu contorno naquele outro contorno.
+- Qualquer contorno da organização pode gerar um impulsionador estrutural com proposta para si e criar um papel estrutural de Representante do Contorno, pedindo alocação de uma pessoa do contorno que deseja uma representante. 
+
+Caso o contorno que oferecerá uma representante já tenha uma representante nomeada, ela será alocada automaticamente para esse novo papel estrutural do contorno que gerou o impulsionador estrutural. Caso contrário, o contorno que ofertará uma representante, precisa nomear e alocar uma pessoa nesse papel estrutural.
+
+#### Nomeação
+- Cada pessoa do contorno escreve em privado quem nomeia para o papel estrutural de Representante: eu nomeio PESSOA X para atuar nesse contorno como Representante. Lembre a todas as pessoas que cada uma delas pode se auto nomear.
+- Rodada de anúncio das nomeações: em uma rodada, peça para cada pessoa anunciar sua nomeação e suas razões de forma breve.
+- Rodada de alterações: em uma rodada, ofereça oportunidade das pessoas mudarem sua nomeação. Se alguma pessoa alterar sua nomeação, pergunte se ela deseja compartilhar o que levou a essa mudança.
+- Proposta e decisão integrativa: a guardiã faz uma proposta levando em consideração os nomes e razões que as outras pessoas trouxeram nas nomeações. As participantes fazem uma decisão integrativa.
+
+### Papel estrutural de Facilitadora
+(A ser desenvolvido)
+
+### Papel estrutural de Secretária
+(A ser desenvolvido)
 
 ## Processo para propostas de decisões integrativas
 ### Ideação e criação de proposta
@@ -190,42 +236,6 @@ _Lembre-se, os resultados não dizem quem sou. Mantenha sua curiosidade ativa_
   - Comunicação Não-Violenta
   - Escuta empática
   - Mediação de conflitos
-
-## Papel estrutural de Representante
-
-### Razão de existir
-  * representar necessidades e perspectivas do contorno atual em outros contornos, além de perceber necessidades dos outros contornos onde tiver participação.
-
-### Tempo de mandato para novo processo de nomeação
-  * 6 meses
-
-### Participação
-  * a representante de um contorno se torna participante do contorno externo.
-
-### Responsabilidades
-  * _todas responsabilidades gerais de participante de contorno_.
-  * _todas responsabilidades do próprio contorno_.
-  * compartilhar perspectivas do contorno atual nos outros contornos em que participar.
-  * participar de decisões integrativas dos contornos em que for participante.
-
-### Regras simples
-* Todo contorno que possua participantes além da guardiã, possuirá também uma representante, exceto o contorno maior, a organização em si. 
-* A representante deve ser participante do contorno e não pode ser a mesma pessoa alocada no papel estrutural de guardiã.
-* A representante se torna participante automática do contorno externo. A representante potencializa mais perspectivas sobre seu contorno nas decisões do contorno externo junto com a guardiã.
-* Uma representante é nomeada por decisão integrativa pelas participantes do contorno em que ela será alocada.
-* Uma representante terá sua participação avaliada periodicamente, conforme a definição de frequência, nos contornos em que participa. 
-
-### Representante em outros contornos da organização
-- Qualquer contorno pode criar um impulsionador estrutural e gerar uma proposta para o contorno onde deseja ter um papel estrutural de Representante do Contorno, alocando uma pessoa de seu contorno naquele outro contorno.
-- Qualquer contorno da organização pode gerar um impulsionador estrutural com proposta para si e criar um papel estrutural de Representante do Contorno, pedindo alocação de uma pessoa do contorno que deseja uma representante. 
-
-Caso o contorno que oferecerá uma representante já tenha uma representante nomeada, ela será alocada automaticamente para esse novo papel estrutural do contorno que gerou o impulsionador estrutural. Caso contrário, o contorno que ofertará uma representante, precisa nomear e alocar uma pessoa nesse papel estrutural.
-
-### Nomeação
-- Cada pessoa do contorno escreve em privado quem nomeia para o papel estrutural de Representante: eu nomeio PESSOA X para atuar nesse contorno como Representante. Lembre a todas as pessoas que cada uma delas pode se auto nomear.
-- Rodada de anúncio das nomeações: em uma rodada, peça para cada pessoa anunciar sua nomeação e suas razões de forma breve.
-- Rodada de alterações: em uma rodada, ofereça oportunidade das pessoas mudarem sua nomeação. Se alguma pessoa alterar sua nomeação, pergunte se ela deseja compartilhar o que levou a essa mudança.
-- Proposta e decisão integrativa: a guardiã faz uma proposta levando em consideração os nomes e razões que as outras pessoas trouxeram nas nomeações. As participantes fazem uma decisão integrativa.
 
 ## Tipo de energia em contorno
 Uma pessoa pode ter um ou mais tipos de energia em um contorno.
