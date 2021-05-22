@@ -114,8 +114,8 @@ Processo:
 - faça quantas rodadas forem necessárias. 
 
 ### Cerimônias
-  - Função "Facilitadora" no contorno. [A ser desenvolvido]
-  - Função "Secretária" no contorno. [A ser desenvolvido]
+  - Papel estrutural de Facilitadora do contorno. [A ser desenvolvido]
+  - Papel estrutural de Secretária do contorno. [A ser desenvolvido]
   - Etapas intencionais em cerimônias. [A ser desenvolvido]
  
 ### Fluxos
@@ -216,7 +216,8 @@ _Lembre-se, os resultados não dizem quem sou. Mantenha sua curiosidade ativa_
 * Uma representante terá sua participação avaliada periodicamente, conforme a definição de frequência, nos contornos em que participa. 
 
 ### Representante em outros contornos da organização
-Qualquer contorno da organização pode gerar um impulsionador estrutural para si e criar um papel estrutural de **Representante do Contorno [nome do contorno]**, onde [nome do contorno] é substituido pelo nome real do contorno. 
+- Qualquer contorno pode criar um impulsionador estrutural e gerar uma proposta para o contorno onde deseja ter um papel estrutural de Representante do Contorno, alocando uma pessoa de seu contorno naquele outro contorno.
+- Qualquer contorno da organização pode gerar um impulsionador estrutural com proposta para si e criar um papel estrutural de Representante do Contorno, pedindo alocação de uma pessoa do contorno que deseja uma representante. 
 
 Caso o contorno que oferecerá uma representante já tenha uma representante nomeada, ela será alocada automaticamente para esse novo papel estrutural do contorno que gerou o impulsionador estrutural. Caso contrário, o contorno que ofertará uma representante, precisa nomear e alocar uma pessoa nesse papel estrutural.
 
