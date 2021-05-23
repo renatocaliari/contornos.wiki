@@ -439,17 +439,15 @@ Caso não descubram em conjunto algum outro contorno para participação ou não
 
 ### Contorno Mentoria
 Contorno para aconselhar, direcionar e treinar em habilidades específicas.
-[A ser desenvolvido]
 
 ### Contorno Mediação de conflitos
 [A ser desenvolvido]
 
 ### Contorno Escuta
 Contorno com pessoas com intenção de fazer escuta empática, sem aconselhamento.
-[A ser desenvolvido]
 
 ## Remuneração e salários
-[A ser desenvolvido]
+[Em desenvolvimento]
 
 Há várias maneiras de remunerar alguém.
 A remuneração pode ser por horas fixas pré-definidas na contratação relacionadas ou não à especialidade principal da pessoa, por horas registradas mensalmente sob demanda do trabalho, por projetos entregues, por resultados alcançados, ou salário proposto pela própria pessoa, ou por uma mistura desses modelos.
