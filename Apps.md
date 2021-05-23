@@ -321,7 +321,7 @@ Uma rodada é feita com as perguntas abaixo, começando pela auto-avaliação da
 
 #### Estágio termômetro sobre a alocação
 Secretamente, peça para todas pessoas que estão participando da avaliação, registrarem de 1 a 3, sem identificação, o quanto concordam com essa afirmação:
-- dado o que eu percebo sobre o desempenho e comportamento da pessoa como [Guardiã ou Agente] no contorno avaliado, eu gostaria de reavaliar sua alocação o quanto antes. (1–3) - 1 (não concordo), 2 (talvez, não sei ou não tenho opinião) ou 3 (concordo)
+- dado o que eu percebo sobre o desempenho e comportamento da pessoa como [Guardiã ou Agente] no contorno avaliado, eu gostaria de reavaliar sua alocação o quanto antes. (1–3) - 1 (não concordo), 2 (talvez, não sei ou não tenho opinião) ou 3 (concordo).
 
 Compartilhe apenas a nota com quem estiver facilitando. 
 
