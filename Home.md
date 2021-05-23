@@ -1,4 +1,4 @@
-# [Versão: 0.4.4]
+# [Versão: 0.5.0]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -43,9 +43,6 @@ Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.co
   * [6.7 Indicadores](#67-indicadores)
   * [6.8 Quem define o quê?](#68-quem-define-o-qu%C3%AA)
 - [7. Impulsionadores](#7-impulsionadores)
-  * [7.1 Impulsionadores estruturais](#71-impulsionadores-estruturais)
-  * [7.2 Impulsionadores operacionais](#72-impulsionadores-operacionais)
-  * [7.3 Impulsionadores pessoais](#73-impulsionadores-pessoais)
 - [8. Acordos](#8-acordos)
   * [8.1 Acordos estruturais](#81-acordos-estruturais)
   * [8.2 Acordos pessoais](#82-acordos-pessoais)
@@ -179,7 +176,7 @@ Depois de se tornar parceira, as pessoas podem ser alocadas de forma dinâmica e
 
 A alocação de pessoas se diferencia dependendo do papel estrutural que será exercido no contorno. 
 
-Quando chegar o período de reavaliação, ou quando alguma participante do contorno criar um impulsionador operacional com esse pedido, é necessário realizar uma [reavaliação](#43-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o).
+Quando chegar o período de reavaliação, ou quando alguma participante do contorno criar um impulsionador com esse pedido, é necessário realizar uma [reavaliação](#43-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o).
 
 ## 4.1 Alocação de guardiãs e agentes
 ### Guardiã
@@ -296,7 +293,7 @@ Os projetos têm frequência de compartilhamento sobre atualização definida pe
 Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーestratégia + responsabilidades + controle exclusivo ー que se conecta com o “por quê” ー razão de existir.
 
 ### 6.6.1 Pedido por projetos ou tarefas
-Qualquer pessoa da organização pode criar um [impulsionador operacional](#72-impulsionadores-operacionais) para pedir por projetos ou tarefas para a guardiã do contorno responsável por determinado escopo.
+Qualquer pessoa da organização pode criar um [impulsionador](#7-impulsionadores) para pedir por projetos ou tarefas para a guardiã do contorno responsável por determinado escopo.
 
 Não é necessário perguntar se a pessoa quer, tem tempo ou acha importante, e nem se preocupar se está incomodando ao fazer um pedido. O contorno já prevê essas responsabilidades, então a pessoa que está como guardiã está ali para servir. Ela não está fazendo um favor, mas apenas o trabalho combinado.
 
@@ -343,42 +340,28 @@ A guardiã de um contorno tem a responsabilidade para definir e mapear, mas não
 # 7. Impulsionadores
 Impulsionadores é tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
 
-Qualquer participante de um contorno tem a responsabilidade de perceber e tratar impulsionadores relativos ao seu contorno.
+Qualquer participante de um contorno tem a responsabilidade de perceber e tratar impulsionadores relativos ao seu ou outros contornos.
 Registre os impulsionadores em algum banco de dados compartilhado e [declare a intenção](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) de cada impulsionador para processamento.
 
-É necessário que os impulsionadores sejam tratados um a um, com foco no assunto e intenção da pessoa que abriu o impulsionador. 
-
-A tratar um impulsionador, logo que alguém perceber que o foco saiu desse impulsionador ou da pessoa que o trouxe, desviou do assunto, saiu da intenção do impulsionador ou começaram a agregar impulsionadores próprios no impulsionador da pessoa que compartilhou, **é obrigatório avisar e interromper para que o foco volte para o assunto, intenção e pessoa que compartilhou o impulsionador**.
+Regras simples:
+- Ao criar um impulsionador é necessário declarar a partir de qual contorno está criando o impulsionador. Caso seja algo pessoal, não relacionado à estrutura organizacional ou ao trabalho operacional, então não será informado.
+- Um impulsionador é puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador. 
+- É necessário que os impulsionadores sejam puxados um a um, com foco no contexto e intenção do impulsionador. Não coletivize o impulsionador com assuntos e perspectivas de outras pessoas, a não ser que seja um pedido da pessoa que abriu o impulsionador original.
+  - Ao tratar um impulsionador, logo que alguém perceber que o foco saiu desse impulsionador ou da pessoa que o trouxe, desviou do assunto, saiu da intenção do impulsionador ou começaram a agregar impulsionadores próprios no impulsionador da pessoa que compartilhou, **é necessário avisar e interromper para que o foco volte para o assunto, intenção e pessoa que compartilhou o impulsionador**.
+- Alguns impulsionadores podem resultar em [acordos estruturais](#71-acordos-estruturais) ou adaptação de acordos estruturais já existentes. Outros podem resultar em [projetos ou tarefas](#66-projetos-o-quê) dentro do escopo de um contorno ou à alocação de pessoas em contornos ou saída delas.
+- Caso um impulsionador não esteja dentro do escopo específico de algum contorno da organização, há dois caminhos:
+  * padrão: ele será tratado no maior contorno da organização.
+  * ou, uma [ação pessoal](#10-ações-pessoais) poderá ser realizada caso exista urgência para mitigar riscos ou aproveitar oportunidades imediatas.
 
 Exemplos de casos de impulsionadores:
-- Imagine que há uma reunião recorrente acordada que não faz mais sentido para o contorno. Poderia criar um [impulsionador estrutural](#71-impulsionadores-estruturais) com [intenção de decisão](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) com uma proposta para modificar a reunião ou para eliminá-la.
-- Imagine que alguém precisa fazer uma integração entre dois softwares da empresa. Se houvesse contorno que cuidasse de integrações ou tecnologia da empresa, poderia criar um [impulsionador operacional](#72-impulsionadores-operacionais) para esse contorno com a [intenção de pedido](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) por um projeto para isso. Se não houvesse contorno que cuidasse disso, poderia criar um [impulsionador estrutural](#71-impulsionadores-estruturais) com a [intenção de decisão](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) propondo a criação de um.
-- Imagine que alguém saiu do contorno e gostaria de avisar o contorno. Poderia criar um [impulsionador operacional](#72-impulsionadores-operacionais) com a [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
-- Imagine que alguém ganhou um filho e gostaria de compartilhar com os contornos que participa. Poderia criar um [impulsionador pessoal](#73-impulsionadores-pessoais) com a [intenção de celebração](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
+- Imagine que há uma reunião recorrente acordada que não faz mais sentido para o contorno. Poderia criar um [impulsionador](#7-impulsionadores) com [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) com uma proposta para modificar a reunião ou para eliminá-la.
+- Imagine que uma pessoa precisa fazer uma integração entre dois softwares da empresa. Se houvesse contorno que cuidasse de integrações ou tecnologia da empresa, poderia criar um [impulsionador](#7-impulsionadores) para esse contorno com a [intenção de pedido](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) por um projeto para isso. Se não houvesse contorno que cuidasse disso, poderia criar um [impulsionador](#7-impulsionadores) com a [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) propondo a criação de um.
+- Imagine que alguém saiu do contorno e gostaria de avisar o contorno. Poderia criar um [impulsionador](#7-impulsionadores) com a [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
+- Imagine que uma pessoa de um determinado contorno está se sentindo sobrecarregada e tem a percepção de que é necessário ter mais alguma pessoa como agente no contorno. Ela pode criar um [impulsionador](#7-impulsionadores) contendo uma proposta com a [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
+- Imagine que uma pessoa ganhou um filho e gostaria de compartilhar a novidade com os contornos em que participa. Poderia criar um [impulsionador](#7-impulsionadores) com a [intenção de celebração](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
+- Imagine que uma pessoa esteja tendo dificuldade para discutir assuntos importantes pela ferramenta oficial da empresa pois há mensagens enviadas a outras pessoas do contorno que passam mais de 5 dias sem respostas. Ela poderia criar um impulsionador com [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) para um acordo pessoal que prevê que é necessário responder mensagens endereçadas a si em até 48h.
 
 As possibilidades de impulsionadores são quase que infinitas, surgindo a todo momento na complexidade do dia-a-dia.
-
-## 7.1 Impulsionadores estruturais
-Impulsionadores estruturais são aqueles que podem resultar em possíveis [acordos estruturais](#71-acordos-estruturais) ou adaptação de acordos estruturais já existentes.
-Devem ser tratadas dentro do contorno que possui razão de existir e responsabilidades relacionados ao escopo do impulso.
-
-Qualquer participante de um contorno pode fazer uma proposta para as participantes e realizar uma [decisão integrativa](#8-decisões-integrativas).
- 
-## 7.2 Impulsionadores operacionais
-Impulsionadores operacionais são todos aqueles que não afetam os acordos, ou seja, que não afetam contornos ou seus atributos, acordos estruturais ou pessoais, ou o próprio sistema [Contornos]. 
-
-Em resumo, são impulsionadores relacionados à possíveis [projetos ou tarefas](#66-projetos-o-quê) dentro do escopo de um contorno ou à alocação de pessoas em contornos ou saída delas, pois não mexem na estrutura dos mesmos. Pessoas alocadas em contornos significa escopos sendo cuidados e trabalho realizado. Pessoas saindo de contornos, significa o inverso. Ou seja, são impusionadores relativos à operação. 
-
-Um impulsionador operacional é puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador. 
-
-Caso um impulsionador operacional não esteja dentro do escopo específico de algum contorno da organização, há dois caminhos:
-* padrão: ele será tratado no maior contorno da organização.
-* ou, uma [ação pessoal](#10-ações-pessoais) poderá ser realizada caso exista urgência para mitigar riscos ou aproveitar oportunidades imediatas.
-
-## 7.3 Impulsionadores pessoais
-São todas questões pessoais entre as pessoas. É indicado que as pessoas tratem diretamente entre si. É possível existir [contornos especiais](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais) que apoiem isso.
-
-Caso um impulsionador pessoal envolva definir expectativas de comportamentos entre pessoas que participam de um contorno, é necessário a criação de [acordos pessoais](#72-acordos-pessoais).  
 
 # 8. Acordos
 Essas regras básicas de [Contornos] garantem uma estrutura mínima de acordo para o desenvolvimento da estrutura organizacional.
@@ -408,7 +391,7 @@ Exemplos de acordos estruturais:
 - [apps](https://github.com/renatoac/contornos/wiki/Apps)
 - e até mesmo o próprio sistema [Contornos].
 
-Crie e adapte novos acordos estruturais quando for necessário, conforme impulsionadores estruturais.
+Crie e adapte novos acordos estruturais quando for necessário, conforme impulsionadores.
 
 ## 8.2 Acordos pessoais
 Acordos pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
@@ -433,7 +416,7 @@ Caso uma decisão impacte outros contornos é indicado que compartilhe a propost
 A decisão integrativa pode ser realizada de forma assíncrona utiizando o app de [decisão integrativa assíncrona de proposta](https://github.com/renatoac/contornos/wiki/Apps/#decisão-integrativa-assíncrona-de-proposta).
 
 # 10. Ações pessoais
-É previsto que possam ocorrer ações não previstas nas responsabilidades de algum contorno ou violando algum acordo, em caráter excepcional, caso elas precisem ser tomadas o quanto antes pois acarretam em riscos a algum contorno, não dando tempo de tratar um impulsionador estrutural para adaptação de contornos ou acordos.
+É previsto que possam ocorrer ações não previstas nas responsabilidades de algum contorno ou violando algum acordo, em caráter excepcional, caso elas precisem ser tomadas o quanto antes pois acarretam em riscos a algum contorno, não dando tempo de tratar um impulsionador para adaptação de contornos ou acordos.
 
 Ou seja, são ações que estão fora do escopo de algum contorno ou viola temporariamente algum aspecto da estrutura.
 
