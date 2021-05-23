@@ -31,24 +31,24 @@ Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.co
     * [3.2.2 Cuidado com foco e tempo](#322-cuidado-com-foco-e-tempo)
     * [3.2.3 Reavaliação de alocação](#323-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o)
     * [3.2.3 Retirada de pessoas de contornos](#325-retirada-de-pessoas-de-contornos)
-- [6. Atributos dos contornos](#6-atributos-dos-contornos)
-  * [6.1 Razão de existir (’Por quê?’)](#61-razão-de-existir-por-quê)
-  * [6.2 Responsabilidades (’Como?’)](#62-responsabilidades-como)
-    * [6.2.1 Decisões operacionais](#621-decisões-operacionais)
-  * [6.3 Estratégia (’Como?’)](#63-estratégia-como)
-  * [6.4 Processo (’Como?’)](#64-processo-como)
-  * [6.5 Elementos de controle exclusivo (’Como?’)](#65-elementos-de-controle-exclusivo-como)
-  * [6.6 Projetos (’O quê?’)](#66-projetos-o-quê)
-    * [6.6.1 Pedido por projetos ou tarefas](#661-pedido-por-projetos-ou-tarefas)
-  * [6.7 Indicadores](#67-indicadores)
-  * [6.8 Quem define o quê?](#68-quem-define-o-qu%C3%AA)
-- [7. Impulsionadores](#7-impulsionadores)
-- [8. Acordos](#8-acordos)
-  * [8.1 Acordos estruturais](#81-acordos-estruturais)
-  * [8.2 Acordos pessoais](#82-acordos-pessoais)
-- [9. Decisão integrativa](#9-decisão-integrativa)
-  - [9.1 Decisão integrativa assíncrona](#91-decisão-integrativa-assíncrona)
-- [10. Ações pessoais não previstas em acordos](#10-ações-pessoais)
+- [4. Atributos dos contornos](#4-atributos-dos-contornos)
+  * [4.1 Razão de existir (’Por quê?’)](#41-razão-de-existir-por-quê)
+  * [4.2 Responsabilidades (’Como?’)](#42-responsabilidades-como)
+    * [4.2.1 Decisões operacionais](#421-decisões-operacionais)
+  * [4.3 Estratégia (’Como?’)](#43-estratégia-como)
+  * [4.4 Processo (’Como?’)](#44-processo-como)
+  * [4.5 Elementos de controle exclusivo (’Como?’)](#45-elementos-de-controle-exclusivo-como)
+  * [4.6 Projetos (’O quê?’)](#46-projetos-o-quê)
+    * [4.6.1 Pedido por projetos ou tarefas](#461-pedido-por-projetos-ou-tarefas)
+  * [4.7 Indicadores](#47-indicadores)
+  * [4.8 Quem define o quê?](#48-quem-define-o-qu%C3%AA)
+- [5. Impulsionadores](#5-impulsionadores)
+- [6. Acordos](#6-acordos)
+  * [6.1 Acordos estruturais](#61-acordos-estruturais)
+  * [6.2 Acordos pessoais](#62-acordos-pessoais)
+- [7. Decisão integrativa](#7-decisão-integrativa)
+  - [7.1 Decisão integrativa assíncrona](#71-decisão-integrativa-assíncrona)
+- [8. Ações pessoais não previstas em acordos](#8-ações-pessoais)
 
 ---
 
@@ -215,11 +215,11 @@ Ou, se a intenção é encerrar a parceria, levar a questão diretamente a um co
 
 Caso esses contornos especiais não existam, o caso deve ser levado para o contorno maior da organização, pedindo para saber sobre contornos que ela poderia participar ou, caso seja intenção dela, pedindo para encerrar sua parceria.
 
-# 6. Atributos dos contornos
+# 4. Atributos dos contornos
 Os atributos iniciais abaixo são ligados pelas perguntas 'Por quê' faremos algo? -> 'Como' faremos algo? -> 'O quê' faremos?.
 Para qualquer alteração de atributo de um contorno é necessário notificar o contorno externo e os contornos internos. 
 
-## 6.1 Razão de existir (’Por quê?’)
+## 4.1 Razão de existir (’Por quê?’)
 A razão de existir informa o motivo de um contorno existir. Os contornos são alinhados e aninhados por ela.
 
 Regras simples:
@@ -227,7 +227,7 @@ Regras simples:
 * evite palavras amplificadas ou aspirações inalcançáveis que atrapalhem a compreensão e não possam ser medidas.  
 * ela é decidida pelo contorno externo através de decisão integrativa. 
 
-## 6.2 Responsabilidades (’Como?’)
+## 4.2 Responsabilidades (’Como?’)
 [Responsabilidades](https://github.com/renatoac/contornos/wiki/Dicas,-Perguntas-&-Respostas#defini%C3%A7%C3%A3o-de-responsabilidades) são acordos de expectativas sobre as principais ações recorrentes que as pessoas de um contorno cuidarão. Elas deixam explícitas quaisquer coisas que não são facilmente deduzidas ao ler a razão de existir.
 
 As pessoas têm autoridade para agir e fazer o que for necessário para expressar a razão de existir de um contorno, mesmo que algo não esteja listado nas responsabilidades, sem necessidade de aprovação de outras pessoas de fora de seu contorno, sendo necessário respeitar a estratégia, acordos, processo e elementos de controle exclusivo de outros contornos.
@@ -237,7 +237,7 @@ Para impedir que isso ocorra é necessário criar um [acordo](#8-acordos) estrut
 
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
-### 6.2.1 Decisões operacionais
+### 4.2.1 Decisões operacionais
 
 Decisões relacionadas às responsabilidades de um contorno ou responsabilidades de participantes de qualquer contorno são interpretadas como decisões operacionais.
 
@@ -250,14 +250,14 @@ Se uma decisão operacional de um contorno:
 
 Evoluímos para tomar decisões muito rapidamente com base em uma varredura parcial de dados, privilegiando nossas experiências mais recentes ou mais marcantes [[1](https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule), [2](https://en.wikipedia.org/wiki/Recency_bias), [3](https://en.wikipedia.org/wiki/Availability_heuristic)]. Por isso, a intenção é minimizar nossos vieses e aumentar os dados para tomarmos melhores decisões em determinados contextos, como sugerido acima.
 
-## 6.3 Estratégia (’Como?’)
+## 4.3 Estratégia (’Como?’)
 A estratégia é uma declaração explícita de **limites de segurança** que facilitem tomadas de decisões, priorizações e experimentos relacionados à razão de existir de um contorno. Nela é possível conter [regras simples, renúncias ou práticas recorrentes](https://github.com/renatoac/contornos/wiki/Dicas,-Perguntas-&-Respostas#refer%C3%AAncias-sobre-estrat%C3%A9gias).
 
 A estratégia é proposta pela guardiã do contorno, **alinhada com a estratégia do contorno externo** e definida em decisão integrativa no próprio contorno.
 
 Quando uma estratégia é alterada, é necessário rever os indicadores para que além de trazer informação relacionada à razão de existir do contorno, também possa contemplar a nova estratégia. 
 
-## 6.4 Processo (’Como?’)
+## 4.4 Processo (’Como?’)
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
 
 Contornos que tenham processamento de demandas com expectativa de etapas a seguir, devem explicitar como [processo](https://github.com/renatoac/contornos/wiki/perguntas-&-respostas#refer%C3%AAncias-sobre-mapeamento-de-processo).
@@ -273,7 +273,7 @@ Regras simples:
 
 O mapeamento do processo é de responsabilidade da guardiã, porém é necessário decisão integrativa.
 
-## 6.5 Elementos de controle exclusivo (’Como?’)
+## 4.5 Elementos de controle exclusivo (’Como?’)
 Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as participantes do contorno que detém o controle exclusivo.
 
 Os contornos internos herdam os elementos de controle exclusivo do contorno externo.
@@ -287,14 +287,14 @@ Se um contorno tem controle exclusivo sobre elementos da organização como um t
 Regra simples:
 - favorecer para que os elementos de controle exclusivo pertençam aos contornos que possuam as responsabilidades de cuidar e utilizar os elementos. 
 
-## 6.6 Projetos (’O quê?’)
+## 4.6 Projetos (’O quê?’)
 É sugerido que todo contorno tenha seu próprio quadro de projetos onde possa dar visibilidade do progresso de seus projetos.
 
 Os projetos têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno do projeto compartilha os principais pontos de progresso, além de referenciar como isso se conecta à estratégia do círculo externo.
 
 Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーestratégia + responsabilidades + controle exclusivo ー que se conecta com o “por quê” ー razão de existir.
 
-### 6.6.1 Pedido por projetos ou tarefas
+### 4.6.1 Pedido por projetos ou tarefas
 Qualquer pessoa da organização pode criar um [impulsionador](#7-impulsionadores) para pedir por projetos ou tarefas para a guardiã do contorno responsável por determinado escopo.
 
 Não é necessário perguntar se a pessoa quer, tem tempo ou acha importante, e nem se preocupar se está incomodando ao fazer um pedido. O contorno já prevê essas responsabilidades, então a pessoa que está como guardiã está ali para servir. Ela não está fazendo um favor, mas apenas o trabalho combinado.
@@ -315,7 +315,7 @@ A guardiã do contorno para qual foi feito o pedido tem autoridade para prioriza
 A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim, caso perguntada, apenas uma projeção, pois a priorização dos projetos e tarefas é dinâmica, conforme o contexto. Uma exceção pode existir caso se crie algum acordo estrutural que defina um processo diferente.
 
 
-## 6.7 Indicadores
+## 4.7 Indicadores
 Cada contorno possui indicadores, que podem ser compartilhados por mais de um contorno.
 
 É recomendado que os indicadores: 
@@ -327,7 +327,7 @@ A escolha dos indicadores para um determinado contorno é feita através de deci
 
 Os indicadores têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno compartilha o último resultado dos indicadores.
 
-## 6.8 Quem define o quê?
+## 4.8 Quem define o quê?
 As participantes do contorno externo são responsáveis por decidirem de forma integrativa pelos seguintes atributos de um contorno interno direto:
 * Razão de existir.
 * Responsabilidades.
@@ -339,7 +339,7 @@ A guardiã de um contorno tem a responsabilidade para definir e mapear, mas não
 * Estratégia do contorno, alinhada com a estratégia do contorno externo.
 * Processo do contorno.
 
-# 7. Impulsionadores
+# 5. Impulsionadores
 Impulsionadores é tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
 
 Regras simples:
@@ -364,7 +364,7 @@ Exemplos de casos de impulsionadores:
 
 As possibilidades de impulsionadores são quase que infinitas, surgindo a todo momento na complexidade do dia-a-dia.
 
-# 8. Acordos
+# 6. Acordos
 Essas regras básicas de [Contornos] garantem uma estrutura mínima de acordo para o desenvolvimento da estrutura organizacional.
 
 Porém, a partir daí podem ser necessários novos acordos.
@@ -384,7 +384,7 @@ Há dois tipos de acordos: estruturais e pessoais. Ambos podem ser adaptados, e 
 
 É indicado que acordos tenham definido o tempo para reavaliação. E quando a data chegar, o acordo é avaliado para entender se ainda faz sentido no novo contexto e passa por decisão integrativa para continuar válido.
 
-## 8.1 Acordos estruturais
+## 6.1 Acordos estruturais
 Acordos estruturais são relacionados à estrutura organizacional e seus contornos, não criando expectativas sobre pessoas. 
 
 Exemplos de acordos estruturais: 
@@ -394,10 +394,10 @@ Exemplos de acordos estruturais:
 
 Crie e adapte novos acordos estruturais quando for necessário, conforme impulsionadores.
 
-## 8.2 Acordos pessoais
+## 6.2 Acordos pessoais
 Acordos pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
-# 9. Decisão integrativa
+# 7. Decisão integrativa
 Decisão integrativa é um tipo de decisão **em consentimento** envolvendo todas as participantes de uma decisão. Quando não especificado, por padrão, uma decisão integrativa envolve todas participantes de um contorno.
 
 Consentimento não é questão de preferência pessoal e sim de saber se há objeções: algo que coloque em risco os atributos do contorno ou contornos externos (razão de existir, responsabilidades, controle exclusivo)?
@@ -413,10 +413,10 @@ Uma decisão integrativa, por padrão, é realizada para todos acordos estrutura
  
 Caso uma decisão impacte outros contornos é indicado que compartilhe a proposta para reações das pessoas dos contornos impactados, e apenas depois realizar decisão integrativa no contorno que criou a proposta.
 
-# 9.1 Decisão integrativa assíncrona
+# 7.1 Decisão integrativa assíncrona
 A decisão integrativa pode ser realizada de forma assíncrona utiizando o app de [decisão integrativa assíncrona de proposta](https://github.com/renatoac/contornos/wiki/Apps/#decisão-integrativa-assíncrona-de-proposta).
 
-# 10. Ações pessoais
+# 8. Ações pessoais
 É previsto que possam ocorrer ações não previstas nas responsabilidades de algum contorno ou violando algum acordo, em caráter excepcional, caso elas precisem ser tomadas o quanto antes pois acarretam em riscos a algum contorno, não dando tempo de tratar um impulsionador para adaptação de contornos ou acordos.
 
 Ou seja, são ações que estão fora do escopo de algum contorno ou viola temporariamente algum aspecto da estrutura.
