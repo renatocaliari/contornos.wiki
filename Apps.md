@@ -2,7 +2,7 @@
 São [acordos estruturais](https://github.com/renatoac/contornos/wiki#71-acordos-estruturais) prontos para resolver algumas necessidades não contempladas, intencionalmente, no sistema operacional [[Contornos]](https://github.com/renatoac/contornos/wiki).
 Um app pode ter dependência de outros app, caso seja especificado.
 
-Além dos Apps contemplados aqui, consulte também referências em [Perguntas e Respostas](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#refer%C3%AAncias)
+Além dos Apps contemplados aqui, consulte também [Perguntas e Respostas](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas).
 
 # Como utilizar os Apps
 Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos acordos estruturais. 
