@@ -1,4 +1,4 @@
-# [Versão: 0.5.3]
+# [Versão: 0.5.4]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -68,7 +68,7 @@ Curiosidade:
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
 
-O sistema começa com a máxima de que _“tudo é permitido desde que não seja explicitamente proibido”_ em algum [acordo](#8-acordos) contendo restrição ou definido como [elementos de controle exclusivo](#65-elementos-de-controle-exclusivo-como) de algum contorno em vez do inverso comum em muitas organizações de que _“tudo é proibido desde que seja explicitamente permitido”_. 
+O sistema começa com a máxima de que _“tudo é permitido desde que não seja explicitamente proibido”_ em algum [acordo](#6-acordos) contendo restrição ou definido como [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como) de algum contorno em vez do inverso comum em muitas organizações de que _“tudo é proibido desde que seja explicitamente permitido”_. 
 
 ## Exemplo de uma estrutura de contornos
 ![exemplo de contornos](https://github.com/renatoac/contornos/blob/main/exemplo%20contornos.png)
@@ -91,7 +91,7 @@ Regras simples:
 - desenhe novos contornos a partir de demandas do público, interno ou externo.
 - minimize a necessidade de criação de contornos que dependam de entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_) entre eles que não estejam dentro do mesmo contorno externo. 
 
-Uma forma que pode ajudar descobrir a necessidade de contornos internos é mapear [processo existente ou necessário no contorno](#64-processo-como).
+Uma forma que pode ajudar descobrir a necessidade de contornos internos é mapear [processo existente ou necessário no contorno](#44-processo-como).
 
 ## 2.2 Como adaptar ou remover um contorno?
 A qualquer momento que alguém perceber que um contorno precisa ser adaptado, seja qual for o atributo, ou que não tem mais uma razão de existir própria, uma proposta pode ser feita para a realização dessa alteração ou remoção.
@@ -104,7 +104,7 @@ A participação em contornos acontece por meio de alocação de pessoas em um d
 Necessariamente, todo contorno terá uma guardiã.
 
 Qualquer participante de um contorno possui essas **responsabilidades em comum**:
-* perceber e tratar [impulsionadores](#7-impulsionadores) de seu contorno.
+* perceber e tratar [impulsionadores](#5-impulsionadores) de seu contorno.
 * priorizar projetos e tarefas de acordo com razão de existir e estratégia dos contornos em que participa. 
 * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
 
@@ -178,7 +178,7 @@ Depois de se tornar parceira, as pessoas podem ser alocadas de forma dinâmica e
 
 A alocação de pessoas se diferencia dependendo do papel estrutural que será exercido no contorno. 
 
-Quando chegar o período de reavaliação, ou quando alguma participante do contorno criar um impulsionador com esse pedido, é necessário realizar uma [reavaliação](#43-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o).
+Quando chegar o período de reavaliação, ou quando alguma participante do contorno criar um impulsionador com esse pedido, é necessário realizar uma [reavaliação](#323-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o).
 
 ### 3.2.1 Alocação de guardiãs e agentes
 #### Guardiã
@@ -233,7 +233,7 @@ Regras simples:
 As pessoas têm autoridade para agir e fazer o que for necessário para expressar a razão de existir de um contorno, mesmo que algo não esteja listado nas responsabilidades, sem necessidade de aprovação de outras pessoas de fora de seu contorno, sendo necessário respeitar a estratégia, acordos, processo e elementos de controle exclusivo de outros contornos.
 
 É importante saber que, intencionalmente, as responsabilidades **não impedem que outros contornos realizem algo descrito nas responsabilidades**.
-Para impedir que isso ocorra é necessário criar um [acordo](#8-acordos) estrutural que impeça que outros contornos façam algo ou atribuir [elementos de controle exclusivo](#65-elementos-de-controle-exclusivo-como) ao próprio contorno.
+Para impedir que isso ocorra é necessário criar um [acordo](#6-acordos) estrutural que impeça que outros contornos façam algo ou atribuir [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como) ao próprio contorno.
 
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
@@ -246,7 +246,7 @@ Decisões relacionadas às responsabilidades de um contorno ou responsabilidades
 Se uma decisão operacional de um contorno:
 - É segura, seja reversível ou irreversível, a participante do contorno toma a decisão, sem necessidade de consultar outras pessoas. As participantes do contorno já detêm autoridade para decidir. **A maioria das decisões provavelmente se enquadrará aqui. A ideia do sistema [Contornos] é justamente distribuir decisões e autoridade.**
 - É arriscada e reversível, é recomendado que a participante do contorno se aconselhe com mais pessoas, mas ainda tendo autoridade sobre a decisão. Ou seja, ela não precisa tentar agradar, adaptar ou justificar sua decisão. A intenção é que ela possua mais conhecimento e perspectivas sobre o assunto e contexto antes de tomar uma decisão.
-- É irreversível e arriscada, é recomendado que a participante do contorno tome uma [decisão integrativa](#8-decisões-integrativas) com as demais participantes do contorno.
+- É irreversível e arriscada, é recomendado que a participante do contorno tome uma [decisão integrativa](#7-decisões-integrativas) com as demais participantes do contorno.
 
 Evoluímos para tomar decisões muito rapidamente com base em uma varredura parcial de dados, privilegiando nossas experiências mais recentes ou mais marcantes [[1](https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule), [2](https://en.wikipedia.org/wiki/Recency_bias), [3](https://en.wikipedia.org/wiki/Availability_heuristic)]. Por isso, a intenção é minimizar nossos vieses e aumentar os dados para tomarmos melhores decisões em determinados contextos, como sugerido acima.
 
@@ -295,7 +295,7 @@ Os projetos têm frequência de compartilhamento sobre atualização definida pe
 Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーestratégia + responsabilidades + controle exclusivo ー que se conecta com o “por quê” ー razão de existir.
 
 ### 4.6.1 Pedido por projetos ou tarefas
-Qualquer pessoa da organização pode criar um [impulsionador](#7-impulsionadores) para pedir por projetos ou tarefas para a guardiã do contorno responsável por determinado escopo.
+Qualquer pessoa da organização pode criar um [impulsionador](#5-impulsionadores) para pedir por projetos ou tarefas para a guardiã do contorno responsável por determinado escopo.
 
 Não é necessário perguntar se a pessoa quer, tem tempo ou acha importante, e nem se preocupar se está incomodando ao fazer um pedido. O contorno já prevê essas responsabilidades, então a pessoa que está como guardiã está ali para servir. Ela não está fazendo um favor, mas apenas o trabalho combinado.
 
@@ -349,10 +349,10 @@ Regras simples:
 - Um impulsionador é puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador. 
 - É necessário que os impulsionadores sejam puxados um a um, com foco no contexto e intenção do impulsionador. Não coletivize o impulsionador com assuntos e perspectivas de outras pessoas, a não ser que seja um pedido da pessoa que abriu o impulsionador original.
   - Ao tratar um impulsionador, logo que alguém perceber que o foco saiu desse impulsionador ou da pessoa que o trouxe, desviou do assunto, saiu da intenção do impulsionador ou começaram a agregar impulsionadores próprios no impulsionador da pessoa que compartilhou, **é necessário avisar e interromper para que o foco volte para o assunto, intenção e pessoa que compartilhou o impulsionador**.
-- Alguns impulsionadores podem resultar em [acordos estruturais](#71-acordos-estruturais) ou adaptação de acordos estruturais já existentes. Outros podem resultar em [projetos ou tarefas](#66-projetos-o-quê) dentro do escopo de um contorno ou à alocação de pessoas em contornos ou saída delas.
+- Alguns impulsionadores podem resultar em [acordos estruturais](#61-acordos-estruturais) ou adaptação de acordos estruturais já existentes. Outros podem resultar em [projetos ou tarefas](#46-projetos-o-quê) dentro do escopo de um contorno ou à alocação de pessoas em contornos ou saída delas.
 - Caso um impulsionador não esteja dentro do escopo específico de algum contorno da organização, há dois caminhos:
   * padrão: ele será tratado no maior contorno da organização.
-  * ou, uma [ação pessoal](#10-ações-pessoais) poderá ser realizada caso exista urgência para mitigar riscos ou aproveitar oportunidades imediatas.
+  * ou, uma [ação pessoal](#8-ações-pessoais) poderá ser realizada caso exista urgência para mitigar riscos ou aproveitar oportunidades imediatas.
 
 Exemplos de casos de impulsionadores:
 - Imagine que há uma reunião recorrente acordada que não faz mais sentido para o contorno. Poderia criar um impulsionador com [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) com uma proposta para modificar a reunião ou para eliminá-la.
