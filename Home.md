@@ -145,7 +145,7 @@ Qualquer participante de um contorno possui essas **responsabilidades em comum**
 ----
 
 ### Adaptação do papel estrutural Guardiã 
-É possível remover responsabilidades da guardiã de um contorno desde que sejam delegadas a outros contornos internos por decisão integrativa e registrado como "responsabilidade delegada do papel estrutural Guardiã", para que caso esse contorno seja removido, lembrem de resgatar a responsabilidade para o papel estrutural Guardiã.
+É possível delegar responsabilidades da guardiã a outros contornos internos por decisão integrativa e registrado como "responsabilidade delegada do papel estrutural Guardiã", para que quando estiver no processo de remoção, lembrem de resgatar a responsabilidade para o papel estrutural Guardiã.
 
 ### Restrições do papel estrutural Guardiã
 A guardiã não pode:
