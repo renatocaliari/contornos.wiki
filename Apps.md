@@ -335,10 +335,13 @@ Pode ser algo que a pessoa já esteja fazendo bem, mas deseja focar mais.
 #### Estágio de decisão sobre alocação
 A nota média obtida no "Estágio termômetro sobre alocação" é compartilhada com a pessoa sendo avaliada e demais participantes.
 Caso a nota média seja acima de 2, então:
-* caso seja a primeira reavaliação da pessoa nesse papel estrutural do contorno, o processo segue para o próximo passo, sem mudança.
-* caso **não** seja a primeira reavaliação da pessoa nesse papel estrutural do contorno:
-  * caso seja uma guardiã, o processo é interrompido para um [processo de nomeação da guardiã](#nomeação-de-guardiã-em-processo-de-reavaliação).
-  * caso seja uma agente, ela é convidada a sair do contorno e procurar o [Contorno "Aconselhamento de Alocação"](https://github.com/renatoac/contornos/wiki/Apps#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o) 
+* caso seja a primeira avaliação da pessoa nesse papel estrutural do contorno, o processo segue para o próximo passo, sem mudança.
+* caso **não** seja a primeira avaliação da pessoa nesse papel estrutural do contorno:
+  * se a última a avaliação a nota foi menor ou igual a 2:
+    * a pessoa é convidada a se aconselhar com o contorno ["Mentoria"](#mentoria).  
+  * se for a segunda vez consecutiva com nota maior que 2:
+    * caso seja uma guardiã, o processo é interrompido para um [processo de nomeação da guardiã](#nomeação-de-guardiã-em-processo-de-reavaliação).
+    * caso seja uma agente, ela é convidada a sair do contorno. 
 
 #### Estágio de brainstorming de ações
 Agora, todas juntas podem fazer um brainstorming de ações para melhoria nas áreas listadas.
