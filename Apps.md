@@ -26,7 +26,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Mentoria de Aprendizes](#mentoria-de-aprendizes)
 - [Avaliação de pessoas](#avalia%C3%A7%C3%A3o-de-pessoas)
   * [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus)
-  * [Avaliação com reações para plano de desenvolvimento](##avalia%C3%A7%C3%A3o-com-rea%C3%A7%C3%B5es-para-plano-de-desenvolvimento)
+  * [Avaliação com reações para desenvolvimento](##avalia%C3%A7%C3%A3o-com-rea%C3%A7%C3%B5es-para-desenvolvimento)
 - [Contornos especiais](#contornos-especiais)
   * [Contorno "Norte"](#contorno-norte)
   * [Contorno "Manutenção de Parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
@@ -290,7 +290,7 @@ Caso decida atrelar a avaliação à mentoria, manutenção de parceria ou varia
 Cuidados:
 - Caso perceba que a média da maior parte das pessoas costuma ser baixa com relação aos princípios da organização, se questione sobre os princípios e sobre a compreensão dos mesmos.
 
-### Avaliação com reações para plano de desenvolvimento
+### Avaliação com reações para desenvolvimento
 
 Pessoas oferecerão reações subjetivas para uma determinada pessoa com quem colabora a respeito da participação em determinado contorno. Queremos avaliações subjetivas para não cair na ficção de uma [avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3) objetiva.
 
