@@ -9,7 +9,7 @@ Neste sistema, há uma hierarquia de escopos através de contornos, onde pessoas
 
 Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), que permite você importar ou desenvolver [apps](https://github.com/renatoac/contornos/wiki/apps) (aplicações extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
-O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), por todos os perigos que elas trazem, sendo ele mesmo uma alternativa pela sua própria estrutura, dinâmica e princípios.
+O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), por todos os perigos que elas trazem, sendo ele mesmo uma alternativa pela sua própria estrutura e dinâmica.
 
 [Contornos] foi inspirado em vários conceitos existentes, experiência prática e [tecnologias sociais validadas](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais).
 
