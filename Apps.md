@@ -262,7 +262,7 @@ Além disso, essas pessoas precisam definir uma frequência de encontros individ
 A intenção desse processo é reconhecer e avaliar a participação de pessoas em contornos.
 
 ### Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus
-Peça para as guardiãs e representantes dos contornos em que cada pessoa trabalha, e todas agentes que desejarem, avaliarem sua própria percepção em relação a uma pessoa. 
+Peça para as guardiãs dos contornos em que cada pessoa trabalha, e todas participantes que desejarem, avaliarem sua própria percepção em relação a uma pessoa. 
 
 Afirmações para darem uma nota de 1 a 5:
 - dado o que eu sei percebo sobre o desempenho da pessoa, e se fosse meu dinheiro, eu sempre recontrataria essa pessoa com a remuneração mais alta em sua faixa. (1–5)
@@ -276,7 +276,7 @@ Saiba mais sobre essas informações [no artigo sobre avaliação de desempenho]
 #### Acordos
 Ao instalar o app (importar o acordo), descreva os detalhes desejados e necessários:
 - qual a frequência dessa avaliação. Exemplo: bimestral. 
-- qual a média mínima esperada de todas as pessoas, independente do contorno ou função.
+- qual a média mínima esperada de todas as pessoas, independente do contorno ou papel estrutural.
 - como a média será calculada: entre as 3 perguntas?
 - o resultado da avaliação estará atrelada a manutenção de parceria (encerramento, promoção, ou variação de bônus)?
 - qual o mínimo de respostas de uma avaliação por pessoa para considerar na média? ex: "só serão calculadas médias que tiverem ao menos 3 respostas por avaliação de pessoa. Caso tenha menos respostas, considerar a média mínima acordada como média da avaliação da pessoa".
@@ -295,8 +295,8 @@ Cuidados:
 Pessoas oferecerão reações subjetivas para uma determinada pessoa com quem colabora a respeito da participação em determinado contorno. Queremos avaliações subjetivas para não cair na ficção de uma [avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3) objetiva.
 
 É indicado que: 
-* a guardiã e representante de um contorno pedem avaliação para guardiã e representante do contorno externo, além de pedir para participantes do contorno em que possuem a função. E também pode pedir para qualquer outra participante de um contorno que tenha interação recorrente.
-* as agentes pdem avaliação para as participantes do contorno que desejam avaliação e mais qualquer outra participante de contorno que tenha interação.
+* a guardiã de um contorno peça avaliação para guardiã do contorno externo, além de pedir para participantes do contorno que está como guardiã. E também pode pedir para qualquer outra participante de um contorno que tenha interação recorrente.
+* as agentes pedem avaliação para as participantes do contorno que desejam avaliação e mais qualquer outra participante de contorno que tenha interação.
 
 #### Processo
 * Decida para quais contornos deseja reações.
