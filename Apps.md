@@ -366,7 +366,7 @@ Na próxima avaliação, a pessoa compartilha seu último plano de ação e expl
 
 ### Nomeação de Guardiã em processo de reavaliação
 Regras:
-1. convide as participantes do contorno onde a pessoa está como guardiã, além das participantes do contorno externo, inclusive a guardiã do contorno externo. Caso seja a pessoa sendo reavaliada seja a guardiã do maior contorno da organização e a organização tenha o [Contorno "Norte"](#contorno-norte), as pessoas desse contorno também serão convidadas.
+1. convide as participantes do contorno onde a pessoa está como guardiã, além das participantes do contorno externo. Caso a pessoa reavaliada seja a guardiã do maior contorno da organização e a organização tenha o [Contorno "Norte"](#contorno-norte), as pessoas desse contorno também serão convidadas.
 2. a guardiã do contorno externo conduz o processo. Caso seja a pessoa sendo reavaliada seja a guardiã do maior contorno da organização, ela indica qualquer outra pessoa para conduzir o processo.
 3. secretamente, cada participante nomeia - é possível se auto nomear - e ordena até três pessoas como "primeira", "segunda" e "terceira" opção levando em conta os critérios: 
   - projetos em andamento no contorno
