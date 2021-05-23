@@ -27,6 +27,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Avaliação de pessoas](#avalia%C3%A7%C3%A3o-de-pessoas)
   * [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus)
   * [Avaliação com reações para desenvolvimento](#avalia%C3%A7%C3%A3o-com-rea%C3%A7%C3%B5es-para-desenvolvimento)
+  * [Nomeação de guardiã em processo de reavaliação](#nomeação-de-guardiã-em-processo-de-reavaliação)
 - [Contornos especiais](#contornos-especiais)
   * [Contorno "Norte"](#contorno-norte)
   * [Contorno "Manutenção de Parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
@@ -265,11 +266,12 @@ A intenção desse processo é reconhecer e avaliar a participação de pessoas 
 Peça para as guardiãs dos contornos em que cada pessoa trabalha, e todas participantes que desejarem, avaliarem sua própria percepção em relação a uma pessoa. 
 
 Afirmações para darem uma nota de 1 a 5:
-- dado o que eu sei percebo sobre o desempenho da pessoa, e se fosse meu dinheiro, eu sempre recontrataria essa pessoa com a remuneração mais alta em sua faixa. (1–5)
+- dado o que eu percebo sobre o desempenho da pessoa, e se fosse meu dinheiro, eu sempre recontrataria essa pessoa com a remuneração mais alta em sua faixa. (1–5)
 - eu sempre escolheria esta pessoa para trabalhar junto a mim. (1-5)
 - dado o que é esperado de comportamentos dentro na organização, para mim essa pessoa é um exemplo perfeito do que é esperado. (1-5)
 
 Aviso:
+- Ao falar de 'comportamentos' no item acima, coloque um link para algum material enxuto, simples, não ambíguo, com exemplos e prático sobre comportamentos esperados.
 - As palavras acima foram selecionadas intencionalmente para favorecer confiabilidade e causar variância nos dados. 
 Saiba mais sobre essas informações [no artigo sobre avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3).
 
@@ -292,22 +294,29 @@ Cuidados:
 
 ### Avaliação com reações para desenvolvimento
 
-Pessoas oferecerão reações subjetivas para uma determinada pessoa com quem colabora a respeito da participação em determinado contorno. Queremos avaliações subjetivas para não cair na ficção de uma [avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3) objetiva.
+Pessoas oferecerão reações subjetivas para uma determinada pessoa com quem colabora a respeito da participação em um determinado contorno. Queremos avaliações subjetivas para não cair na ficção de uma [avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3) objetiva.
 
 É indicado que: 
 * a guardiã de um contorno peça avaliação para guardiã do contorno externo, além de pedir para participantes do contorno que está como guardiã. E também pode pedir para qualquer outra participante de um contorno que tenha interação recorrente.
-* as agentes pedem avaliação para as participantes do contorno que desejam avaliação e mais qualquer outra participante de contorno que tenha interação.
+* as agentes peçam avaliação para as participantes do contorno que desejam avaliação e mais qualquer outra participante de contorno que tenha interação.
 
 #### Processo
-* Decida para quais contornos deseja reações.
+* Decida para quais contornos deseja reações. É indicado fazer o processo para apenas um contorno por vez.
 * Convide as pessoas indicadas acima.
-* Compartilhe as razão de existir, responsabilidades e indicadores do contorno para qual deseja avaliação.
+* Compartilhe todos os atributos do contorno para qual deseja avaliação e seu papel estrutural (guardiã ou agente).
+* A pessoa sendo avaliada escolhe uma pessoa para facilitar o processo seguindo os passos abaixo. A pessoa sendo avaliada não pode facilitar o processo.
 
 #### Estágio de entendimento
 Uma rodada é feita com as perguntas abaixo, começando pela auto-avaliação da pessoa que deseja avaliação e depois pelas outras pessoas:
 
 * o que tem feito bem?
 * o que pode melhorar?
+
+#### Estágio termômetro sobre a alocação
+Secretamente, peça para todas pessoas que estão participando da avaliação, registrarem de 1 a 3, sem identificação, o quanto concordam com essa afirmação:
+- dado o que eu percebo sobre o desempenho e comportamento da pessoa como [Guardiã ou Agente] no contorno avaliado, eu gostaria de reavaliar sua alocação. (1–3) - 1 (não concordo), 2 (não tenho opinião) ou 3 (concordo)
+
+Compartilhe apenas a nota com quem estiver facilitando. 
 
 #### Estágio de exploração
 Dado o que foi apresentado no estágio de entendimento, descubra temas e aspectos que respondam a pergunta:
@@ -317,12 +326,16 @@ As pessoas presentes respondem.
 
 Pode ser algo que a pessoa já esteja fazendo bem, mas deseja focar mais.
 
+#### Estágio de decisão sobre alocação
+A nota média obtida no Estágio termômetro sobre alocação é compartilhada com a pessoa sendo avaliada e demais participantes.
+Caso a nota média seja acima de 2, então o processo é interrompido para um processo de nomeação.
+
 #### Estágio de brainstorming de ações
 Agora, todas juntas podem fazer um brainstorming de ações para melhoria nas áreas listadas.
 
 Como as pessoas gostariam de ver melhorias nessas áreas? Torne isso específico e factível.
 
-Isso não é uma avaliação forçada em algum nível ou número. É uma exploração para ajudar a pessoa decidir o que ela deseja como plano próprio de ação no passo seguinte.
+É uma exploração para ajudar a própria pessoa decidir o que ela deseja como plano próprio de ação no passo seguinte.
 
 #### Estágio de criação de plano de ação
 
@@ -340,6 +353,26 @@ Esse plano pode ser criado durante ou após a dinâmica.
 
 Na próxima avaliação, a pessoa compartilha seu último plano de ação e explora o que conseguiu aplicar dele.
 
+### Nomeação de guardiã em processo de reavaliação
+- convide as participantes do contorno e também a guardiã do contorno externo.
+- a guardiã do contorno externo conduz o processo.
+- cada participante nomeia e ordena até duas pessoas como "primeira" e "segunda" opção, secretamente, levando em conta os critérios: 
+  - projetos em andamento no contorno
+  - habilidades
+  - conhecimendo do escopo
+  - tempo para dedicação
+  - integração com as pessoas do contorno
+  - preferência 
+- é possível se auto nomear.
+- a condutora do processo contabiliza pontos referentes à ordem das opções, utilizando [dowdall system](https://en.wikipedia.org/wiki/Borda_count#Dowdall_system_(Nauru)):
+  - para cada pessoa como primeira opção é contabilizado 1 ponto.
+  - para cada pessoa como segunda opção é contabilizado 0,5 ponto.
+- a pessoa com pontuação mais alta é proposta e passa por decisão integrativa. Objeções devem ser integradas. 
+- caso a proposta da primeira pessoa como primeira opção não tenha objeções integradas, a segunda pessoa na ordem é proposta e passa decisão integrativa. 
+- caso as objeções não sejam integradas nos passos anteriores, a pessoa com maior pontuação é nomeada Guardiã.
+
+Observações:
+- caso a pessoa que era guardiã não for escolhida como guardiã nesse ciclo, ela se torna agente do contorno.
 
 ## Contornos especiais
 ### Contorno "Norte"
