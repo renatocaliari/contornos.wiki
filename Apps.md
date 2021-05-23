@@ -107,7 +107,7 @@ Ao apresentar uma proposta para decisão integrativa, utilize esse processo:
 
 ### Decisão integrativa assíncrona de proposta
 
-[A ser desenvolvido]
+[Em desenvolvimento]
 
 Uma das dificuldade em decisão integrativa assíncrona é conseguir passar pelo processo de [decisão integrativa de uma proposta](#decisão-integrativa-de-proposta) em um tempo razoável e sem cair no esquecimento, por isso aqui há dois modelos para inspiração.
 
