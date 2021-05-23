@@ -1,4 +1,4 @@
-# [Versão: 0.5.0]
+# [Versão: 0.5.1]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -340,10 +340,9 @@ A guardiã de um contorno tem a responsabilidade para definir e mapear, mas não
 # 7. Impulsionadores
 Impulsionadores é tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
 
-Qualquer participante de um contorno tem a responsabilidade de perceber e tratar impulsionadores relativos ao seu ou outros contornos.
-Registre os impulsionadores em algum banco de dados compartilhado e [declare a intenção](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) de cada impulsionador para processamento.
-
 Regras simples:
+- Qualquer participante de um contorno tem a responsabilidade de perceber e tratar impulsionadores relativos aos seus contornos ou à sua pessoa.
+- Registre os impulsionadores em algum banco de dados compartilhado e [declare a intenção](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) de cada impulsionador para processamento.
 - Ao criar um impulsionador é necessário declarar a partir de qual contorno está criando o impulsionador. Caso seja algo pessoal, não relacionado à estrutura organizacional ou ao trabalho operacional, então não será informado.
 - Um impulsionador é puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador. 
 - É necessário que os impulsionadores sejam puxados um a um, com foco no contexto e intenção do impulsionador. Não coletivize o impulsionador com assuntos e perspectivas de outras pessoas, a não ser que seja um pedido da pessoa que abriu o impulsionador original.
