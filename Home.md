@@ -1,4 +1,4 @@
-# [Versão: 0.5.1]
+# [Versão: 0.5.3]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -23,14 +23,14 @@ Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.co
   * [2.1 Quando criar novos contornos?](#21-quando-criar-novos-contornos)
   * [2.2 Como adaptar ou remover um contorno?](#22-como-adaptar-ou-remover-um-contorno)
 - [3. Participação em contornos](#3-participação-em-contornos)
-  * [3.1 Guardiã do contorno](#31-guardiã-do-contorno)
-  * [3.2 Agente do contorno](#32-agente-do-contorno)
-- [4. Alocação de pessoas em contornos](#4-alocação-de-pessoas-em-contornos)
-  * [4.1 Alocação de guardiã e agente](#41-alocação-de-guardiãs-e-agentes)
-  * [4.2 Cuidado com foco e tempo](#42-cuidado-com-foco-e-tempo)
-  * [4.3 Reavaliação de alocação](#43-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o)
-  * [4.4 Nomeação de uma pessoa para alocação](#44-nomeação-de-uma-pessoa-para-alocação)
-- [5. Retirada de pessoas de contornos](#5-retirada-de-pessoas-de-contornos)
+  * [3.1 Papéis estruturais](#31-papéis-estruturais)
+    * [3.1.1 Guardiã do contorno](#311-guardiã-do-contorno)
+    * [3.1.2 Agente do contorno](#312-agente-do-contorno)
+  * [3.2. Alocação de pessoas em contornos](#32-alocação-de-pessoas-em-contornos)
+    * [3.2.1 Alocação de guardiã e agente](#321-alocação-de-guardiãs-e-agentes)
+    * [3.2.2 Cuidado com foco e tempo](#322-cuidado-com-foco-e-tempo)
+    * [3.2.3 Reavaliação de alocação](#323-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o)
+    * [3.2.3 Retirada de pessoas de contornos](#325-retirada-de-pessoas-de-contornos)
 - [6. Atributos dos contornos](#6-atributos-dos-contornos)
   * [6.1 Razão de existir (’Por quê?’)](#61-razão-de-existir-por-quê)
   * [6.2 Responsabilidades (’Como?’)](#62-responsabilidades-como)
@@ -108,15 +108,17 @@ Qualquer participante de um contorno possui essas **responsabilidades em comum**
 * priorizar projetos e tarefas de acordo com razão de existir e estratégia dos contornos em que participa. 
 * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
 
-## 3.1 Guardiã do contorno
+## 3.1 Papéis estruturais
 
-### Razão de existir
+### 3.1.1 Guardiã do contorno
+
+#### Razão de existir
   * guardar o espaço do contorno e responder pela razão de existir do mesmo.
 
-### Participação
+#### Participação
   * toda guardiã de um contorno também é participante do contorno externo.
 
-### Responsabilidades
+#### Responsabilidades
   * _todas responsabilidades gerais de participantes de contorno_.
   * _todas responsabilidades do próprio contorno_ que não estejam delegadas a contornos internos.
   * trazer informações do contorno externo para todas participantes do seu contorno.
@@ -128,7 +130,7 @@ Qualquer participante de um contorno possui essas **responsabilidades em comum**
   * compartilhar indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
   * compartilhar sobre o progresso dos projetos com o contorno externo, na frequência sugerida pelo contorno externo, informando como isso se conecta à estratégia e propósito do contorno externo.
 
-### Responsabilidades da guardiã do maior contorno, a organização em si
+#### Responsabilidades da guardiã do maior contorno, a organização em si
   * _todas responsabilidades gerais de participantes de contorno_.
   * _todas responsabilidades do próprio contorno_ que não estejam delegadas a contornos internos.
   * tomar ação sobre contornos sem participantes: convidar pessoas para eles ou remover o contorno, com decisão integrativa.
@@ -141,10 +143,10 @@ Qualquer participante de um contorno possui essas **responsabilidades em comum**
 
 ----
 
-### Adaptação do papel estrutural Guardiã 
+#### Adaptação do papel estrutural Guardiã 
 É possível delegar responsabilidades da guardiã a outros contornos internos por decisão integrativa e registrado como "responsabilidade delegada do papel estrutural Guardiã", para que quando estiver no processo de remoção, lembrem de resgatar a responsabilidade para o papel estrutural Guardiã.
 
-### Restrições do papel estrutural Guardiã
+#### Restrições do papel estrutural Guardiã
 A guardiã não pode:
   * ter responsabilidades adicionadas. Para novas responsabilidades crie um contorno interno.
   * contratatar novas pessoas para a organização ou demitir pessoas. 
@@ -157,19 +159,19 @@ A guardiã não pode:
     * além de uma conversa individual, se a intenção é saber o progresso do que está sendo feito ou direcionar sobre algo, tente utilizar algum espaço comum do contorno -- seja em reunião síncrona ou compartilhamento assíncrono em canal específico. 
     * se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, crie [contornos especiais](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais) para isso.
 
-## 3.2 Agente do contorno
+### 3.1.2 Agente do contorno
 
-### Razão de existir
+#### Razão de existir
   * evoluir o contorno em direção à razão de existir.
 
-### Participação
+#### Participação
   * uma agente é participante apenas do contorno onde foi escolhia.
 
-### Responsabilidades
+#### Responsabilidades
   * _todas responsabilidades gerais de participante de contorno_.
   * _todas responsabilidades do próprio contorno_ que não estejam delegadas a contornos internos.
 
-# 4. Alocação de pessoas em contornos
+## 3.2 Alocação de pessoas em contornos
 Para poder ser alocada em algum contorno, uma pessoa deve ser parceira da organização, seja qual for a forma: colaboradora contratada, parceira ou outra forma acordada. E para se tornar parceira, é esperado que exista algum contorno com essa responsabilidade, como o [contorno especial de Manutenção de Parceria](https://github.com/renatoac/contornos/wiki/Apps#contorno-manuten%C3%A7%C3%A3o-de-parceria).
 
 Depois de se tornar parceira, as pessoas podem ser alocadas de forma dinâmica em contornos ao longo do tempo.
@@ -178,31 +180,31 @@ A alocação de pessoas se diferencia dependendo do papel estrutural que será e
 
 Quando chegar o período de reavaliação, ou quando alguma participante do contorno criar um impulsionador com esse pedido, é necessário realizar uma [reavaliação](#43-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o).
 
-## 4.1 Alocação de guardiãs e agentes
-### Guardiã
+### 3.2.1 Alocação de guardiãs e agentes
+#### Guardiã
 Uma guardiã para um novo contorno interno é nomeada por decisão integrativa por todas participantes do contorno **externo**.
  
-### Agente
+#### Agente
 Agentes são propostas diretamente pela guardiã ou em processo de nomeação, caso a guardiã opte por isso, porém é necessário decisão integrativa entre participantes do contorno.
 
 Qualquer pessoa pode se candidatar como agente de um contorno a qualquer momento, levando a questão para a guardiã do mesmo. A guardiã do contorno pode negar o pedido ou trazer para decisão integrativa do contorno, caso considere a inclusão da pessoa.
 
 Também, qualquer pessoa pode indicar uma pessoa para o papel estrutural de agente e fazer uma decisão integrativa.
 
-## 4.2 Cuidado com foco e tempo
+### 3.2.2 Cuidado com foco e tempo
 Antes de fazer uma proposta de alocação a um novo contorno, se questionem:
 - o quanto de horas desejam que seja investido nesse contorno? e com que frequência?
 
 Ao fazerem uma decisão integrativa de nomeação, se questionem como potencializador de objeção:
 - a pessoa possui tempo e foco necessários para esse outro contorno? É indicado que a própria pessoa também avalie para possível objeção se está com sobrecarga cognitiva ao estar em muitos contextos diferentes que exigem atividades rotineiras.
 
-## 4.3 Reavaliação de alocação
+### 3.2.3 Reavaliação de alocação
 Ao alocar uma pessoa em um contorno é necessário definir a frequência de reavaliação dessa alocação.
 Guardiãs e agentes terão sua participação [avaliada periodicamente](https://github.com/renatoac/contornos/wiki/Apps#avaliação-em-um-contorno), conforme a definição de frequência, nos contornos em que participa. 
 
 É recomendado utilizar o [app Avaliação em um contorno](https://github.com/renatoac/contornos/wiki/Apps#avaliação-em-um-contorno).
 
-# 5. Retirada de pessoas de contornos
+### 3.2.4 Retirada de pessoas de contornos
 Qualquer pessoa pode optar por sair de um contorno, comunicando antecipadamente às participantes do contorno. 
 E qualquer pessoa pode sugerir que uma pessoa seja retirada de um contorno, porém, nesse caso, precisando de decisão integrativa no mesmo.
 
