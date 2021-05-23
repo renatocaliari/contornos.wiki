@@ -181,14 +181,15 @@ A alocação de pessoas se diferencia dependendo do papel estrutural que será e
 
 ## 4.1 Alocação de guardiãs e agentes
 ### Guardiã
-Uma guardiã para um **novo** contorno **interno** é nomeada por decisão integrativa por todas participantes do contorno **externo**.
-
-Quando chegar o período de reavaliação, ou quando alguma participante do contorno pedir, é necessário fazer uma nova nomeação de guardiã. 
-
+Uma guardiã para um novo contorno interno é nomeada por decisão integrativa por todas participantes do contorno **externo**.
+Quando chegar o período de reavaliação, ou quando alguma participante do contorno criar um impulsionador operacional para isso, é necessário realizar a [reavaliação](#43-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o).
+ 
 ### Agente
 Agentes são propostas diretamente pela guardiã ou em processo de nomeação, caso a guardiã opte por isso, porém é necessário decisão integrativa entre participantes do contorno.
 
 Qualquer pessoa pode se candidatar como agente de um contorno a qualquer momento, levando a questão para a guardiã do mesmo. A guardiã do contorno pode negar o pedido ou trazer para decisão integrativa do contorno, caso considere a inclusão da pessoa.
+
+Também, qualquer pessoa pode indicar uma pessoa para o papel estrutural de agente e fazer uma decisão integrativa.
 
 ## 4.2 Cuidado com foco e tempo
 Antes de fazer uma proposta de alocação a um novo contorno, se questionem:
@@ -199,29 +200,9 @@ Ao fazerem uma decisão integrativa de nomeação, se questionem como potenciali
 
 ## 4.3 Reavaliação de alocação
 Ao alocar alguém em um contorno é necessário definir a frequência de reavaliação dessa alocação.
-Guardiãs ou agentes terão sua participação avaliada periodicamente, conforme a definição de frequência, nos contornos em que participa. 
+Guardiãs e agentes terão sua participação [avaliada periodicamente](https://github.com/renatoac/contornos/wiki/Apps#avalia%C3%A7%C3%A3o-com-rea%C3%A7%C3%B5es-para-plano-de-desenvolvimento), conforme a definição de frequência, nos contornos em que participa. 
 
-Caso a reavaliação seja sobre guardiãs de algum contorno, é necessário processo de nomeação novamente. Caso seja reavaliação de agentes, apenas passa por decisão integrativa para se manter no contorno.
-
-## 4.4 Nomeação de uma pessoa para alocação
-
-### Nomeação de Guardiã
-- convide as participantes do contorno e também a guardiã do contorno externo.
-- a guardiã do contorno externo conduz o processo.
-- cada participante nomeia e ordena até duas pessoas como "primera" e "segunda" opção, secretamente, levando em conta os critérios: habilidades, conhecimendo do escopo, tempo para dedicação, integração com as pessoas do contorno e preferência. 
-- é possível se auto nomear.
-- a condutora do processo contabiliza pontos referentes à ordem das opções, utilizando [dowdall system](https://en.wikipedia.org/wiki/Borda_count#Dowdall_system_(Nauru)):
-  - para cada pessoa como primeira opção é contabilizado 1 ponto.
-  - para cada pessoa como segunda opção é contabilizado 0,5 ponto.
-- a pessoa com pontuação mais alta é proposta e passa por decisão integrativa. Objeções devem ser integradas. 
-- caso a proposta da primeira pessoa como primeira opção não tenha objeções integradas, a segunda pessoa na ordem é proposta e passa decisão integrativa. 
-- caso as objeções não sejam integradas nos passos anteriores, a pessoa com maior pontuação é nomeada Guardiã.
-
-Observações:
-- caso a pessoa que era guardiã não for escolhida como guardiã nesse ciclo, ela se torna agente.
-
-### Nomeação de Agente
-- qualquer pessoa pode nomear uma pessoa para o papel estrutural de agente e fazer uma decisão integrativa.
+É indicado utilizar o app [Avaliação com reações para desenvolvimento](https://github.com/renatoac/contornos/wiki/Apps#avalia%C3%A7%C3%A3o-com-rea%C3%A7%C3%B5es-para-plano-de-desenvolvimento).
 
 # 5. Retirada de pessoas de contornos
 Qualquer pessoa pode optar por sair de um contorno, comunicando antecipadamente às participantes do contorno. 
