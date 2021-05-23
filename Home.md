@@ -201,9 +201,9 @@ Ao fazerem uma decisão integrativa de nomeação, se questionem como potenciali
 
 ## 4.3 Reavaliação de alocação
 Ao alocar uma pessoa em um contorno é necessário definir a frequência de reavaliação dessa alocação.
-Guardiãs e agentes terão sua participação [avaliada periodicamente](https://github.com/renatoac/contornos/wiki/Apps#avalia%C3%A7%C3%A3o-com-rea%C3%A7%C3%B5es-para-desenvolvimento), conforme a definição de frequência, nos contornos em que participa. 
+Guardiãs e agentes terão sua participação [avaliada periodicamente](https://github.com/renatoac/contornos/wiki/Apps#avaliação-em-um-contorno), conforme a definição de frequência, nos contornos em que participa. 
 
-É indicado utilizar o app [Avaliação com reações para desenvolvimento](https://github.com/renatoac/contornos/wiki/Apps#avalia%C3%A7%C3%A3o-com-rea%C3%A7%C3%B5es-para-desenvolvimento).
+É recomendado utilizar o [app Avaliação em um contorno](https://github.com/renatoac/contornos/wiki/Apps#avaliação-em-um-contorno).
 
 # 5. Retirada de pessoas de contornos
 Qualquer pessoa pode optar por sair de um contorno, comunicando antecipadamente às participantes do contorno. 
