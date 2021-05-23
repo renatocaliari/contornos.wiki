@@ -302,9 +302,9 @@ Cuidados:
 
 Pessoas oferecerão reações subjetivas para uma determinada pessoa com quem colabora a respeito da participação em um determinado contorno. Queremos avaliações subjetivas para não cair na ficção de uma [avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3) objetiva.
 
-É indicado que: 
-* caso esteja avaliando a guardiã de um contorno, ela peça avaliação para guardiã do contorno externo e para participantes do contorno em que está como guardiã. 
-* caso esteja avaliando uma agente de um contorno, peça avaliação para as participantes do contorno.
+#### Participação 
+* caso esteja avaliando a guardiã de um contorno, ela seja avaliação pela guardiã do contorno externo e por participantes do contorno em que está como guardiã. Caso a pessoa reavaliada seja a guardiã do maior contorno da organização e a organização tenha o [Contorno "Norte"](#contorno-norte), as pessoas desse contorno também serão convidadas.
+* caso esteja avaliando uma agente de um contorno, ela seja avaliada pelas participantes do contorno.
 * em ambos casos: pode convidar mais qualquer outra pessoa que tenha interação recorrente na organização para participar da avaliação.
 
 #### Processo
@@ -366,23 +366,22 @@ Na próxima avaliação, a pessoa compartilha seu último plano de ação e expl
 
 ### Nomeação de Guardiã em processo de reavaliação
 Regras:
-1. convide as participantes do contorno onde a pessoa está como guardiã, além das participantes do contorno externo. Caso a pessoa reavaliada seja a guardiã do maior contorno da organização e a organização tenha o [Contorno "Norte"](#contorno-norte), as pessoas desse contorno também serão convidadas.
-2. a guardiã do contorno externo conduz o processo. Caso seja a pessoa sendo reavaliada seja a guardiã do maior contorno da organização, ela indica qualquer outra pessoa para conduzir o processo.
-3. secretamente, cada participante nomeia - é possível se auto nomear - e ordena até três pessoas como "primeira", "segunda" e "terceira" opção levando em conta os critérios: 
+1. a guardiã do contorno externo conduz o processo. Caso seja a pessoa sendo reavaliada seja a guardiã do maior contorno da organização, ela indica qualquer outra pessoa para conduzir o processo.
+2. secretamente, cada participante nomeia - é possível se auto nomear - e ordena até três pessoas como "primeira", "segunda" e "terceira" opção levando em conta os critérios: 
   - projetos em andamento no contorno
   - habilidades
   - conhecimendo do escopo
   - tempo para dedicação
   - integração com as pessoas do contorno
   - preferência 
-4. a condutora do processo contabiliza pontos referentes à ordem das opções, utilizando [dowdall system](https://en.wikipedia.org/wiki/Borda_count#Dowdall_system_(Nauru)):
+3. a condutora do processo contabiliza pontos referentes à ordem das opções, utilizando [dowdall system](https://en.wikipedia.org/wiki/Borda_count#Dowdall_system_(Nauru)):
   - para cada pessoa como primeira opção é contabilizado 1 ponto.
   - para cada pessoa como segunda opção é contabilizado 0,5 ponto.
   - para cada pessoa como terceira opção é contabilizado 0,33 ponto.
-5. a pessoa com pontuação mais alta é proposta e passa por decisão integrativa. Objeções devem ser integradas por qualquer pessoa que tiver proposta para integração. 
-6. caso a proposta não consiga integrar as objeções, o passo 5 é repetido com a segunda pessoa. 
-7. caso a proposta não consiga integrar as objeções, o passo 5 é repetido com a terceira pessoa. 
-8. caso ainda assim uma proposta não passe com objeções integradas, a pessoa com maior pontuação é nomeada Guardiã.
+4. a pessoa com pontuação mais alta é proposta e passa por decisão integrativa. Objeções devem ser integradas por qualquer pessoa que tiver proposta para integração. 
+5. caso a proposta não consiga integrar as objeções, o passo 4 é repetido com a **segunda** pessoa mais pontuada. 
+6. caso a proposta não consiga integrar as objeções, o passo 4 é repetido com a **terceira** pessoa mais pontuada. 
+7. caso ainda assim uma proposta não passe com objeções integradas, a pessoa com maior pontuação é nomeada Guardiã.
 
 Observações:
 - caso a pessoa que era guardiã não for escolhida como guardiã nesse ciclo, ela se torna agente do contorno.
