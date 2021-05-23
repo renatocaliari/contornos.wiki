@@ -29,16 +29,15 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   * [Avaliação em um contorno](#avaliação-em-um-contorno)
   * [Nomeação de Guardiã em processo de avaliação em um contorno](#nomeação-de-guardiã-em-processo-de-avaliação-em-um-contorno)
 - [Contornos especiais](#contornos-especiais)
-  * [Contorno "Norte"](#contorno-norte)
-  * [Contorno "Manutenção de Parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
-  * [Contorno "Aconselhamento de Alocação"](https://github.com/renatoac/contornos/wiki/Apps#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o)
-  * [Contorno "Mentoria"](#contorno-mentoria)
+  * [Contorno Norte](#contorno-norte)
+  * [Contorno Manutenção de Parceria](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
+  * [Contorno Aconselhamento de Alocação](https://github.com/renatoac/contornos/wiki/Apps#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o)
+  * [Contorno Mentoria](#contorno-mentoria)
   * [Contorno "Mediação de conflitos"](#contorno-media%C3%A7%C3%A3o-de-conflitos)
   * [Contorno "Escuta"](#contorno-escuta)
   * [Contorno "Apoio Mútuo"](#contorno-apoio-m%C3%BAtuo)
 - [Remuneração e salários](#remunera%C3%A7%C3%A3o-e-sal%C3%A1rios)
 - [Processo seletivo](#processo-seletivo)
-- [Processo de produto](#processo-de-produto)
 
 ## Novos papéis estruturais
 ### Papel estrutural de Representante
@@ -250,13 +249,13 @@ Abaixo estão os tipos que uma pessoa pode ter em um contorno:
     > Este é um contorno que não possui guardiã e me voluntario a assumir. Talvez não tenha nada a ver com minha paixão e propósito. Quero  ajudar a organização enquanto precisar ou eu puder.
 
 ## Mentoria de Aprendizes
-Pessoas com tipo de energia 'Desenvolvimento' precisam se aconselhar com alguma pessoa do contorno de 'Mentoria' relacionado ao seu escopo para tomadas de decisões e direcionamento.
+Pessoas com tipo de energia 'Desenvolvimento' precisam se aconselhar com alguma pessoa do contorno [Mentoria](#contorno-mentoria) relacionado ao seu escopo para tomadas de decisões e direcionamento.
 
-Além disso, essas pessoas precisam definir uma frequência de encontros individuais ou em grupo com alguma pessoa de 'Mentoria'.
+Além disso, essas pessoas precisam definir uma frequência de encontros individuais ou em grupo com alguma pessoa de Mentoria.
 
 **Dependência de apps:**
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
-- [Contorno 'Mentoria'](#contorno-mentoria)
+- [Contorno Mentoria](#contorno-mentoria)
 
 ## Avaliação de pessoas
 
@@ -290,7 +289,7 @@ Ao instalar o app (importar o acordo), descreva os detalhes desejados e necessá
 - qual o mínimo de respostas de uma avaliação por pessoa para considerar na média? ex: "só serão calculadas médias que tiverem ao menos 3 respostas por avaliação de pessoa. Caso tenha menos respostas, considerar a média mínima acordada como média da avaliação da pessoa".
 
 Caso decida atrelar a avaliação à mentoria, manutenção de parceria ou variação de bônus, experimente alguns itens a mais no acordo:
-- a cada vez que uma pessoa ficar abaixo da média mínima, ela será convidada a se aconselhar com o contorno ["Mentoria"](#mentoria).  
+- a cada vez que uma pessoa ficar abaixo da média mínima, ela será convidada a se aconselhar com o [contorno Mentoria](#contorno-mentoria).  
 - abaixo da média por 2 vezes seguidas, uma proposta automática é feita para encerramento de parceria no contorno ["Manutenção de parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria) passando por decisão integrativa.
 - a média global do resultado da avaliação da organização, servirá como norteadora para variação do bônus. 
 - a % da diferença da média pessoal para a média global da empresa, será a variação do bônus, para cima ou para baixo.
@@ -336,11 +335,11 @@ Pode ser algo que a pessoa já esteja fazendo bem, mas deseja focar mais.
 A nota média obtida no "Estágio termômetro sobre alocação" é compartilhada com a pessoa sendo avaliada e demais participantes.
 Caso a nota média seja acima de 2, então:
 * caso seja a primeira avaliação da pessoa nesse papel estrutural do contorno ou caso a última avaliação a nota tenha sido menor igual a 2: 
-    * a pessoa é convidada a se aconselhar com o contorno ["Mentoria"](#mentoria).
+    * a pessoa é convidada a se aconselhar com o [contorno Mentoria](#contorno-mentoria).
     * o processo segue para o próximo passo.
 * caso **não** seja a primeira avaliação da pessoa nesse papel estrutural do contorno:
   * se a última a avaliação a nota foi menor ou igual a 2:
-    * a pessoa é convidada a se aconselhar com o contorno ["Mentoria"](#mentoria).  
+    * a pessoa é convidada a se aconselhar com o [contorno Mentoria](#contorno-mentoria).  
   * se for a segunda vez consecutiva com nota maior que 2:
     * caso seja uma guardiã, o processo é interrompido para um [processo de nomeação da guardiã](#nomeação-de-guardiã-em-processo-de-reavaliação).
     * caso seja uma agente, ela é convidada a sair do contorno. 
@@ -364,7 +363,7 @@ Esse plano pode ser criado durante ou após a dinâmica.
 
 * A própria pessoa pode decidir pelo seu próprio plano de ação.
 * Realizar decisão integrativa com o contorno em que a pessoa trabalha.
-* Realizar decisão integrativa com alguém de um [contorno especial como "Mentoria"](https://github.com/renatoac/contornos/wiki/Apps#contorno-mentoria).
+* Realizar decisão integrativa com alguém do [contorno Mentoria](#contorno-mentoria).
 
 Na próxima avaliação, a pessoa compartilha seu último plano de ação e explora o que conseguiu aplicar dele.
 
@@ -438,42 +437,30 @@ Contorno para aconselhar pessoas que desejam participar de outros contornos ou n
 
 Caso não descubram em conjunto algum outro contorno para participação ou não passe na decisão dos contornos, as participantes de "Aconselhamento de alocação" combinam com o contorno de "Manutenção de parceria" para lidar com o caso.
 
-### Contorno "Mentoria"
+### Contorno Mentoria
 Contorno para aconselhar, direcionar e treinar em habilidades específicas.
 [A ser desenvolvido]
 
-### Contorno "Mediação de conflitos"
+### Contorno Mediação de conflitos
 [A ser desenvolvido]
 
-### Contorno "Escuta"
+### Contorno Escuta
 Contorno com pessoas com intenção de fazer escuta empática, sem aconselhamento.
-[A ser desenvolvido]
-
-### Contorno "Apoio Mútuo"
 [A ser desenvolvido]
 
 ## Remuneração e salários
 [A ser desenvolvido]
 
 Há várias maneiras de remunerar alguém.
-A remuneração pode ser por horas fixas pré-definidas na contratação, por horas registradas mensalmente sob demanda do trabalho, por projetos entregues, por resultados alcançados ou por avaliações subjetivas ([veja aqui um exemplo](#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus)).
+A remuneração pode ser por horas fixas pré-definidas na contratação relacionadas ou não à especialidade principal da pessoa, por horas registradas mensalmente sob demanda do trabalho, por projetos entregues, por resultados alcançados, ou salário proposto pela própria pessoa, ou por uma mistura desses modelos.
 
-### Remuneração baseada no contorno de "foco" ou "especialidade" que uma pessoa participa.  
-
-### Remuneração baseada em trilhas de progressão 'gamificada'. 
-Exemplo: um contorno pode ter declarado trilhas de progressão. 
-Imagine no caso de um contorno de 'design de produto digital'. 
-
-As pessoas poderiam 'aplicar' para subir de nível na trilha enviando evidências que comprovem sua participação em algo prático que fez uso de habilidades deste nível. 
-
-Cada nível poderia exigir não só evidências de trabalho mas também uma permanência mínima no nível antes de aplicar para o próximo. Podem existir medalhas para ser conquistadas de forma geral na organização, independente de uma trilha de progressão e que poderiam refletir um acréscimo variável na remuneração. 
-
-Tanto a trilha de progressão quanto as medalhas poderiam ter tempo de validade das evidência, pedindo reaplicação de tanto em tanto tempo.
-### Mistura de opções
-Além de poder misturar as opções acima para criar um acordo, vocês também podem utilizar e misturar com a opção de [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](https://github.com/renatoac/contornos/wiki/Apps#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus), porém, adaptando para variar o salário, se for possível (levar em conta se é contratação PJ ou CLT). Lembre-se de acordar isso com as pessoas previamente.
+- Remuneração baseada no contorno de "foco" ou "especialidade" que uma pessoa participa.  
+- Remuneração baseada em trilhas de progressão 'gamificada'. Exemplo: um contorno pode ter trilhas de progressão declarado. 
+  - Imagine no caso de um contorno de 'design de produto digital'. As pessoas poderiam 'aplicar' para subir de nível na trilha enviando evidências que comprovem sua participação em algo prático que fez uso de habilidades deste nível. 
+  - Cada nível poderia exigir não só evidências de trabalho mas também uma permanência mínima no nível antes de aplicar para o próximo. Podem existir medalhas para ser conquistadas de forma geral na organização, independente de uma trilha de progressão e que poderiam refletir um acréscimo variável na remuneração. 
+  - Tanto a trilha de progressão quanto as medalhas poderiam ter tempo de validade das evidência, pedindo reaplicação de tanto em tanto tempo.
+- Mistura de opções
+  - Além de poder misturar as opções acima para criar um acordo, é possível utilizar também a opção de [avaliação geral](#avaliação-geral), porém, adaptando para variar o salário, se for possível (levar em conta se é contratação PJ ou CLT). Lembre-se de acordar isso com as pessoas previamente.
 
 ## Processo seletivo
-[A ser desenvolvido]
-
-## Processo de produto
 [A ser desenvolvido]
