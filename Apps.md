@@ -84,7 +84,7 @@ Caso o contorno que oferecerá uma representante já tenha uma representante nom
 
 ## Processo para propostas de decisões integrativas
 ### Ideação e criação de proposta
-Para a criação de uma proposa colaborativa, considere esse processo:
+Para a criação de uma proposa colaborativa, utilize esse processo:
 
 - **Apresentação do impulsionador com contexto**
 - **Esclarecimento**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para fazer perguntas para entender à fundo a proposta. Uma pergunta por vez. Assim que surgem perguntas, a pessoa que propõe pode ir respondendo. Se alguma pessoa der opinião ou sugestão, informe-a para salvar isso para o próximo passo. A etapa é apenas para esclarecimento.
@@ -97,22 +97,20 @@ Para a criação de uma proposa colaborativa, considere esse processo:
 - **[Decisão integrativa de proposta](#decisão-integrativa-de-proposta)**
 
 ### Decisão integrativa de proposta
-Ao criar uma proposta, é importante considerar um processo mínimo para lidar com ela.
-
-Segue um processo:
+Ao apresentar uma proposta para decisão integrativa, utilize esse processo:
 - **Proposta**: uma proposta escrita é criada para lidar com alguma questão.
-- **Esclarecimento**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para fazer perguntas para entender à fundo a proposta. Uma pergunta por vez. Assim que surgem perguntas, a pessoa que propõe pode ir respondendo. Se alguma pessoa der opinião ou sugestão, informe-a para salvar isso para o próximo passo. A etapa é apenas para esclarecimento.
-- **Reação**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para oferecer qualquer reação sobre a proposta ou sugestão que possam ajudar a melhorar a proposta. A pessoa proponente escuta todas reações mas não responde a elas.
-- **Ajuste**: baseada nas perguntas e reações, a pessoa proponente pode alterar a proposta (ou não) e esclarecer qualquer coisas que ainda não estava explícita e específica.
+- **Esclarecimento**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, de fazer perguntas para entender à fundo a proposta. Uma pergunta por vez. Assim que surgem perguntas, a pessoa que propõe pode ir respondendo. Se alguma pessoa der opinião ou sugestão, informe-a para salvar isso para o próximo passo. A etapa é apenas para esclarecimento.
+- **Reações**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para oferecer qualquer reação sobre a proposta ou sugestão que possam ajudar a melhorar a proposta. A pessoa proponente escuta todas reações mas não responde a elas.
+- **Ajustes**: baseada nas perguntas e reações, a pessoa proponente pode alterar a proposta (ou não) e esclarecer qualquer coisas que ainda não estava explícita e específica.
 - **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#9-decis%C3%A3o-integrativa)**: consentimento + integração de objeções. 
 
 ### Decisão integrativa assíncrona de proposta
 
 [A ser desenvolvido]
 
-Uma das dificuldade em decisão integrativa assíncrona é conseguir passar pelo processo de [decisão integrativa de uma proposta](#decisão-integrativa-de-proposta) em um tempo razoável, por isso aqui disponibilizo dois modelos para inspiração.
+Uma das dificuldade em decisão integrativa assíncrona é conseguir passar pelo processo de [decisão integrativa de uma proposta](#decisão-integrativa-de-proposta) em um tempo razoável e sem cair no esquecimento, por isso aqui há dois modelos para inspiração.
 
-#### App Modelo 1
+#### Modelo 1
 
 Para conseguir fluidez no processo assíncrono de decisão integrativa:
 * determinamos que todas propostas terão validade de 30 dias, após isso ela é arquivada ou reaberta por quem a criou.
@@ -122,7 +120,7 @@ Para conseguir fluidez no processo assíncrono de decisão integrativa:
   * **Ajuste**: 72h.
   * **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#9-decis%C3%A3o-integrativa)**: o tempo restante antes de vencer os 30 dias. Caso passe os dias de validade a proposta é arquivada.
 
-#### App Modelo 2
+#### Modelo 2
 
 Para conseguir fluidez no processo assíncrono de decisão integrativa:
 * determinamos que todas propostas terão validade de 30 dias, após isso ela é arquivada ou reaberta por quem a criou.
