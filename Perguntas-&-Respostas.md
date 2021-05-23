@@ -19,6 +19,7 @@
   - [Referências sobre salários](#referências-sobre-salários)
   - [Referências sobre metas](#referências-sobre-metas)
   - [Referências sobre avaliação de desempenho](#referências-sobre-avaliação-de-desempenho)
+  - [Referências sobre processo seletivo com dicas sobre modelo assíncrono](#referências sobre processo seletivo)
 
 ----
 
@@ -171,3 +172,6 @@ Apesar das referências abaixo não serem apenas sobre mapeamento de processos, 
 
 ## Referências sobre avaliação de desempenho
 - [Os perigos da avaliação de desempenho nas organizações - E porque não usar a famosa Nine-Box](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3)
+
+## Referências sobre processo seletivo
+- [Trabalho Distribuído - Processo Seletivo](https://miro.com/app/board/o9J_kussM2M=/?moveToWidget=3074457347474374029&cot=14)
