@@ -66,10 +66,10 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 * Uma representante terá sua participação avaliada periodicamente, conforme a definição de frequência, nos contornos em que participa. 
 
 #### Representante em outros contornos da organização
-- Qualquer contorno pode criar um impulsionador estrutural e gerar uma proposta para o contorno onde deseja ter um papel estrutural de Representante do Contorno, alocando uma pessoa de seu contorno naquele outro contorno.
-- Qualquer contorno da organização pode gerar um impulsionador estrutural com proposta para si e criar um papel estrutural de Representante do Contorno, pedindo alocação de uma pessoa do contorno que deseja uma representante. 
+- Qualquer contorno pode criar um impulsionador e gerar uma proposta para o contorno onde deseja ter um papel estrutural de Representante do Contorno, alocando uma pessoa de seu contorno naquele outro contorno.
+- Qualquer contorno da organização pode gerar um impulsionador com proposta para si e criar um papel estrutural de Representante do Contorno, pedindo alocação de uma pessoa do contorno que deseja uma representante. 
 
-Caso o contorno que oferecerá uma representante já tenha uma representante nomeada, ela será alocada automaticamente para esse novo papel estrutural do contorno que gerou o impulsionador estrutural. Caso contrário, o contorno que ofertará uma representante, precisa nomear e alocar uma pessoa nesse papel estrutural.
+Caso o contorno que oferecerá uma representante já tenha uma representante nomeada, ela será alocada automaticamente para esse novo papel estrutural do contorno que gerou o impulsionador. Caso contrário, o contorno que ofertará uma representante, precisa nomear e alocar uma pessoa nesse papel estrutural.
 
 #### Nomeação
 - Cada pessoa do contorno escreve em privado quem nomeia para o papel estrutural de Representante: eu nomeio PESSOA X para atuar nesse contorno como Representante. Lembre a todas as pessoas que cada uma delas pode se auto nomear.
