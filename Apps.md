@@ -25,9 +25,9 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Mentoria de Aprendizes](#mentoria-de-aprendizes)
 - [Avaliação de pessoas](#avalia%C3%A7%C3%A3o-de-pessoas)
-  * [Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus](#avalia%C3%A7%C3%A3o-de-percep%C3%A7%C3%A3o-influenciar-expectativas-de-mentoria-parceria-ou-varia%C3%A7%C3%B5es-de-b%C3%B4nus)
-  * [Avaliação com reações para desenvolvimento](#avalia%C3%A7%C3%A3o-com-rea%C3%A7%C3%B5es-para-desenvolvimento)
-  * [Nomeação de guardiã em processo de reavaliação](#nomeação-de-guardiã-em-processo-de-reavaliação)
+  * [Geral: influenciar expectativas de mentoria, parceria ou variações de bônus](#avaliação-geral)
+  * [Avaliação em um contorno](#avaliação-em-um-contorno)
+  * [Nomeação de Guardiã em processo de avaliação em um contorno](#nomeação-de-guardiã-em-processo-de-avaliação-em-um-contorno)
 - [Contornos especiais](#contornos-especiais)
   * [Contorno "Norte"](#contorno-norte)
   * [Contorno "Manutenção de Parceria"](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
@@ -260,9 +260,9 @@ Além disso, essas pessoas precisam definir uma frequência de encontros individ
 
 ## Avaliação de pessoas
 
-A intenção desse processo é reconhecer e avaliar a participação de pessoas em contornos.
+A intenção desse processo é reconhecer e avaliar a participação de pessoas na organização.
 
-### Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus
+### Avaliação Geral
 
 Participantes do processo:
 - participantes dos contornos da pessoa a ser avaliada
@@ -298,8 +298,7 @@ Caso decida atrelar a avaliação à mentoria, manutenção de parceria ou varia
 Cuidados:
 - Caso perceba que a média da maior parte das pessoas costuma ser baixa com relação aos princípios da organização, se questione sobre os princípios e sobre a compreensão dos mesmos.
 
-### Avaliação com reações para desenvolvimento
-
+### Avaliação em um contorno
 Pessoas oferecerão reações subjetivas para uma determinada pessoa com quem colabora a respeito da participação em um determinado contorno. Queremos avaliações subjetivas para não cair na ficção de uma [avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3) objetiva.
 
 #### Participação 
@@ -354,7 +353,7 @@ Agora, a pessoa que está sendo avaliada, cria uma proposta de plano de ação c
 
 Esse plano pode ser criado durante ou após a dinâmica.
 
-#### Estágio de decisão
+#### Estágio de decisão sobre plano
 
 É sugerido que exista um acordo estrutural no contorno da pessoa sendo avaliada ou a nível organizacional informando quais dessas alternativas estarão em vigor:
 
@@ -364,7 +363,8 @@ Esse plano pode ser criado durante ou após a dinâmica.
 
 Na próxima avaliação, a pessoa compartilha seu último plano de ação e explora o que conseguiu aplicar dele.
 
-### Nomeação de Guardiã em processo de reavaliação
+### Nomeação de Guardiã em processo de avaliação em um contorno
+
 Regras:
 1. a guardiã do contorno externo conduz o processo. Caso seja a pessoa sendo reavaliada seja a guardiã do maior contorno da organização, ela indica qualquer outra pessoa para conduzir o processo.
 2. secretamente, cada participante nomeia - é possível se auto nomear - e ordena até três pessoas como "primeira", "segunda" e "terceira" opção levando em conta os critérios: 
