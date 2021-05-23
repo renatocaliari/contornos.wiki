@@ -148,7 +148,7 @@ Ao abrir um tópico com alguém, explicite qual é sua intenção:
 - **Reação** (feedback): quando alguém deseja reações emocionais, opiniões ou ideias, mas não é esperado necessariamente respostas às reações.
 - **Discussão**: quando deseja discutir ideias e pontos de vista.
 - **Criação de proposta**: quando deseja fazer uma [ideação em grupo e criar uma proposta](#ideação-e-criação-de-proposta).
-- **Decisão**: quando há uma proposta a ser decidida. Se for necessário, explicite qual contorno tem autoridade para decidir ou de qual contorno é esperada a decisão.
+- **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#9-decis%C3%A3o-integrativa)**: quando há uma proposta a ser decidida de forma integrativa. Se for necessário, explicite qual contorno tem autoridade para decidir ou de qual contorno é esperada a decisão.
 
 #### Rodadas de fala
 Utilize rodadas de fala para oferecer maior equivalência ao grupo e evitar que pessoas mais extrovertidas ou influentes tenham mais poder, ou tempo de fala.
