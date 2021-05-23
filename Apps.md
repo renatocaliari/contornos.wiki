@@ -33,9 +33,8 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   * [Contorno Manutenção de Parceria](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
   * [Contorno Aconselhamento de Alocação](https://github.com/renatoac/contornos/wiki/Apps#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o)
   * [Contorno Mentoria](#contorno-mentoria)
-  * [Contorno "Mediação de conflitos"](#contorno-media%C3%A7%C3%A3o-de-conflitos)
-  * [Contorno "Escuta"](#contorno-escuta)
-  * [Contorno "Apoio Mútuo"](#contorno-apoio-m%C3%BAtuo)
+  * [Contorno Mediação de conflitos](#contorno-media%C3%A7%C3%A3o-de-conflitos)
+  * [Contorno Escuta](#contorno-escuta)
 - [Remuneração e salários](#remunera%C3%A7%C3%A3o-e-sal%C3%A1rios)
 - [Processo seletivo](#processo-seletivo)
 
