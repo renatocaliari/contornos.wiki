@@ -263,7 +263,13 @@ Além disso, essas pessoas precisam definir uma frequência de encontros individ
 A intenção desse processo é reconhecer e avaliar a participação de pessoas em contornos.
 
 ### Avaliação de percepção: influenciar expectativas de mentoria, parceria ou variações de bônus
-Peça para as guardiãs dos contornos em que cada pessoa trabalha, e todas participantes que desejarem, avaliarem sua própria percepção em relação a uma pessoa. 
+
+Participantes do processo:
+- participantes dos contornos da pessoa a ser avaliada
+- qualquer pessoa da organização que desejar.
+
+Regras:
+- peça para avaliarem sua própria percepção em relação à pessoa. 
 
 Afirmações para darem uma nota de 1 a 5:
 - dado o que eu percebo sobre o desempenho da pessoa, e se fosse meu dinheiro, eu sempre recontrataria essa pessoa com a remuneração mais alta em sua faixa. (1–5)
@@ -297,24 +303,25 @@ Cuidados:
 Pessoas oferecerão reações subjetivas para uma determinada pessoa com quem colabora a respeito da participação em um determinado contorno. Queremos avaliações subjetivas para não cair na ficção de uma [avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3) objetiva.
 
 É indicado que: 
-* a guardiã de um contorno peça avaliação para guardiã do contorno externo, além de pedir para participantes do contorno que está como guardiã. E também pode pedir para qualquer outra participante de um contorno que tenha interação recorrente.
-* as agentes peçam avaliação para as participantes do contorno que desejam avaliação e mais qualquer outra participante de contorno que tenha interação.
+* caso esteja avaliando a guardiã de um contorno, ela peça avaliação para guardiã do contorno externo e para participantes do contorno em que está como guardiã. 
+* caso esteja avaliando uma agente de um contorno, peça avaliação para as participantes do contorno.
+* em ambos casos: pode convidar mais qualquer outra pessoa que tenha interação recorrente na organização para participar da avaliação.
 
 #### Processo
-* Decida para quais contornos deseja reações. É indicado fazer o processo para apenas um contorno por vez.
+* Decida para quais contornos deseja reações. É recomendado que faça o processo para um contorno por vez.
 * Convide as pessoas indicadas acima.
-* Compartilhe todos os atributos do contorno para qual deseja avaliação e seu papel estrutural (guardiã ou agente).
+* Compartilhe todos os atributos do contorno e resultados de indicadores do contorno para qual deseja avaliação e informe em qual papel estrutural (guardiã ou agente) está alocada.
 * A pessoa sendo avaliada escolhe uma pessoa para facilitar o processo seguindo os passos abaixo. A pessoa sendo avaliada não pode facilitar o processo.
 
 #### Estágio de entendimento
-Uma rodada é feita com as perguntas abaixo, começando pela auto-avaliação da pessoa que deseja avaliação e depois pelas outras pessoas:
+Uma rodada é feita com as perguntas abaixo, começando pela auto-avaliação da pessoa que deseja avaliação e depois passando pelas outras pessoas:
 
-* o que tem feito bem?
-* o que pode melhorar?
+* o que a pessoa tem feito bem enquanto alocada no contorno?
+* o que pode a pessoa pode melhorar enquanto alocada no contorno?
 
 #### Estágio termômetro sobre a alocação
 Secretamente, peça para todas pessoas que estão participando da avaliação, registrarem de 1 a 3, sem identificação, o quanto concordam com essa afirmação:
-- dado o que eu percebo sobre o desempenho e comportamento da pessoa como [Guardiã ou Agente] no contorno avaliado, eu gostaria de reavaliar sua alocação. (1–3) - 1 (não concordo), 2 (não tenho opinião) ou 3 (concordo)
+- dado o que eu percebo sobre o desempenho e comportamento da pessoa como [Guardiã ou Agente] no contorno avaliado, eu gostaria de reavaliar sua alocação o quanto antes. (1–3) - 1 (não concordo), 2 (talvez, não sei ou não tenho opinião) ou 3 (concordo)
 
 Compartilhe apenas a nota com quem estiver facilitando. 
 
@@ -327,8 +334,12 @@ As pessoas presentes respondem.
 Pode ser algo que a pessoa já esteja fazendo bem, mas deseja focar mais.
 
 #### Estágio de decisão sobre alocação
-A nota média obtida no Estágio termômetro sobre alocação é compartilhada com a pessoa sendo avaliada e demais participantes.
-Caso a nota média seja acima de 2, então o processo é interrompido para um processo de nomeação.
+A nota média obtida no "Estágio termômetro sobre alocação" é compartilhada com a pessoa sendo avaliada e demais participantes.
+Caso a nota média seja acima de 2, então:
+* caso seja a primeira reavaliação da pessoa nesse papel estrutural do contorno, o processo segue para o próximo passo, sem mudança.
+* caso **não** seja a primeira reavaliação da pessoa nesse papel estrutural do contorno:
+  * caso seja uma guardiã, o processo é interrompido para um [processo de nomeação da guardiã](#nomeação-de-guardiã-em-processo-de-reavaliação).
+  * caso seja uma agente, ela é convidada a sair do contorno e procurar o [Contorno "Aconselhamento de Alocação"](https://github.com/renatoac/contornos/wiki/Apps#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o) 
 
 #### Estágio de brainstorming de ações
 Agora, todas juntas podem fazer um brainstorming de ações para melhoria nas áreas listadas.
@@ -353,23 +364,25 @@ Esse plano pode ser criado durante ou após a dinâmica.
 
 Na próxima avaliação, a pessoa compartilha seu último plano de ação e explora o que conseguiu aplicar dele.
 
-### Nomeação de guardiã em processo de reavaliação
-- convide as participantes do contorno e também a guardiã do contorno externo.
-- a guardiã do contorno externo conduz o processo.
-- cada participante nomeia e ordena até duas pessoas como "primeira" e "segunda" opção, secretamente, levando em conta os critérios: 
+### Nomeação de Guardiã em processo de reavaliação
+Regras:
+1. convide as participantes do contorno onde a pessoa está como guardiã, além das participantes do contorno externo, inclusive a guardiã do contorno externo. Caso seja a pessoa sendo reavaliada seja a guardiã do maior contorno da organização e a organização tenha o [Contorno "Norte"](#contorno-norte), as pessoas desse contorno também serão convidadas.
+2. a guardiã do contorno externo conduz o processo. Caso seja a pessoa sendo reavaliada seja a guardiã do maior contorno da organização, ela indica qualquer outra pessoa para conduzir o processo.
+3. secretamente, cada participante nomeia - é possível se auto nomear - e ordena até três pessoas como "primeira", "segunda" e "terceira" opção levando em conta os critérios: 
   - projetos em andamento no contorno
   - habilidades
   - conhecimendo do escopo
   - tempo para dedicação
   - integração com as pessoas do contorno
   - preferência 
-- é possível se auto nomear.
-- a condutora do processo contabiliza pontos referentes à ordem das opções, utilizando [dowdall system](https://en.wikipedia.org/wiki/Borda_count#Dowdall_system_(Nauru)):
+4. a condutora do processo contabiliza pontos referentes à ordem das opções, utilizando [dowdall system](https://en.wikipedia.org/wiki/Borda_count#Dowdall_system_(Nauru)):
   - para cada pessoa como primeira opção é contabilizado 1 ponto.
   - para cada pessoa como segunda opção é contabilizado 0,5 ponto.
-- a pessoa com pontuação mais alta é proposta e passa por decisão integrativa. Objeções devem ser integradas. 
-- caso a proposta da primeira pessoa como primeira opção não tenha objeções integradas, a segunda pessoa na ordem é proposta e passa decisão integrativa. 
-- caso as objeções não sejam integradas nos passos anteriores, a pessoa com maior pontuação é nomeada Guardiã.
+  - para cada pessoa como terceira opção é contabilizado 0,33 ponto.
+5. a pessoa com pontuação mais alta é proposta e passa por decisão integrativa. Objeções devem ser integradas por qualquer pessoa que tiver proposta para integração. 
+6. caso a proposta não consiga integrar as objeções, o passo 5 é repetido com a segunda pessoa. 
+7. caso a proposta não consiga integrar as objeções, o passo 5 é repetido com a terceira pessoa. 
+8. caso ainda assim uma proposta não passe com objeções integradas, a pessoa com maior pontuação é nomeada Guardiã.
 
 Observações:
 - caso a pessoa que era guardiã não for escolhida como guardiã nesse ciclo, ela se torna agente do contorno.
