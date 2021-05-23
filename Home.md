@@ -1,4 +1,4 @@
-# [Versão: 0.4.3]
+# [Versão: 0.4.4]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -179,10 +179,11 @@ Depois de se tornar parceira, as pessoas podem ser alocadas de forma dinâmica e
 
 A alocação de pessoas se diferencia dependendo do papel estrutural que será exercido no contorno. 
 
+Quando chegar o período de reavaliação, ou quando alguma participante do contorno criar um impulsionador operacional com esse pedido, é necessário realizar uma [reavaliação](#43-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o).
+
 ## 4.1 Alocação de guardiãs e agentes
 ### Guardiã
 Uma guardiã para um novo contorno interno é nomeada por decisão integrativa por todas participantes do contorno **externo**.
-Quando chegar o período de reavaliação, ou quando alguma participante do contorno criar um impulsionador operacional para isso, é necessário realizar a [reavaliação](#43-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o).
  
 ### Agente
 Agentes são propostas diretamente pela guardiã ou em processo de nomeação, caso a guardiã opte por isso, porém é necessário decisão integrativa entre participantes do contorno.
@@ -199,7 +200,7 @@ Ao fazerem uma decisão integrativa de nomeação, se questionem como potenciali
 - a pessoa possui tempo e foco necessários para esse outro contorno? É indicado que a própria pessoa também avalie para possível objeção se está com sobrecarga cognitiva ao estar em muitos contextos diferentes que exigem atividades rotineiras.
 
 ## 4.3 Reavaliação de alocação
-Ao alocar alguém em um contorno é necessário definir a frequência de reavaliação dessa alocação.
+Ao alocar uma pessoa em um contorno é necessário definir a frequência de reavaliação dessa alocação.
 Guardiãs e agentes terão sua participação [avaliada periodicamente](https://github.com/renatoac/contornos/wiki/Apps#avalia%C3%A7%C3%A3o-com-rea%C3%A7%C3%B5es-para-plano-de-desenvolvimento), conforme a definição de frequência, nos contornos em que participa. 
 
 É indicado utilizar o app [Avaliação com reações para desenvolvimento](https://github.com/renatoac/contornos/wiki/Apps#avalia%C3%A7%C3%A3o-com-rea%C3%A7%C3%B5es-para-plano-de-desenvolvimento).
