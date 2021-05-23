@@ -335,7 +335,9 @@ Pode ser algo que a pessoa já esteja fazendo bem, mas deseja focar mais.
 #### Estágio de decisão sobre alocação
 A nota média obtida no "Estágio termômetro sobre alocação" é compartilhada com a pessoa sendo avaliada e demais participantes.
 Caso a nota média seja acima de 2, então:
-* caso seja a primeira avaliação da pessoa nesse papel estrutural do contorno, o processo segue para o próximo passo, sem mudança.
+* caso seja a primeira avaliação da pessoa nesse papel estrutural do contorno ou caso a última avaliação a nota tenha sido menor igual a 2: 
+    * a pessoa é convidada a se aconselhar com o contorno ["Mentoria"](#mentoria).
+    * o processo segue para o próximo passo.
 * caso **não** seja a primeira avaliação da pessoa nesse papel estrutural do contorno:
   * se a última a avaliação a nota foi menor ou igual a 2:
     * a pessoa é convidada a se aconselhar com o contorno ["Mentoria"](#mentoria).  
