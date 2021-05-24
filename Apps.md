@@ -15,6 +15,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Contornos especiais](#contornos-especiais)
   * [Contorno Norte](#contorno-norte)
   * [Contorno Manutenção de Parceria](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
+  * [Contorno Sistema Organizacional](#contorno-sistema-organizacional)
   * [Contorno Aconselhamento de Alocação](https://github.com/renatoac/contornos/wiki/Apps#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o)
   * [Contorno Mentoria](#contorno-mentoria)
   * [Contorno Mediação de conflitos](#contorno-media%C3%A7%C3%A3o-de-conflitos)
