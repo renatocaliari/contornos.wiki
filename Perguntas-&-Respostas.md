@@ -164,6 +164,8 @@ Apesar das referências abaixo não serem apenas sobre mapeamento de processos, 
 
 ## Referências sobre agentes de mudança e experimentação
 - [Sustainable Change Agency - John Cutler](https://drive.google.com/file/d/1eQMpc1gfO2wOxBE9UzwZt1k0GZhcXkj8/view)
+- [Como realizar experimentos organizacionais para promover transformações?](https://medium.com/tentaculus/como-impulsionar-transformacoes-em-uma-organizacao-2ce77777b7ec)
+- [Como realizar experimentos organizacionais para promover transformações?](https://medium.com/tentaculus/como-impulsionar-transformacoes-em-uma-organizacao-2ce77777b7ec)
 
 ## Referências sobre salários
 - [Roles, jobs and salaries in sociocracy](https://www.sociocracyforall.org/roles-jobs-pay/)
