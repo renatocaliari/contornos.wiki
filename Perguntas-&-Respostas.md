@@ -39,22 +39,26 @@ Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
 #### Organização inteira
 1. Obtenha a aprovação da pessoa na liderança do nível mais alto da hierarquia. 
 2. Convide o público desejado. 
-3. Compartilhe sobre o sistema [Contornos] com essae público e faça uma sessão descrevendo a motivação e espaço para perguntas e respostas.
+3. Compartilhe sobre o sistema [Contornos] com esse público e faça uma sessão descrevendo a motivação e espaço para perguntas e respostas.
 4. Faça [uma proposta com decisão integrativa](https://github.com/renatoac/contornos/wiki/Plugins-para-Contornos#processo-para-propostas-de-decis%C3%B5es-integrativas) para utilizar [Contornos] entre esse público apenas.
-5. Caso decidam avançar, repita o passo 3, porém com a organização inteira, dando tempo para estudarem.
-6. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que para continuar terá que ter aprovação de 70% das pessoas.
-7. Defina as guardiãs dos contornos internos ao contorno que foi convidado e aloque representantes nesses contornos. Como previsto em suas responsabilidades, elas se tornarão participantes do contorno externo aos seus.
-8. Inicie experimentando nesse contorno.
-9. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. E com o tempo vá desdobrando para os outros contornos mais internos.
+5. Caso decidam avançar, repita o passo 3, porém com a organização inteira, dando tempo para estudarem e tirarem as principais dúvidas.
+6. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que para continuar terá que ter aprovação acima de 70% das pessoas.
+7. Defina qual é o contorno do público convidado no passo 2.
+8. Defina quem serão as guardiãs dos contornos internos.
+9. Inicie experimentando nesse contorno.
+10. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. E com o tempo vá desdobrando para os outros contornos mais internos.
 
-> **de fora para dentro**
+> **grupos que atendem público externo**
 Passo 2 do convite: Convide um time que tenha o contato mais direto com o público externo: atendimento, desenvolvimento de produto, vendas, etc.
 
+> **grupos que atendem público interno**
+Passo 2 do convite: Convide um time que atenda pessoas e times internos.
+
 > **de cima para baixo**
-Passo 2 do convite: Convide a primeira camada da hierarquia. 
+Passo 2 do convite: Convide a camada mais alta da hierarquia. 
 
 #### Grupo local
-Se você deseja implementar em um grupo local da organização:
+Se você deseja implementar apenas em um grupo local da organização:
 1. Faça uma proposta e tome uma decisão integrativa com todas as pessoas que utilizarão o sistema. O ideal é começar com um time de pessoas que trabalham ou trabalharão juntas.
 
 ### Como mapear os contornos?
