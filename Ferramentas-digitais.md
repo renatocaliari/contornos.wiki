@@ -7,3 +7,4 @@ Abaixo algumas ferramentas digitais que podem auxiliar na utilização de contor
 - [Holaspirit](https://www.holaspirit.com/) - Agile at Organizational Level.
 - [Maptio](https://www.maptio.com/) - Mapping for self-managed organisations.
 - [Fibery.io](fibery.io/) - Build your own workspace to replace isolated tools and bring everyone together.
+  - Copie esse modelo feito no Fibery.io com uma base de [Contornos] pronta para customizar e experimentar: https://shared.fibery.io/t/449c14ed-7716-4f42-a768-43e346d250d8-contornos
