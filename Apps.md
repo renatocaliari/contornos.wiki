@@ -16,7 +16,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   * [Contorno Norte](#contorno-norte)
   * [Contorno Manutenção de Parceria](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
   * [Contorno Sistema Organizacional](#contorno-sistema-organizacional)
-  * [Contorno Aconselhamento de Alocação](https://github.com/renatoac/contornos/wiki/Apps#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o)
+  * [Contorno Aconselhamento de Alocação](#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o)
   * [Contorno Mentoria](#contorno-mentoria)
   * [Contorno Mediação de conflitos](#contorno-media%C3%A7%C3%A3o-de-conflitos)
   * [Contorno Escuta](#contorno-escuta)
@@ -147,7 +147,7 @@ Ao instalar esse app, a guardiã do maior contorno, a organização em si, e tam
   - as pessoas mais indicadas são avaliadas e propostas pelo contorno Sistema Organizacional e passam por decisão integrativa com cada pessoa selecionada por vez.
 
 
-### Contorno "Aconselhamento de alocação"
+### Contorno Aconselhamento de alocação
 Contorno para aconselhar pessoas que desejam participar de outros contornos ou não estão mais participando de qualquer contorno.
 
 Caso não descubram em conjunto algum outro contorno para participação ou não passe na decisão dos contornos, as participantes de "Aconselhamento de alocação" combinam com o contorno de "Manutenção de parceria" para lidar com o caso.
