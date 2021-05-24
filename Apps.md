@@ -140,7 +140,7 @@ Ao instalar esse app, a guardiã do maior contorno, a organização em si, e tam
 **Elementos de controle exclusivo:**
 - definição de artefatos utilizados pela organização inteira
 
-**Acordos:**
+**Acordo estrutural interno:**
 - evitar contornos internos contendo apenas pessoas dedicadas e exclusivas como única participante. Pontecializar envolvimento de pessoas da organizacao que estejam em outros contornos e que se engajem com o aspecto ou tema em questão. 
 - quando iniciar um contorno interno para focar em um determinado aspecto ou tema organizacional, perguntar às pessoas da organização para indicarem um número de pessoas, conforme a necessidade do contorno, podendo se indicar. 
   - critérios: engajamento com o tema, conhecimento do tema, tempo para dedicação e habilidades.
