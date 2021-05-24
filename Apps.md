@@ -12,6 +12,13 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   - [Papel estrutural de Representante](#papel-estrutural-de-representante)
   - [Papel estrutural de Facilitadora](#papel-estrutural-de-facilitadora)
   - [Papel estrutural de Secretária](#papel-estrutural-de-secretária)
+- [Contornos especiais](#contornos-especiais)
+  * [Contorno Norte](#contorno-norte)
+  * [Contorno Manutenção de Parceria](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
+  * [Contorno Aconselhamento de Alocação](https://github.com/renatoac/contornos/wiki/Apps#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o)
+  * [Contorno Mentoria](#contorno-mentoria)
+  * [Contorno Mediação de conflitos](#contorno-media%C3%A7%C3%A3o-de-conflitos)
+  * [Contorno Escuta](#contorno-escuta)
 - [Processo para propostas](#processo-para-propostas-de-decis%C3%B5es-integrativas)
   - [Ideação e criação de proposta](#ideação-e-criação-de-proposta)
   - [Decisão integrativa de proposta](#decisão-integrativa-de-proposta) 
@@ -30,13 +37,6 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   * [Geral: influenciar expectativas de mentoria, parceria ou variações de bônus](#avaliação-geral)
   * [Avaliação em um contorno](#avaliação-em-um-contorno)
   * [Nomeação de Guardiã em processo de avaliação em um contorno](#nomeação-de-guardiã-em-processo-de-avaliação-em-um-contorno)
-- [Contornos especiais](#contornos-especiais)
-  * [Contorno Norte](#contorno-norte)
-  * [Contorno Manutenção de Parceria](#contorno-manuten%C3%A7%C3%A3o-de-parceria)
-  * [Contorno Aconselhamento de Alocação](https://github.com/renatoac/contornos/wiki/Apps#contorno-aconselhamento-de-aloca%C3%A7%C3%A3o)
-  * [Contorno Mentoria](#contorno-mentoria)
-  * [Contorno Mediação de conflitos](#contorno-media%C3%A7%C3%A3o-de-conflitos)
-  * [Contorno Escuta](#contorno-escuta)
 - [Remuneração e salários](#remunera%C3%A7%C3%A3o-e-sal%C3%A1rios)
 - [Processo seletivo](#processo-seletivo)
 
@@ -82,6 +82,83 @@ Caso o contorno que oferecerá uma representante já tenha uma representante nom
 
 ### Papel estrutural de Secretária
 (A ser desenvolvido)
+
+
+## Contornos especiais
+### Contorno "Norte"
+Ao instalar esse app, a guardiã do maior contorno, a organização em si, e também a guardiã deste contorno "Norte" deixam de ter a estratégia da organização como um elemento exclusivo de controle e também deixam de ter a responsabilidade de definir a estratégia da organização.
+
+**Razão de existir:** 
+- definir o norte da organização
+
+**Responsabilidades**:
+- definir estratégia da organização
+- definir investimentos de empresas ou pessoas terceiras na organização
+- definir financiamentos e empréstimos da organização
+- definir programa, compra e venda de opções de compra de ações ou ações da organização
+
+**Elementos de controle exclusivo:**
+- estratégia da organização
+- investimentos de empresas ou pessoas terceiras na organização
+- financiamentos e empréstimos da organização
+- opções de compra de ações ou ações da organização
+
+**Acordo estrutural interno:**
+- todas decisões tomadas no contorno serão por decisão integrativa.
+
+**Definir:**
+- critérios que informem quais pessoas participarão deste contorno. Exemplo: pessoas com mais de X anos na organização + pessoais que investiram acima de X na organização + pessoas convidadas pelas participantes do contorno que passem por decisão integrativa.  
+
+### Contorno "Manutenção de Parceria"
+
+**Razão de existir:** 
+- cuidar de contratações, encerramentos de contratos e mudanças de salário.
+
+**Elementos de controle exclusivo:**
+- contratações
+- encerramentos de contrato
+- alteração de salário
+
+**Acordo estrutural interno:**
+- decisões deste contorno serão feitas por decisão integrativa.
+- as guardiãs de contornos que serão impactados - seja para uma contratação, encerramento de parceria ou mudança de salário, participarão da decisão integrativa.
+
+**Definir:**
+- quais guardiãs de contornos da organização participam desse contorno.
+
+### Contorno Sistema Organizacional
+
+**Razão de existir:** 
+- apoiar no entendimento de contexto e experimentação com artefatos organizacionais
+
+**Responsabilidades:** 
+- pesquisar e entrevistar colaboradoras da organização
+- apoiar na estruturação de experimentos organizacionais e na continuidade de experimentos
+- estruturar aprendizado adquirido e compartilhar com a organização
+
+**Elementos de controle exclusivo:**
+- definição de artefatos utilizados pela organização inteira
+
+**Acordos:**
+- evitar contornos internos contendo apenas pessoas dedicadas e exclusivas como única participante. Pontecializar envolvimento de pessoas da organizacao que estejam em outros contornos e que se engajem com o aspecto ou tema em questão. 
+- quando iniciar um contorno interno para focar em um determinado aspecto ou tema organizacional, perguntar às pessoas da organização para indicarem um número de pessoas, conforme a necessidade do contorno, podendo se indicar. 
+  - critérios: engajamento com o tema, conhecimento do tema, tempo para dedicação e habilidades.
+  - as pessoas mais indicadas são avaliadas e propostas pelo contorno Sistema Organizacional e passam por decisão integrativa com cada pessoa selecionada por vez.
+
+
+### Contorno "Aconselhamento de alocação"
+Contorno para aconselhar pessoas que desejam participar de outros contornos ou não estão mais participando de qualquer contorno.
+
+Caso não descubram em conjunto algum outro contorno para participação ou não passe na decisão dos contornos, as participantes de "Aconselhamento de alocação" combinam com o contorno de "Manutenção de parceria" para lidar com o caso.
+
+### Contorno Mentoria
+Contorno para aconselhar, direcionar e treinar em habilidades específicas.
+
+### Contorno Mediação de conflitos
+[A ser desenvolvido]
+
+### Contorno Escuta
+Contorno com pessoas com intenção de fazer escuta empática, sem aconselhamento.
 
 ## Processo para propostas de decisões integrativas
 ### Ideação e criação de proposta
@@ -390,62 +467,6 @@ Regras:
 
 Observações:
 - caso a pessoa que era guardiã não for escolhida como guardiã nesse ciclo, ela se torna agente do contorno.
-
-## Contornos especiais
-### Contorno "Norte"
-Ao instalar esse app, a guardiã do maior contorno, a organização em si, e também a guardiã deste contorno "Norte" deixam de ter a estratégia da organização como um elemento exclusivo de controle e também deixam de ter a responsabilidade de definir a estratégia da organização.
-
-**Razão de existir:** 
-- definir o norte da organização
-
-**Responsabilidades**:
-- definir estratégia da organização
-- definir investimentos de empresas ou pessoas terceiras na organização
-- definir financiamentos e empréstimos da organização
-- definir programa, compra e venda de opções de compra de ações ou ações da organização
-
-**Elementos de controle exclusivo:**
-- estratégia da organização
-- investimentos de empresas ou pessoas terceiras na organização
-- financiamentos e empréstimos da organização
-- opções de compra de ações ou ações da organização
-
-**Acordo estrutural interno:**
-- todas decisões tomadas no contorno serão por decisão integrativa.
-
-**Definir:**
-- critérios que informem quais pessoas participarão deste contorno. Exemplo: pessoas com mais de X anos na organização + pessoais que investiram acima de X na organização + pessoas convidadas pelas participantes do contorno que passem por decisão integrativa.  
-
-### Contorno "Manutenção de Parceria"
-
-**Razão de existir:** 
-- cuidar de contratações, encerramentos de contratos e mudanças de salário.
-
-**Elementos de controle exclusivo:**
-- contratações
-- encerramentos de contrato
-- alteração de salário
-
-**Acordo estrutural interno:**
-- decisões deste contorno serão feitas por decisão integrativa.
-- as guardiãs de contornos que serão impactados - seja para uma contratação, encerramento de parceria ou mudança de salário, participarão da decisão integrativa.
-
-**Definir:**
-- quais guardiãs de contornos da organização participam desse contorno.
-
-### Contorno "Aconselhamento de alocação"
-Contorno para aconselhar pessoas que desejam participar de outros contornos ou não estão mais participando de qualquer contorno.
-
-Caso não descubram em conjunto algum outro contorno para participação ou não passe na decisão dos contornos, as participantes de "Aconselhamento de alocação" combinam com o contorno de "Manutenção de parceria" para lidar com o caso.
-
-### Contorno Mentoria
-Contorno para aconselhar, direcionar e treinar em habilidades específicas.
-
-### Contorno Mediação de conflitos
-[A ser desenvolvido]
-
-### Contorno Escuta
-Contorno com pessoas com intenção de fazer escuta empática, sem aconselhamento.
 
 ## Remuneração e salários
 [Em desenvolvimento]
