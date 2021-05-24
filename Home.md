@@ -4,8 +4,7 @@
 
 [Contornos] é um sistema contendo regras básicas que cuida de aspectos organizacionais para distribuição de decisões e adaptação organizacional contínua.
 
-Ele torna desnecessário, e incompatível, organogramas hierárquicos e rígidos onde pessoas têm **poder sobre** as outras e cargos que se tornam pesados e difíceis para manter e adaptar. 
-Neste sistema, há uma hierarquia de escopos através de contornos, onde pessoas têm **poder com** as outras em uma gestão distribuída.
+Ele torna desnecessário organogramas hierárquicos e rígidos onde pessoas têm **poder sobre** as outras e cargos que se tornam pesados e difíceis para manter e adaptar. Neste sistema, há uma hierarquia de escopos através de contornos, onde pessoas têm **poder com** as outras em uma gestão distribuída.
 
 Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), que permite você importar ou desenvolver [apps](https://github.com/renatoac/contornos/wiki/apps) (aplicações extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
