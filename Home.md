@@ -12,10 +12,14 @@ O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.c
 
 [Contornos] foi inspirado em vários conceitos existentes, experiência prática e [tecnologias sociais validadas](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais).
 
+---
+
 ### Contato
 Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Se você deseja ajuda para experimentar ou implementar, avisar sobre erros de português ou conceitos conflitantes, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
 
-Você pode experimentar um [modelo básico para aplicação de Contornos configurado na ferramenta Fibery.io](https://github.com/renatoac/contornos/wiki/Ferramentas-digitais).
+Você pode experimentar um [modelo básico para aplicação de [Contornos] configurado na ferramenta Fibery.io](https://github.com/renatoac/contornos/wiki/Ferramentas-digitais).
+
+---
 
 ### Índice
 - [0. Princípios](#0-princípios)
