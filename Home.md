@@ -1,4 +1,4 @@
-# [Versão: 0.5.5]
+# [Versão: 0.5.6]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -8,12 +8,14 @@ Ele torna desnecessário organogramas hierárquicos e rígidos onde pessoas têm
 
 Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), que permite você importar ou desenvolver [apps](https://github.com/renatoac/contornos/wiki/apps) (aplicações extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
-O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), por todos os perigos que elas trazem, sendo ele mesmo uma alternativa pela sua própria estrutura e dinâmica.
+O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), por todos os perigos que elas trazem, sendo ele mesmo uma alternativa pela sua própria estrutura e dinâmica. Ao mesmo tempo, não impede que você utilize metas.
 
 [Contornos] foi inspirado em vários conceitos existentes, experiência prática e [tecnologias sociais validadas](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais).
 
 ### Contato
 Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Se você deseja ajuda para experimentar ou implementar, avisar sobre erros de português ou conceitos conflitantes, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
+
+Você pode experimentar um [modelo básico para aplicação de Contornos configurado na ferramenta Fibery.io](https://github.com/renatoac/contornos/wiki/Ferramentas-digitais).
 
 ### Índice
 - [0. Princípios](#0-princípios)
