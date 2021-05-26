@@ -58,7 +58,7 @@ Você pode experimentar um [modelo básico para aplicação de [Contornos] confi
 ---
 
 # 0. Princípios
-- Levar em conta fluxos de valor e o sistema organizacional como um todo. 
+- Levar em conta o sistema organizacional como um todo e os fluxos de valor.
 - Amplificar 'loops de feedback'.
 - Experimentar e aprender continuamente. 
 - Descentralizar decisões. 
