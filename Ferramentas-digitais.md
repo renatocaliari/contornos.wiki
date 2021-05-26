@@ -1,7 +1,7 @@
 Abaixo algumas ferramentas digitais que podem auxiliar na utilização de contornos:
 - [Fibery.io](fibery.io/) - Build your own workspace to replace isolated tools and bring everyone together.
-  - Há um modelo básico preparado no Fibery.io com base em [Contornos] pronto para customizar e experimentar. Para baixar basta submeter seu email nesse form e você visualizará o link na confirmação: https://forms.gle/AuVo49gxuXBhBS4QA
-  - Veja também um vídeo, sem áudio, para exemplo de uso: https://app.usebubbles.com/xoUd34W3Hx5eskxSZtdm1u/modelo-basico-de-contornos-no-fibery-io
+  - Há um **modelo básico** preparado no Fibery.io com base em [Contornos] pronto para customizar e experimentar. Para baixar basta submeter seu email nesse form e você visualizará o link na confirmação: https://forms.gle/AuVo49gxuXBhBS4QA
+  - Veja também um **vídeo, sem áudio, para exemplo de uso**: https://app.usebubbles.com/xoUd34W3Hx5eskxSZtdm1u/modelo-basico-de-contornos-no-fibery-io
 
 ---
 
