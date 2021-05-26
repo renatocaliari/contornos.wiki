@@ -1,4 +1,4 @@
-# [Versão: 0.5.4]
+# [Versão: 0.5.5]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -340,12 +340,13 @@ A guardiã de um contorno tem a responsabilidade para definir e mapear, mas não
 
 # 5. Impulsionadores
 Impulsionadores é tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
+É esperado que os impulsionadores fluam continuamente.
 
 Regras simples:
 - Qualquer participante de um contorno tem a responsabilidade de perceber e tratar impulsionadores relativos aos seus contornos ou à sua pessoa.
 - Registre os impulsionadores em algum banco de dados compartilhado e [declare a intenção](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) de cada impulsionador para processamento.
 - Ao criar um impulsionador é necessário declarar a partir de qual contorno está criando o impulsionador. Caso seja algo pessoal, não relacionado à estrutura organizacional ou ao trabalho operacional, então não será informado.
-- Um impulsionador é puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador. 
+- Um impulsionador é esperado que seja puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador. Caso não tenha ou alguém deseje resolver o quanto antes, qualquer pessoa pode processar, desde que não viole [acordos](#6-acordos) e [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como), senão ainda é possível a realização [ações pessoais](#8-a%C3%A7%C3%B5es-pessoais).
 - É necessário que os impulsionadores sejam puxados um a um, com foco no contexto e intenção do impulsionador. Não coletivize o impulsionador com assuntos e perspectivas de outras pessoas, a não ser que seja um pedido da pessoa que abriu o impulsionador original.
   - Ao tratar um impulsionador, logo que alguém perceber que o foco saiu desse impulsionador ou da pessoa que o trouxe, desviou do assunto, saiu da intenção do impulsionador ou começaram a agregar impulsionadores próprios no impulsionador da pessoa que compartilhou, **é necessário avisar e interromper para que o foco volte para o assunto, intenção e pessoa que compartilhou o impulsionador**.
 - Alguns impulsionadores podem resultar em [acordos estruturais](#61-acordos-estruturais) ou adaptação de acordos estruturais já existentes. Outros podem resultar em [projetos ou tarefas](#46-projetos-o-quê) dentro do escopo de um contorno ou à alocação de pessoas em contornos ou saída delas.
@@ -416,14 +417,14 @@ Caso uma decisão impacte outros contornos é indicado que compartilhe a propost
 A decisão integrativa pode ser realizada de forma assíncrona utiizando o app de [decisão integrativa assíncrona de proposta](https://github.com/renatoac/contornos/wiki/Apps/#decisão-integrativa-assíncrona-de-proposta).
 
 # 8. Ações pessoais
-É previsto que possam ocorrer ações não previstas nas responsabilidades de algum contorno ou violando algum acordo, em caráter excepcional, caso elas precisem ser tomadas o quanto antes pois acarretam em riscos a algum contorno, não dando tempo de tratar um impulsionador para adaptação de contornos ou acordos.
+É previsto que ocorram ações não previstas nas responsabilidades de seu contorno ou violando algum acordo, em caráter excepcional, caso elas precisem ser tomadas o quanto antes pois acarretam em riscos a algum contorno ou organização ou perderão oportunidades importantes, não dando tempo de tratar um [impulsionador](#5-impulsionadores) para adaptação de contornos ou acordos.
 
 Ou seja, são ações que estão fora do escopo de algum contorno ou viola temporariamente algum aspecto da estrutura.
 
 Essas ações atendem a duas necessidades:
-* resolve um risco pontual.
+* resolve um risco pontual ou atendem uma oportunidade pontual.
 * traz luz sobre limitações da estrutura atual.
 
 Alguém que tome uma ação pessoal tem as responsabilidades de:
-* revelar essa ação pessoal para as guardiãs de contornos impactados.
+* revelar essa ação pessoal para as guardiãs de contornos impactados, através de um [impulsionador](#5-impulsionadores) com [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
 * sugerir adaptações em contornos (modificação ou criação) ou acordos, caso isso resolva a questão quando algo semelhante surgir novamente.
