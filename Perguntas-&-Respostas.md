@@ -18,7 +18,7 @@
   - [Referências sobre estratégias](#refer%C3%AAncias-sobre-estrat%C3%A9gias)
   - [Referências sobre tomadas de decisões assíncronas](#referências-sobre-tomada-de-decisões-assíncronas)
   - [Referências sobre mapeamento de processo](#referências-sobre-mapeamento-de-processo)
-  - [Referências sobre agentes de mudança e experimentação](#refer%C3%AAncias-sobre-agentes-de-mudan%C3%A7a-e-experimenta%C3%A7%C3%A3o)
+  - [Referências sobre mudanças e experimentação](#refer%C3%AAncias-sobre-mudan%C3%A7as-e-experimenta%C3%A7%C3%A3o)
   - [Referências sobre salários](#referências-sobre-salários)
   - [Referências sobre metas](#referências-sobre-metas)
   - [Referências sobre avaliação de desempenho](#referências-sobre-avaliação-de-desempenho)
@@ -201,10 +201,12 @@ Apesar das referências abaixo não serem apenas sobre mapeamento de processos, 
 ### Freedom Map - Crankset Group
 - [FREEDOM MAPPING - JUMPSTART 2020 - The Practice Leader’s Success Toolkit](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjthszU2NrwAhXFrJUCHeZVB5sQFjABegQIAhAD&url=https%3A%2F%2Fwww.dentalspeakerinstitute.com%2Fwp-content%2Fuploads%2F2020%2F01%2FJumpStart-2020-Freedom-Mapping-Worksheet.pdf&usg=AOvVaw0J9ZM9-FNZNJ2UleNsZDSB)
 
-## Referências sobre agentes de mudança e experimentação
-- [Sustainable Change Agency - John Cutler](https://drive.google.com/file/d/1eQMpc1gfO2wOxBE9UzwZt1k0GZhcXkj8/view)
+## Referências sobre mudanças e experimentação
 - [Como realizar experimentos organizacionais para promover transformações?](https://medium.com/tentaculus/como-impulsionar-transformacoes-em-uma-organizacao-2ce77777b7ec)
 - [Transformação cultural: experimente, aprenda e adapte continuamente](https://medium.com/tentaculus/transformacao-cultural-experimente-aprenda-e-adapte-continuamente-89c03583dea6)
+- [The D.R.I.V.E.® prism for identifying and evaluating nudges in practice](https://affective-advisory.com/news/2020/6/12/affectives-whitepaper-v2-the-drive-prism-for-identifying-and-evaluating-nudges-in-practice)
+- [Sustainable Change Agency - John Cutler](https://drive.google.com/file/d/1eQMpc1gfO2wOxBE9UzwZt1k0GZhcXkj8/view)
+- [Ten Conditions for Change - a framework for creating positive behaviors](https://www.sparkwave.tech/conditions-for-change/)
 
 ## Referências sobre salários
 - [Roles, jobs and salaries in sociocracy](https://www.sociocracyforall.org/roles-jobs-pay/)
