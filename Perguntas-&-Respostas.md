@@ -50,13 +50,13 @@ Se aprovação acima de 70%:
 10. Inicie experimentando nesse contorno.
 11. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. E com o tempo vá desdobrando para os outros contornos mais internos.
 
-> **grupos que atendem público externo**
+* **grupos que atendem público externo**
 Passo 2 do convite: Convide um time que tenha o contato mais direto com o público externo: atendimento, desenvolvimento de produto, vendas, etc.
 
-> **grupos que atendem público interno**
+* **grupos que atendem público interno**
 Passo 2 do convite: Convide um time que atenda pessoas e times internos.
 
-> **de cima para baixo**
+* **de cima para baixo**
 Passo 2 do convite: Convide a camada mais alta da hierarquia. 
 
 #### Grupo local
