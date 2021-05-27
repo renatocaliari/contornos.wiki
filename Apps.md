@@ -86,8 +86,6 @@ Caso o contorno que oferecerá uma representante já tenha uma representante nom
 
 ## Contornos especiais
 ### Contorno "Norte"
-Ao instalar esse app, a guardiã do maior contorno, a organização em si, e também a guardiã deste contorno "Norte" deixam de ter a estratégia da organização como um elemento exclusivo de controle e também deixam de ter a responsabilidade de definir a estratégia da organização.
-
 **Razão de existir:** 
 - definir o norte da organização
 
@@ -105,6 +103,8 @@ Ao instalar esse app, a guardiã do maior contorno, a organização em si, e tam
 
 **Acordo estrutural interno:**
 - todas decisões tomadas no contorno serão por decisão integrativa.
+- a guardiã do maior contorno, a organização em si, deixa de ter a estratégia da organização como um elemento exclusivo de controle.
+- a guardiã do maior contorno, a organização em si, e a guardiã do contorno "Norte" delegam a responsabilidade de definir a estratégia da organização para as participantes do contorno "Norte".
 
 **Definir:**
 - critérios que informem quais pessoas participarão deste contorno. Exemplo: pessoas com mais de X anos na organização + pessoais que investiram acima de X na organização + pessoas convidadas pelas participantes do contorno que passem por decisão integrativa.  
