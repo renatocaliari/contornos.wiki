@@ -29,7 +29,6 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
     - [Declarar intenção](#declarar-inten%C3%A7%C3%A3o)
     - [Rodadas de fala](#rodadas-de-fala)
   - [Cerimônias](#cerim%C3%B4nias)
-  - [Fluxos](#fluxos)
   - [Manual da pessoa](#manual-da-pessoa)
 - [Cuidar das pessoas](#cuidar-das-pessoas) 
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
@@ -239,10 +238,6 @@ Processo:
 ### Cerimônias
   - Etapas intencionais em cerimônias. [A ser desenvolvido]
  
-### Fluxos
-  - Fluxo para propostas e decisões. [A ser desenvolvido]
-  - Fluxo para tratamento de questões. [A ser desenvolvido]
-
 ### Manual da pessoa
 Esse app prevê que cada pessoa preencha seu próprio manual baseada nos itens a seguir.
 Modelo inspirado e adaptado [daqui](https://medium.com/manuelkublbock/user-manual-3e93277ea4d1). 
