@@ -1,7 +1,7 @@
 - [Curiosidades](#curiosidades)
   - [De onde surgiu o nome Guardiã?](#de-onde-surgiu-o-nome-guardiã)
   - [Linguagem no feminino](#linguagem-no-feminino)
- - [Linguagem neutra potencializada, seja em gênero ou hierarquia](#linguagem-neutra-potencializada-seja-em-gênero-ou-hierarquia)
+  - [Linguagem neutra potencializada, seja em gênero ou hierarquia](#linguagem-neutra-potencializada-seja-em-gênero-ou-hierarquia)
 - [Perguntas & Respostas](#perguntas--respostas)
   - [Como iniciar com [Contornos]?](#como-iniciar-com-contornos)
     - [Como tomar a decisão?](#como-tomar-a-decisão)
