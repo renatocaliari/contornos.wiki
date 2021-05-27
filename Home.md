@@ -445,4 +445,4 @@ Regras simples para realizar uma ação extraordinária:
 
 Regras simples após uma ação extraordinária:
 * revelar a ação extraordinária para as guardiãs dos contornos impactados, através de um [impulsionador](#6-impulsionadores) com [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
-* criar um [impulsionador](#6-impulsionadores) com intenção de [decisão](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o), propondo adaptações em contornos ou acordos, caso isso resolva a questão quando algo semelhante surgir novamente.
+* criar um [impulsionador](#6-impulsionadores) com intenção de [decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o), propondo adaptações em contornos ou acordos, caso isso resolva a questão quando algo semelhante surgir novamente.
