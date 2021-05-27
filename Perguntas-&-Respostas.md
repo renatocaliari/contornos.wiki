@@ -43,7 +43,7 @@ Ao usar apenas contornos, e dois papéis estruturais, em vez de vários papéis 
 Exemplos comparativos, caso o sistema usasse papéis operacionais em vez de contornos:
 
 | O que seria possível econtrar como nomes de  papéis operacionais | Como seria chamado como Contorno | Papel estrutural de Contorno
-| :--: | :--: | 
+| :---: | :---: | :---: |
 | Mestre de produto     | Produto     | Guardiã ou Agente [de Produto] |
 | Doutor do marketing   | Marketing   | Guardiã ou Agente [de Mareting] | 
 | Chefe da operação     | Operação    | Guardiã ou Agente [de Operação] |
