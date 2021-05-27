@@ -428,7 +428,7 @@ Uma decisão integrativa, por padrão, é realizada para todos acordos estrutura
  
 Caso uma decisão impacte outros contornos é indicado que compartilhe a proposta para reações das pessoas dos contornos impactados, e apenas depois realizar decisão integrativa no contorno que criou a proposta.
 
-# 7.1 Decisão integrativa assíncrona
+## 7.1 Decisão integrativa assíncrona
 A decisão integrativa pode ser realizada de forma assíncrona utiizando o app de [decisão integrativa assíncrona de proposta](https://github.com/renatoac/contornos/wiki/Apps/#decisão-integrativa-assíncrona-de-proposta).
 
 # 8. Ações extraordinárias
