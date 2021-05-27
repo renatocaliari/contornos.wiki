@@ -144,7 +144,7 @@ Quando uma discussão começa a estender sem parecer chegar a algum lugar, pergu
 
 # Exemplos
 ## Estrutura de contornos
-O desenho de contornos depende e varia do contexto e intenção das pessoas de uma organização. 
+O desenho de contornos depende e varia pela intenção das pessoas e contexto de uma organização. 
 Existem inúmeras possibilidades. Não existe receita de bolo ou algo universal.
 
 Ainda assim, como exemplo, abaixo está uma possibilidade para inspiração:
