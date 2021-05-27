@@ -74,6 +74,7 @@ Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
 5. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que para continuar terá que ter aprovação acima de 80% das pessoas.
 
 Se aprovação acima de 80%:
+
 6. Anote as preocupações dos 20% das pessoas que não aprovaram. Veja se há acordos possíveis de se fazer que minimizem as preocupações.
 7. Siga os [passos para 'implementar'](#passos-para-implementar), dessa vez na organização inteira.
 
