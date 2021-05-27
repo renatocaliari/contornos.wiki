@@ -39,7 +39,7 @@ Por todo o sistema [Contornos] busquei utilizar a linguagem no feminino como uma
 Caso perceba algum trecho no masculino, me notifique, por favor.
 
 ## Linguagem neutra potencializada, seja em gênero ou hierarquia
-Ao usar apenas contornos, e dois papéis estruturais, em vez de vários papéis operacionais, o próprio sistema inclina a usar linguagem neutra em nomes de escopos.
+Ao usar apenas contornos, e dois papéis estruturais, em vez de vários papéis operacionais, também tentei influenciar que o próprio sistema inclinasse para a utilização de linguagem neutra em nomes de escopos.
 
 Exemplos comparativos, caso o sistema usasse papéis operacionais em vez de contornos:
 
