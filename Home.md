@@ -1,4 +1,4 @@
-# [Versão: 0.5.9]
+# [Versão: 0.5.8]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -46,8 +46,8 @@ Você pode experimentar um [modelo básico para aplicação de [Contornos] confi
   * [4.6 Projetos (’O quê?’)](#46-projetos-o-quê)
     * [4.6.1 Pedido por projetos ou tarefas](#461-pedido-por-projetos-ou-tarefas)
   * [4.7 Acordos](#47-acordos)
-  * [4.7.1 Acordos estruturais](#471-acordos-estruturais)
-  * [4.7.2 Acordos pessoais](#472-acordos-pessoais)
+    * [4.7.1 Acordos estruturais](#471-acordos-estruturais)
+    * [4.7.2 Acordos pessoais](#472-acordos-pessoais)
   * [4.8 Indicadores](#48-indicadores)
 - [5 Quem define os atributos?](#5-quem-define-os-atributos)
 - [6. Impulsionadores](#6-impulsionadores)
