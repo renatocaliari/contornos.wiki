@@ -50,9 +50,9 @@ Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
 2. Convide a camada mais alta da hierarquia.
 3. Siga os [passos para 'implementar'](#passos-para-implementar).
 4. Caso decidam avançar, compartilhe sobre o sistema [Contornos] com todas as pessoas da organização, informando a motivação. Dê tempo para estudarem e anotarem dúvidas e preocupações. Faça uma sessão com espaço para perguntas e respostas.
-5. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que para continuar terá que ter aprovação acima de 70% das pessoas.
-Se aprovação acima de 70%:
-6. Anote as preocupações dos 30% das pessoas que não aprovaram. Veja se há acordos possíveis de se fazer que minimizem as preocupações.
+5. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que para continuar terá que ter aprovação acima de 90% das pessoas.
+Se aprovação acima de 80%:
+6. Anote as preocupações dos 20% das pessoas que não aprovaram. Veja se há acordos possíveis de se fazer que minimizem as preocupações.
 7. Siga os [passos para 'implementar'](#passos-para-implementar), dessa vez na organização inteira.
 
 * **grupos que atendem público externo**
