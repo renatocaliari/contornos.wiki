@@ -1,4 +1,4 @@
-# [Versão: 0.5.8]
+# [Versão: 0.5.9]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -49,8 +49,8 @@ Você pode experimentar um [modelo básico para aplicação de [Contornos] confi
   * [4.7.1 Acordos estruturais](#471-acordos-estruturais)
   * [4.7.2 Acordos pessoais](#472-acordos-pessoais)
   * [4.8 Indicadores](#48-indicadores)
-* [5 Quem define os atributos?](#5-quem-define-os-atributos)
-- [5. Impulsionadores](#5-impulsionadores)
+- [5 Quem define os atributos?](#5-quem-define-os-atributos)
+- [6. Impulsionadores](#6-impulsionadores)
 - [7. Decisão integrativa](#7-decisão-integrativa)
   - [7.1 Decisão integrativa assíncrona](#71-decisão-integrativa-assíncrona)
 - [8. Ações extraordinárias](#8-ações-extraordinárias)
@@ -109,7 +109,7 @@ A participação em contornos acontece por meio de alocação de pessoas em um d
 Necessariamente, todo contorno terá uma guardiã.
 
 Qualquer participante de um contorno possui essas **responsabilidades em comum**:
-* perceber e tratar [impulsionadores](#5-impulsionadores) de seu contorno.
+* perceber e tratar [impulsionadores](#6-impulsionadores) de seu contorno.
 * priorizar projetos e tarefas de acordo com razão de existir e estratégia dos contornos em que participa. 
 * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
 * realizar o que for necessário para expressar a razão de existir e estratégia de seus contornos, respeitando [acordos](#47-acordos), [estratégia](#43-estrat%C3%A9gia-como), [processo](#44-processo-como) e [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como).
@@ -309,7 +309,7 @@ Os projetos têm frequência de compartilhamento sobre atualização definida pe
 Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーestratégia + responsabilidades + controle exclusivo ー que se conecta com o “por quê” ー razão de existir.
 
 ### 4.6.1 Pedido por projetos ou tarefas
-Qualquer pessoa da organização pode criar um [impulsionador](#5-impulsionadores) para pedir por projetos ou tarefas para a guardiã do contorno responsável por determinado escopo.
+Qualquer pessoa da organização pode criar um [impulsionador](#6-impulsionadores) para pedir por projetos ou tarefas para a guardiã do contorno responsável por determinado escopo.
 
 Não é necessário perguntar se a pessoa quer, tem tempo ou acha importante, e nem se preocupar se está incomodando ao fazer um pedido. O contorno já prevê essas responsabilidades, então a pessoa que está como guardiã está ali para servir. Ela não está fazendo um favor, mas apenas o trabalho combinado.
 
@@ -432,7 +432,7 @@ Caso uma decisão impacte outros contornos é indicado que compartilhe a propost
 A decisão integrativa pode ser realizada de forma assíncrona utiizando o app de [decisão integrativa assíncrona de proposta](https://github.com/renatoac/contornos/wiki/Apps/#decisão-integrativa-assíncrona-de-proposta).
 
 # 8. Ações extraordinárias
-É previsto que ocorram ações extraordinárias que viole acordos ou processos, caso elas precisem ser tomadas o quanto antes pois acarretam em riscos ou perda de oportunidade, não dando tempo de tratar um [impulsionador](#5-impulsionadores) para adaptação de contornos ou acordos.
+É previsto que ocorram ações extraordinárias que viole acordos ou processos, caso elas precisem ser tomadas o quanto antes pois acarretam em riscos ou perda de oportunidade, não dando tempo de tratar um [impulsionador](#6-impulsionadores) para adaptação de contornos ou acordos.
 
 Essas ações atendem a duas necessidades:
 * resolvem um risco pontual ou atendem uma oportunidade pontual.
@@ -444,5 +444,5 @@ Regras simples para realizar uma ação extraordinária:
 * realize as ações que considere adequadas.
 
 Regras simples após uma ação extraordinária:
-* revelar a ação extraordinária para as guardiãs dos contornos impactados, através de um [impulsionador](#5-impulsionadores) com [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
+* revelar a ação extraordinária para as guardiãs dos contornos impactados, através de um [impulsionador](#6-impulsionadores) com [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
 * criar um impulsionador com intenção de decisão, propondo adaptações em contornos (modificação ou criação) ou acordos, caso isso resolva a questão quando algo semelhante surgir novamente.
