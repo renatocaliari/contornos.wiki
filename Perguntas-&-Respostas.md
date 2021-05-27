@@ -45,7 +45,7 @@ Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
 6. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que para continuar terá que ter aprovação acima de 70% das pessoas.
 Se aprovação acima de 70%:
 7. Anote as preocupações dos 30% das pessoas que não aprovaram. Veja se há acordos possíveis de se fazer que minimizem as preocupações.
-8. Defina qual os contornos do público convidado no passo 2.
+8. Defina os contornos do público convidado no passo 2.
 9. Defina quem serão as guardiãs dos contornos internos.
 10. Inicie experimentando nesse contorno.
 11. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. E com o tempo vá desdobrando para os outros contornos mais internos.
