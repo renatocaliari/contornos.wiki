@@ -43,10 +43,12 @@ Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
 4. Faça [uma proposta com decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#processo-para-propostas-de-decis%C3%B5es-integrativas) para utilizar [Contornos] entre esse público apenas.
 5. Caso decidam avançar, repita o passo 3, porém com a organização inteira, dando tempo para estudarem e tirarem as principais dúvidas.
 6. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que para continuar terá que ter aprovação acima de 70% das pessoas.
-7. Defina qual é o contorno do público convidado no passo 2.
-8. Defina quem serão as guardiãs dos contornos internos.
-9. Inicie experimentando nesse contorno.
-10. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. E com o tempo vá desdobrando para os outros contornos mais internos.
+Se aprovação acima de 70%:
+7. Anote as preocupações dos 30% das pessoas que não aprovaram. Veja se há acordos possíveis de se fazer que minimizem as preocupações.
+8. Defina qual os contornos do público convidado no passo 2.
+9. Defina quem serão as guardiãs dos contornos internos.
+10. Inicie experimentando nesse contorno.
+11. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. E com o tempo vá desdobrando para os outros contornos mais internos.
 
 > **grupos que atendem público externo**
 Passo 2 do convite: Convide um time que tenha o contato mais direto com o público externo: atendimento, desenvolvimento de produto, vendas, etc.
