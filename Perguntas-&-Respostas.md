@@ -36,37 +36,48 @@ Saiba mais sobre o livro da autora no artigo [Enxergando organizações como sis
 ### Como tomar a decisão?
 Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
 
+#### Passos para 'implementar'
+1. Convide o público desejado: veja nos tópicos abaixo algumas opções. 
+2. Compartilhe sobre o sistema [Contornos] com esse público e faça uma sessão descrevendo a motivação e espaço para perguntas e respostas.
+3. Faça [uma proposta com decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#processo-para-propostas-de-decis%C3%B5es-integrativas) para utilizar [Contornos] entre esse público apenas.
+4. Defina os contornos do público convidado no passo 1.
+5. Defina quem serão as guardiãs dos contornos internos.
+6. Inicie experimentando nesse contorno.
+
 #### Organização inteira
+* **organização inteira, de cima para baixo**
 1. Obtenha a aprovação da pessoa na liderança do nível mais alto da hierarquia. 
-2. Convide o público desejado. 
-3. Compartilhe sobre o sistema [Contornos] com esse público e faça uma sessão descrevendo a motivação e espaço para perguntas e respostas.
-4. Faça [uma proposta com decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#processo-para-propostas-de-decis%C3%B5es-integrativas) para utilizar [Contornos] entre esse público apenas.
-5. Caso decidam avançar, repita o passo 3, porém com a organização inteira, dando tempo para estudarem e tirarem as principais dúvidas.
-6. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que para continuar terá que ter aprovação acima de 70% das pessoas.
+2. Convide a camada mais alta da hierarquia.
+3. Siga os [passos para 'implementar'](#passos-para-implementar).
+4. Caso decidam avançar, compartilhe sobre o sistema [Contornos] com todas as pessoas da organização, informando a motivação. Dê tempo para estudarem e anotarem dúvidas e preocupações. Faça uma sessão com espaço para perguntas e respostas.
+5. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que para continuar terá que ter aprovação acima de 70% das pessoas.
 Se aprovação acima de 70%:
-7. Anote as preocupações dos 30% das pessoas que não aprovaram. Veja se há acordos possíveis de se fazer que minimizem as preocupações.
-8. Defina os contornos do público convidado no passo 2.
-9. Defina quem serão as guardiãs dos contornos internos.
-10. Inicie experimentando nesse contorno.
-11. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. E com o tempo vá desdobrando para os outros contornos mais internos.
+6. Anote as preocupações dos 30% das pessoas que não aprovaram. Veja se há acordos possíveis de se fazer que minimizem as preocupações.
+7. Siga os [passos para 'implementar'](#passos-para-implementar), dessa vez na organização inteira.
 
 * **grupos que atendem público externo**
-Passo 2 do convite: Convide um time que tenha o contato mais direto com o público externo: atendimento, desenvolvimento de produto, vendas, etc.
+1. Obtenha a aprovação da pessoa na liderança do nível mais alto da hierarquia. 
+2. Convide um time que tenha o contato mais direto com o público externo: atendimento, desenvolvimento de produto, vendas, etc.
+3. Siga os [passos para 'implementar'](#passos-para-implementar).
+4. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. E com o tempo vá desdobrando para os outros contornos mais internos.
 
 * **grupos que atendem público interno**
-Passo 2 do convite: Convide um time que atenda pessoas e times internos.
-
-* **de cima para baixo**
-Passo 2 do convite: Convide a camada mais alta da hierarquia. 
+1. Obtenha a aprovação da pessoa na liderança do nível mais alto da hierarquia. 
+2. Convide um time que atenda pessoas e times internos.
+3. Siga os [passos para 'implementar'](#passos-para-implementar).
+4. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. E com o tempo vá desdobrando para os outros contornos mais internos.
 
 #### Grupo local
 Se você deseja implementar apenas em um grupo local da organização:
-1. Faça uma proposta e tome uma decisão integrativa com todas as pessoas que utilizarão o sistema. O ideal é começar com um time de pessoas que trabalham ou trabalharão juntas.
+1. Siga os [passos para 'implementar'](#passos-para-implementar) apenas nesse grupo local.
 
-### Como mapear os contornos?
+### Como mapear os primeiros contornos?
 #### Opções 
 - Mapear [processo e fluxo de valor](#refer%C3%AAncias-sobre-mapeamento-de-processo) do contorno maior em relação à razão de existir da organização.
 - Mapear atividades que as pessoas fazem atualmente e [converter em responsabilidades](#defini%C3%A7%C3%A3o-de-responsabilidades). Após isso, definir os contornos e todos seus atributos.
+
+Não acredite que precisará ter uma versão idealizada perfeita. Ela não existe. 
+O próprio sistema [Contornos] é estruturado para adaptação contínua.
 
 ## O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?
 Crie um acordo estrutural no contorno, informando que todas decisões serão tomadas de forma integrativa entre as participantes do contorno.
