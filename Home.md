@@ -1,4 +1,4 @@
-# [Versão: 0.5.6]
+# [Versão: 0.5.8]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -45,15 +45,15 @@ Você pode experimentar um [modelo básico para aplicação de [Contornos] confi
   * [4.5 Elementos de controle exclusivo (’Como?’)](#45-elementos-de-controle-exclusivo-como)
   * [4.6 Projetos (’O quê?’)](#46-projetos-o-quê)
     * [4.6.1 Pedido por projetos ou tarefas](#461-pedido-por-projetos-ou-tarefas)
-  * [4.7 Indicadores](#47-indicadores)
-  * [4.8 Quem define o quê?](#48-quem-define-o-qu%C3%AA)
+  * [4.7 Acordos](#47-acordos)
+  * [4.7.1 Acordos estruturais](#471-acordos-estruturais)
+  * [4.7.2 Acordos pessoais](#472-acordos-pessoais)
+  * [4.8 Indicadores](#48-indicadores)
+* [5 Quem define os atributos?](#5-quem-define-os-atributos)
 - [5. Impulsionadores](#5-impulsionadores)
-- [6. Acordos](#6-acordos)
-  * [6.1 Acordos estruturais](#61-acordos-estruturais)
-  * [6.2 Acordos pessoais](#62-acordos-pessoais)
 - [7. Decisão integrativa](#7-decisão-integrativa)
   - [7.1 Decisão integrativa assíncrona](#71-decisão-integrativa-assíncrona)
-- [8. Ações pessoais não previstas em acordos](#8-ações-pessoais)
+- [8. Ações extraordinárias](#8-ações-extraordinárias)
 
 ---
 
@@ -73,7 +73,7 @@ Curiosidade:
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
 
-O sistema começa com a máxima de que _“tudo é permitido desde que não seja explicitamente proibido”_ em algum [acordo](#6-acordos) contendo restrição ou definido como [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como) de algum contorno em vez do inverso comum em muitas organizações de que _“tudo é proibido desde que seja explicitamente permitido”_. 
+O sistema começa com a máxima de que _“tudo é permitido desde que não seja explicitamente proibido”_ em algum [acordo](#47-acordos) contendo restrição ou definido como [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como) de algum contorno em vez do inverso comum em muitas organizações de que _“tudo é proibido desde que seja explicitamente permitido”_. 
 
 ## Exemplo de uma estrutura de contornos
 ![exemplo de contornos](https://github.com/renatoac/contornos/blob/main/exemplo%20contornos.png)
@@ -112,6 +112,14 @@ Qualquer participante de um contorno possui essas **responsabilidades em comum**
 * perceber e tratar [impulsionadores](#5-impulsionadores) de seu contorno.
 * priorizar projetos e tarefas de acordo com razão de existir e estratégia dos contornos em que participa. 
 * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
+* realizar o que for necessário para expressar a razão de existir e estratégia de seus contornos, respeitando [acordos](#47-acordos), [estratégia](#43-estrat%C3%A9gia-como), [processo](#44-processo-como) e [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como).
+* quando for necessário ou oportuno, realizar o que for necessário para expressar a razão de existir e estratégia dos contornos da organização que não participa, respeitando [acordos](#47-acordos), [estratégia](#43-estrat%C3%A9gia-como), [processo](#44-processo-como) e [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como).
+
+Para a última responsabilidade, levar em conta essas regras:
+* considere o contexto e informações disponíveis da estrutura atual e do risco ou oportunidade.
+* faça o melhor julgamento possível com o que tem à disposição. 
+* realize as ações que considere adequadas.
+
 
 ## 3.1 Papéis estruturais
 
@@ -235,10 +243,10 @@ Regras simples:
 ## 4.2 Responsabilidades (’Como?’)
 [Responsabilidades](https://github.com/renatoac/contornos/wiki/Dicas,-Perguntas-&-Respostas#defini%C3%A7%C3%A3o-de-responsabilidades) são acordos de expectativas sobre as principais ações recorrentes que as pessoas de um contorno cuidarão. Elas deixam explícitas quaisquer coisas que não são facilmente deduzidas ao ler a razão de existir.
 
-As pessoas têm autoridade para agir e fazer o que for necessário para expressar a razão de existir de um contorno, mesmo que algo não esteja listado nas responsabilidades, sem necessidade de aprovação de outras pessoas de fora de seu contorno, sendo necessário respeitar a estratégia, acordos, processo e elementos de controle exclusivo de outros contornos.
+As pessoas têm autoridade para agir e fazer o que for necessário para expressar a razão de existir de um contorno, mesmo que algo não esteja listado nas responsabilidades, sem necessidade de aprovação de outras pessoas de fora de seu contorno, sendo necessário respeitar [acordos](#47-acordos), [estratégia](#43-estrat%C3%A9gia-como), [processo](#44-processo-como) e [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como) de outros contornos.
 
 É importante saber que, intencionalmente, as responsabilidades **não impedem que outros contornos realizem algo descrito nas responsabilidades**.
-Para impedir que isso ocorra é necessário criar um [acordo](#6-acordos) estrutural que impeça que outros contornos façam algo ou atribuir [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como) ao próprio contorno.
+Para impedir que isso ocorra é necessário criar um [acordo](#47-acordos) estrutural que impeça que outros contornos façam algo ou atribuir [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como) ao próprio contorno.
 
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
@@ -292,6 +300,7 @@ Se um contorno tem controle exclusivo sobre elementos da organização como um t
 Regra simples:
 - favorecer para que os elementos de controle exclusivo pertençam aos contornos que possuam as responsabilidades de cuidar e utilizar os elementos. 
 
+
 ## 4.6 Projetos (’O quê?’)
 É sugerido que todo contorno tenha seu próprio quadro de projetos onde possa dar visibilidade do progresso de seus projetos.
 
@@ -313,64 +322,13 @@ Caso esteja, ela registrará o projeto ou tarefa em um banco de dados compartilh
 
 Caso ela tenha alguma objeção com o pedido, ela deve tratar com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
 
-Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente qual contorno tem esse escopo? A pessoa que fez o pedido deve levá-lo ao contorno responsável.
+Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente qual contorno tem esse escopo? Caso exista um contorno responsável, a pessoa que fez o pedido deve levá-lo a esse contorno. Caso contrário, a própria pessoa que criou o pedido pode tentar processar o impulsionador de pedido. 
 
 A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, levando em conta a estratégia de seu contorno, não tendo o dever de priorizar por vontade ou critério de uma pessoa externa. Ao mesmo tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
 
 A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim, caso perguntada, apenas uma projeção, pois a priorização dos projetos e tarefas é dinâmica, conforme o contexto. Uma exceção pode existir caso se crie algum acordo estrutural que defina um processo diferente.
 
-
-## 4.7 Indicadores
-Cada contorno possui indicadores, que podem ser compartilhados por mais de um contorno.
-
-É recomendado que os indicadores: 
-- sejam relacionados a aspectos de qualidade e quantidade com relação à razão de existir, estratégia e resultado gerado na perspectiva dos clientes do contorno.
-- sejam baseados em resultado e não em atividades (outcome-based e não activity-based).
-- sejam compostos por indicadores iniciais (leading) e atrasados (lagging). Indicadores iniciais nos dizem sobre tendências e sinais preditivos. Indicadores atrasados confirmam uma tendência em andamento, tendo relação com medição de rendimento ("throughput"). Isso inclui, por exemplo, informações se um contorno está resolvendo suas demandas.  
-
-A escolha dos indicadores para um determinado contorno é feita através de decisão integrativa pelo contorno externo, no qual também tem como participante a guardiã do contorno que assumirá os indicadores.
-
-Os indicadores têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno compartilha o último resultado dos indicadores.
-
-## 4.8 Quem define o quê?
-As participantes do contorno externo são responsáveis por decidirem de forma integrativa pelos seguintes atributos de um contorno interno direto:
-* Razão de existir.
-* Responsabilidades.
-* Elementos de controle exclusivo.
-* Frequência de compartilhamento de indicadores.
-* Frequência de compartilhamento de progresso dos projetos.
-
-A guardiã de um contorno tem a responsabilidade para definir e mapear, mas não para controlar exclusivamente:
-* Estratégia do contorno, alinhada com a estratégia do contorno externo.
-* Processo do contorno.
-
-# 5. Impulsionadores
-Impulsionadores é tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
-É esperado que os impulsionadores fluam continuamente.
-
-Regras simples:
-- Qualquer participante de um contorno tem a responsabilidade de perceber e tratar impulsionadores relativos aos seus contornos ou à sua pessoa.
-- Registre os impulsionadores em algum banco de dados compartilhado e [declare a intenção](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) de cada impulsionador para processamento.
-- Ao criar um impulsionador é necessário declarar a partir de qual contorno está criando o impulsionador. Caso seja algo pessoal, não relacionado à estrutura organizacional ou ao trabalho operacional, então não será informado.
-- Um impulsionador é esperado que seja puxado por qualquer participante que tenha responsabilidade ou autoridade para lidar com o contexto do impulsionador. Caso não tenha ou alguém deseje resolver o quanto antes, qualquer pessoa pode processar, desde que não viole [acordos](#6-acordos) e [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como), senão ainda é possível a realização [ações pessoais](#8-a%C3%A7%C3%B5es-pessoais).
-- É necessário que os impulsionadores sejam puxados um a um, com foco no contexto e intenção do impulsionador. Não coletivize o impulsionador com assuntos e perspectivas de outras pessoas, a não ser que seja um pedido da pessoa que abriu o impulsionador original.
-  - Ao tratar um impulsionador, logo que alguém perceber que o foco saiu desse impulsionador ou da pessoa que o trouxe, desviou do assunto, saiu da intenção do impulsionador ou começaram a agregar impulsionadores próprios no impulsionador da pessoa que compartilhou, **é necessário avisar e interromper para que o foco volte para o assunto, intenção e pessoa que compartilhou o impulsionador**.
-- Alguns impulsionadores podem resultar em [acordos estruturais](#61-acordos-estruturais) ou adaptação de acordos estruturais já existentes. Outros podem resultar em [projetos ou tarefas](#46-projetos-o-quê) dentro do escopo de um contorno ou à alocação de pessoas em contornos ou saída delas.
-- Caso um impulsionador não esteja dentro do escopo específico de algum contorno da organização, há dois caminhos:
-  * padrão: ele será tratado no maior contorno da organização.
-  * ou, uma [ação pessoal](#8-ações-pessoais) poderá ser realizada caso exista urgência para mitigar riscos ou aproveitar oportunidades imediatas.
-
-Exemplos de casos de impulsionadores:
-- Imagine que há uma reunião recorrente acordada que não faz mais sentido para o contorno. Poderia criar um impulsionador com [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) com uma proposta para modificar a reunião ou para eliminá-la.
-- Imagine que uma pessoa precisa fazer uma integração entre dois softwares da empresa. Se houvesse contorno que cuidasse de integrações ou tecnologia da empresa, poderia criar um impulsionador para esse contorno com a [intenção de pedido](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) por um projeto para isso. Se não houvesse contorno que cuidasse disso, poderia criar um impulsionador com a [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) propondo a criação de um.
-- Imagine que alguém saiu do contorno e gostaria de avisar o contorno. Poderia criar um impulsionador com a [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
-- Imagine que uma pessoa de um determinado contorno está se sentindo sobrecarregada e tem a percepção de que é necessário ter mais alguma pessoa como agente no contorno. Ela pode criar um impulsionador contendo uma proposta com a [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
-- Imagine que uma pessoa ganhou um filho e gostaria de compartilhar a novidade com os contornos em que participa. Poderia criar um impulsionador com a [intenção de celebração](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
-- Imagine que uma pessoa esteja tendo dificuldade para discutir assuntos importantes pela ferramenta oficial da empresa pois há mensagens enviadas a outras pessoas do contorno que passam mais de 5 dias sem respostas. Ela poderia criar um impulsionador com [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) para um acordo pessoal que prevê que é necessário responder mensagens endereçadas a si em até 48h.
-
-As possibilidades de impulsionadores são quase que infinitas, surgindo a todo momento na complexidade do dia-a-dia.
-
-# 6. Acordos
+## 4.7 Acordos
 Essas regras básicas de [Contornos] garantem uma estrutura mínima de acordo para o desenvolvimento da estrutura organizacional.
 
 Porém, a partir daí podem ser necessários novos acordos.
@@ -390,7 +348,7 @@ Há dois tipos de acordos: estruturais e pessoais. Ambos podem ser adaptados, e 
 
 É indicado que acordos tenham definido o tempo para reavaliação. E quando a data chegar, o acordo é avaliado para entender se ainda faz sentido no novo contexto e passa por decisão integrativa para continuar válido.
 
-## 6.1 Acordos estruturais
+### 4.7.1 Acordos estruturais
 Acordos estruturais são relacionados à estrutura organizacional e seus contornos, não criando expectativas sobre pessoas. 
 
 Exemplos de acordos estruturais: 
@@ -400,8 +358,59 @@ Exemplos de acordos estruturais:
 
 Crie e adapte novos acordos estruturais quando for necessário, conforme impulsionadores.
 
-## 6.2 Acordos pessoais
+### 4.7.2 Acordos pessoais
 Acordos pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
+
+
+## 4.8 Indicadores
+Cada contorno possui indicadores, que podem ser compartilhados por mais de um contorno.
+
+É recomendado que os indicadores: 
+- sejam relacionados a aspectos de qualidade e quantidade com relação à razão de existir, estratégia e resultado gerado na perspectiva dos clientes do contorno.
+- sejam baseados em resultado e não em atividades (outcome-based e não activity-based).
+- sejam compostos por indicadores iniciais (leading) e atrasados (lagging). Indicadores iniciais nos dizem sobre tendências e sinais preditivos. Indicadores atrasados confirmam uma tendência em andamento, tendo relação com medição de rendimento ("throughput"). Isso inclui, por exemplo, informações se um contorno está resolvendo suas demandas.  
+
+A escolha dos indicadores para um determinado contorno é feita através de decisão integrativa pelo contorno externo, no qual também tem como participante a guardiã do contorno que assumirá os indicadores.
+
+Os indicadores têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno compartilha o último resultado dos indicadores.
+
+# 5. Quem define os atributos?
+As participantes do contorno externo são responsáveis por decidirem de forma integrativa pelos seguintes atributos de um contorno interno direto:
+* Razão de existir.
+* Responsabilidades.
+* Elementos de controle exclusivo.
+* Frequência de compartilhamento de indicadores.
+* Frequência de compartilhamento de progresso dos projetos.
+
+A guardiã de um contorno tem a responsabilidade para definir e mapear, mas não para controlar exclusivamente:
+* Estratégia do contorno, alinhada com a estratégia do contorno externo.
+* Processo do contorno.
+
+# 6. Impulsionadores
+Impulsionadores é tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
+É esperado que os impulsionadores fluam continuamente.
+
+Regras simples:
+- Qualquer participante de um contorno tem a responsabilidade de perceber e tratar impulsionadores relativos aos seus contornos ou à sua pessoa.
+- Registre os impulsionadores em algum banco de dados compartilhado e [declare a intenção](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) de cada impulsionador para processamento.
+- Ao criar um impulsionador é necessário declarar a partir de qual contorno está criando o impulsionador. Caso seja algo pessoal, não relacionado à estrutura organizacional ou ao trabalho operacional, então não será informado.
+- Um impulsionador é esperado que seja puxado por qualquer participante que tenha responsabilidade para lidar com o contexto do impulsionador.
+- É necessário que os impulsionadores sejam puxados um a um, com foco no contexto e intenção do impulsionador. Não coletivize o impulsionador com assuntos e perspectivas de outras pessoas, a não ser que seja um pedido da pessoa que abriu o impulsionador original.
+  - Ao tratar um impulsionador, logo que alguém perceber que o foco saiu desse impulsionador ou da pessoa que o trouxe, desviou do assunto, saiu da intenção do impulsionador ou começaram a agregar impulsionadores próprios no impulsionador da pessoa que compartilhou, **é necessário avisar e interromper para que o foco volte para o assunto, intenção e pessoa que compartilhou o impulsionador**.
+- Alguns impulsionadores podem resultar em [acordos estruturais](#471-acordos-estruturais) ou adaptação de acordos estruturais já existentes. Outros podem resultar em [projetos ou tarefas](#46-projetos-o-quê) dentro do escopo de um contorno ou à alocação de pessoas em contornos ou saída delas.
+- Caso um impulsionador não esteja dentro do escopo específico de algum contorno da organização, há dois caminhos:
+  * padrão: ele será tratado no maior contorno da organização.
+  * ou, uma [ação pessoal](#8-ações-pessoais) poderá ser realizada caso exista urgência para mitigar riscos ou aproveitar oportunidades imediatas.
+
+Exemplos de casos de impulsionadores:
+- Imagine que há uma reunião recorrente acordada que não faz mais sentido para o contorno. Poderia criar um impulsionador com [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) com uma proposta para modificar a reunião ou para eliminá-la.
+- Imagine que uma pessoa precisa fazer uma integração entre dois softwares da empresa. Se houvesse contorno que cuidasse de integrações ou tecnologia da empresa, poderia criar um impulsionador para esse contorno com a [intenção de pedido](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) por um projeto para isso. Se não houvesse contorno que cuidasse disso, poderia criar um impulsionador com a [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) propondo a criação de um.
+- Imagine que alguém saiu do contorno e gostaria de avisar o contorno. Poderia criar um impulsionador com a [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
+- Imagine que uma pessoa de um determinado contorno está se sentindo sobrecarregada e tem a percepção de que é necessário ter mais alguma pessoa como agente no contorno. Ela pode criar um impulsionador contendo uma proposta com a [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
+- Imagine que uma pessoa ganhou um filho e gostaria de compartilhar a novidade com os contornos em que participa. Poderia criar um impulsionador com a [intenção de celebração](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
+- Imagine que uma pessoa esteja tendo dificuldade para discutir assuntos importantes pela ferramenta oficial da empresa pois há mensagens enviadas a outras pessoas do contorno que passam mais de 5 dias sem respostas. Ela poderia criar um impulsionador com [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) para um acordo pessoal que prevê que é necessário responder mensagens endereçadas a si em até 48h.
+
+As possibilidades de impulsionadores são quase que infinitas, surgindo a todo momento na complexidade do dia-a-dia.
 
 # 7. Decisão integrativa
 Decisão integrativa é um tipo de decisão **em consentimento** envolvendo todas as participantes de uma decisão. Quando não especificado, por padrão, uma decisão integrativa envolve todas participantes de um contorno.
@@ -422,15 +431,18 @@ Caso uma decisão impacte outros contornos é indicado que compartilhe a propost
 # 7.1 Decisão integrativa assíncrona
 A decisão integrativa pode ser realizada de forma assíncrona utiizando o app de [decisão integrativa assíncrona de proposta](https://github.com/renatoac/contornos/wiki/Apps/#decisão-integrativa-assíncrona-de-proposta).
 
-# 8. Ações pessoais
-É previsto que ocorram ações não previstas nas responsabilidades de seu contorno ou violando algum acordo, em caráter excepcional, caso elas precisem ser tomadas o quanto antes pois acarretam em riscos a algum contorno ou organização ou perderão oportunidades importantes, não dando tempo de tratar um [impulsionador](#5-impulsionadores) para adaptação de contornos ou acordos.
-
-Ou seja, são ações que estão fora do escopo de algum contorno ou viola temporariamente algum aspecto da estrutura.
+# 8. Ações extraordinárias
+É previsto que ocorram ações extraordinárias que viole acordos ou processos, caso elas precisem ser tomadas o quanto antes pois acarretam em riscos ou perda de oportunidade, não dando tempo de tratar um [impulsionador](#5-impulsionadores) para adaptação de contornos ou acordos.
 
 Essas ações atendem a duas necessidades:
-* resolve um risco pontual ou atendem uma oportunidade pontual.
-* traz luz sobre limitações da estrutura atual.
+* resolvem um risco pontual ou atendem uma oportunidade pontual.
+* trazem luz sobre limitações da estrutura atual.
 
-Alguém que tome uma ação pessoal tem as responsabilidades de:
-* revelar essa ação pessoal para as guardiãs de contornos impactados, através de um [impulsionador](#5-impulsionadores) com [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
-* sugerir adaptações em contornos (modificação ou criação) ou acordos, caso isso resolva a questão quando algo semelhante surgir novamente.
+Regras simples para realizar uma ação extraordinária:
+* considere o contexto e informações disponíveis da estrutura atual e do risco ou oportunidade.
+* faça o melhor julgamento possível com o que tem à disposição. 
+* realize as ações que considere adequadas.
+
+Regras simples após uma ação extraordinária:
+* revelar a ação extraordinária para as guardiãs dos contornos impactados, através de um [impulsionador](#5-impulsionadores) com [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
+* criar um impulsionador com intenção de decisão, propondo adaptações em contornos (modificação ou criação) ou acordos, caso isso resolva a questão quando algo semelhante surgir novamente.
