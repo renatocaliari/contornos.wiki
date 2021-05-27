@@ -10,7 +10,7 @@ Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), q
 
 O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), por todos os perigos que elas trazem, sendo ele mesmo uma alternativa pela sua própria estrutura e dinâmica. Ao mesmo tempo, não impede que você utilize metas.
 
-[Contornos] foi inspirado em vários conceitos existentes, experiência prática e [tecnologias sociais validadas](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais).
+[Contornos] foi inspirado em [tecnologias sociais validadas](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais), outros conceitos existentes e experiência prática.
 
 ---
 
