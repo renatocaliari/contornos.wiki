@@ -234,9 +234,6 @@ Processo:
 - em sentido horário (ou anti-horário), uma pessoa fala por vez. caso seja uma ferramenta digital, é possível criar uma lista compartilhada das pessoas participantes, em qualquer ordem, e seguir essa lista.
 - é indicado utilizar um tempo máximo acordado para cada pessoa falar. se alguém tiver mais algo para falar, pode esperar a próxima rodada.
 - faça quantas rodadas forem necessárias. 
-
-### Cerimônias
-  - Etapas intencionais em cerimônias. [A ser desenvolvido]
  
 ### Manual da pessoa
 Esse app prevê que cada pessoa preencha seu próprio manual baseada nos itens a seguir.
