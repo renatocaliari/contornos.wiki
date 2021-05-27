@@ -47,12 +47,12 @@ Exemplos comparativos, caso o sistema usasse papéis operacionais em vez de cont
 
 | O que seria possível econtrar como nomes de  papéis operacionais | Como possivelmente seria chamado como Contorno | Papel estrutural de Contorno
 | :---: | :---: | :---: |
-| Gerente de Produto     | Produto     | Guardiã ou Agente [de Produto] |
-| Mestre do Atendimento     | Atendimento     | Guardiã ou Agente [de Atendimento] |
-| Doutor do Marketing   | Marketing   | Guardiã ou Agente [de Marketing] | 
-| Chefe da Operação     | Operação    | Guardiã ou Agente [de Operação] |
-| Líder Técnico         | Mentoria e Arquitetura | Guardiã ou Agente [de Mentoria e Arquitetura] |
-| Desenvolvedor         | Desenvolvimento | Guardiã ou Agente [de Desenvolvimento] |
+| Gerente de Produto     | Produto     | Guardiã ou Agente<br />[de Produto] |
+| Mestre do Atendimento     | Atendimento     | Guardiã ou Agente<br />[de Atendimento] |
+| Doutor do Marketing   | Marketing   | Guardiã ou Agente<br />[de Marketing] | 
+| Chefe da Operação     | Operação    | Guardiã ou Agente<br />[de Operação] |
+| Líder Técnico         | Mentoria e Arquitetura | Guardiã ou Agente<br />[de Mentoria e Arquitetura] |
+| Desenvolvedor         | Desenvolvimento | Guardiã ou Agente<br />[de Desenvolvimento] |
 
 # Perguntas & Respostas
 ## Como iniciar com [Contornos]?
