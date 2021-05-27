@@ -13,6 +13,13 @@ O sistema [Contornos] não prevê ou recomenda o uso de [metas](https://medium.c
 [Contornos] foi inspirado em [tecnologias sociais validadas](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais), outros conceitos existentes e experiência prática.
 
 ---
+### Mais informações
+- [Apps](https://github.com/renatoac/contornos/wiki/Apps)
+- [Perguntas & Respostas](https://github.com/renatoac/contornos/wiki/perguntas-&-respostas)
+- [Comparação entre tecnologias sociais](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais)
+- [Ferramentas digitais](https://github.com/renatoac/contornos/wiki/Ferramentas-digitais)
+
+---
 
 ### Contato
 Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Se você deseja ajuda para experimentar ou implementar, avisar sobre erros de português ou conceitos conflitantes, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
