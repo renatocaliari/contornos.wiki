@@ -53,7 +53,7 @@ Você pode experimentar um [modelo básico para aplicação de [Contornos] confi
 - [6. Impulsionadores](#6-impulsionadores)
 - [7. Decisão integrativa](#7-decisão-integrativa)
   - [7.1 Decisão integrativa assíncrona](#71-decisão-integrativa-assíncrona)
-- [8. Ações extraordinárias](#8-ações-extraordinárias)
+- [8. Ação extraordinária](#8-ação-extraordinária)
 
 ---
 
@@ -431,7 +431,7 @@ Caso uma decisão impacte outros contornos é indicado que compartilhe a propost
 ## 7.1 Decisão integrativa assíncrona
 A decisão integrativa pode ser realizada de forma assíncrona utiizando o app de [decisão integrativa assíncrona de proposta](https://github.com/renatoac/contornos/wiki/Apps/#decisão-integrativa-assíncrona-de-proposta).
 
-# 8. Ações extraordinárias
+# 8. Ação extraordinária
 É previsto que ocorram ações extraordinárias que viole acordos ou processos, caso elas precisem ser tomadas o quanto antes pois acarretam em riscos ou perda de oportunidade, não dando tempo de tratar um [impulsionador](#6-impulsionadores) para adaptação de contornos ou acordos.
 
 Essas ações atendem a duas necessidades:
