@@ -432,11 +432,14 @@ Caso uma decisão impacte outros contornos é indicado que compartilhe a propost
 A decisão integrativa pode ser realizada de forma assíncrona utiizando o app de [decisão integrativa assíncrona de proposta](https://github.com/renatoac/contornos/wiki/Apps/#decisão-integrativa-assíncrona-de-proposta).
 
 # 8. Ação extraordinária
-É previsto que ocorram ações extraordinárias que viole acordos ou processos, caso elas precisem ser tomadas o quanto antes pois acarretam em riscos ou perda de oportunidade, não dando tempo de tratar um [impulsionador](#6-impulsionadores) para adaptação de contornos ou acordos.
+É previsto que ocorram ações extraordinárias que violem estratégia, processo, elementos de controle exclusivo ou acordos.
 
 Essas ações atendem a duas necessidades:
-* resolvem um risco pontual ou atendem uma oportunidade pontual.
-* trazem luz sobre limitações da estrutura atual.
+* prevenir ou mitigar impactos negativos ou atender uma oportunidade crítica.
+* trazer luz sobre limitações da estrutura atual.
+
+Condição para ocorrer ações extraordinárias:
+* impactos negativos ou oportunidades críticas que, no julgamento de qualquer pessoa, não possam esperar pela adaptação de atributos de contornos ou processamento de um impulsionador na autoridade de outro contorno.
 
 Regras simples para realizar uma ação extraordinária:
 * considere o contexto e informações disponíveis da estrutura atual e do risco ou oportunidade.
