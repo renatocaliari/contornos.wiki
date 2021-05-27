@@ -347,9 +347,9 @@ Afirmações para darem uma nota de 1 a 5:
 - dado o que é esperado de comportamentos dentro na organização, para mim essa pessoa é um exemplo perfeito do que é esperado. (1-5)
 
 Aviso:
-- Ao falar de 'comportamentos' no item acima, coloque um link para algum material enxuto, simples, não ambíguo, com exemplos e prático sobre comportamentos esperados.
 - As palavras acima foram selecionadas intencionalmente para favorecer confiabilidade e causar variância nos dados. 
 Saiba mais sobre essas informações [no artigo sobre avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3).
+- Ao falar de 'comportamentos' mais acima, coloque um link para algum material enxuto, simples, prático, não ambíguo e com exemplos sobre comportamentos esperados.
 
 #### Acordos
 Ao instalar o app (importar o acordo), descreva os detalhes desejados e necessários:
