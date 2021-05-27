@@ -136,7 +136,7 @@ Para a última responsabilidade, levar em conta essas regras:
   * _todas responsabilidades do próprio contorno_ que não estejam delegadas a contornos internos.
   * trazer informações do contorno externo para todas participantes do seu contorno.
   * tomar ação sobre contornos sem participantes: convidar pessoas para eles ou remover o contorno, com decisão integrativa.
-  * notificar participantes do contorno sobre impulsionadores sem progressão.
+  * agir sobre impulsionadores sem progressão no contorno.
   * definir estratégia do contorno, precisando de decisão integrativa.
   * mapear processo do contorno, precisando de decisão integrativa.
   * propôr pessoas para apoiar o contorno.
@@ -147,7 +147,7 @@ Para a última responsabilidade, levar em conta essas regras:
   * _todas responsabilidades gerais de participantes de contorno_.
   * _todas responsabilidades do próprio contorno_ que não estejam delegadas a contornos internos.
   * tomar ação sobre contornos sem participantes: convidar pessoas para eles ou remover o contorno, com decisão integrativa.
-  * notificar participantes do contorno sobre impulsionadores sem progressão.
+  * agir sobre impulsionadores sem progressão no contorno.
   * definir estratégia do contorno, precisando de decisão integrativa.
   * mapear processo do contorno, precisando de decisão integrativa.
   * propôr pessoas para apoiar o contorno.
