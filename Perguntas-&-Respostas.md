@@ -1,5 +1,7 @@
-- [Perguntas & Respostas](#perguntas--respostas)
+- [Curiosidades](#curiosidades)
   - [De onde surgiu o nome Guardiã?](#de-onde-surgiu-o-nome-guardiã)
+  - [Linguagem no feminino](#linguagem-no-feminino)
+- [Perguntas & Respostas](#perguntas--respostas)
   - [Como iniciar com [Contornos]?](#como-iniciar-com-contornos)
     - [Como tomar a decisão?](#como-tomar-a-decisão)
     - [Como mapear os contornos?](#como-mapear-os-contornos)
@@ -22,8 +24,7 @@
   - [Referências sobre processo seletivo com dicas sobre modelo assíncrono](#referências-sobre-processo-seletivo)
 
 ----
-
-# Perguntas & Respostas
+# Curiosidades
 ## De onde surgiu o nome Guardiã?
 Foi inspirado em um comentário da autora Michelle Holliday sobre as guardiãs do Templo da Transição registrado nesse pequeno documentário de 7 minutos: [DEAR GUARDIANS — A Burning Man Short Film](https://www.youtube.com/watch?v=1Rdqven5MZI).
 
@@ -31,6 +32,24 @@ Foi inspirado em um comentário da autora Michelle Holliday sobre as guardiãs d
 
 Saiba mais sobre o livro da autora no artigo [Enxergando organizações como sistemas vivos - Compilado do livro The Age Of Thrivability (A Era da Prosperidade)](https://medium.com/tentaculus/organizacoes-como-sistemas-vivos-80d36e1011f3).
 
+## Linguagem no feminino
+Utilizei a linguagem no feminino como uma agente socializante de gênero, no intuito de evitar que usando no masculino houvesse uma interpretação de discriminação fundamentada no sexo.
+
+Caso perceba algum trecho no masculino, me notifique, por favor.
+
+## Inclinação de linguagem neutra potencializada, seja em gênero ou hierarquia
+Ao usar apenas contornos, e dois papéis estruturais, em vez de vários papéis operacionais, o próprio sistema inclina a usar linguagem neutra em nomes de escopos.
+
+Exemplos comparativos, caso o sistema usasse papéis operacionais em vez de contornos:
+
+| O que seria possível econtrar como nomes de  papéis operacionais | Como seria chamado como Contorno | Papel estrutural de Contorno
+| :--: | :--: | 
+| Mestre de produto     | Produto     | Guardiã ou Agente [de Produto] |
+| Doutor do marketing   | Marketing   | Guardiã ou Agente [de Mareting] | 
+| Chefe da operação     | Operação    | Guardiã ou Agente [de Operação] |
+| Líder técnico         | Mentoria e Arquitetura | Guardiã ou Agente [de Mentoria e Arquitetura] |
+
+# Perguntas & Respostas
 ## Como iniciar com [Contornos]?
 
 ### Como tomar a decisão?
