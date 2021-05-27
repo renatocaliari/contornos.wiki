@@ -1,4 +1,4 @@
-# [Versão: 0.5.8]
+# [Versão: 0.5.9]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -392,25 +392,22 @@ Impulsionadores é tudo aquilo que impulsiona o aprendizado ou adaptação da or
 
 Regras simples:
 - Qualquer participante de um contorno tem a responsabilidade de perceber e tratar impulsionadores relativos aos seus contornos ou à sua pessoa.
-- Registre os impulsionadores em algum banco de dados compartilhado e [declare a intenção](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) de cada impulsionador para processamento.
-- Ao criar um impulsionador é necessário declarar a partir de qual contorno está criando o impulsionador. Caso seja algo pessoal, não relacionado à estrutura organizacional ou ao trabalho operacional, então não será informado.
-- Um impulsionador é esperado que seja puxado por qualquer participante que tenha responsabilidade para lidar com o contexto do impulsionador.
+- [Declare a intenção](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) de cada impulsionador para processamento.
+- Registre os impulsionadores em algum banco de dados compartilhado. 
+- Ao criar um impulsionador é necessário declarar a partir de qual contorno está criando o impulsionador e para qual contorno. Ex: "Impulsionador do contorno desenvolvimento para contorno produto". Caso seja algo pessoal, não relacionado à estrutura organizacional ou ao trabalho operacional, então não precisa ser informado.
+- É esperado que um impulsionador seja puxado por qualquer participante que tenha responsabilidade para lidar com o contexto do impulsionador.
 - É necessário que os impulsionadores sejam puxados um a um, com foco no contexto e intenção do impulsionador. Não coletivize o impulsionador com assuntos e perspectivas de outras pessoas, a não ser que seja um pedido da pessoa que abriu o impulsionador original.
   - Ao tratar um impulsionador, logo que alguém perceber que o foco saiu desse impulsionador ou da pessoa que o trouxe, desviou do assunto, saiu da intenção do impulsionador ou começaram a agregar impulsionadores próprios no impulsionador da pessoa que compartilhou, **é necessário avisar e interromper para que o foco volte para o assunto, intenção e pessoa que compartilhou o impulsionador**.
-- Alguns impulsionadores podem resultar em [acordos estruturais](#471-acordos-estruturais) ou adaptação de acordos estruturais já existentes. Outros podem resultar em [projetos ou tarefas](#46-projetos-o-quê) dentro do escopo de um contorno ou à alocação de pessoas em contornos ou saída delas.
-- Caso um impulsionador não esteja dentro do escopo específico de algum contorno da organização, há dois caminhos:
-  * padrão: ele será tratado no maior contorno da organização.
-  * ou, uma [ação pessoal](#8-ações-pessoais) poderá ser realizada caso exista urgência para mitigar riscos ou aproveitar oportunidades imediatas.
 
 Exemplos de casos de impulsionadores:
-- Imagine que há uma reunião recorrente acordada que não faz mais sentido para o contorno. Poderia criar um impulsionador com [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) com uma proposta para modificar a reunião ou para eliminá-la.
-- Imagine que uma pessoa precisa fazer uma integração entre dois softwares da empresa. Se houvesse contorno que cuidasse de integrações ou tecnologia da empresa, poderia criar um impulsionador para esse contorno com a [intenção de pedido](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) por um projeto para isso. Se não houvesse contorno que cuidasse disso, poderia criar um impulsionador com a [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) propondo a criação de um.
-- Imagine que alguém saiu do contorno e gostaria de avisar o contorno. Poderia criar um impulsionador com a [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
-- Imagine que uma pessoa de um determinado contorno está se sentindo sobrecarregada e tem a percepção de que é necessário ter mais alguma pessoa como agente no contorno. Ela pode criar um impulsionador contendo uma proposta com a [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
-- Imagine que uma pessoa ganhou um filho e gostaria de compartilhar a novidade com os contornos em que participa. Poderia criar um impulsionador com a [intenção de celebração](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
-- Imagine que uma pessoa esteja tendo dificuldade para discutir assuntos importantes pela ferramenta oficial da empresa pois há mensagens enviadas a outras pessoas do contorno que passam mais de 5 dias sem respostas. Ela poderia criar um impulsionador com [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) para um acordo pessoal que prevê que é necessário responder mensagens endereçadas a si em até 48h.
+- Imagine que há uma reunião recorrente acordada que não faz mais sentido para uma pessoa. Uma participante pode criar um impulsionador com [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) com uma proposta para modificar a reunião ou para eliminá-la.
+- Imagine que uma participante precise fazer uma integração entre dois softwares da empresa. Se houver contorno que cuide de integrações ou tecnologia da empresa, poderia criar um impulsionador para esse contorno com a [intenção de pedido](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) por um projeto para isso. Se não houver contorno que cuide disso, poderia criar um impulsionador com a [intenção de pedido](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) de por um projeto para a guardiã de um contorno que englobe o escopo maior (ex: produto) processe esse impulsionador. Em paralelo também seria póssivel criar um impulsionador com a [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) propondo a criação de um contorno específico para isso, caso seja um tipo de projeto recorrente.
+- Imagine que uma participante saiu de um contorno e gostaria de avisar as partcipantes desse contornos. A participante poderia criar um impulsionador com a [intenção de aviso](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
+- Imagine que uma pessoa de um determinado contorno está se sentindo sobrecarregada e tem a percepção de que é necessário ter mais alguma pessoa como agente no contorno para dividir projetos e tarefas. Essa participante pode criar um impulsionador contendo uma proposta de alocação de uma pessoa como agente com a [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
+- Imagine que uma pessoa ganhou um filho e gostaria de compartilhar a novidade com as participantes dos contornos em que atua. Ela poderia criar um impulsionador com a [intenção de celebração](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o).
+- Imagine que uma pessoa esteja tendo dificuldade para discutir assuntos importantes pela ferramenta oficial da empresa pois há mensagens enviadas a outras pessoas do contorno que passam mais de 5 dias sem respostas. Ela poderia criar um impulsionador com [intenção de decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#declarar-inten%C3%A7%C3%A3o) para um acordo pessoal que prevê que é necessário responder mensagens que outras pessoas te marcaram em até 48h.
 
-As possibilidades de impulsionadores são quase que infinitas, surgindo a todo momento na complexidade do dia-a-dia.
+As possibilidades de impulsionadores são quase que infinitas, surgindo a todo momento na complexidade do dia-a-dia e favorecendo a adaptação contínua da organização.
 
 # 7. Decisão integrativa
 Decisão integrativa é um tipo de decisão **em consentimento** envolvendo todas as participantes de uma decisão. Quando não especificado, por padrão, uma decisão integrativa envolve todas participantes de um contorno.
