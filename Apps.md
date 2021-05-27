@@ -1,5 +1,5 @@
 # O que são Apps
-São [acordos estruturais](https://github.com/renatoac/contornos/wiki#71-acordos-estruturais) prontos para resolver algumas necessidades não contempladas, intencionalmente, no sistema operacional [[Contornos]](https://github.com/renatoac/contornos/wiki).
+São [acordos estruturais](https://github.com/renatoac/contornos/wiki#471-acordos-estruturais) prontos para resolver algumas necessidades não contempladas, intencionalmente, no sistema operacional [[Contornos]](https://github.com/renatoac/contornos/wiki).
 Um app pode ter dependência de outros app, caso seja especificado.
 
 Além dos Apps contemplados aqui, consulte também [Perguntas e Respostas](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas).
@@ -181,7 +181,7 @@ Ao apresentar uma proposta para decisão integrativa, utilize esse processo:
 - **Esclarecimento**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, de fazer perguntas para entender à fundo a proposta. Uma pergunta por vez. Assim que surgem perguntas, a pessoa que propõe pode ir respondendo. Se alguma pessoa der opinião ou sugestão, informe-a para salvar isso para o próximo passo. A etapa é apenas para esclarecimento.
 - **Reações**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para oferecer qualquer reação sobre a proposta ou sugestão que possam ajudar a melhorar a proposta. A pessoa proponente escuta todas reações mas não responde a elas.
 - **Ajustes**: baseada nas perguntas e reações, a pessoa proponente pode alterar a proposta (ou não) e esclarecer qualquer coisas que ainda não estava explícita e específica.
-- **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#9-decis%C3%A3o-integrativa)**: consentimento + integração de objeções. 
+- **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#7-decis%C3%A3o-integrativa)**: consentimento + integração de objeções. 
 
 ### Decisão integrativa assíncrona de proposta
 
@@ -197,7 +197,7 @@ Para conseguir fluidez no processo assíncrono de decisão integrativa:
   * **Esclarecimento**: 48h.
   * **Reação**: 48h.
   * **Ajuste**: 72h.
-  * **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#9-decis%C3%A3o-integrativa)**: o tempo restante antes de vencer os 30 dias. Caso passe os dias de validade a proposta é arquivada.
+  * **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#7-decis%C3%A3o-integrativa)**: o tempo restante antes de vencer os 30 dias. Caso passe os dias de validade a proposta é arquivada.
 
 #### Modelo 2
 
@@ -207,7 +207,7 @@ Para conseguir fluidez no processo assíncrono de decisão integrativa:
   * **Esclarecimento**: 48h.
   * **Reação**: 48h.
   * **Ajuste**: 72h.
-  * **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#9-decis%C3%A3o-integrativa)**: 72h.
+  * **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#7-decis%C3%A3o-integrativa)**: 72h.
     * critérios:
        * 70% de pessoas do contorno precisam declarar que não possuem objeção, desde que 70% equivalha no mínimo a 5 pessoas. 
        * caso contrário, é necessária a participação de 100% das pessoas nessa etapa e a proposta fica aguardando até vencer os 30 dias.
@@ -226,7 +226,7 @@ Ao abrir um tópico com alguém, explicite qual é sua intenção:
 - **Reação** (feedback): quando alguém deseja reações emocionais, opiniões ou ideias, mas não é esperado necessariamente respostas às reações.
 - **Discussão**: quando deseja discutir ideias e pontos de vista.
 - **Criação de proposta**: quando deseja fazer uma [ideação em grupo e criar uma proposta](#ideação-e-criação-de-proposta).
-- **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#9-decis%C3%A3o-integrativa)**: quando há uma proposta a ser decidida de forma integrativa. Se for necessário, explicite qual contorno tem autoridade para decidir ou de qual contorno é esperada a decisão.
+- **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#7-decis%C3%A3o-integrativa)**: quando há uma proposta a ser decidida de forma integrativa. Se for necessário, explicite qual contorno tem autoridade para decidir ou de qual contorno é esperada a decisão.
 
 #### Rodadas de fala
 Utilize rodadas de fala para oferecer maior equivalência ao grupo e evitar que pessoas mais extrovertidas ou influentes tenham mais poder, ou tempo de fala.
