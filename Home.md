@@ -48,7 +48,7 @@ Você pode experimentar um [modelo básico para aplicação de [Contornos] confi
   * [4.7 Acordos](#47-acordos)
     * [4.7.1 Acordos estruturais](#471-acordos-estruturais)
     * [4.7.2 Acordos pessoais](#472-acordos-pessoais)
-  * [4.8 Indicadores](#48-indicadores)
+  * [4.8 Indicadores de saúde ou progresso](#48-indicadores-de-saúde-ou-progresso)
 - [5 Quem define os atributos?](#5-quem-define-os-atributos)
 - [6. Impulsionadores](#6-impulsionadores)
 - [7. Decisão integrativa](#7-decisão-integrativa)
@@ -362,7 +362,7 @@ Crie e adapte novos acordos estruturais quando for necessário, conforme impulsi
 Acordos pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
 
-## 4.8 Indicadores
+## 4.8 Indicadores de saúde ou progresso
 Cada contorno possui indicadores, que podem ser compartilhados por mais de um contorno.
 
 É recomendado que os indicadores: 
