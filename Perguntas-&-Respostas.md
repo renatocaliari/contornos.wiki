@@ -37,17 +37,18 @@ Utilizei a linguagem no feminino como uma agente socializante de gênero, no int
 
 Caso perceba algum trecho no masculino, me notifique, por favor.
 
-## Inclinação de linguagem neutra potencializada, seja em gênero ou hierarquia
+## Linguagem neutra potencializada, seja em gênero ou hierarquia
 Ao usar apenas contornos, e dois papéis estruturais, em vez de vários papéis operacionais, o próprio sistema inclina a usar linguagem neutra em nomes de escopos.
 
 Exemplos comparativos, caso o sistema usasse papéis operacionais em vez de contornos:
 
-| O que seria possível econtrar como nomes de  papéis operacionais | Como seria chamado como Contorno | Papel estrutural de Contorno
+| O que seria possível econtrar como nomes de  papéis operacionais | Como possivelmente seria chamado como Contorno | Papel estrutural de Contorno
 | :---: | :---: | :---: |
-| Mestre de produto     | Produto     | Guardiã ou Agente [de Produto] |
-| Doutor do marketing   | Marketing   | Guardiã ou Agente [de Mareting] | 
-| Chefe da operação     | Operação    | Guardiã ou Agente [de Operação] |
-| Líder técnico         | Mentoria e Arquitetura | Guardiã ou Agente [de Mentoria e Arquitetura] |
+| Mestre de Produto     | Produto     | Guardiã ou Agente [de Produto] |
+| Doutor do Marketing   | Marketing   | Guardiã ou Agente [de Marketing] | 
+| Chefe da Operação     | Operação    | Guardiã ou Agente [de Operação] |
+| Líder Técnico         | Mentoria e Arquitetura | Guardiã ou Agente [de Mentoria e Arquitetura] |
+| Desenvolvedor         | Desenvolvimento | Guardiã ou Agente [de Desenvolvimento] |
 
 # Perguntas & Respostas
 ## Como iniciar com [Contornos]?
