@@ -209,6 +209,7 @@ Apesar das referências abaixo não serem apenas sobre mapeamento de processos, 
 - [Ten Conditions for Change - a framework for creating positive behaviors](https://www.sparkwave.tech/conditions-for-change/)
 
 ## Referências sobre salários
+- [Want to reinvent how you do salaries in your organisation?](https://medium.com/greaterthan/want-to-reinvent-how-you-do-salaries-in-your-organisation-ec73c1f6b96d)
 - [Roles, jobs and salaries in sociocracy](https://www.sociocracyforall.org/roles-jobs-pay/)
 - [Time To Experiment: Democratizing Our Budgets](https://corporate-rebels.com/time-to-experiment-democratizing-your-budgets/)
 - [Here’s why our team now chooses their own salaries](https://hanno.co/journal/choose-your-own-salary/)
