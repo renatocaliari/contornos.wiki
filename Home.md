@@ -1,4 +1,4 @@
-# [Versão: 0.5.9]
+# [Versão: 0.5.10]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -55,7 +55,7 @@ Você pode experimentar um [modelo básico para aplicação de [Contornos] confi
   * [4.7 Acordos](#47-acordos)
     * [4.7.1 Acordos estruturais](#471-acordos-estruturais)
     * [4.7.2 Acordos pessoais](#472-acordos-pessoais)
-  * [4.8 Indicadores de saúde ou progresso](#48-indicadores-de-saúde-ou-progresso)
+  * [4.8 Indicadores de saúde e resultado](#48-indicadores-de-saúde-e-resultado)
 - [5 Quem define os atributos?](#5-quem-define-os-atributos)
 - [6. Impulsionadores](#6-impulsionadores)
 - [7. Decisão integrativa](#7-decisão-integrativa)
@@ -370,13 +370,18 @@ Crie e adapte novos acordos estruturais quando for necessário, conforme impulsi
 Acordos pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
 
-## 4.8 Indicadores de saúde ou progresso
+## 4.8 Indicadores de saúde e resultado
 Cada contorno possui indicadores, que podem ser compartilhados por mais de um contorno.
 
 É recomendado que os indicadores: 
 - sejam relacionados a aspectos de qualidade e quantidade com relação à razão de existir, estratégia e resultado gerado na perspectiva dos clientes do contorno.
 - sejam baseados em resultado e não em atividades (outcome-based e não activity-based).
 - sejam compostos por indicadores iniciais (leading) e atrasados (lagging). Indicadores iniciais nos dizem sobre tendências e sinais preditivos. Indicadores atrasados confirmam uma tendência em andamento, tendo relação com medição de rendimento ("throughput"). Isso inclui, por exemplo, informações se um contorno está resolvendo suas demandas.  
+
+Ideia de de categorias de indicadores:
+- de resultado, com limites inferior e superior, na perspectiva das pessoas clientes: usadas em suas tomadas de decisões e escolha dos serviços ou produtos. Abaixo do limite inferior, não está atendendo necessidades das pessoas clientes, acima pode indicar que está superando expectativas, porém também pode estar super servindo desnecessariamente, causando prejuízos em outros aspectos do negócio, serviço ou produto.
+- de saúde, com limites inferior e superior, para monitorar aspectos do negócio, serviço ou produto. 
+- de melhoria, com um alvo, em caso excepcional apenas caso seja necessário promover uma mudança rápida urgente para manter o negócio, produto ou serviço.
 
 A escolha dos indicadores para um determinado contorno é feita através de decisão integrativa pelo contorno externo, no qual também tem como participante a guardiã do contorno que assumirá os indicadores.
 
