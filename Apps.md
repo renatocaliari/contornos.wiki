@@ -231,7 +231,7 @@ Ao abrir um tópico com alguém, explicite qual é sua intenção:
 Utilize rodadas de fala para oferecer maior equivalência ao grupo e evitar que pessoas mais extrovertidas ou influentes tenham mais poder, ou tempo de fala.
 
 Processo:
-- em sentido horário (ou anti-horário), uma pessoa fala por vez. caso seja uma ferramenta digital, é possível criar uma lista compartilhada das pessoas participantes, em qualquer ordem, e seguir essa lista.
+- em sentido horário (ou anti-horário), uma pessoa fala por vez. caso a conversa síncrona seja através de uma ferramenta digital, é possível criar uma lista compartilhada das pessoas participantes, em qualquer ordem, e seguir essa lista.
 - é indicado utilizar um tempo máximo acordado para cada pessoa falar. se alguém tiver mais algo para falar, pode esperar a próxima rodada.
 - faça quantas rodadas forem necessárias. 
  
