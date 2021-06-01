@@ -1,4 +1,5 @@
 - [Curiosidades](#curiosidades)
+  - [Sobre os princípios](#sobre-os-princípios)
   - [De onde surgiu o nome Guardiã?](#de-onde-surgiu-o-nome-guardiã)
   - [Linguagem no feminino](#linguagem-no-feminino)
   - [Linguagem neutra potencializada, seja em gênero ou hierarquia](#linguagem-neutra-potencializada-seja-em-gênero-ou-hierarquia)
@@ -26,6 +27,9 @@
 
 ----
 # Curiosidades
+## Sobre os princípios
+Os três primeiros princípios foram inspirados nos [Three Ways (DevOps)](https://itrevolution.com/the-three-ways-principles-underpinning-devops/).
+
 ## De onde surgiu o nome Guardiã?
 Foi inspirado em um comentário da autora Michelle Holliday sobre as guardiãs do Templo da Transição registrado nesse pequeno documentário de 7 minutos: [DEAR GUARDIANS — A Burning Man Short Film](https://www.youtube.com/watch?v=1Rdqven5MZI).
 
