@@ -1,4 +1,4 @@
-# [Versão: 0.5.10]
+# [Versão: 0.5.11]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -379,9 +379,9 @@ Cada contorno possui indicadores, que podem ser compartilhados por mais de um co
 - sejam compostos por indicadores iniciais (leading) e atrasados (lagging). Indicadores iniciais nos dizem sobre tendências e sinais preditivos. Indicadores atrasados confirmam uma tendência em andamento, tendo relação com medição de rendimento ("throughput"). Isso inclui, por exemplo, informações se um contorno está resolvendo suas demandas.  
 
 Categorias de indicadores:
-- de resultado, com limites inferior e superior, na perspectiva das pessoas clientes: usadas em suas tomadas de decisões e escolha dos serviços ou produtos. Abaixo do limite inferior, não está atendendo necessidades das pessoas clientes, acima pode indicar que está superando expectativas, porém também pode estar super servindo desnecessariamente, causando prejuízos em outros aspectos do negócio, serviço ou produto.
-- de saúde, com limites inferior e superior, para monitorar aspectos do negócio, serviço ou produto. 
-- de melhoria, com um alvo, em caso excepcional apenas caso seja necessário promover uma mudança rápida urgente para manter o negócio, produto ou serviço.
+- de resultado, na perspectiva de clientes: indicadores que usam em suas tomadas de decisões e escolha dos serviços ou produtos. É possível ter delimitador inferior e/ou superior. Abaixo do limite inferior, não está atendendo necessidades de clientes. Acima do superior pode indicar que clientes não percebem os benefícios a mais e também pode estar super servindo desnecessariamente quando causa prejuízos em outros aspectos do negócio, serviço ou produto.
+- de saúde, para monitorar aspectos importantes do negócio, serviço ou produto. É possível ter determinador inferior e/ou superior, quando há limites conhecidos que indicam o intervalo de saúde. 
+- de urgência, com um alvo, em caso excepcional apenas quando é necessário promover uma mudança rápida para salvar o negócio, produto ou serviço.
 
 A escolha dos indicadores para um determinado contorno é feita através de decisão integrativa pelo contorno externo, no qual também tem como participante a guardiã do contorno que assumirá os indicadores.
 
