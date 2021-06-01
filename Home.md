@@ -285,10 +285,11 @@ Entender as demandas e etapas auxiliará saber que tipo de outros contornos inte
 O processo deve ser feito na perspectiva da demanda e do valor entregue - quem pede, precisa ou receberá o resultado do trabalho - , com a intenção de minimizar ambiguidade e desperdício, alinhar expectativas, minimizar fatiga por decisões e manter o nível de qualidade, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_), identificando como os contornos interagem e quais são responsáveis pelas etapas e ações.
 
 Regras simples:
+* o mapeamento do processo é de responsabilidade da guardiã, consultando pessoas envolvidas no processo. 
+* é necessário decisão integrativa para utilizá-lo no contorno.
 * capturar todas as etapas necessárias em um fluxo sem chegar no nível de prever pequenas tarefas. 
 * comece com a pergunta: qual a primeira coisa que é feito ou precisa ser feita quando uma demanda chega? E depois, pergunta: qual a próxima coisa? Continue com essa pergunta até responder a pergunta: o que precisa ser concluído para entregar o resultado?
 
-O mapeamento do processo é de responsabilidade da guardiã, porém é necessário decisão integrativa.
 
 ## 4.5 Elementos de controle exclusivo (’Como?’)
 Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as participantes do contorno que detém o controle exclusivo.
