@@ -377,11 +377,11 @@ Apesar de indicadores raramente fornecerem respostas definitivas, eles promovem 
 
 Categorias de indicadores:
 - de resultado, na perspectiva de clientes: indicadores que usam em suas tomadas de decisões e escolha dos serviços ou produtos. É possível ter delimitador inferior e/ou superior. Abaixo do limite inferior, não está atendendo necessidades de clientes. Acima do superior pode indicar que clientes não percebem os benefícios a mais e também pode estar super servindo desnecessariamente quando causa prejuízos em outros aspectos do negócio, serviço ou produto.
-- de saúde, para monitorar aspectos importantes do negócio, serviço ou produto. É possível ter determinador inferior e/ou superior, quando há limites conhecidos que indicam o intervalo de saúde. 
+- de saúde, para monitorar aspectos importantes do negócio, serviço, produto ou engajameno de pessoas em um contorno. É possível ter determinador inferior e/ou superior, quando há limites conhecidos que indicam o intervalo de saúde. 
 - de urgência, com um alvo, em caso excepcional apenas quando for necessário promover uma mudança rápida para salvar o negócio, produto ou serviço.
 
 É recomendado que os indicadores: 
-- sejam relacionados a aspectos de qualidade e quantidade com relação à razão de existir, estratégia e resultado gerado na perspectiva dos clientes do contorno.
+- sejam relacionados a aspectos de qualidade e quantidade com relação à razão de existir, estratégia, resultado gerado na perspectiva dos clientes do contorno ou engajamento de pessoas.
   - mudanças na estratégia de um contorno levam a adaptações de alguns inidicadores que possam refletir a execução e resultado da estratégia.
   - mudanças na forma que clientes avaliam um resultado levam a adaptações de alguns indicadores que possam refletir a avaliação desse resultado.
 - sejam baseados em resultado e não em atividades (outcome-based e não activity-based).
