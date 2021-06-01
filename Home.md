@@ -73,10 +73,6 @@ Você pode experimentar um [modelo básico para aplicação de [Contornos] confi
   - Considerar informações das pessoas impactadas que não participam das decisões.
 - Disponibilizar e tornar compreensível as informações para todas as pessoas participantes da organização.
 - Tudo é permitido desde que não seja explicitamente proibido.
----
-
-Curiosidade:
-- os três primeiros princípios foram inspirados nos [Three Ways (DevOps)](https://itrevolution.com/the-three-ways-principles-underpinning-devops/).
 
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
