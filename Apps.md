@@ -10,6 +10,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 # Apps
 - [Novos papéis estruturais](#novos-papéis-estruturais)
   - [Papel estrutural de Representante](#papel-estrutural-de-representante)
+  - [Papel estrutural de Sinapse](#papel-estrutural-de-sinapse)
   - [Papel estrutural de Facilitadora](#papel-estrutural-de-facilitadora)
   - [Papel estrutural de Secretária](#papel-estrutural-de-secretária)
 - [Contornos especiais](#contornos-especiais)
@@ -76,6 +77,16 @@ Caso o contorno que oferecerá uma representante já tenha uma representante nom
 - Rodada de anúncio das nomeações: em uma rodada, peça para cada pessoa anunciar sua nomeação e suas razões de forma breve.
 - Rodada de alterações: em uma rodada, ofereça oportunidade das pessoas mudarem sua nomeação. Se alguma pessoa alterar sua nomeação, pergunte se ela deseja compartilhar o que levou a essa mudança.
 - Proposta e decisão integrativa: a guardiã faz uma proposta levando em consideração os nomes e razões que as outras pessoas trouxeram nas nomeações. As participantes fazem uma decisão integrativa.
+
+### Papel estrutural de Sinapse
+#### Razão de existir
+* oferecer perspectivas e vozes não previstas de várias partes da organização para tomada de decisões integrativas que tenham responsabilidade e autoridade para definir algo para mais de um contorno ao mesmo tempo.
+
+#### Responsabilidades
+  * participar ativamente de todas tomadas de decisões integrativas
+
+#### Regras simples
+  * a cada 4 meses são sorteadas 4 pessoas de contornos internos para participar do papel Sinapse em contornos que possuam responsabilidade e autoridade para definir algo para mais de um contorno ao mesmo tempo.
 
 ### Papel estrutural de Facilitadora
 (A ser desenvolvido)
