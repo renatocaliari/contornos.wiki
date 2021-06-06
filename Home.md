@@ -70,7 +70,8 @@ Você pode experimentar um [modelo básico para aplicação de [Contornos] confi
 - Experimentar e aprender continuamente. 
 - Descentralizar decisões. 
   - Quando for necessário decidir em mais de uma pessoa, decidir em poucas pessoas que representem os escopos impactados.
-  - Considerar informações das pessoas impactadas que não participam das decisões.
+  - Considerar informações das pessoas impactadas que não participam das decisões antes de tomar decisões.
+  - Colher reações das pessoas impactadas que não participam das decisões depois de tomar decisões.
 - Disponibilizar e tornar compreensível as informações para todas as pessoas participantes da organização.
 - Tudo é permitido desde que não seja explicitamente proibido.
 
