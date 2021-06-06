@@ -1,6 +1,7 @@
 - [Curiosidades](#curiosidades)
   - [Sobre os princípios](#sobre-os-princípios)
   - [De onde surgiu o nome Guardiã?](#de-onde-surgiu-o-nome-guardiã)
+  - [Sobre o sorteio de pessoas no [Contorno Norte]](#sobre-o-sorteio-de-pessoas-no-contorno-norte)
   - [Linguagem no feminino](#linguagem-no-feminino)
   - [Linguagem neutra potencializada, seja em gênero ou hierarquia](#linguagem-neutra-potencializada-seja-em-gênero-ou-hierarquia)
 - [Perguntas & Respostas](#perguntas--respostas)
@@ -38,6 +39,9 @@ Foi inspirado em um comentário da autora Michelle Holliday sobre as guardiãs d
 Saiba mais sobre o livro da autora no artigo [Enxergando organizações como sistemas vivos - Compilado do livro The Age Of Thrivability (A Era da Prosperidade)](https://medium.com/tentaculus/organizacoes-como-sistemas-vivos-80d36e1011f3).
 
 Além dessa curiosidade sobre a fonte de inspiração, utilizei o nome 'Guardiã' para tentar minimizar viés de hierarquia. Guardar um contorno, acredito que evita qualquer possibilidade de parecer 'chefe' ou 'acima' de alguém. A relação de ser guardiã é com algum contorno e não com alguma pessoa.
+
+## Sobre o sorteio de pessoas no Contorno Norte
+A ideia de sorteio de pessoas no [Contorno Norte](https://github.com/renatoac/contornos/wiki/Apps#contorno-norte) foi inspirada no processo [Wisdom Council](https://www.wisedemocracy.org/3-wisdom-council-process.html), mas diferentemente dele, são menos pessoas sorteadas e o grupo também tem pessoas não sorteadas.
 
 ## Linguagem no feminino
 Por todo o sistema [Contornos] busquei utilizar a linguagem no feminino como uma agente socializante de gênero, no intuito de evitar que, usando no masculino, houvesse uma interpretação de discriminação fundamentada no sexo.
