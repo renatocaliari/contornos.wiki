@@ -23,4 +23,4 @@
 - [Consider.it](https://consider.it/) - CIVIL, ORGANIZED, AND EFFICIENT ONLINE DIALOGUE by visually summarizing what your community thinks and why
 
 ## Para votação e enquetes
-- [electionbuddy]()
+- [ElectionBuddy](https://electionbuddy.com/) - Every Vote Counts. ElectionBuddy is the easiest way to improve voter engagement, save time, create a better voter experience, and guarantee election integrity.
