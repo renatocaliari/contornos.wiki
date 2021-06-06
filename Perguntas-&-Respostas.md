@@ -1,7 +1,7 @@
 - [Curiosidades](#curiosidades)
   - [Sobre os princípios](#sobre-os-princípios)
-  - [De onde surgiu o nome Guardiã?](#de-onde-surgiu-o-nome-guardiã)
-  - [Sobre o sorteio de pessoas no [Contorno Norte]](#sobre-o-sorteio-de-pessoas-no-contorno-norte)
+  - [De onde surgiu o nome Guaridã?](#de-onde-surgiu-o-nome-de-guardiã)
+  - [De onde surgiu a ideia do [papel estrutural de Sinapse](https://github.com/renatoac/contornos/wiki/Apps#papel-estrutural-de-sinapse)?](#de-onde-surgiu-a-ideia-do-papel-estrutural-de-sinapse)
   - [Linguagem no feminino](#linguagem-no-feminino)
   - [Linguagem neutra potencializada, seja em gênero ou hierarquia](#linguagem-neutra-potencializada-seja-em-gênero-ou-hierarquia)
 - [Perguntas & Respostas](#perguntas--respostas)
@@ -40,8 +40,8 @@ Saiba mais sobre o livro da autora no artigo [Enxergando organizações como sis
 
 Além dessa curiosidade sobre a fonte de inspiração, utilizei o nome 'Guardiã' para tentar minimizar viés de hierarquia. Guardar um contorno, acredito que evita qualquer possibilidade de parecer 'chefe' ou 'acima' de alguém. A relação de ser guardiã é com algum contorno e não com alguma pessoa.
 
-## Sobre o sorteio de pessoas no Contorno Norte
-A ideia de sorteio de pessoas no [Contorno Norte](https://github.com/renatoac/contornos/wiki/Apps#contorno-norte) foi inspirada no processo [Wisdom Council](https://www.wisedemocracy.org/3-wisdom-council-process.html), mas diferentemente dele, são menos pessoas sorteadas e o grupo também tem pessoas não sorteadas.
+## De onde surgiu a ideia do papel estrutural de Sinapse?
+A ideia de sorteio de pessoas foi inspirada no processo [Wisdom Council](https://www.wisedemocracy.org/3-wisdom-council-process.html).
 
 ## Linguagem no feminino
 Por todo o sistema [Contornos] busquei utilizar a linguagem no feminino como uma agente socializante de gênero, no intuito de evitar que, usando no masculino, houvesse uma interpretação de discriminação fundamentada no sexo.
