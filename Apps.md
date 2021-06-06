@@ -80,20 +80,19 @@ Caso o contorno que oferecerá uma representante já tenha uma representante nom
 
 ### Papel estrutural de Sinapse
 #### Razão de existir
-* oferecer perspectivas e vozes não previstas de várias partes da organização para tomada de decisões integrativas que tenham responsabilidade e autoridade para definir algo para mais de um contorno ao mesmo tempo.
+  * oferecer perspectivas e vozes não previstas de várias partes da organização para tomada de decisões integrativas que tenham responsabilidade e autoridade para definir algo para mais de um contorno ao mesmo tempo.
 
 #### Responsabilidades
   * participar ativamente de todas tomadas de decisões integrativas
 
 #### Regras simples
-  * a cada 4 meses são sorteadas 4 pessoas de contornos internos para participar do papel Sinapse em contornos que possuam responsabilidade e autoridade para definir algo para mais de um contorno ao mesmo tempo.
+  * a cada 4 meses são sorteadas 4 pessoas de contornos internos para participar do papel Sinapse de um contorno que possua responsabilidade e autoridade para definir algo para mais de um contorno ao mesmo tempo.
 
 ### Papel estrutural de Facilitadora
 (A ser desenvolvido)
 
 ### Papel estrutural de Secretária
 (A ser desenvolvido)
-
 
 ## Contornos especiais
 ### Contorno "Norte"
@@ -114,7 +113,7 @@ Caso o contorno que oferecerá uma representante já tenha uma representante nom
 
 **Acordo estrutural interno:**
 - todas decisões tomadas no contorno serão por decisão integrativa.
-- ao menos 4 pessoas sorteadas, da organização, farão parte do contorno. Um novo sortei é feito a cada 4 meses.
+- o contorno Norte terá o [papel estrutural Sinapse](https://github.com/renatoac/contornos/wiki/Apps#papel-estrutural-de-sinapse), com 4 pessoas sorteadas da organização.
 - a guardiã do maior contorno, a organização em si, deixa de ter a estratégia da organização como um elemento exclusivo de controle.
 - a guardiã do maior contorno, a organização em si, e a guardiã do contorno "Norte" delegam a responsabilidade de definir a estratégia da organização para as participantes do contorno "Norte".
 
