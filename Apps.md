@@ -86,8 +86,8 @@ Caso o contorno que oferecerá uma representante já tenha uma representante nom
   * participar ativamente de todas tomadas de decisões integrativas
 
 #### Regras simples
-  * a cada 4 meses são sorteadas 4 pessoas de contornos internos para participar do papel Sinapse de um contorno que possua responsabilidade e autoridade para definir algo para mais de um contorno ao mesmo tempo.
-
+  * a cada 4 meses são sorteadas 4 pessoas de contornos internos de qualquer nível para participar do papel Sinapse de um contorno que possua responsabilidade e autoridade para definir algo para mais de um contorno ao mesmo tempo.
+  
 ### Papel estrutural de Facilitadora
 (A ser desenvolvido)
 
