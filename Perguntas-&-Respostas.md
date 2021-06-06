@@ -1,7 +1,7 @@
 - [Curiosidades](#curiosidades)
   - [Sobre os princípios](#sobre-os-princípios)
   - [De onde surgiu o nome Guaridã?](#de-onde-surgiu-o-nome-de-guardiã)
-  - [De onde surgiu a ideia do ?](#de-onde-surgiu-a-ideia-do-papel-estrutural-de-sinapse)
+  - [De onde surgiu a ideia papel estrutural de Sinapse?](#de-onde-surgiu-a-ideia-do-papel-estrutural-de-sinapse)
   - [Linguagem no feminino](#linguagem-no-feminino)
   - [Linguagem neutra potencializada, seja em gênero ou hierarquia](#linguagem-neutra-potencializada-seja-em-gênero-ou-hierarquia)
 - [Perguntas & Respostas](#perguntas--respostas)
@@ -40,7 +40,7 @@ Saiba mais sobre o livro da autora no artigo [Enxergando organizações como sis
 
 Além dessa curiosidade sobre a fonte de inspiração, utilizei o nome 'Guardiã' para tentar minimizar viés de hierarquia. Guardar um contorno, acredito que evita qualquer possibilidade de parecer 'chefe' ou 'acima' de alguém. A relação de ser guardiã é com algum contorno e não com alguma pessoa.
 
-## De onde surgiu a ideia do papel estrutural de Sinapse?
+## De onde surgiu a ideia do [papel estrutural de Sinapse](https://github.com/renatoac/contornos/wiki/Apps#papel-estrutural-de-sinapse)?
 A ideia de sorteio de pessoas foi inspirada no processo [Wisdom Council](https://www.wisedemocracy.org/3-wisdom-council-process.html).
 
 ## Linguagem no feminino
