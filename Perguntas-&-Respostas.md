@@ -1,7 +1,7 @@
 - [Curiosidades](#curiosidades)
   - [Sobre os princípios](#sobre-os-princípios)
   - [De onde surgiu o nome Guaridã?](#de-onde-surgiu-o-nome-de-guardiã)
-  - [De onde surgiu a ideia do [papel estrutural de Sinapse](https://github.com/renatoac/contornos/wiki/Apps#papel-estrutural-de-sinapse)?](#de-onde-surgiu-a-ideia-do-papel-estrutural-de-sinapse)
+  - [De onde surgiu a ideia do [papel estrutural de Sinapse](https://github.com/renatoac/contornos/wiki/Apps#papel-estrutural-de-sinapse)](#de-onde-surgiu-a-ideia-do-papel-estrutural-de-sinapse)
   - [Linguagem no feminino](#linguagem-no-feminino)
   - [Linguagem neutra potencializada, seja em gênero ou hierarquia](#linguagem-neutra-potencializada-seja-em-gênero-ou-hierarquia)
 - [Perguntas & Respostas](#perguntas--respostas)
