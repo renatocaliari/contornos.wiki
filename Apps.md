@@ -103,11 +103,12 @@ Caso o contorno que oferecerá uma representante já tenha uma representante nom
 
 **Acordo estrutural interno:**
 - todas decisões tomadas no contorno serão por decisão integrativa.
+- ao menos 4 pessoas sorteadas, da organização, farão parte do contorno. Um novo sortei é feito a cada 4 meses.
 - a guardiã do maior contorno, a organização em si, deixa de ter a estratégia da organização como um elemento exclusivo de controle.
 - a guardiã do maior contorno, a organização em si, e a guardiã do contorno "Norte" delegam a responsabilidade de definir a estratégia da organização para as participantes do contorno "Norte".
 
 **Definir:**
-- critérios que informem quais pessoas participarão deste contorno. Exemplo: pessoas com mais de X anos na organização + pessoais que investiram acima de X na organização + pessoas convidadas pelas participantes do contorno que passem por decisão integrativa.  
+- critérios que informem quais pessoas participarão deste contorno, além das sorteadas. Exemplo: guardiãs de contornos de primeiro e segundo nível; pessoas com mais de X anos na organização + pessoais que investiram acima de X na organização + pessoas convidadas pelas participantes do contorno que passem por decisão integrativa.  
 
 ### Contorno "Manutenção de Parceria"
 
