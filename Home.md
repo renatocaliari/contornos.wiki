@@ -128,6 +128,10 @@ Para a última responsabilidade, levar em conta essas regras:
 
 
 ## 3.1 Papéis estruturais
+Há dois papéis estruturais básicos em Contornos: guardiã e agente.
+
+Além desses dois papéis estruturais, é possível instalar [papéis estruturais extras](https://github.com/renatoac/contornos/wiki/Apps#pap%C3%A9is-estruturais-extras), como: Representante, Sinapse, Facilitadora e Secretária.
+
 
 ### 3.1.1 Guardiã do contorno
 
