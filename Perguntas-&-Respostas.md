@@ -74,19 +74,22 @@ Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
 3. Faça [uma proposta com decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#processo-para-propostas-de-decis%C3%B5es-integrativas) para utilizar [Contornos] entre esse público apenas.
 4. Defina os contornos do público convidado no passo 1.
 5. Defina quem serão as guardiãs dos contornos internos.
-6. Inicie experimentando nesse contorno.
-
-#### Organização inteira
-* **organização inteira, de cima para baixo**
+6. Inicie o experimento nesse contorno.
+7. Após 1 semana, colete reações das pessoas que fazem parte do experimento. Compile e compartilhe com essas pessoas. 
+8. Faça uma dinâmica para discussão sobre o experimento em pequenos grupos. Sugestão: [world-cafe](http://www.theworldcafe.com/key-concepts-resources/world-cafe-method/).
+9. Repita os passos 7 e 8, porém, agora, de 15 em 15 dias, até chegarem em 3 meses de experimento.
+ 
+#### Na organização inteira
+* **de cima para baixo**
 1. Obtenha a aprovação da pessoa na liderança do nível mais alto da hierarquia. 
 2. Convide a camada mais alta da hierarquia.
 3. Siga os [passos para 'implementar'](#passos-para-implementar).
 4. Caso decidam avançar, compartilhe sobre o sistema [Contornos] com todas as pessoas da organização, informando a motivação. Dê tempo para estudarem e anotarem dúvidas e preocupações. Faça uma sessão com espaço para perguntas e respostas.
-5. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que para continuar terá que ter aprovação acima de 80% das pessoas.
+5. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que para continuar terá que ter aprovação acima de 80% das pessoas. Permita que também expressem suas preocupações e também o motivo do voto "sim" ou "não".
 
 Se aprovação acima de 80%:
 
-6. Anote as preocupações dos 20% das pessoas que não aprovaram. Veja se há acordos possíveis de se fazer que minimizem as preocupações.
+6. Veja se há acordos possíveis de se fazer para minimizar as preocupações e os motivos registrados para as notas "não".
 7. Siga os [passos para 'implementar'](#passos-para-implementar), dessa vez na organização inteira.
 
 * **grupos que atendem público externo**
@@ -101,7 +104,7 @@ Se aprovação acima de 80%:
 3. Siga os [passos para 'implementar'](#passos-para-implementar).
 4. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. E com o tempo vá desdobrando para os outros contornos mais internos.
 
-#### Grupo local
+#### Em um guupo local
 Se você deseja implementar apenas em um grupo local da organização:
 1. Siga os [passos para 'implementar'](#passos-para-implementar) apenas nesse grupo local.
 
