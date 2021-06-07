@@ -95,11 +95,11 @@ Uma pessoa pode estar em vários contornos e um contorno pode conter várias pes
 Crie contornos quando: 
 - perceber alguns padrões recorrentes para potencializar eficácia e compreensão compartilhada.
 - desejar delegar parte das responsabilidades e elementos de controle exclusivo.
-- o número de participantes de um contorno passar de 7 pessoas. 
+- o número de participantes de um contorno passar de 7-10 pessoas. 
 
 Regras simples: 
 - desenhe novos contornos a partir de demandas do público, interno ou externo.
-- potencialize a criação de contornos que dependam de entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_) entre eles estejam dentro de um mesmo contorno externo. 
+- potencialize a criação de contornos que dependam de entregas recorrentes, previstas e necessárias entre eles (_handover_ ou _handoff_)  dentro de um mesmo contorno externo. 
 
 Uma forma que pode ajudar descobrir a necessidade de contornos internos é mapear um [processo existente ou necessário no contorno](#44-processo-como).
 
