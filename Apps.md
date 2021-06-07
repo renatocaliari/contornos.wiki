@@ -8,7 +8,7 @@ Além dos Apps contemplados aqui, consulte também [Perguntas e Respostas](https
 Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos acordos estruturais. 
 
 # Apps
-- [Novos papéis estruturais](#novos-papéis-estruturais)
+- [Papéis estruturais extras](#papéis-estruturais-extras)
   - [Papel estrutural de Representante](#papel-estrutural-de-representante)
   - [Papel estrutural de Sinapse](#papel-estrutural-de-sinapse)
   - [Papel estrutural de Facilitadora](#papel-estrutural-de-facilitadora)
@@ -41,7 +41,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Remuneração e salários](#remunera%C3%A7%C3%A3o-e-sal%C3%A1rios)
 - [Processo seletivo](#processo-seletivo)
 
-## Novos papéis estruturais
+## Papéis estruturais extras
 ### Papel estrutural de Representante
 
 #### Razão de existir
