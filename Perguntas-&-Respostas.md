@@ -5,7 +5,7 @@
   - [Linguagem no feminino](#linguagem-no-feminino)
   - [Linguagem neutra potencializada, seja em gênero ou hierarquia](#linguagem-neutra-potencializada-seja-em-gênero-ou-hierarquia)
 - [Perguntas & Respostas](#perguntas--respostas)
-  - [Como iniciar com [Contornos]?](#como-iniciar-com-contornos)
+  - [Como iniciar com o sistema Contornos?](#como-iniciar-com-o-sistema-contornos)
     - [Como tomar a decisão?](#como-tomar-a-decisão)
     - [Como mapear os contornos?](#como-mapear-os-contornos)
   - [O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?](#o-que-fazer-se-desejamos-tomar-todas-as-decis%C3%B5es-de-um-contorno-de-forma-integrativa)
@@ -63,7 +63,7 @@ Exemplos comparativos, caso o sistema usasse papéis operacionais em vez de cont
 | Desenvolvedor         | Desenvolvimento | Guardiã ou Agente<br />[de Desenvolvimento] |
 
 # Perguntas & Respostas
-## Como iniciar com [Contornos]?
+## Como iniciar com o sistema Contornos?
 
 ### Como tomar a decisão?
 Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
