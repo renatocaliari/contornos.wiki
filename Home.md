@@ -1,4 +1,4 @@
-# [Versão: 0.5.13]
+# [Versão: 0.5.14]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -104,9 +104,11 @@ Regras simples:
 Uma forma que pode ajudar descobrir a necessidade de contornos internos é mapear um [processo existente ou necessário no contorno](#44-processo-como).
 
 ## 2.2 Como adaptar ou remover um contorno?
-A qualquer momento que alguém perceber que um contorno precisa ser adaptado, seja qual for o atributo, ou que não tem mais uma razão de existir própria, uma proposta pode ser feita para a realização dessa alteração ou remoção.
+A qualquer momento que alguém perceber que um contorno precisa, ou é desejável, ser adaptado, seja qual for o atributo, ou que não tem mais uma razão de existir, uma proposta pode ser feita para a realização dessa alteração ou remoção do contorno.
 
-Para remoção de um contorno, é necessário decisão integrativa pelo contorno externo. Para adaptação do contorno, é necessário identificar qual é o atributo e quem tem autoridade para adaptá-lo.
+Para remoção de um contorno, é necessário decisão integrativa pelo contorno externo, podendo decidir quais contornos internos ao contorno sendo excluído desejam trazer para o contorno que está tomando a decisão.
+
+Para adaptação do contorno, é necessário identificar qual é o atributo e quem tem autoridade para adaptá-lo.
 
 # 3. Participação em contornos
 A participação em contornos acontece por meio de alocação de pessoas em um dos dois papéis estruturais: guardiã ou agente.
