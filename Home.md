@@ -16,6 +16,7 @@ O sistema [Contornos] não prevê ou recomenda o uso de metas, por [todos os per
 ### Mais informações
 - [Apps](https://github.com/renatoac/contornos/wiki/Apps) - aplicações extras para o sistema Contornos
 - [Perguntas & Respostas](https://github.com/renatoac/contornos/wiki/perguntas-&-respostas)
+  - [Como iniciar com o sistema Contornos?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#como-iniciar-com-o-sistema-contornos)
 - [Comparação entre tecnologias sociais](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais)
 - [Ferramentas digitais](https://github.com/renatoac/contornos/wiki/Ferramentas-digitais) para apoiar no uso do sistema Contornos
 
