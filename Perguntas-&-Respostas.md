@@ -94,6 +94,7 @@ Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
 7. Siga os [passos para 'implementar'](#passos-para-implementar), dessa vez na organização inteira.
 
 -> Se não tiver aprovação acima de 80%:
+
 Inicie em grupo local, veja mais abaixo.
 
 * **grupos que atendem público externo**
