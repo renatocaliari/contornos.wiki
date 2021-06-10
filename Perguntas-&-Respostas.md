@@ -88,10 +88,13 @@ Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
 4. Caso decidam avançar, compartilhe sobre o sistema [Contornos] com todas as pessoas da organização, informando a motivação. Dê tempo para estudarem e anotarem dúvidas e preocupações. Faça uma sessão com espaço para perguntas e respostas.
 5. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que para continuar terá que ter aprovação acima de 80% das pessoas. Permita que também expressem suas preocupações e também o motivo do voto "sim" ou "não".
 
-Se aprovação acima de 80%:
+-> Se aprovação acima de 80%:
 
 6. Veja se há acordos possíveis de se fazer para minimizar as preocupações e os motivos registrados para as notas "não".
 7. Siga os [passos para 'implementar'](#passos-para-implementar), dessa vez na organização inteira.
+
+-> Se não tiver aprovação acima de 80%:
+Inicie em grupo local, veja mais abaixo.
 
 * **grupos que atendem público externo**
 1. Obtenha a aprovação da pessoa na liderança do nível mais alto da hierarquia. 
@@ -109,7 +112,7 @@ Se aprovação acima de 80%:
 5. Desdobre para outros contornos mais internos.
 6. Inicie por outras áreas da organização.
 
-#### Em um guupo local
+#### Em um grupo local
 Se você deseja implementar apenas em um grupo local da organização:
 1. Siga os [passos para 'implementar'](#passos-para-implementar) apenas nesse grupo local.
 
