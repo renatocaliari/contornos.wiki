@@ -72,12 +72,13 @@ Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
 1. Convide o público desejado: veja nos tópicos abaixo algumas opções. 
 2. Compartilhe sobre o sistema [Contornos] com esse público e faça uma sessão descrevendo a motivação e espaço para perguntas e respostas.
 3. Faça [uma proposta com decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#processo-para-propostas-de-decis%C3%B5es-integrativas) para utilizar [Contornos] entre esse público apenas.
-4. Defina os contornos do público convidado no passo 1.
+4. Defina [os contornos do público convidado](https://github.com/renatoac/contornos/wiki/perguntas-&-respostas#como-mapear-os-primeiros-contornos) no passo 1.
 5. Defina quem serão as guardiãs dos contornos internos.
 6. Inicie o experimento nesse contorno.
 7. Após 1 semana, colete reações das pessoas que fazem parte do experimento. Compile e compartilhe com essas pessoas. 
 8. Faça uma dinâmica para discussão sobre o experimento em pequenos grupos. Sugestão: [world-cafe](http://www.theworldcafe.com/key-concepts-resources/world-cafe-method/).
 9. Repita os passos 7 e 8, porém, agora, de 15 em 15 dias, até chegarem em 3 meses de experimento.
+10. A partir daí o experimento se torna uma prática padrão e pode continuar sendo adaptado a qualquer momento através de [impusionadores](https://github.com/renatoac/contornos/wiki#6-impulsionadores).
  
 #### Na organização inteira
 * **de cima para baixo**
@@ -96,13 +97,17 @@ Se aprovação acima de 80%:
 1. Obtenha a aprovação da pessoa na liderança do nível mais alto da hierarquia. 
 2. Convide um time que tenha o contato mais direto com o público externo: atendimento, desenvolvimento de produto, vendas, etc.
 3. Siga os [passos para 'implementar'](#passos-para-implementar).
-4. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. E com o tempo vá desdobrando para os outros contornos mais internos.
+4. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. 
+5. Desdobre para outros contornos mais internos.
+6. Inicie por outras áreas da organização.
 
 * **grupos que atendem público interno**
 1. Obtenha a aprovação da pessoa na liderança do nível mais alto da hierarquia. 
 2. Convide um time que atenda pessoas e times internos.
 3. Siga os [passos para 'implementar'](#passos-para-implementar).
-4. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. E com o tempo vá desdobrando para os outros contornos mais internos.
+4. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. 
+5. Desdobre para outros contornos mais internos.
+6. Inicie por outras áreas da organização.
 
 #### Em um guupo local
 Se você deseja implementar apenas em um grupo local da organização:
