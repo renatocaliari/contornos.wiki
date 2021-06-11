@@ -80,13 +80,14 @@ Caso o contorno que oferecerá uma representante já tenha uma representante nom
 
 ### Papel estrutural de Sinapse
 #### Razão de existir
-  * oferecer perspectivas e vozes não previstas de várias partes da organização para tomada de decisões integrativas que tenham responsabilidade e autoridade para definir algo para mais de um contorno ao mesmo tempo.
+  * oferecer perspectivas e vozes não previstas de várias partes da organização para tomada de decisões de forma integrativa sobre questões que impactem diretamente múltiplos contornos ou pessoas da organização (exemplo: contornos com decisões financeiras da organização, questões de processo de avaliação, acordos comportamentais da organização como um todo, etc).
 
 #### Responsabilidades
-  * participar ativamente de todas tomadas de decisões integrativas
+  * participar ativamente de todas tomadas de decisões do contorno que impactem diretamente múltiplos contornos ou pessoas da organização.
 
 #### Regras simples
-  * a cada 4 meses são sorteadas 4 pessoas de contornos internos de qualquer nível para participar do papel estrutural Sinapse de um contorno que possua responsabilidade e autoridade para definir algo para mais de um contorno ao mesmo tempo (exemplo: contornos que decidem sobre questões financeiras, questões de processo de avaliação, etc, que impactam mais de um contorno). 
+  * decisões atuais do contorno com papel estrutural Sinapse que impactem diretamente múltiplos contornos deixam de ser operacionais e se tornam decisões integrativas.
+  * a cada 4 meses são sorteadas 4 pessoas de contornos internos de qualquer nível para participar do papel estrutural Sinapse. 
   * as pessoas sorteadas podem levantar objeção para sua participação. Se o contorno não conseguir integrar a objeção, um novo sorteio é feito para preenher a vaga das pessoas que objetaram.
   
 ### Papel estrutural de Facilitadora
