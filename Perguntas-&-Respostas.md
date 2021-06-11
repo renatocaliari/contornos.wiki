@@ -1,6 +1,6 @@
 - [Curiosidades](#curiosidades)
   - [Sobre os princípios](#sobre-os-princípios)
-  - [De onde surgiu o nome Guaridã?](#de-onde-surgiu-o-nome-de-guardiã)
+  - [De onde surgiu o nome Guardiã?](#de-onde-surgiu-o-nome-de-guardiã)
   - [De onde surgiu a ideia papel estrutural de Sinapse?](#de-onde-surgiu-a-ideia-do-papel-estrutural-de-sinapse)
   - [Linguagem no feminino](#linguagem-no-feminino)
   - [Linguagem neutra potencializada, seja em gênero ou hierarquia](#linguagem-neutra-potencializada-seja-em-gênero-ou-hierarquia)
@@ -70,11 +70,11 @@ Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
 
 #### Passos para 'implementar'
 1. Convide o público desejado: veja nos tópicos abaixo algumas opções. 
-2. Compartilhe sobre o sistema [Contornos] com esse público e faça uma sessão descrevendo a motivação e espaço para perguntas e respostas.
+2. Compartilhe sobre o sistema [Contornos] com esse público, a motivação de usá-lo, e faça uma sessão com espaço para discussão, perguntas e respostas.
 3. Faça [uma proposta com decisão integrativa](https://github.com/renatoac/contornos/wiki/Apps#processo-para-propostas-de-decis%C3%B5es-integrativas) para utilizar [Contornos] entre esse público apenas.
 4. Conversem sobre o que muda de responsabilidades e autoridade da pessoa que era 'chefe' ou 'líder' do time, e agora se torna Guardiã, e quais são as responsabilidades do papel estrutural de Agente.
 5. Faça um mapeamento [dos contornos internos do público convidado](https://github.com/renatoac/contornos/wiki/perguntas-&-respostas#como-mapear-os-primeiros-contornos) no passo 1.
-6. Caso algum contorno é de um escopo que não havia uma pessoa responsável, defina quem será a guardiã desse contorno, caso já tinha alguém responsável pelo escopo, assuma essa pessoa como Guardiã do contorno.
+6. Caso algum contorno é de um escopo que não havia uma pessoa responsável, defina quem será a Guardiã desse contorno através de decisão integrativa, caso já tinha alguém responsável pelo escopo, assuma essa pessoa como Guardiã do contorno.
 7. Inicie o uso do sistema Contornos nesse contorno. Faça uso de [impulsionadores](https://github.com/renatoac/contornos/wiki#6-impulsionadores), distribuição de decisões operacionais e decisões integrativas para adaptar a estrutura e acordos.
 8. Após 1 semana, faça uma dinâmica para discussão sobre o experimento em pequenos grupos. Sugestão: [world-cafe](http://www.theworldcafe.com/key-concepts-resources/world-cafe-method/). O resultado pode ser, além de reflexões e compreensão compartilhada, novos [impulsionadores](https://github.com/renatoac/contornos/wiki#6-impulsionadores) e novos acordos com decisão integrativa.
 9. Repita o passo 8, porém, agora, de 15 em 15 dias, até chegarem em 3 meses de experimento.
