@@ -1,4 +1,4 @@
-# [Versão: 0.5.14]
+# [Versão: 0.5.15]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -102,7 +102,7 @@ Regras simples:
 - desenhe novos contornos a partir de demandas do público, interno ou externo.
 - potencialize a criação de contornos que dependam de entregas recorrentes, previstas e necessárias entre eles (_handover_ ou _handoff_)  dentro de um mesmo contorno externo. 
 
-Uma forma que pode ajudar descobrir a necessidade de contornos internos é mapear um [processo existente ou necessário no contorno](#44-processo-como).
+Uma forma que pode ajudar descobrir a necessidade de contornos internos é mapear um [processo existente ou necessário no contorno](#44-processo-como) e observar quais etapas não possuem contornos responsáveis.
 
 ## 2.2 Como adaptar ou remover um contorno?
 A qualquer momento que alguém perceber que um contorno precisa, ou é desejável, ser adaptado, seja qual for o atributo, ou que não tem mais uma razão de existir, uma proposta pode ser feita para a realização dessa alteração ou remoção do contorno.
