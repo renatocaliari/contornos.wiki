@@ -2,6 +2,7 @@
   - [Sobre os princípios](#sobre-os-princípios)
   - [De onde surgiu o nome Guardiã?](#de-onde-surgiu-o-nome-guardiã)
   - [De onde surgiu a ideia papel estrutural de Sinapse?](#de-onde-surgiu-a-ideia-do-papel-estrutural-de-sinapse)
+  - [Sobre a hierarquia de escopo](#sobre-a-hierarquia-de-escopo)
   - [Linguagem no feminino](#linguagem-no-feminino)
   - [Linguagem neutra potencializada, seja em gênero ou hierarquia](#linguagem-neutra-potencializada-seja-em-gênero-ou-hierarquia)
 - [Perguntas & Respostas](#perguntas--respostas)
@@ -42,6 +43,9 @@ Além dessa curiosidade sobre a fonte de inspiração, utilizei o nome 'Guardiã
 
 ## De onde surgiu a ideia do [papel estrutural de Sinapse](https://github.com/renatoac/contornos/wiki/Apps#papel-estrutural-de-sinapse)?
 A ideia de sorteio de pessoas foi inspirada no processo [Wisdom Council](https://www.wisedemocracy.org/3-wisdom-council-process.html).
+
+## Sobre a hierarquia de escopo
+A [hierarquia de escopo](https://github.com/renatoac/contornos/wiki#41-nome-do-escopo) utilizada para identificação única de um contorno foi inspirada em [namespace](https://pt.wikipedia.org/wiki/Espa%C3%A7o_de_nomes), conceito utilizado em várias linguagens de programação.
 
 ## Linguagem no feminino
 Por todo o sistema [Contornos] busquei utilizar a linguagem no feminino como uma agente socializante de gênero, no intuito de evitar que, usando no masculino, houvesse uma interpretação de discriminação fundamentada no sexo.
