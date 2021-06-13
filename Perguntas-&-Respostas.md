@@ -149,14 +149,14 @@ Quando uma discussão começa a estender sem parecer chegar a algum lugar, pergu
 
 # Dicas
 ## Definição de responsabilidades
-- Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#472-acordos-pessoais).
+- Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#492-acordos-pessoais).
 - Evite responsabilidades que são esperadas de qualquer pessoa da organização.
 - Comece com verbo no infinitivo: Corrigir, Definir, Realizar, etc.
 - Explicite e especifique o que é ambíguo
 - Na responsabilidade descreva qual é a participação **ativa** em uma atividade.
 
 **Evite esses verbos:**
-* Aprovar → não use esse verbo ou espere esse tipo de responsabilidade. Responsabilidades não limitam outros contornos. Se deseja limitar o tipo de interação com qualquer artefato organizacional, então utilize-se de [elementos de controle exclusivo](https://github.com/renatoac/contornos/wiki#45-elementos-de-controle-exclusivo-como), [processo](https://github.com/renatoac/contornos/wiki#44-processo-como) ou [acordos estruturais](https://github.com/renatoac/contornos/wiki#471-acordos-estruturais).
+* Aprovar → não use esse verbo ou espere esse tipo de responsabilidade. Responsabilidades não limitam outros contornos. Se deseja limitar o tipo de interação com qualquer artefato organizacional, então utilize-se de [elementos de controle exclusivo](https://github.com/renatoac/contornos/wiki#47-elementos-de-controle-exclusivo-como), [processo](https://github.com/renatoac/contornos/wiki#46-processo-como) ou [acordos estruturais](https://github.com/renatoac/contornos/wiki#491-acordos-estruturais).
 * Alinhar → alinhamento é ambíguo. O que é esperado com o alinhamento? Se aconselhar ou aconselhar alguém? Consultar? Compartilhar informação?
 * Colaborar / Responder pessoas (ou mensagens de pessoas) → já é esperado que elas colaborem e se comuniquem. O que mais é esperado especificamente na colaboração?
 * Garantir / Assegurar → em vez disso explicite como deseja garantir ou assegurar algo para chegar em algo mais específico e prático?
