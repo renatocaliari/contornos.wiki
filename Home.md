@@ -1,4 +1,4 @@
-# [Versão: 0.6.1]
+# [Versão: 0.6.2]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -151,8 +151,8 @@ Além desses dois papéis estruturais, é possível instalar [papéis estruturai
   * trazer informações do contorno externo para todas participantes do seu contorno.
   * tomar ação sobre contornos sem participantes: convidar pessoas para eles ou remover o contorno, com decisão integrativa.
   * agir sobre impulsionadores sem progressão no contorno.
-  * definir estratégia do contorno, precisando de decisão integrativa.
-  * mapear processo do contorno, precisando de decisão integrativa.
+  * propôr estratégia do contorno, precisando de decisão integrativa.
+  * propôr processo do contorno, precisando de decisão integrativa.
   * propôr pessoas para apoiar o contorno.
   * compartilhar indicadores com o contorno externo, na frequência sugerida pelo contorno externo.
   * compartilhar sobre o progresso dos projetos com o contorno externo, na frequência sugerida pelo contorno externo, informando como isso se conecta à estratégia e propósito do contorno externo.
@@ -162,8 +162,8 @@ Além desses dois papéis estruturais, é possível instalar [papéis estruturai
   * _todas responsabilidades do próprio contorno_ que não estejam delegadas a contornos internos.
   * tomar ação sobre contornos sem participantes: convidar pessoas para eles ou remover o contorno, com decisão integrativa.
   * agir sobre impulsionadores sem progressão no contorno.
-  * definir estratégia do contorno, precisando de decisão integrativa.
-  * mapear processo do contorno, precisando de decisão integrativa.
+  * propôr estratégia do contorno, precisando de decisão integrativa.
+  * propôr processo do contorno, precisando de decisão integrativa.
   * propôr pessoas para apoiar o contorno.
   * compartilhar indicadores com a organização, na frequência definida com participantes do maior contorno.
   * compartilhar sobre o progresso dos projetos com a organização, na frequência definida com participantes do maior contorno.
@@ -409,16 +409,26 @@ Regras simples:
 - Os indicadores têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno compartilha o último resultado dos indicadores na frequência acordada.
 
 # 5. Quem define os atributos?
+
+## Contorno externo
 As participantes do contorno externo são responsáveis por decidirem de forma integrativa pelos seguintes atributos de um contorno interno direto:
+* Nome do escopo.
 * Razão de existir.
 * Responsabilidades.
 * Elementos de controle exclusivo.
 * Frequência de compartilhamento de indicadores.
 * Frequência de compartilhamento de progresso dos projetos.
 
-A guardiã de um contorno tem a responsabilidade para definir e mapear, mas não para controlar exclusivamente:
-* Estratégia do contorno, alinhada com a estratégia do contorno externo.
-* Processo do contorno.
+## Contorno interno
+* Apelido do contorno
+* Estratégia
+* Processo
+
+A guardiã de um contorno tem a responsabilidade de:
+* Propôr estratégia do contorno, alinhada com a estratégia do contorno externo.
+* Propôr processo do contorno.
+
+Mas como a guardiã não possui a estratégia ou o processo como elemento de controle exclusivo em seu papel estrutural, então necessariamente ela precisa de decisão integrativa do contorno para modificação desses elementos.
 
 # 6. Impulsionadores
 Impulsionadores é tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
