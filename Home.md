@@ -253,7 +253,7 @@ Exemplos: Produto, Desenvolvimento, Design, Finanças, etc.
 É esperado que existam nomes de escopos repetidos por toda organização. 
 
 Existem duas formas de identificar contornos de forma única:
-* usar hierarquia de escopo. 
+* usar [anotação de hierarquia de escopo](https://github.com/renatoac/contornos/wiki/perguntas-&-respostas#sobre-a-anotação-de-hierarquia-de-escopo). 
   * Para utilizar esse recurso de anotação, comece pelo nome do maior escopo da organização até o escopo do contorno usando "." como conector. 
     * Exemplo: "org.produto XYZ.desenvolvimento.frontend"
       * para esse caso, significaria que você está identificando um contorno de "Frontend" dentro do contorno de "Desenvolvimento" que está dentro do contorno de "Produto XYZ" e que por fim está dentro da organização.
