@@ -1,4 +1,4 @@
-# [Versão: 0.6.2]
+# [Versão: 0.6.3]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -251,12 +251,15 @@ Esse atributo permite entender de forma rápida qual o escopo do contorno.
 Exemplos: Produto, Desenvolvimento, Design, Finanças, etc.
 
 É esperado que existam nomes de escopos repetidos por toda organização. 
-O que identificará o contorno de forma única é o atributo [Apelido](#42-apelido). 
+
+Existem duas formas de identificar contornos de forma única:
+* usar hierarquia de escopo. Para utilizá-la, especialmente em anotações ou ferramentas digitais, comece pelo nome do maior escopo da organização até o escopo do contorno. Exemplo: imagine que há um contorno de "Frontend" dentro do contorno de "Desenvolvimento". Sabendo que há possibilidade de ter outros contornos de "Frontend" e "Desenvolvimento" em outros contornos da organização, então você pode identificar de forma específica com a hierarquia de escopo: "org.produto XYZ.desenvolvimento.frontend".
+* usar o atributo [Apelido](#42-apelido). 
 
 A definição do nome do escopo é determinada pelo contorno externo em decisão integrativa.
 
 # 4.2. Apelido do contorno
-Este atributo tem a intenção de identificar o contorno de forma única.
+Este atributo tem a intenção de identificar o contorno de forma única, e por isso não pode ter seu nome repetido por mais de um contorno.
 
 A definição do apelido do contorno é determinada pelas participantes do próprio contorno em decisão integrativa.
 
