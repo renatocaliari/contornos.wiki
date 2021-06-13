@@ -1,4 +1,4 @@
-# [Versão: 0.5.15]
+# [Versão: 0.6.1]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -45,18 +45,20 @@ Você pode experimentar um [modelo básico para aplicação de [Contornos] confi
     * [3.2.3. Reavaliação de alocação](#323-reavalia%C3%A7%C3%A3o-de-aloca%C3%A7%C3%A3o)
     * [3.2.3. Retirada de pessoas de contornos](#325-retirada-de-pessoas-de-contornos)
 - [4. Atributos dos contornos](#4-atributos-dos-contornos)
-  * [4.1. Razão de existir (’Por quê?’)](#41-razão-de-existir-por-quê)
-  * [4.2. Responsabilidades (’Como?’)](#42-responsabilidades-como)
-    * [4.2.1. Decisões operacionais](#421-decisões-operacionais)
-  * [4.3. Estratégia (’Como?’)](#43-estratégia-como)
-  * [4.4. Processo (’Como?’)](#44-processo-como)
-  * [4.5. Elementos de controle exclusivo (’Como?’)](#45-elementos-de-controle-exclusivo-como)
-  * [4.6. Projetos (’O quê?’)](#46-projetos-o-quê)
-    * [4.6.1. Pedido por projetos ou tarefas](#461-pedido-por-projetos-ou-tarefas)
-  * [4.7. Acordos](#47-acordos)
-    * [4.7.1. Acordos estruturais](#471-acordos-estruturais)
-    * [4.7.2. Acordos pessoais](#472-acordos-pessoais)
-  * [4.8. Indicadores de saúde e resultado](#48-indicadores-de-saúde-e-resultado)
+  * [4.1. Nome do escopo](#41-nome-do-escopo)
+  * [4.2. Apelido do contorno](#42-apelido-do-contorno)
+  * [4.3. Razão de existir (’Por quê?’)](#43-razão-de-existir-por-quê)
+  * [4.4. Responsabilidades (’Como?’)](#44-responsabilidades-como)
+    * [4.4.1. Decisões operacionais](#441-decisões-operacionais)
+  * [4.5. Estratégia (’Como?’)](#45-estratégia-como)
+  * [4.6. Processo (’Como?’)](#46-processo-como)
+  * [4.7. Elementos de controle exclusivo (’Como?’)](#47-elementos-de-controle-exclusivo-como)
+  * [4.8. Projetos (’O quê?’)](#48-projetos-o-quê)
+    * [4.8.1. Pedido por projetos ou tarefas](#481-pedido-por-projetos-ou-tarefas)
+  * [4.9. Acordos](#49-acordos)
+    * [4.9.1. Acordos estruturais](#491-acordos-estruturais)
+    * [4.9.2. Acordos pessoais](#492-acordos-pessoais)
+  * [4.10. Indicadores de saúde e resultado](#410-indicadores-de-saúde-e-resultado)
 - [5. Quem define os atributos?](#5-quem-define-os-atributos)
 - [6. Impulsionadores](#6-impulsionadores)
 - [7. Decisão integrativa](#7-decisão-integrativa)
@@ -241,10 +243,21 @@ Ou, se a intenção é encerrar a parceria, levar a questão diretamente a um co
 Caso esses contornos especiais não existam, o caso deve ser levado para o contorno maior da organização, pedindo para saber sobre contornos que ela poderia participar ou, caso seja intenção dela, pedindo para encerrar sua parceria.
 
 # 4. Atributos dos contornos
-Os atributos iniciais abaixo são ligados pelas perguntas 'Por quê' faremos algo? -> 'Como' faremos algo? -> 'O quê' faremos?.
+Vários dos atributos abaixo são ligados pelas perguntas 'Por quê' faremos algo? -> 'Como' faremos algo? -> 'O quê' faremos?.
 Para qualquer alteração de atributo de um contorno é necessário notificar o contorno externo e os contornos internos. 
 
-## 4.1 Razão de existir (’Por quê?’)
+# 4.1. Nome do escopo
+O nome do escopo é uma forma de entender de forma rápida o que é aquele contorno, exemplos: Produto, Desenvolvimento, Design, Finanças, etc.
+É esperado que existam nomes de escopo repetidos por toda organização. O que identificará o contorno de forma única é o próximo atributo: "Apelido do contorno". 
+
+A definição do nome do escopo é determinada pelo contorno externo em decisão integrativa.
+
+# 4.2. Apelido do contorno
+Este atributo tem a intenção de identificar o contorno de forma única.
+
+A definição do apelido do contorno é determinada pelas participantes do próprio contorno em decisão integrativa.
+
+## 4.3 Razão de existir (’Por quê?’)
 A razão de existir informa o motivo de um contorno existir. Os contornos são alinhados e aninhados por ela.
 
 Regras simples:
@@ -252,7 +265,7 @@ Regras simples:
 * evite palavras amplificadas ou aspirações inalcançáveis que atrapalhem a compreensão e não possam ser medidas.  
 * ela é decidida pelo contorno externo através de decisão integrativa. 
 
-## 4.2 Responsabilidades (’Como?’)
+## 4.4 Responsabilidades (’Como?’)
 [Responsabilidades](https://github.com/renatoac/contornos/wiki/Dicas,-Perguntas-&-Respostas#defini%C3%A7%C3%A3o-de-responsabilidades) são acordos de expectativas sobre as principais ações recorrentes que as pessoas de um contorno cuidarão. Elas deixam explícitas quaisquer coisas que não são facilmente deduzidas ao ler a razão de existir.
 
 As pessoas têm autoridade para agir e fazer o que for necessário para expressar a razão de existir de um contorno, mesmo que algo não esteja listado nas responsabilidades, sem necessidade de aprovação de outras pessoas de fora de seu contorno, sendo necessário respeitar [acordos](#47-acordos), [estratégia](#43-estrat%C3%A9gia-como), [processo](#44-processo-como) e [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como) de outros contornos.
@@ -262,7 +275,7 @@ Para impedir que isso ocorra é necessário criar um [acordo](#47-acordos) estru
 
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
-### 4.2.1 Decisões operacionais
+### 4.4.1 Decisões operacionais
 
 Decisões relacionadas às responsabilidades de um contorno ou responsabilidades de participantes de qualquer contorno são interpretadas como decisões operacionais.
 
@@ -275,14 +288,14 @@ Se uma decisão operacional de um contorno:
 
 Evoluímos para tomar decisões muito rapidamente com base em uma varredura parcial de dados, privilegiando nossas experiências mais recentes ou mais marcantes [[1](https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule), [2](https://en.wikipedia.org/wiki/Recency_bias), [3](https://en.wikipedia.org/wiki/Availability_heuristic)]. Por isso, a intenção é minimizar nossos vieses e aumentar os dados para tomarmos melhores decisões em determinados contextos, como sugerido acima.
 
-## 4.3 Estratégia (’Como?’)
+## 4.5 Estratégia (’Como?’)
 A estratégia é uma declaração explícita de **limites de segurança** que facilitem tomadas de decisões, priorizações e experimentos relacionados à razão de existir de um contorno. Nela é possível conter [regras simples, renúncias ou práticas recorrentes](https://github.com/renatoac/contornos/wiki/Dicas,-Perguntas-&-Respostas#refer%C3%AAncias-sobre-estrat%C3%A9gias).
 
 A estratégia é proposta pela guardiã do contorno, **alinhada com a estratégia do contorno externo** e definida em decisão integrativa no próprio contorno.
 
 Quando uma estratégia é alterada, é necessário rever os indicadores para que além de trazer informação relacionada à razão de existir do contorno, também possa contemplar a nova estratégia. 
 
-## 4.4 Processo (’Como?’)
+## 4.6 Processo (’Como?’)
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
 
 Contornos que tenham processamento de demandas com expectativa de etapas a seguir, devem explicitar como [processo](https://github.com/renatoac/contornos/wiki/perguntas-&-respostas#refer%C3%AAncias-sobre-mapeamento-de-processo).
@@ -299,7 +312,7 @@ Regras simples:
 * comece com a pergunta: qual a primeira coisa que é feito ou precisa ser feita quando uma demanda chega? E depois, pergunta: qual a próxima coisa? Continue com essa pergunta até responder a pergunta: o que precisa ser concluído para entregar o resultado?
 
 
-## 4.5 Elementos de controle exclusivo (’Como?’)
+## 4.7 Elementos de controle exclusivo (’Como?’)
 Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as participantes do contorno que detém o controle exclusivo.
 
 Os contornos internos herdam os elementos de controle exclusivo do contorno externo.
@@ -314,7 +327,7 @@ Regra simples:
 - favorecer para que os elementos de controle exclusivo pertençam aos contornos que possuam as responsabilidades de cuidar e utilizar os elementos. 
 
 
-## 4.6 Projetos (’O quê?’)
+## 4.8 Projetos (’O quê?’)
 É sugerido que todo contorno tenha seu próprio quadro de projetos onde possa dar visibilidade do progresso de seus projetos.
 
 Os projetos têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno do projeto compartilha os principais pontos de progresso, além de referenciar como isso se conecta à estratégia do círculo externo.
@@ -341,7 +354,7 @@ A guardiã do contorno para qual foi feito o pedido tem autoridade para prioriza
 
 A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim, caso perguntada, apenas uma projeção, pois a priorização dos projetos e tarefas é dinâmica, conforme o contexto. Uma exceção pode existir caso se crie algum acordo estrutural que defina um processo diferente.
 
-## 4.7 Acordos
+## 4.9 Acordos
 Essas regras básicas de [Contornos] garantem uma estrutura mínima de acordo para o desenvolvimento da estrutura organizacional.
 
 Porém, a partir daí podem ser necessários novos acordos.
@@ -361,7 +374,7 @@ Há dois tipos de acordos: estruturais e pessoais. Ambos podem ser adaptados, e 
 
 É indicado que acordos tenham definido o tempo para reavaliação. E quando a data chegar, o acordo é avaliado para entender se ainda faz sentido no novo contexto e passa por decisão integrativa para continuar válido.
 
-### 4.7.1 Acordos estruturais
+### 4.9.1 Acordos estruturais
 Acordos estruturais são relacionados à estrutura organizacional e seus contornos, não criando expectativas sobre pessoas. 
 
 Exemplos de acordos estruturais: 
@@ -371,11 +384,10 @@ Exemplos de acordos estruturais:
 
 Crie e adapte novos acordos estruturais quando for necessário, conforme impulsionadores.
 
-### 4.7.2 Acordos pessoais
+### 4.9.2 Acordos pessoais
 Acordos pessoais são relacionados às pessoas, como, por exemplo, comportamento e expectativas pessoais, não criando expectativas sobre estrutura.
 
-
-## 4.8 Indicadores de saúde e resultado
+## 4.10 Indicadores de saúde e resultado
 Cada contorno possui indicadores, que podem ser compartilhados por mais de um contorno.
 
 Apesar de indicadores raramente fornecerem respostas definitivas, eles promovem conversas e apoiam tomadas de decisão e adaptações usando uma base em comum.
