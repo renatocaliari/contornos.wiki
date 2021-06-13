@@ -253,12 +253,14 @@ Exemplos: Produto, Desenvolvimento, Design, Finanças, etc.
 É esperado que existam nomes de escopos repetidos por toda organização. 
 
 Existem duas formas de identificar contornos de forma única:
-* usar hierarquia de escopo. Para utilizá-la, especialmente em anotações ou ferramentas digitais, comece pelo nome do maior escopo da organização até o escopo do contorno. Exemplo: imagine que há um contorno de "Frontend" dentro do contorno de "Desenvolvimento". Sabendo que há possibilidade de ter outros contornos de "Frontend" e "Desenvolvimento" em outros contornos da organização, então você pode identificar de forma específica com a hierarquia de escopo: "org.produto XYZ.desenvolvimento.frontend".
+* usar hierarquia de escopo. 
+  * Para utilizar esse recurso de anotação, comece pelo nome do maior escopo da organização até o escopo do contorno usando "." como conector. 
+    * Exemplo: imagine que há um contorno de "Frontend" dentro do contorno de "Desenvolvimento". Sabendo que há possibilidade de ter outros contornos de "Frontend" e "Desenvolvimento" em outros contornos da organização, então você pode identificar de forma específica com a hierarquia de escopo: "org.produto XYZ.desenvolvimento.frontend".
 * usar o atributo [Apelido](#42-apelido). 
 
 A definição do nome do escopo é determinada pelo contorno externo em decisão integrativa.
 
-# 4.2. Apelido do contorno
+# 4.2. Apelido
 Este atributo tem a intenção de identificar o contorno de forma única, e por isso não pode ter seu nome repetido por mais de um contorno.
 
 A definição do apelido do contorno é determinada pelas participantes do próprio contorno em decisão integrativa.
