@@ -2,7 +2,7 @@
   - [Sobre os princípios](#sobre-os-princípios)
   - [De onde surgiu o nome Guardiã?](#de-onde-surgiu-o-nome-guardiã)
   - [De onde surgiu a ideia papel estrutural de Sinapse?](#de-onde-surgiu-a-ideia-do-papel-estrutural-de-sinapse)
-  - [Sobre a hierarquia de escopo](#sobre-a-hierarquia-de-escopo)
+  - [Sobre a anotação de hierarquia de escopo](#sobre-a-anotação-de-hierarquia-de-escopo)
   - [Linguagem no feminino](#linguagem-no-feminino)
   - [Linguagem neutra potencializada, seja em gênero ou hierarquia](#linguagem-neutra-potencializada-seja-em-gênero-ou-hierarquia)
 - [Perguntas & Respostas](#perguntas--respostas)
