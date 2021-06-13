@@ -44,7 +44,7 @@ Além dessa curiosidade sobre a fonte de inspiração, utilizei o nome 'Guardiã
 ## De onde surgiu a ideia do [papel estrutural de Sinapse](https://github.com/renatoac/contornos/wiki/Apps#papel-estrutural-de-sinapse)?
 A ideia de sorteio de pessoas foi inspirada no processo [Wisdom Council](https://www.wisedemocracy.org/3-wisdom-council-process.html).
 
-## Sobre a hierarquia de escopo
+## Sobre a anotação de hierarquia de escopo
 A [hierarquia de escopo](https://github.com/renatoac/contornos/wiki#41-nome-do-escopo) utilizada para identificação única de um contorno foi inspirada em [namespace](https://pt.wikipedia.org/wiki/Espa%C3%A7o_de_nomes), conceito utilizado em várias linguagens de programação.
 
 ## Linguagem no feminino
