@@ -255,7 +255,8 @@ Exemplos: Produto, Desenvolvimento, Design, Finanças, etc.
 Existem duas formas de identificar contornos de forma única:
 * usar hierarquia de escopo. 
   * Para utilizar esse recurso de anotação, comece pelo nome do maior escopo da organização até o escopo do contorno usando "." como conector. 
-    * Exemplo: imagine que há um contorno de "Frontend" dentro do contorno de "Desenvolvimento". Sabendo que há possibilidade de ter outros contornos de "Frontend" e "Desenvolvimento" em outros contornos da organização, então você pode identificar de forma específica com a hierarquia de escopo: "org.produto XYZ.desenvolvimento.frontend".
+    * Exemplo: "org.produto XYZ.desenvolvimento.frontend"
+      * para esse caso, significaria que você está identificando um contorno de "Frontend" dentro do contorno de "Desenvolvimento" que está dentro do contorno de "Produto XYZ" e que por fim está dentro da organização.
 * usar o atributo [Apelido](#42-apelido). 
 
 A definição do nome do escopo é determinada pelo contorno externo em decisão integrativa.
