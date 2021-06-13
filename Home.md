@@ -46,7 +46,7 @@ Você pode experimentar um [modelo básico para aplicação de [Contornos] confi
     * [3.2.3. Retirada de pessoas de contornos](#325-retirada-de-pessoas-de-contornos)
 - [4. Atributos dos contornos](#4-atributos-dos-contornos)
   * [4.1. Nome do escopo](#41-nome-do-escopo)
-  * [4.2. Apelido do contorno](#42-apelido-do-contorno)
+  * [4.2. Apelido](#42-apelido)
   * [4.3. Razão de existir (’Por quê?’)](#43-razão-de-existir-por-quê)
   * [4.4. Responsabilidades (’Como?’)](#44-responsabilidades-como)
     * [4.4.1. Decisões operacionais](#441-decisões-operacionais)
@@ -246,9 +246,12 @@ Caso esses contornos especiais não existam, o caso deve ser levado para o conto
 Vários dos atributos abaixo são ligados pelas perguntas 'Por quê' faremos algo? -> 'Como' faremos algo? -> 'O quê' faremos?.
 Para qualquer alteração de atributo de um contorno é necessário notificar o contorno externo e os contornos internos. 
 
-# 4.1. Nome do escopo
-O nome do escopo é uma forma de entender de forma rápida o que é aquele contorno, exemplos: Produto, Desenvolvimento, Design, Finanças, etc.
-É esperado que existam nomes de escopo repetidos por toda organização. O que identificará o contorno de forma única é o próximo atributo: "Apelido do contorno". 
+# 4.1. Nome do Escopo
+Esse atributo permite entender de forma rápida qual o escopo do contorno. 
+Exemplos: Produto, Desenvolvimento, Design, Finanças, etc.
+
+É esperado que existam nomes de escopos repetidos por toda organização. 
+O que identificará o contorno de forma única é o atributo [Apelido](#42-apelido). 
 
 A definição do nome do escopo é determinada pelo contorno externo em decisão integrativa.
 
@@ -420,7 +423,8 @@ As participantes do contorno externo são responsáveis por decidirem de forma i
 * Frequência de compartilhamento de progresso dos projetos.
 
 ## Contorno interno
-* Apelido do contorno
+As participantes do próprio contorno são responsáveis por decidirem de forma integrativa pelos seguintes atributos de seu contorno:
+* Apelido
 * Estratégia
 * Processo
 
@@ -428,7 +432,7 @@ A guardiã de um contorno tem a responsabilidade de:
 * Propôr estratégia do contorno, alinhada com a estratégia do contorno externo.
 * Propôr processo do contorno.
 
-Mas como a guardiã não possui a estratégia ou o processo como elemento de controle exclusivo em seu papel estrutural, então necessariamente ela precisa de decisão integrativa do contorno para modificação desses elementos.
+Porém, como a guardiã não possui a estratégia ou o processo como elemento de controle exclusivo em seu papel estrutural, então necessariamente ela precisa de decisão integrativa do contorno para modificação desses elementos.
 
 # 6. Impulsionadores
 Impulsionadores é tudo aquilo que impulsiona o aprendizado ou adaptação da organização ou o apendizado e cuidado de pessoas.
