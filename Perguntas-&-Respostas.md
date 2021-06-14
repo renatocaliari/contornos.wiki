@@ -4,7 +4,7 @@
   - [Por onde começar?](#por-onde-começar)
   - [Como mapear os contornos?](#como-mapear-os-contornos)
 - [Como definir as responsabilidades de um contorno?](#como-definir-as-responsabilidades-de-um-contorno)
-- [É preciso maturidade das pessoas para atuar em um sistema assim?](#%C3%89-preciso-maturidade-das-pessoas-para-atuar-em-um-sistema-assim)
+- [É preciso maturidade das pessoas para atuar em um sistema assim?](#é-preciso-maturidade-das-pessoas-para-atuar-em-um-sistema-assim)
 - [Como contratar pessoas que desejam um título e poder de chefe, diretor, líder ou de C-level?](#como-contratar-pessoas-que-desejam-um-t%C3%ADtulo-e-poder-de-chefe-diretor-l%C3%ADder-ou-de-c-level)
 - [Exemplo de estrutura de contornos](#exemplo-de-estrutura-de-contornos)
 - [O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?](#o-que-fazer-se-desejamos-tomar-todas-as-decis%C3%B5es-de-um-contorno-de-forma-integrativa)
@@ -105,7 +105,7 @@ Essa pergunta em geral vem ao menos de duas premissas de quem pergunta:
      - falado isso acima, é importante lembrar que ainda assim há pessoas que não querem ter a responsabilidade da decisão, preferem terceirizar decisões que impactam seu escopo e ter menos 'accountability' por isso. Então, é uma decisão que precisarão tomar: desejamos qual perfil de pessoa?
      -  e, como qualquer outro sistema, jogo e regras, nem todas as pessoas terão preferência por ele ou aceitarão. Aqui cabe uma [decisão de como seguir em frente](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#como-iniciar-com-o-sistema-contornos).  
 
-## Como contratar pessoas que desejam um título e poder de chefe, diretor, líder ou de "C"-level?
+## Como contratar pessoas que desejam um título e poder de chefe, diretor, líder ou de C-level?
 - Primeiro, se questionem: desejam pessoas em busca de título ou pessoas dispostas e engajadas em resolver os desafios de um determinado escopo?
 - Segundo, em vez de tentar dar um título ou poder concentrado a essa pessoa, compartilhe com ela sobre: 
   - qual contorno estão fazendo processo seletivo
