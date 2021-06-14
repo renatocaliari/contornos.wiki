@@ -306,7 +306,7 @@ Modelo inspirado e adaptado [daqui](https://medium.com/manuelkublbock/user-manua
 
 **O que os testes dizem sobre mim**
 
-_Lembre-se, os resultados não dizem quem sou. Mantenha sua curiosidade ativa_
+_Lembre-se, os resultados não dizem quem sou. Mantenha sua curiosidade ativa sobre mim._
 
 - [Gift of standout](https://www.marcusbuckingham.com/gift-of-standout/):
 - [The 5 Love Languages](https://www.5lovelanguages.com/):
