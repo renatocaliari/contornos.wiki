@@ -310,7 +310,7 @@ _Lembre-se, os resultados não dizem quem sou. Mantenha sua curiosidade ativa_
 
 - [Gift of standout](https://www.marcusbuckingham.com/gift-of-standout/):
 - [The 5 Love Languages](https://www.5lovelanguages.com/):
-- [16personalities](https://www.16personalities.com/):
+- [16 personalities](https://www.16personalities.com/):
 
 **Hábitos que mantenho intencionalmente:**
 - a
