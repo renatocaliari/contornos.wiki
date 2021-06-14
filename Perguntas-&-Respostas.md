@@ -30,6 +30,7 @@
   - [Referências sobre processo seletivo com dicas sobre modelo assíncrono](#referências-sobre-processo-seletivo)
   - [Referências sobre escuta e diálogo](#referências-sobre-escuta-e-diálogo)
   - [Referências sobre organizações e formas de gestão](#refer%C3%AAncias-sobre-organiza%C3%A7%C3%B5es-e-forma-de-gest%C3%A3o)
+  - [Referências sobre ferramentas de facilitação](#referências-sobre-ferramentas-de-facilitação)
 ----
 # Curiosidades
 ## Sobre os princípios
@@ -304,3 +305,24 @@ Alguns livros:
 - Cascades: How to Create a Movement That Drives Transformational Change
 - The Surprising Power of Liberating Structures: Simple Rules to Unleash A Culture of Innovation
 - Motivational Interviewing for Leadership: MI-LEAD
+
+## Referências sobre ferramentas de facilitação
+- [Going Horizontal Game](https://goinghorizontal.co/game/): The card game that invites us to explore horizontal leadership through real life stories
+- [NOBL Academy](https://academy.nobl.io/category/tools/) is our library of tools, case studies, essays, and trainings designed to help you make your culture a competitive advantage
+- [Facilitation Toolbox Board](https://trello.com/b/oC3oBEvY/facilitation-toolbox)
+- [Collaboration Superpowers](https://www.collaborationsuperpowers.com/tools/) — Tools for remote teams
+- [A TOOLKIT FOR VIRTUAL COMMUNITY BUILDERS](https://communitiesforimpact.org/)
+- [Resources for decentralised organising](https://hackmd.io/@yHk1snI9T9SNpiFu2o17oA/Skh_dXNbE?type=view#): a mega list of handbooks and toolkits for groups working without top-down management from social movements to workplaces open source for anyone to read, update, share
+- [Liberating Structures](http://liberatingstructures.com/): Simple, Subtle, Powerful: This website offers an alternative way to approach and design how people work together. It provides a menu of thirty-three Liberating Structures to replace or complement conventional practices.
+- [Prototyping Work](https://prototyping.work/) — Discover great practices for your future of work.
+- [https://toolkit.mozilla.org/](https://toolkit.mozilla.org/) — The Open Innovation Toolkit is a community sourced set of best practices and principles to help you incorporate human-centered design into your product development process. Whether you have a new idea or a working prototype to test, the Open Innovation Toolkit can help.
+- [http://diytoolkit.org/](http://diytoolkit.org/) — Practical tools to trigger and support social innovation.
+- [Service Design Tools](http://servicedesigntools.org/repository): Communication Methods Supporting Design Processes.
+- [Board Of Innovation](https://www.boardofinnovation.com/) — Strategy & Business Design Firm
+- [MindTools](https://www.mindtools.com/) — Essential Skills for an excellent career
+- [https://toolbox.hyperisland.com/](https://toolbox.hyperisland.com/) — A resource kit you can use to apply creative collaboration and unleash the potential in your team or organization.
+ - [ParticipateDB](http://www.participatedb.com/categorizations) — ParticipateDB is a collaborative catalogue that tracks the tools and services that make up this exciting and fast emerging space.
+ - [This is Service Design doing METHOD LIBRARY](https://www.thisisservicedesigndoing.com/methods) — “In this library, you’ll find 54 hands-on descriptions that help you DO the key methods used in service design. These methods include instructions, guidelines, and-tips-and tricks for activities within research, ideation, prototyping, and facilitation.This collection only contains building blocks. It doesn’t detail how to assemble them into a cohesive design process or how to plan or manage it.”
+- [H3Uni Resource Library](https://resources.h3uni.org/) — Whatever your interest in transformation and your particular field of operation, this Resource Library is relevant to increasing your effectiveness and that of those with whom you work.
+- [Hosting Transformation](http://www.hostingtransformation.eu/) — We believe that everyone has the right to shape the world with joy and ease. We put our love and care into this collection of facilitation methods to support you.
+- [Activities for Creating Sacred Space and Ritual](https://www.notion.so/Ch-5-Ritual-and-Sacred-Space-8afccd371fa0482991ea950420aef0ca)
