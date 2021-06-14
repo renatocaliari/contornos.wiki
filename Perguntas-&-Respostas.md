@@ -84,6 +84,13 @@ Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
 9. Repita o passo 8, porém, agora, de 15 em 15 dias, até chegarem em 3 meses de experimento.
 10. A partir daí o experimento se torna uma prática padrão e pode continuar sendo adaptado a qualquer momento através de [impulsionadores](https://github.com/renatoac/contornos/wiki#6-impulsionadores).
   
+#### Em uma spin-off (derivagem)
+É possível iniciar [Contornos] com um grupo derivado da organização principal.
+1. Siga os [passos para 'implementar'](#passos-para-implementar) apenas com esse grupo.
+
+#### Em um grupo local
+Se você deseja implementar apenas em um grupo local da organização:
+1. Siga os [passos para 'implementar'](#passos-para-implementar) apenas nesse grupo local.
 
 #### Na organização inteira
 * **de cima para baixo**
@@ -117,10 +124,6 @@ Inicie em grupo local, veja mais abaixo.
 4. Depois de um tempo de prática, inicie o uso do sistema nos contornos internos diretos. 
 5. Desdobre para outros contornos mais internos.
 6. Inicie por outras áreas da organização.
-
-#### Em um grupo local
-Se você deseja implementar apenas em um grupo local da organização:
-1. Siga os [passos para 'implementar'](#passos-para-implementar) apenas nesse grupo local.
 
 ### Como mapear os primeiros contornos?
 #### Opções 
