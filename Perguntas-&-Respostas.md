@@ -269,6 +269,7 @@ Apesar das referências abaixo não serem apenas sobre mapeamento de processos, 
 - [Trabalho Distribuído - Processo Seletivo](https://miro.com/app/board/o9J_kussM2M=/?moveToWidget=3074457347474374029&cot=14)
 
 ## Referências sobre escuta e diálogo
+Alguns livros:
 - Listening Well: The Art of Empathic Understanding - William R. Miller
 - Comunicação não-violenta: técnicas para aprimorar relacionamentos pessoais e profissionais - Marshal Rosenberg
 - Não seja bonzinho, seja real: Como equilibrar a paixão por si com a compaixão pelos outros - Kelly Bryson
