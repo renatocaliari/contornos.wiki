@@ -28,7 +28,7 @@
   - [Referências sobre metas](#referências-sobre-metas)
   - [Referências sobre avaliação de desempenho](#referências-sobre-avaliação-de-desempenho)
   - [Referências sobre processo seletivo com dicas sobre modelo assíncrono](#referências-sobre-processo-seletivo)
-
+  - [Referências sobre escuta e diálogo](#referências-sobre-escuta-e-diálogo)
 ----
 # Curiosidades
 ## Sobre os princípios
@@ -267,3 +267,10 @@ Apesar das referências abaixo não serem apenas sobre mapeamento de processos, 
 
 ## Referências sobre processo seletivo
 - [Trabalho Distribuído - Processo Seletivo](https://miro.com/app/board/o9J_kussM2M=/?moveToWidget=3074457347474374029&cot=14)
+
+## Referências sobre escuta e diálogo
+- Listening Well: The Art of Empathic Understanding - William R. Miller
+- Comunicação não-violenta: técnicas para aprimorar relacionamentos pessoais e profissionais - Marshal Rosenberg
+- Não seja bonzinho, seja real: Como equilibrar a paixão por si com a compaixão pelos outros - Kelly Bryson
+- Difficult Conversations: How to Discuss What Matters Most - Douglas Stone, Bruce Patton, Sheila Heen
+- Disciplina positiva: O guia clássico para pais e professores que desejam ajudar as crianças a desenvolver autodisciplina, responsabilidade, cooperação e habilidades para resolver problemas - Jane Nelsen
