@@ -4,7 +4,7 @@
   - [Por onde começar?](#por-onde-começar)
   - [Como mapear os contornos?](#como-mapear-os-contornos)
 - [Como definir as responsabilidades de um contorno?](#como-definir-as-responsabilidades-de-um-contorno)
-- [É preciso maturidade das pessoas para atuar em um sistema assim?](#é-preciso-maturidade-das-pessoas-para-atuar-em-um-sistema-assim)
+- [As pessoas precisam ter prévia maturidade para atuar em um sistema assim?](#as-pessoas-precisam-ter-prévia-maturidade-para-atuar-em-um-sistema-assim)
 - [Como contratar pessoas que desejam um título e poder de chefe, diretor, líder ou de C-level?](#como-contratar-pessoas-que-desejam-um-t%C3%ADtulo-e-poder-de-chefe-diretor-l%C3%ADder-ou-de-c-level)
 - [Exemplo de estrutura de contornos](#exemplo-de-estrutura-de-contornos)
 - [O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?](#o-que-fazer-se-desejamos-tomar-todas-as-decis%C3%B5es-de-um-contorno-de-forma-integrativa)
@@ -94,7 +94,7 @@ Inicie em grupo local, veja mais abaixo.
 Não acredite que precisará ter uma versão idealizada perfeita. Ela não existe. 
 O próprio sistema [Contornos] é estruturado para adaptação contínua.
 
-## É preciso maturidade das pessoas para atuar em um sistema assim?
+## As pessoas precisam ter prévia maturidade para atuar em um sistema assim?
 Essa pergunta em geral vem ao menos de duas premissas de quem pergunta:
 1. relacionada a maturidade: as pessoas precisam estar 'prontas' ou 'maduras' para algo, antes de praticar esse algo.
    - observações: 
