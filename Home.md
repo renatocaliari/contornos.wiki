@@ -25,14 +25,10 @@ Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), q
 
 ---
 
-### Versão
-O sistema está em constante adaptação e refinamento nessa fase experimental. 
-
----
-
-### Contato
+### Contato e fase experimental
 Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Você pode entrar em contato pelo site: [renatocaliari.com](https://renatocaliari.com/). 
 
+O sistema está em constante adaptação e refinamento nessa fase experimental. 
 
 ---
 
