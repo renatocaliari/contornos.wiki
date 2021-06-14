@@ -19,7 +19,7 @@ Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), q
     - [Quais as formas de começar com o sistema?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#quais-as-formas-de-começar-com-o-sistema)
     - [Por onde começar?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#por-onde-começar)
     - [Como mapear os contornos?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#como-mapear-os-contornos)
-- [Comparação entre tecnologias sociais](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais)
+- [Comparação entre tecnologias sociais](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais): Organizações Orgânicas (O2), Sociocracy For All, Sociocracia 3.0 e Holacracia.
 - [Ferramentas digitais](https://github.com/renatoac/contornos/wiki/Ferramentas-digitais) para apoiar no uso do sistema Contornos
   - Você pode experimentar um [modelo básico para aplicação de [Contornos] configurado na ferramenta Fibery.io](https://github.com/renatoac/contornos/wiki/Ferramentas-digitais).
 
