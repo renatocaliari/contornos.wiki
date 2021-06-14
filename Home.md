@@ -1,4 +1,4 @@
-# [Versão: 0.6.6]
+# Sistema [Contornos] - [Versão: 0.6.6]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -23,6 +23,8 @@ Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), q
 - [Ferramentas digitais](https://github.com/renatoac/contornos/wiki/Ferramentas-digitais) para apoiar no uso do sistema Contornos
   - Você pode experimentar um [modelo básico para aplicação de [Contornos] configurado na ferramenta Fibery.io](https://github.com/renatoac/contornos/wiki/Ferramentas-digitais).
 
+### Versão
+O sistema está na versão: 0.6.6, e está em constante adaptação e refinamento na fase experimental. 
 
 ---
 
