@@ -8,6 +8,7 @@
 - [Perguntas & Respostas](#perguntas--respostas)
   - [Como iniciar com o sistema Contornos?](#como-iniciar-com-o-sistema-contornos)
     - [Como tomar a decisão?](#como-tomar-a-decisão)
+    - [Por onde começar?](#por-onde-começar)
     - [Como mapear os contornos?](#como-mapear-os-contornos)
   - [O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?](#o-que-fazer-se-desejamos-tomar-todas-as-decis%C3%B5es-de-um-contorno-de-forma-integrativa)
   - [O que faço se me sentir insegura para tomar uma decisão, mesmo sabendo que o contorno que participo tem autoridade para a decisão?](#o-que-fa%C3%A7o-se-me-sentir-insegura-para-tomar-uma-decis%C3%A3o-mesmo-sabendo-que-o-contorno-que-participo-tem-autoridade-para-a-decis%C3%A3o)
@@ -84,6 +85,8 @@ Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
 9. Repita o passo 8, porém, agora, de 15 em 15 dias, até chegarem em 3 meses de experimento.
 10. A partir daí o experimento se torna uma prática padrão e pode continuar sendo adaptado a qualquer momento através de [impulsionadores](https://github.com/renatoac/contornos/wiki#6-impulsionadores).
   
+### Por onde começar?
+
 #### Em uma spin-off (derivagem)
 É possível iniciar [Contornos] com um grupo derivado da organização principal.
 1. Siga os [passos para 'implementar'](#passos-para-implementar) apenas com esse grupo.
