@@ -1,4 +1,4 @@
-# [Versão: 0.6.5]
+# [Versão: 0.6.6]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -342,7 +342,7 @@ Os projetos têm frequência de compartilhamento sobre atualização definida pe
 
 Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーestratégia + responsabilidades + controle exclusivo ー que se conecta com o “por quê” ー razão de existir.
 
-### 4.6.1 Pedido por projetos ou tarefas
+### 4.8.1 Pedido por projetos ou tarefas
 
 Regras simples:
 * Qualquer pessoa da organização pode criar um [impulsionador](#6-impulsionadores) para pedir por projetos ou tarefas para a guardiã do contorno responsável por determinado escopo.
