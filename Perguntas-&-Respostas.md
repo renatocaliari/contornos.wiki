@@ -29,7 +29,7 @@
   - [Referências sobre avaliação de desempenho](#referências-sobre-avaliação-de-desempenho)
   - [Referências sobre processo seletivo com dicas sobre modelo assíncrono](#referências-sobre-processo-seletivo)
   - [Referências sobre escuta e diálogo](#referências-sobre-escuta-e-diálogo)
-  - [Referências sobre organizações e formas de gestão](#referências-sobre-organizações-e-formas-de-gestão)
+  - [Referências sobre organizações e formas de gestão](#refer%C3%AAncias-sobre-organiza%C3%A7%C3%B5es-e-forma-de-gest%C3%A3o)
 ----
 # Curiosidades
 ## Sobre os princípios
