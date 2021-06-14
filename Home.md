@@ -298,7 +298,7 @@ Evoluímos para tomar decisões muito rapidamente com base em uma varredura parc
 A estratégia é uma declaração explícita de **limites de segurança** que facilitem tomadas de decisões, priorizações e experimentos relacionados à razão de existir de um contorno. 
 Nela é possível conter [regras simples, renúncias ou práticas recorrentes](https://github.com/renatoac/contornos/wiki/Dicas,-Perguntas-&-Respostas#refer%C3%AAncias-sobre-estrat%C3%A9gias).
 
-A estratégia é proposta pela guardiã do contorno, **alinhada com a estratégia do contorno externo** e definida em decisão integrativa no próprio contorno.
+A estratégia é proposta pela guardiã do contorno, **alinhada com a estratégia do contorno externo** e definida em [decisão integrativa](#7-decis%C3%A3o-integrativa) no próprio contorno.
 
 Quando uma estratégia é alterada, é necessário rever os indicadores para que além de trazer informação relacionada à razão de existir do contorno, também possa contemplar a nova estratégia. Além disso é necessário notificar o contorno externo.
 
@@ -312,11 +312,11 @@ Um processo nada mais é que um acordo estrutural, por isso precisando de decis�
 
 Entender as demandas e etapas auxiliará saber que tipo de outros contornos internos serão necessários para dar vazão ao trabalho e entregar o resultado.
 
-O processo deve ser feito na perspectiva da demanda e do valor entregue - quem pede, precisa ou receberá o resultado do trabalho - , com a intenção de minimizar ambiguidade e desperdício, alinhar expectativas, minimizar fatiga por decisões e manter o nível de qualidade, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_), identificando como os contornos interagem e quais são responsáveis pelas etapas e ações.
+O processo deve ser feito na perspectiva da demanda e do valor entregue - quem pede, precisa ou receberá o resultado do trabalho, com a intenção de minimizar ambiguidade e desperdício, alinhar expectativas, minimizar fatiga por decisões e manter o nível de qualidade, tornando explícitas entregas recorrentes, previstas e necessárias (_handover_ ou _handoff_), identificando como os contornos interagem e quais são responsáveis pelas etapas e ações.
 
 Regras simples:
 * o mapeamento do processo é de responsabilidade da guardiã, consultando pessoas envolvidas no processo. 
-* é necessário decisão integrativa para utilizá-lo no contorno.
+* é necessário [decisão integrativa](#7-decis%C3%A3o-integrativa) para utilizá-lo no contorno.
 * capturar todas as etapas necessárias em um fluxo sem chegar no nível de prever pequenas tarefas. 
 * comece com a pergunta: qual a primeira coisa que é feito ou precisa ser feita quando uma demanda chega? E depois, pergunta: qual a próxima coisa? Continue com essa pergunta até responder a pergunta: o que precisa ser concluído para entregar o resultado?
 
@@ -326,15 +326,14 @@ Cada contorno pode ter elementos (material, digital ou conceitual) de controle e
 
 Os contornos internos herdam os elementos de controle exclusivo do contorno externo.
 
-É importante lembrar que nenhuma pessoa da organização detém controle sobre os elementos e sim o contorno em que ela faz parte. Se em algum momento ela deixa o contorno, ela perde o controle exclusivo do elemento.
+É importante lembrar que nenhuma pessoa da organização detém controle sobre os elementos e sim o próprio contorno em que ela faz parte. Se em algum momento ela deixa o contorno, ela perde o controle exclusivo do elemento.
 
-Para algum contorno ter controle exclusivo sobre algum elemento é necessário decisão integrativa pelo contorno externo.
+Para algum contorno ter controle exclusivo sobre algum elemento é necessário [decisão integrativa](#7-decis%C3%A3o-integrativa) pelo contorno externo.
 
 Se um contorno tem controle exclusivo sobre elementos da organização como um todo (ex: processo de contratação ou ferramentas oficiais), ele pode tomar decisões sem necessidade de decisão integrativa dos contornos impactados. Porém, é recomendado pedir reações sobre possíveis mudanças quando algo impactar muitos contornos ou quando existir um grande risco.
 
 Regra simples:
 - favorecer para que os elementos de controle exclusivo pertençam aos contornos que possuam as responsabilidades de cuidar e utilizar os elementos. 
-
 
 ## 4.8 Projetos (’O quê?’)
 É sugerido que todo contorno tenha seu próprio quadro de projetos onde possa dar visibilidade do progresso de seus projetos.
@@ -344,24 +343,24 @@ Os projetos têm frequência de compartilhamento sobre atualização definida pe
 Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーestratégia + responsabilidades + controle exclusivo ー que se conecta com o “por quê” ー razão de existir.
 
 ### 4.6.1 Pedido por projetos ou tarefas
-Qualquer pessoa da organização pode criar um [impulsionador](#6-impulsionadores) para pedir por projetos ou tarefas para a guardiã do contorno responsável por determinado escopo.
 
-Não é necessário perguntar se a pessoa quer, tem tempo ou acha importante, e nem se preocupar se está incomodando ao fazer um pedido. O contorno já prevê essas responsabilidades, então a pessoa que está como guardiã está ali para servir. Ela não está fazendo um favor, mas apenas o trabalho combinado.
+Regras simples:
+* Qualquer pessoa da organização pode criar um [impulsionador](#6-impulsionadores) para pedir por projetos ou tarefas para a guardiã do contorno responsável por determinado escopo.
+* Não é necessário perguntar se a pessoa quer, tem tempo ou acha importante, e nem se preocupar se está incomodando ao fazer um pedido. O contorno já prevê essas responsabilidades. Então, a pessoa que está como guardiã, está nesse papel para servir. Ela não está fazendo um favor, mas apenas o trabalho combinado.
+* A guardiã do contorno que receber o pedido buscará entender melhor a necessidade e se isso é do escopo do seu contorno.
+* A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, **levando em conta a estratégia de seu contorno**, não tendo o dever de priorizar por vontade ou critério de uma pessoa externa. Ao mesmo tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
+* A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim, caso perguntada, apenas uma projeção, pois a priorização dos projetos e tarefas é dinâmica, conforme o contexto. Uma exceção pode existir caso se crie algum acordo estrutural que defina um processo diferente.
 
-A guardiã do contorno que receber o pedido buscará entender melhor a necessidade e se isso é do escopo do seu contorno.
+Pergunta que a guardiã pode fazer à quem fez o pedido:
+- O que você precisa?
 
-- Pergunte à pessoa que fez o pedido: O que você precisa?
-- Pergunte à si mesma: Isto está dentro de algum contorno que faço parte ー razão de existir, responsabilidades ou elementos de controle exclusivo? Qual? 
-
-Caso esteja, ela registrará o projeto ou tarefa em um banco de dados compartilhado. 
-
-Caso ela tenha alguma objeção com o pedido, ela deve tratar com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
-
-Caso não esteja, pergunte a si mesma e à outra pessoa: atualmente qual contorno tem esse escopo? Caso exista um contorno responsável, a pessoa que fez o pedido deve levá-lo a esse contorno. Caso contrário, a própria pessoa que criou o pedido pode tentar processar o impulsionador de pedido. 
-
-A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, levando em conta a estratégia de seu contorno, não tendo o dever de priorizar por vontade ou critério de uma pessoa externa. Ao mesmo tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
-
-A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim, caso perguntada, apenas uma projeção, pois a priorização dos projetos e tarefas é dinâmica, conforme o contexto. Uma exceção pode existir caso se crie algum acordo estrutural que defina um processo diferente.
+Perguntas que a guardiã pode fazer a si mesma:
+- Isto está dentro de algum contorno que faço parte ー razão de existir, responsabilidades ou elementos de controle exclusivo? Qual? 
+  - Caso esteja, a guardiã registrará o projeto ou tarefa em uma lista, acessível a outras pessoas. 
+    - Caso tenha alguma objeção com o pedido, ela deve tratar com a pessoa que solicitou para tentarem integrar a objeção e por fim acordarem se será ou não realizado.
+  - Caso não esteja, a guardiã pergunta a si mesma e à outra pessoa: 
+    - Atualmente qual contorno tem esse escopo? 
+    - Caso exista um contorno responsável, a pessoa que fez o pedido deve levá-lo a esse contorno. Caso contrário, a própria pessoa que criou o pedido pode tentar processar o impulsionador de pedido. 
 
 ## 4.9 Acordos
 Acordos são limites intencionais que potencializam criação de valor e direcionam decisões e ações futuras.
@@ -373,9 +372,10 @@ Porém, a partir daí podem ser necessários novos acordos.
 Há dois tipos de acordos: estruturais e pessoais. Ambos podem ser adaptados, e qualquer participante do contorno pode sugerir uma proposta de modificação para uma decisão integrativa.
 
 Regras simples:
-* Crie acordos quando surgirem questões recorrentes que precisem do mesmo tipo de decisão. Porém, evite a tentativa de prever algo em acordos sem evidência ou conhecimento. 
+* Crie acordos quando surgirem questões recorrentes que precisem do mesmo tipo de decisão. 
+* Evite a tentativa de prever algo em acordos sem evidência ou conhecimento. 
 * Acordos são realizados para definir expectativas estruturais ou pessoais a serem cumpridas.
-* Um acordo deve ser criado apenas com decisão integrativa entre as participantes do contorno.
+* Um acordo deve ser criado apenas com [decisão integrativa](#7-decis%C3%A3o-integrativa) entre as participantes do contorno.
 * Os acordos só podem restringir ou criar expectativas dentro do seu próprio contorno e contornos internos desde que não viole o controle exclusivo de outros contornos externos.
 * Se uma proposta de acordo também está relacionada à razão de existir, responsabilidades ou controle exclusivo de outros contornos, é indicado que exista uma avaliação da proposta com as guardiãs desses outros contornos e seja feita uma decisão integrativa com elas. 
 
