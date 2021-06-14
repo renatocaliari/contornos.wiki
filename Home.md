@@ -1,4 +1,4 @@
-# Sistema [Contornos] - [Versão: 0.6.6]
+# Sistema [Contornos] - [Versão: 0.6.7]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
