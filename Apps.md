@@ -328,7 +328,7 @@ _Lembre-se, os resultados não dizem quem sou. Mantenha sua curiosidade ativa so
   - Mediação de conflitos
 
 ## Tipo de energia em contorno
-Uma pessoa pode ter um ou mais tipos de energia em um contorno.
+Ao instalar este app, uma pessoa pode definir um ou mais tipos de energia em um contorno.
 
 Abaixo estão os tipos que uma pessoa pode ter em um contorno:
   - Foco
