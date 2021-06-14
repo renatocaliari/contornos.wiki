@@ -89,8 +89,8 @@ A estrutura organizacional é definida por contornos. As pessoas parceiras da or
 
 O sistema começa com a máxima de que _“tudo é permitido desde que não seja explicitamente proibido”_ em algum [acordo](#47-acordos) contendo restrição ou definido como [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como) de algum contorno em vez do inverso comum em muitas organizações de que _“tudo é proibido desde que seja explicitamente permitido”_. 
 
-## Exemplo de uma estrutura de contornos
-![exemplo de contornos](https://github.com/renatoac/contornos/blob/main/exemplo%20contornos.png?)
+## Exemplo de uma possível organização utilizando estrutura de contornos
+![exemplo de contornos](https://github.com/renatoac/contornos/blob/main/exemplo%20contornos.png)
 
 # 2. Contornos
 Contorno é um escopo delimitado por razão de existir, responsabilidades, elementos de controle exclusivo e acordos próprios.
