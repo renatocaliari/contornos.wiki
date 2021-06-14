@@ -29,6 +29,7 @@
   - [Referências sobre avaliação de desempenho](#referências-sobre-avaliação-de-desempenho)
   - [Referências sobre processo seletivo com dicas sobre modelo assíncrono](#referências-sobre-processo-seletivo)
   - [Referências sobre escuta e diálogo](#referências-sobre-escuta-e-diálogo)
+  - [Referências sobre organizações e formas de gestão](#referências-sobre-organização-e-formas-de-gestão)
 ----
 # Curiosidades
 ## Sobre os princípios
@@ -275,3 +276,26 @@ Alguns livros:
 - Não seja bonzinho, seja real: Como equilibrar a paixão por si com a compaixão pelos outros - Kelly Bryson
 - Difficult Conversations: How to Discuss What Matters Most - Douglas Stone, Bruce Patton, Sheila Heen
 - Disciplina positiva: O guia clássico para pais e professores que desejam ajudar as crianças a desenvolver autodisciplina, responsabilidade, cooperação e habilidades para resolver problemas - Jane Nelsen
+
+## Referências sobre organizações e forma de gestão
+Alguns livros:
+- Brave New Work: Are You Ready to Reinvent Your Organization?
+- Corporate Rebels: Make Work More Fun
+- Freedom, Inc.: How Corporate Liberation Unleashes Employee Potential and Business Performance
+- Reinventing Organizations: A Guide to Creating Organizations by Frederic Laloux
+- The No-Limits Enterprise: Organizational Self-Management In The New World Of Work
+- Nine Lies About Work: A Freethinking Leader’s Guide to the Real World
+- Company-wide Agility with Beyond Budgeting, Open Space & Sociocracy
+- Many Voices One Song: Shared Power With Sociocracy
+- The Age of Thrivability: Vital Perspectives and Practices for a Better World
+- Why Employees Are Always a Bad Idea — A radical new book about the Participation Age, for everyone who: has a job, owns a company, or manages people.
+- The Culture Code: The Secrets of Highly Successful Groups
+- Going Horizontal: Creating a Non-Hierarchical Organization, One Practice at a Time
+- Inviting Leadership: Invitation-Based Change™ in the New World of Work
+- One Mission: How Leaders Build A Team Of Teams
+- Implementing Beyond Budgeting: Unlocking the Performance Potential
+- Formula X: How to Reach Extreme Acceleration in Your Organization
+- Liberated Companies: How To Create Vibrant Organizations In The Digital Age
+- Better work together: How the power of community can transform your business
+- Sociocracy 3.0 — A Practical Guide For Evolving Agile and Resilient Organizations
+- Holacracy: The New Management System for a Rapidly Changing World by Brian J. Robertson
