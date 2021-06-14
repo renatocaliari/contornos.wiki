@@ -121,18 +121,18 @@ A participação em contornos acontece por meio de alocação de pessoas em um d
 
 Necessariamente, todo contorno terá uma guardiã.
 
+É possível indicar o [tipo de energia](#tipo-de-energia-em-contorno) que cada participante terá em um determinado contorno.
+
 Qualquer participante de um contorno possui essas **responsabilidades em comum**:
 * perceber e tratar [impulsionadores](#6-impulsionadores) de seu contorno.
 * priorizar projetos e tarefas de acordo com razão de existir e estratégia dos contornos em que participa. 
 * compartilhar qualquer informação relacionada ao seu contorno ー projetos, tarefas, etc ー quando alguém perguntar, exceto se algo for acordado como confidencial.
 * realizar o que for necessário para expressar a razão de existir e estratégia de seus contornos, respeitando [acordos](#47-acordos), [estratégia](#43-estrat%C3%A9gia-como), [processo](#44-processo-como) e [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como).
 * quando for necessário ou oportuno, realizar o que for necessário para expressar a razão de existir e estratégia dos contornos da organização que não participa, respeitando [acordos](#47-acordos), [estratégia](#43-estrat%C3%A9gia-como), [processo](#44-processo-como) e [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como).
-
-Para a última responsabilidade, levar em conta essas regras:
-* considere o contexto e informações disponíveis da estrutura atual e do risco ou oportunidade.
-* faça o melhor julgamento possível com o que tem à disposição. 
-* realize as ações que considere adequadas.
-
+  * para essa responsabilidade, levar em conta essas regras:
+    * considere o contexto e informações disponíveis da estrutura atual e do risco ou oportunidade.
+    * faça o melhor julgamento possível com o que tem à disposição. 
+    * realize as ações que considere adequadas.
 
 ## 3.1 Papéis estruturais
 Há dois papéis estruturais básicos em Contornos: guardiã e agente.
