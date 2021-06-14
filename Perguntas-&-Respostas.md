@@ -104,6 +104,16 @@ Essa pergunta em geral vem ao menos de duas premissas de quem pergunta:
      - falado isso acima, é importante lembrar que ainda assim há pessoas que não querem ter a responsabilidade da decisão, preferem terceirizar decisões que impactam seu escopo e ter menos 'accountability' por isso. Então, é uma decisão que precisarão tomar: desejamos qual perfil de pessoa?
      -  e, como qualquer outro sistema, jogo e regras, nem todas as pessoas terão preferência por ele ou aceitarão. Aqui cabe uma [decisão de como seguir em frente](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#como-iniciar-com-o-sistema-contornos).  
 
+## Como contratar pessoas que desejam um título e poder de chefe, diretor, líder ou de "C"-level?
+- Primeiro, se questionem: desejam pessoas em busca de título ou pessoas dispostas e engajadas em resolver os desafios de um determinado escopo?
+- Segundo, em vez de tentar dar um título ou poder concentrado a essa pessoa, compartilhe com ela sobre: 
+  - qual contorno estão fazendo processo seletivo
+  - quais são as responsabilidades do contorno e os desafios   
+  - como funciona o sistema [Contornos] de forma simplificada
+  - quais as responsabilidades do papel estrutural Guardiã, no qual ela será alocada
+  - quais restrições de poder do papel Guardiã
+  - quais acordos do contorno e da organização
+
 ## Exemplo de estrutura de contornos
 O desenho de contornos depende e varia pela intenção das pessoas e contexto de uma organização. 
 Existem inúmeras possibilidades. Não existe receita de bolo ou algo universal.
