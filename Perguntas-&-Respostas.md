@@ -3,8 +3,8 @@
   - [Quais as formas de começar com o sistema?](#quais-as-formas-de-começar-com-o-sistema)
   - [Por onde começar?](#por-onde-começar)
   - [Como mapear os contornos?](#como-mapear-os-contornos)
-- [Como definir as responsabilidades de um contorno?](#como-definir-as-responsabilidades-de-um-contorno)
 - [Como medir o impacto de mudanças no design organizacional?](#como-medir-o-impacto-de-mudanças-no-design-organizacional)
+- [Como definir as responsabilidades de um contorno?](#como-definir-as-responsabilidades-de-um-contorno)
 - [As pessoas precisam ter prévia maturidade para atuar em um sistema assim?](#as-pessoas-precisam-ter-prévia-maturidade-para-atuar-em-um-sistema-assim)
 - [Como contratar pessoas que desejam um título e poder de chefe, diretor, líder ou de C-level?](#como-contratar-pessoas-que-desejam-um-t%C3%ADtulo-e-poder-de-chefe-diretor-l%C3%ADder-ou-de-c-level)
 - [Exemplo de estrutura de contornos](#exemplo-de-estrutura-de-contornos)
@@ -95,6 +95,12 @@ Inicie em grupo local, veja mais abaixo.
 Não acredite que precisará ter uma versão idealizada perfeita. Ela não existe. 
 O próprio sistema [Contornos] é estruturado para adaptação contínua.
 
+## Como medir o impacto de mudanças no design organizacional?
+De forma simplista, eu tentaria saber mais sobre o engajamento das pessoas, o quanto estamos atendendo às necessidades do público que atendemos com nossos produtos e serviços, além de tentar saber se os padrões de tensões organizacionais estão mudando.
+
+- sobre pesquisa de engajamento, poderíamos pensar nas 8 perguntas do [Engagement Pulse](https://www.tmbc.com/wp-content/uploads/2021/04/IN0092_Engagement_Pulse_white_paper_r02v01.pdf)
+- para medir o quanto estamos atendendo às necessidades do público que fazem sentido para o nosso negócio, poderíamos pensar em uma pesquisa [Fit For Purpose](https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers-ebook/dp/B078JFTVS8/)
+- para avaliar padrões de tensões organizacionais, poderíamos pensar em algo simples como o [Mapa Tentaculus](https://medium.com/tentaculus/mapear-oportunidades-organizacoes-ad66f1b9a913), perguntando para cada aspecto o que tem funcionado bem e o que não tem funcionado bem.
 
 ## Como definir as responsabilidades de um contorno?
 - Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#492-acordos-pessoais).
@@ -110,14 +116,6 @@ O próprio sistema [Contornos] é estruturado para adaptação contínua.
 * Garantir / Assegurar → em vez disso explicite como deseja garantir ou assegurar algo para chegar em algo mais específico e prático?
 * Reunir → descubra o que a reunião deseja resolver ou decidir e quais as responsabilidades específicas nisso.
 * Gerenciar pessoas → responsabilidades não podem prever esse tipo de autoridade e poder. O que deseja com gerenciar? Aconselhar, mentorar, treinar? Veja mais sobre [contornos especiais em Apps](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais).
-
-## Como medir o impacto de mudanças no design organizacional?
-De forma simplista, eu tentaria saber mais sobre o engajamento das pessoas, o quanto estamos atendendo às necessidades do público que atendemos com nossos produtos e serviços, além de tentar saber se os padrões de tensões organizacionais estão mudando.
-
-- sobre pesquisa de engajamento, poderíamos pensar nas 8 perguntas do [Engagement Pulse](https://www.tmbc.com/wp-content/uploads/2021/04/IN0092_Engagement_Pulse_white_paper_r02v01.pdf)
-- para medir o quanto estamos atendendo às necessidades do público que fazem sentido para o nosso negócio, poderíamos pensar em uma pesquisa [Fit For Purpose](https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers-ebook/dp/B078JFTVS8/)
-- para avaliar padrões de tensões organizacionais, poderíamos pensar em algo simples como o [Mapa Tentaculus](https://medium.com/tentaculus/mapear-oportunidades-organizacoes-ad66f1b9a913), perguntando para cada aspecto o que tem funcionado bem e o que não tem funcionado bem.
-
 
 ## As pessoas precisam ter prévia maturidade para atuar em um sistema assim?
 Essa pergunta em geral vem ao menos de duas premissas de quem pergunta:
