@@ -80,7 +80,7 @@ Caso o contorno que oferecerá uma representante já tenha uma representante nom
 
 ### Papel estrutural de Sinapse
 #### Razão de existir
-  * oferecer perspectivas e vozes não previstas de várias partes da organização para tomada de decisões de forma integrativa sobre questões que impactem diretamente múltiplos contornos ou pessoas da organização.
+  * oferecer perspectivas de várias partes da organização para tomada de decisões de forma integrativa sobre questões que impactem diretamente múltiplos contornos ou pessoas da organização.
 
 #### Responsabilidades
   * participar ativamente de todas tomadas de decisões do contorno que impactem diretamente múltiplos contornos ou pessoas da organização.
