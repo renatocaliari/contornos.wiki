@@ -16,6 +16,7 @@ Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), q
 - [Curiosidades](https://github.com/renatoac/contornos/wiki/curiosidades)
 - [Perguntas & Respostas](https://github.com/renatoac/contornos/wiki/perguntas-&-respostas)
   - [Como iniciar com o sistema Contornos?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#como-iniciar-com-o-sistema-contornos)
+  - [Como medir o impacto de mudanças no design organizacional?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#como-medir-o-impacto-de-mudan%C3%A7as-no-design-organizacional)
   - e muitas outras.
 - [Referências](https://github.com/renatoac/contornos/wiki/refer%C3%AAncias)
 - [Comparação entre tecnologias sociais](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais): Organizações Orgânicas (O2), Sociocracy For All, Sociocracia 3.0 e Holacracia.
