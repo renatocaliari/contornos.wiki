@@ -490,7 +490,7 @@ Observações:
 Há várias maneiras de remunerar alguém.
 A remuneração pode ser por horas fixas pré-definidas na contratação relacionadas ou não à especialidade principal da pessoa, por horas registradas mensalmente sob demanda do trabalho, por projetos entregues, por resultados alcançados, ou salário proposto pela própria pessoa, ou por uma mistura desses modelos.
 
-- Remuneração baseada no contorno de "foco" ou "especialidade" que uma pessoa participa.  
+- Remuneração baseada no contorno de ["foco" ou "especialidade"](#tipo-de-energia-em-contorno) que uma pessoa participa.  
 - Remuneração baseada em trilhas de progressão 'gamificada'. Exemplo: um contorno pode ter trilhas de progressão declarado. 
   - Imagine no caso de um contorno de 'design de produto digital'. As pessoas poderiam 'aplicar' para subir de nível na trilha enviando evidências que comprovem sua participação em algo prático que fez uso de habilidades deste nível. 
   - Cada nível poderia exigir não só evidências de trabalho mas também uma permanência mínima no nível antes de aplicar para o próximo. Podem existir medalhas para ser conquistadas de forma geral na organização, independente de uma trilha de progressão e que poderiam refletir um acréscimo variável na remuneração. 
