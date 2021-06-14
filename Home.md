@@ -258,7 +258,7 @@ Exemplos: Produto, Desenvolvimento, Design, Finanças, etc.
 É esperado que existam nomes de escopos repetidos por toda organização. 
 
 Existem duas formas de identificar contornos de forma única:
-* usar [anotação de hierarquia de escopo](https://github.com/renatoac/contornos/wiki/perguntas-&-respostas#sobre-a-anotação-de-hierarquia-de-escopo). 
+* usar [anotação de hierarquia de escopo](https://github.com/renatoac/contornos/wiki/curiosidades#sobre-a-anota%C3%A7%C3%A3o-de-hierarquia-de-escopo). 
   * Para utilizar esse recurso de anotação, comece pelo nome do maior escopo da organização até o escopo do contorno usando "." como conector. 
     * Exemplo: "org.produto XYZ.desenvolvimento.frontend"
       * para esse caso, significaria que você está identificando um contorno de "Frontend" dentro do contorno de "Desenvolvimento" que está dentro do contorno de "Produto XYZ" e que por fim está dentro da organização.
@@ -280,7 +280,7 @@ Regras simples:
 * ela é decidida pelo contorno externo através de decisão integrativa. 
 
 ## 4.4 Responsabilidades (’Como?’)
-[Responsabilidades](https://github.com/renatoac/contornos/wiki/Dicas,-Perguntas-&-Respostas#defini%C3%A7%C3%A3o-de-responsabilidades) são acordos de expectativas sobre as principais ações recorrentes que as pessoas de um contorno cuidarão. Elas deixam explícitas quaisquer coisas que não são facilmente deduzidas ao ler a razão de existir.
+[Responsabilidades](https://github.com/renatoac/contornos/wiki/perguntas-&-respostas#como-definir-as-responsabilidades-de-um-contorno) são acordos de expectativas sobre as principais ações recorrentes que as pessoas de um contorno cuidarão. Elas deixam explícitas quaisquer coisas que não são facilmente deduzidas ao ler a razão de existir.
 
 As pessoas têm autoridade para agir e fazer o que for necessário para expressar a razão de existir de um contorno, mesmo que algo não esteja listado nas responsabilidades, sem necessidade de aprovação de outras pessoas de fora de seu contorno, sendo necessário respeitar [acordos](#47-acordos), [estratégia](#43-estrat%C3%A9gia-como), [processo](#44-processo-como) e [elementos de controle exclusivo](#45-elementos-de-controle-exclusivo-como) de outros contornos.
 
@@ -303,7 +303,7 @@ Evoluímos para tomar decisões muito rapidamente com base em uma varredura parc
 
 ## 4.5 Estratégia (’Como?’)
 A estratégia é uma declaração explícita de **limites de segurança** que facilitem tomadas de decisões, priorizações e experimentos relacionados à razão de existir de um contorno. 
-Nela é possível conter [regras simples, renúncias ou práticas recorrentes](https://github.com/renatoac/contornos/wiki/Dicas,-Perguntas-&-Respostas#refer%C3%AAncias-sobre-estrat%C3%A9gias).
+Nela é possível conter [regras simples, renúncias ou práticas recorrentes](https://github.com/renatoac/contornos/wiki/refer%C3%AAncias#refer%C3%AAncias-sobre-estrat%C3%A9gias).
 
 A estratégia é proposta pela guardiã do contorno, **alinhada com a estratégia do contorno externo** e definida em [decisão integrativa](#7-decis%C3%A3o-integrativa) no próprio contorno.
 
@@ -314,7 +314,7 @@ O sistema [Contornos] não prevê ou recomenda o uso de metas, por [todos os per
 ## 4.6 Processo (’Como?’)
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
 
-Contornos que tenham processamento de demandas com expectativa de etapas a seguir, devem explicitar como [processo](https://github.com/renatoac/contornos/wiki/perguntas-&-respostas#refer%C3%AAncias-sobre-mapeamento-de-processo).
+Contornos que tenham processamento de demandas com expectativa de etapas a seguir, devem explicitar como [processo](https://github.com/renatoac/contornos/wiki/refer%C3%AAncias#refer%C3%AAncias-sobre-mapeamento-de-processo).
 Um processo nada mais é que um acordo estrutural, por isso precisando de decisão integrativa. Contudo, ele é um atributo próprio do contorno.
 
 Entender as demandas e etapas auxiliará saber que tipo de outros contornos internos serão necessários para dar vazão ao trabalho e entregar o resultado.
