@@ -395,7 +395,7 @@ Cuidados:
 Pessoas oferecerão reações subjetivas para uma determinada pessoa com quem colabora a respeito da participação em um determinado contorno. Queremos avaliações subjetivas para não cair na ficção de uma [avaliação de desempenho](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3) objetiva.
 
 #### Participação 
-* caso esteja avaliando a guardiã de um contorno, ela seja avaliação pela guardiã do contorno externo e por participantes do contorno em que está como guardiã. Caso a pessoa reavaliada seja a guardiã do maior contorno da organização e a organização tenha o [Contorno "Norte"](#contorno-norte), as pessoas desse contorno também serão convidadas.
+* caso esteja avaliando a guardiã de um contorno, ela será avaliada pela guardiã do contorno externo e por participantes do contorno em que está como guardiã. Caso a pessoa reavaliada seja a guardiã do maior contorno da organização e a organização tenha o [Contorno "Norte"](#contorno-norte), as pessoas desse contorno também serão convidadas.
 * caso esteja avaliando uma agente de um contorno, ela seja avaliada pelas participantes do contorno.
 * em ambos casos: pode convidar mais qualquer outra pessoa que tenha interação recorrente na organização para participar da avaliação.
 
