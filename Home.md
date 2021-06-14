@@ -1,4 +1,4 @@
-# [Versão: 0.6.4]
+# [Versão: 0.6.5]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -283,8 +283,7 @@ Para impedir que isso ocorra é necessário criar um [acordo](#47-acordos) estru
 As responsabilidades de um contorno são decididas pelo contorno externo através de decisão integrativa.
 
 ### 4.4.1 Decisões operacionais
-
-Decisões relacionadas às responsabilidades de um contorno ou responsabilidades de participantes de qualquer contorno são interpretadas como decisões operacionais.
+São decisões situacionais, não previstas e definidas em acordos, estratégia e processo, e que estão dentro do escopo de razão de existir e responsabilidades de algum contorno.
 
 ![Decisões operacionais](https://github.com/renatoac/contornos/blob/main/decisoes.png)
 
@@ -365,20 +364,20 @@ A guardiã do contorno para qual foi feito o pedido tem autoridade para prioriza
 A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim, caso perguntada, apenas uma projeção, pois a priorização dos projetos e tarefas é dinâmica, conforme o contexto. Uma exceção pode existir caso se crie algum acordo estrutural que defina um processo diferente.
 
 ## 4.9 Acordos
-Essas regras básicas de [Contornos] garantem uma estrutura mínima de acordo para o desenvolvimento da estrutura organizacional.
+Acordos são limites intencionais que potencializam criação de valor e direcionam decisões e ações futuras.
+Ao mesmo tempo, quanto mais acordos e mais especificidades, a tendência é ter menos flexibilidade, autonomia e espaço para adaptar a estrutura com fluidez e as pessoas florescerem.
 
+O próprio sistema [Contornos] é um acordo para o desenvolvimento da estrutura organizacional.
 Porém, a partir daí podem ser necessários novos acordos.
 
-Crie acordos quando surgirem questões recorrentes que precisem do mesmo tipo de decisão e não tentando prever algo sem evidência ou conhecimento. Acordos são realizados para definir expectativas estruturais ou pessoais a serem cumpridas.
-
-Quanto mais acordos e mais especificidades, a tendência é ter menos flexibilidade, autonomia e espaço para adaptar a estrutura com fluidez e as pessoas florescerem.
-
-Um acordo deve ser criado apenas com decisão integrativa entre as participantes do contorno.
-Os acordos só podem restringir ou criar expectativas dentro do seu próprio contorno, e contornos internos, e desde que não viole o controle exclusivo de outros contornos externos.
-
-Se uma proposta de acordo também está relacionada à razão de existir, responsabilidades ou controle exclusivo de outros contornos, é indicado que exista uma avaliação da proposta com as guardiãs desses outros contornos e seja feita uma decisão integrativa. 
-
 Há dois tipos de acordos: estruturais e pessoais. Ambos podem ser adaptados, e qualquer participante do contorno pode sugerir uma proposta de modificação para uma decisão integrativa.
+
+Regras simples:
+* Crie acordos quando surgirem questões recorrentes que precisem do mesmo tipo de decisão. Porém, evite a tentativa de prever algo em acordos sem evidência ou conhecimento. 
+* Acordos são realizados para definir expectativas estruturais ou pessoais a serem cumpridas.
+* Um acordo deve ser criado apenas com decisão integrativa entre as participantes do contorno.
+* Os acordos só podem restringir ou criar expectativas dentro do seu próprio contorno e contornos internos desde que não viole o controle exclusivo de outros contornos externos.
+* Se uma proposta de acordo também está relacionada à razão de existir, responsabilidades ou controle exclusivo de outros contornos, é indicado que exista uma avaliação da proposta com as guardiãs desses outros contornos e seja feita uma decisão integrativa com elas. 
 
 **Tempo para reavaliação**
 
