@@ -3,7 +3,7 @@ Essa tabela não traz informações contextuais para quem não conhece tais tecn
 
 ## Importante
 
-É importante lembrar que todos esses elementos e características podem ser alterados através de decisão integrativa, adicionando ou removendo algo. Aliás, a própria decisão integrativa pode mudar a forma de tomar decisões.
+É importante lembrar que todos esses elementos e características das tecnologias sociais abaixo podem ser alterados através de decisão integrativa, adicionando ou removendo algo. Aliás, a própria decisão integrativa pode mudar a forma de tomar decisões.
 
 ---
 
