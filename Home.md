@@ -346,7 +346,7 @@ Os projetos e tarefas são o “o quê” que se conecta com o “como”  ーes
 
 Regras simples:
 * Qualquer pessoa da organização pode criar um [impulsionador](#6-impulsionadores) para pedir por projetos ou tarefas para a guardiã do contorno responsável por determinado escopo.
-* Não é necessário perguntar se a pessoa quer, tem tempo ou acha importante, e nem se preocupar se está incomodando ao fazer um pedido. O contorno já prevê essas responsabilidades. Então, a pessoa que está como guardiã, está nesse papel para servir. Ela não está fazendo um favor, mas apenas o trabalho combinado.
+* Não é necessário perguntar se a pessoa quer, tem tempo ou acha importante, e nem se preocupar se está incomodando ao fazer um pedido. O contorno já prevê essas responsabilidades. A pessoa que está como guardiã, está nesse papel para servir. Ela não está fazendo um favor, mas apenas o trabalho combinado.
 * A guardiã do contorno que receber o pedido buscará entender melhor a necessidade e se isso é do escopo do seu contorno.
 * A guardiã do contorno para qual foi feito o pedido tem autoridade para priorizar o projeto ou tarefa da forma que lhe convier, **levando em conta a estratégia de seu contorno**, não tendo o dever de priorizar por vontade ou critério de uma pessoa externa. Ao mesmo tempo, é esperado que exista uma negociação e influência entre as pessoas sobre esses aspectos.
 * A guardiã não tem o dever de dar ou informar alguma data de entrega específica, e sim, caso perguntada, apenas uma projeção, pois a priorização dos projetos e tarefas é dinâmica, conforme o contexto. Uma exceção pode existir caso se crie algum acordo estrutural que defina um processo diferente.
