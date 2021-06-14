@@ -276,6 +276,8 @@ Alguns livros:
 - Não seja bonzinho, seja real: Como equilibrar a paixão por si com a compaixão pelos outros - Kelly Bryson
 - Difficult Conversations: How to Discuss What Matters Most - Douglas Stone, Bruce Patton, Sheila Heen
 - Disciplina positiva: O guia clássico para pais e professores que desejam ajudar as crianças a desenvolver autodisciplina, responsabilidade, cooperação e habilidades para resolver problemas - Jane Nelsen
+- Getting to Yes: Negotiating Agreement Without Giving In
+- The Coaching Habit: Say Less, Ask More & Change the Way You Lead Forever
 
 ## Referências sobre organizações e forma de gestão
 Alguns livros:
@@ -299,3 +301,6 @@ Alguns livros:
 - Better work together: How the power of community can transform your business
 - Sociocracy 3.0 — A Practical Guide For Evolving Agile and Resilient Organizations
 - Holacracy: The New Management System for a Rapidly Changing World by Brian J. Robertson
+- Cascades: How to Create a Movement That Drives Transformational Change
+- The Surprising Power of Liberating Structures: Simple Rules to Unleash A Culture of Innovation
+- Motivational Interviewing for Leadership: MI-LEAD
