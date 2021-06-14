@@ -3,7 +3,7 @@
   - [Quais as formas de começar com o sistema?](#quais-as-formas-de-começar-com-o-sistema)
   - [Por onde começar?](#por-onde-começar)
   - [Como mapear os contornos?](#como-mapear-os-contornos)
-- [Como definir as responsabilidades de um contorno](#como-definir-as-responsabilidades-de-um-contorno)
+- [Como definir as responsabilidades de um contorno?](#como-definir-as-responsabilidades-de-um-contorno)
 - [É preciso maturidade das pessoas para atuar em um sistema assim?](#%C3%89-preciso-maturidade-das-pessoas-para-atuar-em-um-sistema-assim)
 - [Exemplo de estrutura de contornos](#exemplo-de-estrutura-de-contornos)
 - [O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?](#o-que-fazer-se-desejamos-tomar-todas-as-decis%C3%B5es-de-um-contorno-de-forma-integrativa)
