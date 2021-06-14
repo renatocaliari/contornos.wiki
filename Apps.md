@@ -4,7 +4,7 @@ Um app pode ter dependência de outros app, caso seja especificado.
 
 Além dos Apps contemplados aqui, consulte também: 
 - [Curiosidades](https://github.com/renatoac/contornos/wiki/curiosidades)
-- [Perguntas e Respostas](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas).
+- [Perguntas e Respostas](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas)
 - [Referências](https://github.com/renatoac/contornos/wiki/referências)
 
 # Como utilizar os Apps
