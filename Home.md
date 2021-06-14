@@ -21,13 +21,14 @@ Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), q
     - [Como mapear os contornos?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#como-mapear-os-contornos)
 - [Comparação entre tecnologias sociais](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais)
 - [Ferramentas digitais](https://github.com/renatoac/contornos/wiki/Ferramentas-digitais) para apoiar no uso do sistema Contornos
+  - Você pode experimentar um [modelo básico para aplicação de [Contornos] configurado na ferramenta Fibery.io](https://github.com/renatoac/contornos/wiki/Ferramentas-digitais).
+
 
 ---
 
 ### Contato
-Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Se você deseja ajuda para experimentar ou implementar, avisar sobre erros de português ou conceitos conflitantes, entre em contato: [renatocaliari.com](https://renatocaliari.com/). 
+Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Você pode entrar em contato pelo site: [renatocaliari.com](https://renatocaliari.com/). 
 
-Você pode experimentar um [modelo básico para aplicação de [Contornos] configurado na ferramenta Fibery.io](https://github.com/renatoac/contornos/wiki/Ferramentas-digitais).
 
 ---
 
