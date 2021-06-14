@@ -117,6 +117,15 @@ Ainda assim, como exemplo, abaixo está uma possibilidade para inspiração:
     - Design
     - Implementação
 
+## É preciso maturidade das pessoas para atuar em um sistema assim?
+Essa pergunta em geral vem ao menos de duas premissas de quem pergunta:
+1. relacionada a maturidade: as pessoas precisam estar 'prontas' ou 'maduras' para algo, antes de praticar esse algo.
+   - se não permitirmos às pessoas praticarem e experimentarem, é difícil alcançarem alguma maturidade, seja lá o que signifique em seu contexto. De qualquer forma, não acredito que maturidade seja mágica, mas experiência. E só é possível ganhar experiência praticando.
+2. relacionada a tomadas de decisões que não dependam de chefes: as pessoas precisam de alguém, num papel paternalista, que tome decisões por elas.
+   - as pessoas já tomam diversas decisões em sua vida: quem se relacionar, comprar casa ou carro, entrar ou sair em uma empresa, como se alimentar, etc. Podemos voltar a incluí-las nas decisões que afetam seus trabalhos e vida. 
+   - falado isso acima, é importante lembrar que ainda assim há pessoas que não querem ter a responsabilidade da decisão, preferem terceirizar decisões que impactam seu escopo e ter menos 'accountability' por isso. Então, é uma decisão que precisarão tomar: desejamos qual perfil de pessoa?
+   -  e, como qualquer outro sistema, jogo e regras, nem todas as pessoas terão preferência por ele ou aceitarão. Aqui cabe uma [decisão de como seguir em frente](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#como-iniciar-com-o-sistema-contornos).  
+
 ## O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?
 Crie um acordo estrutural no contorno, informando que todas decisões serão tomadas de forma integrativa entre as participantes do contorno.
 
