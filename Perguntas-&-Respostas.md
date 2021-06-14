@@ -114,8 +114,8 @@ O próprio sistema [Contornos] é estruturado para adaptação contínua.
 ## Como medir o impacto de mudanças no design organizacional?
 De forma simplista, eu tentaria saber mais sobre o engajamento das pessoas, o quanto estamos atendendo às necessidades do público que atendemos com nossos produtos e serviços, além de tentar saber se os padrões de tensões organizacionais estão mudando.
 
-- sobre pesquisa de engajamento, poderíamos pensar nas 8 perguntas do Engagement Pulse: https://www.tmbc.com/wp-content/uploads/2021/04/IN0092_Engagement_Pulse_white_paper_r02v01.pdf
-- para medir o quanto estamos atendendo às necessidades do público que fazem sentido para o nosso negócio, poderíamos pensar em uma pesquisa Fit For Purpose (https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers- ebook / dp / B078JFTVS8 /)
+- sobre pesquisa de engajamento, poderíamos pensar nas 8 perguntas do [Engagement Pulse](https://www.tmbc.com/wp-content/uploads/2021/04/IN0092_Engagement_Pulse_white_paper_r02v01.pdf)
+- para medir o quanto estamos atendendo às necessidades do público que fazem sentido para o nosso negócio, poderíamos pensar em uma pesquisa [Fit For Purpose](https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers-ebook/dp/B078JFTVS8/)
 - para avaliar padrões de tensões organizacionais, poderíamos pensar em algo simples como o [Mapa Tentaculus](https://medium.com/tentaculus/mapear-oportunidades-organizacoes-ad66f1b9a913), perguntando para cada aspecto o que tem funcionado bem e o que não tem funcionado bem.
 
 
