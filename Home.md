@@ -121,7 +121,7 @@ A participação em contornos acontece por meio de alocação de pessoas em um d
 
 Necessariamente, todo contorno terá uma guardiã.
 
-É possível indicar o [tipo de energia](#tipo-de-energia-em-contorno) que cada participante terá em um determinado contorno.
+É possível indicar o [tipo de energia](https://github.com/renatoac/contornos/wiki/Apps#tipo-de-energia-em-contorno) que cada participante terá em um determinado contorno.
 
 Qualquer participante de um contorno possui essas **responsabilidades em comum**:
 * perceber e tratar [impulsionadores](#6-impulsionadores) de seu contorno.
