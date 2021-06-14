@@ -2,7 +2,10 @@
 São [acordos estruturais](https://github.com/renatoac/contornos/wiki#491-acordos-estruturais) prontos para resolver algumas necessidades não contempladas, intencionalmente, no sistema operacional [[Contornos]](https://github.com/renatoac/contornos/wiki).
 Um app pode ter dependência de outros app, caso seja especificado.
 
-Além dos Apps contemplados aqui, consulte também [Perguntas e Respostas](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas).
+Além dos Apps contemplados aqui, consulte também: 
+- [Curiosidades](https://github.com/renatoac/contornos/wiki/curiosidades)
+- [Perguntas e Respostas](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas).
+- [Referências](https://github.com/renatoac/contornos/wiki/referências)
 
 # Como utilizar os Apps
 Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos acordos estruturais. 
@@ -500,4 +503,4 @@ A remuneração pode ser por horas fixas pré-definidas na contratação relacio
 
 ## Processo seletivo
 [A ser desenvolvido]
-Enquanto isso, consulte [Referências sobre processo seletivo](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#refer%C3%AAncias-sobre-processo-seletivo)
+Enquanto isso, consulte [Referências sobre processo seletivo](https://github.com/renatoac/contornos/wiki/refer%C3%AAncias#refer%C3%AAncias-sobre-processo-seletivo)
