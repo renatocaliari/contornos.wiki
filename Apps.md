@@ -435,7 +435,7 @@ Caso a nota média seja acima de 2, então:
   * se a última a avaliação a nota foi menor ou igual a 2:
     * a pessoa é convidada a se aconselhar com o [contorno Mentoria](#contorno-mentoria).  
   * se for a segunda vez consecutiva com nota maior que 2:
-    * caso seja uma guardiã, o processo é interrompido para um [processo de nomeação da guardiã](#nomeação-de-guardiã-em-processo-de-reavaliação).
+    * caso seja uma guardiã, o processo é interrompido para um [processo de nomeação da guardiã](#nomea%C3%A7%C3%A3o-de-guardi%C3%A3-em-processo-de-avalia%C3%A7%C3%A3o-em-um-contorno).
     * caso seja uma agente, ela é convidada a sair do contorno. 
 
 #### Estágio de brainstorming de ações
