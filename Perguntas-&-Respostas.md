@@ -73,6 +73,10 @@ Exemplos comparativos, caso o sistema usasse papéis operacionais em vez de cont
 ### Como tomar a decisão?
 Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
 
+Não tente acelerar o uso do sistema antes de buscar uma compreensão compartilhada da motivação de se usar o sistema [Contornos] e do seu funcionamento, e antes de dialogar sobre as preocupações das pessoas. 
+
+Para que a decisão de usar o sistema seja duradoura e potencialize os benefícios desejados, é importante o engajamento das pessoas.
+
 #### Passos para 'implementar'
 1. Convide o público desejado: veja nos tópicos abaixo algumas opções. 
 2. Compartilhe sobre o sistema [Contornos] com esse público, a motivação de usá-lo, e faça uma sessão com espaço para discussão, perguntas e respostas.
