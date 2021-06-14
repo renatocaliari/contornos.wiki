@@ -1,4 +1,4 @@
-# [Versão: 0.6.3]
+# [Versão: 0.6.4]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -7,8 +7,6 @@
 Ele torna desnecessário organogramas hierárquicos e rígidos onde pessoas têm **poder sobre** as outras e cargos que se tornam pesados e difíceis para manter e adaptar. Neste sistema, há uma hierarquia de escopos através de contornos, onde pessoas têm **poder com** as outras em uma gestão distribuída.
 
 Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), que permite você importar ou desenvolver [apps](https://github.com/renatoac/contornos/wiki/apps) (aplicações extras) para o seu contexto, além de adaptar o próprio sistema, se necessário.
-
-O sistema [Contornos] não prevê ou recomenda o uso de metas, por [todos os perigos que elas trazem](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), sendo ele mesmo uma alternativa pela sua própria estrutura e dinâmica. Ao mesmo tempo, não impede que você as utilize.
 
 [Contornos] foi inspirado em [tecnologias sociais validadas](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais), outros conceitos existentes e experiência prática.
 
@@ -298,11 +296,14 @@ Se uma decisão operacional de um contorno:
 Evoluímos para tomar decisões muito rapidamente com base em uma varredura parcial de dados, privilegiando nossas experiências mais recentes ou mais marcantes [[1](https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule), [2](https://en.wikipedia.org/wiki/Recency_bias), [3](https://en.wikipedia.org/wiki/Availability_heuristic)]. Por isso, a intenção é minimizar nossos vieses e aumentar os dados para tomarmos melhores decisões em determinados contextos, como sugerido acima.
 
 ## 4.5 Estratégia (’Como?’)
-A estratégia é uma declaração explícita de **limites de segurança** que facilitem tomadas de decisões, priorizações e experimentos relacionados à razão de existir de um contorno. Nela é possível conter [regras simples, renúncias ou práticas recorrentes](https://github.com/renatoac/contornos/wiki/Dicas,-Perguntas-&-Respostas#refer%C3%AAncias-sobre-estrat%C3%A9gias).
+A estratégia é uma declaração explícita de **limites de segurança** que facilitem tomadas de decisões, priorizações e experimentos relacionados à razão de existir de um contorno. 
+Nela é possível conter [regras simples, renúncias ou práticas recorrentes](https://github.com/renatoac/contornos/wiki/Dicas,-Perguntas-&-Respostas#refer%C3%AAncias-sobre-estrat%C3%A9gias).
 
 A estratégia é proposta pela guardiã do contorno, **alinhada com a estratégia do contorno externo** e definida em decisão integrativa no próprio contorno.
 
-Quando uma estratégia é alterada, é necessário rever os indicadores para que além de trazer informação relacionada à razão de existir do contorno, também possa contemplar a nova estratégia. 
+Quando uma estratégia é alterada, é necessário rever os indicadores para que além de trazer informação relacionada à razão de existir do contorno, também possa contemplar a nova estratégia. Além disso é necessário notificar o contorno externo.
+
+O sistema [Contornos] não prevê ou recomenda o uso de metas, por [todos os perigos que elas trazem](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), sendo ele mesmo uma alternativa pela sua própria estrutura e dinâmica. Ao mesmo tempo, caso deseje se arriscar, é possível utilizar o atributo estratégia para contemplar metas.
 
 ## 4.6 Processo (’Como?’)
 ![processo](https://github.com/renatoac/contornos/blob/main/processo.png)
