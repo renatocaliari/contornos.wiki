@@ -17,7 +17,7 @@ Foi inspirado em um comentário da autora Michelle Holliday sobre as guardiãs d
 
 Saiba mais sobre o livro da autora no artigo [Enxergando organizações como sistemas vivos - Compilado do livro The Age Of Thrivability (A Era da Prosperidade)](https://medium.com/tentaculus/organizacoes-como-sistemas-vivos-80d36e1011f3).
 
-Além dessa curiosidade sobre a fonte de inspiração, utilizei o nome 'Guardiã' para tentar minimizar viés de hierarquia. Guardar um contorno, acredito que evita qualquer possibilidade de parecer 'chefe' ou 'acima' de alguém. A relação de ser guardiã é com algum contorno e não com alguma pessoa.
+Além dessa curiosidade sobre a fonte de inspiração, utilizei o nome 'Guardiã' para tentar minimizar viés de hierarquia. Guardar um contorno, um escopo ou um espaço, acredito que evita qualquer possibilidade de parecer 'chefe' ou 'acima' de alguém. A relação de ser guardiã é com algum contorno e não com alguma pessoa.
 
 ## De onde surgiu a ideia do [papel estrutural de Sinapse](https://github.com/renatoac/contornos/wiki/Apps#papel-estrutural-de-sinapse)?
 A ideia de sorteio de pessoas foi inspirada no processo [Wisdom Council](https://www.wisedemocracy.org/3-wisdom-council-process.html).
