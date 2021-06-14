@@ -8,7 +8,7 @@
 - [Perguntas & Respostas](#perguntas--respostas)
   - [Como iniciar com o sistema Contornos?](#como-iniciar-com-o-sistema-contornos)
     - [Como tomar a decisão?](#como-tomar-a-decisão)
-    - [Formas de começar com o sistema](#formas-de-começar-com-o-sistema)
+    - [Quais as formas de começar com o sistema?](#quais-as-formas-de-começar-com-o-sistema)
     - [Por onde começar?](#por-onde-começar)
     - [Como mapear os contornos?](#como-mapear-os-contornos)
   - [O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?](#o-que-fazer-se-desejamos-tomar-todas-as-decis%C3%B5es-de-um-contorno-de-forma-integrativa)
@@ -90,7 +90,7 @@ Para que a decisão de usar o sistema seja duradoura e potencialize os benefíci
 9. Repita o passo 8, porém, agora, de 15 em 15 dias, até chegarem em 3 meses de experimento.
 10. A partir daí o experimento se torna uma prática padrão e pode continuar sendo adaptado a qualquer momento através de [impulsionadores](https://github.com/renatoac/contornos/wiki#6-impulsionadores).
   
-### Formas de começar com o sistema
+### Quais as formas de começar com o sistema?
 
 #### Desenho atual
 Pode iniciar com o desenho atual, explicitando os escopos existentes em contornos, além de seus atributos, e também acordos.
