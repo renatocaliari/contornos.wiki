@@ -18,9 +18,9 @@
 ## Como iniciar com o sistema Contornos?
 
 ### Como tomar a decisão de usar o sistema?
-Abaixo estão possibilidades, não exaustivas, **ainda em desenvolvimento**.
+Abaixo estão possibilidades, não exaustivas. Não encare isso como algo certo, fácil ou universal, mas como uma alternativa com foco em tornar as intenções e motivações explícitas e engajar as pessoas.
 
-Não tente acelerar o uso do sistema antes de buscar uma compreensão compartilhada da motivação de se usar o sistema [Contornos] e do seu funcionamento, e antes de dialogar sobre as preocupações das pessoas. 
+Não tente acelerar o uso do sistema antes de buscar uma compreensão compartilhada da motivação de se usar o sistema [Contornos] e do seu funcionamento, e antes de dialogar sobre as preocupações das pessoas, e reconhecê-las. 
 
 Para que a decisão de usar o sistema seja duradoura e potencialize os benefícios desejados, é importante o engajamento das pessoas.
 
