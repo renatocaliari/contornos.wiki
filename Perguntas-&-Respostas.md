@@ -67,23 +67,20 @@ Se você deseja implementar apenas em um grupo local da organização:
    - Avisar a elas quais serão os passos para iniciar o novo sistema, como irão identificar se o experimento está indo para um caminho que acreditam ou que está piorando a organização, e o que fará o organização desistir e voltar atrás.
    - Informar como compartilharão evidências e métricas sobre o andamento do experimento com o sistema [Contornos].
    - Decidir se desejam oferecer oportunidade para as pessoas que desejarem sair com a mudança de sistema. Exemplo de oportunidade: ofertar 2 salários a mais caso peçam demissão, além de apoio para realocação no mercado de trabalho. 
-6. Avise que haverá duas rodadas de votos, e que a implementação só irá para frente caso 80% das pessoas votem a favor na segunda rodada, e que, ainda assim as pessoas que votarem contra, serão incluídas em discussões para ajudar a mitigar riscos e preocupações. 
+6. Avise que haverá duas rodadas de votos, e que a implementação só irá para frente caso 80% ou mais das pessoas votem a favor na segunda rodada, e que, ainda assim as pessoas que votarem contra, serão incluídas em discussões para ajudar a mitigar riscos e preocupações. 
 7. Faça uma primeira rodada de votos com uma enquete de "sim" ou "não" a todas as pessoas da organização e pergunte: "Você apoia a implementação do sistema [Contornos]?". Pergunte também o motivo da resposta, dando liberdade para uma resposta aberta com micro-narrativa.
 8. Compartilhe o resultado com toda a organização.
 9. Compartilhe os padrões encontrados nos motivos que as pessoas deram ao responder "sim". Isso pode engajar as pessoas que responderam "não", descobrindo mais motivos percebidos pelas outras pessoas. Caso elas responderam "não" por achar que há outras coisas mais importantes, pode ser um momento delas considerarem que o próprio sistema [Contornos] poderá ajudar resolver o que elas consideravam importante.
 10. Compartilhe os padrões encontrados nos motivos que as pessoas deram ao responder "não", já trazendo propostas de como mitigar os riscos levantados. Ao mesmo tempo, sendo firme no sobre renúncias que serão feitas intencionalmente.
 11. Faça a segunda, e última, rodada de votos com a mesma enquete anterior.
 
--> Se aprovação acima de 80% na segunda rodada:
-
-12. Celebrar com toda a organização um passo importante que tomarão. Lembrar que não será fácil e nem rápido, mas será possível com o apoio das pessoas.
-13. Reconhecer as preocupações das pessoas que votaram "não" na segunda rodada, e não optaram por sair, e dizer que elas serão inclusas no processo para trazer feedback.
-14. Pedir para as pessoas que tinham votado "não" e desejarem se identificar, para formarem um grupo e escolherem 4 representantes, as quais serão consultadas periodicamente para ajudar a mitigar riscos nos 3 primeiros meses, trazerem seus pontos de vista e até ajudarem a fazer o papel de advogado do diabo nas discussões sobre o andamento do experimento com o novo sistema. 
-15. Siga os [passos para 'implementar'](#passos-para-implementar), dessa vez na organização inteira.
-
--> Se não tiver aprovação acima de 80% na segunda rodada:
-
-Decida por iniciar em grupo local, veja mais abaixo.
+| Se aprovação igual ou acima de 80% na segunda rodada | Se não tiver aprovação por ao menos 80% das pessoas |
+| --- | --- |
+| 12. Celebrar com toda a organização um passo importante que tomarão. Lembrar que não será fácil e nem rápido, mas será possível com o apoio das pessoas.<br />
+13. Reconhecer as preocupações das pessoas que votaram "não" na segunda rodada, e não optaram por sair, e dizer que elas serão inclusas no processo para trazer feedback.<br />
+14. Pedir para as pessoas que tinham votado "não" e desejarem se identificar, para formarem um grupo e escolherem 4 representantes, as quais serão consultadas periodicamente para ajudar a mitigar riscos nos 3 primeiros meses, trazerem seus pontos de vista e até ajudarem a fazer o papel de advogado do diabo nas discussões sobre o andamento do experimento com o novo sistema. <br />
+15. Siga os [passos para 'implementar'](#passos-para-implementar), dessa vez na organização inteira. | 12. Celebrar com toda a organização uma decisão de não seguir pois conseguiram fazer isso envolvendo toda a organização. <br /> 13. Decidir se iniciarão o sistema apenas em um grupo local (veja mais abaixo). <br />
+14. Avisar a organização que o experimento será feito em grupos locais. E se outros grupos desejarem, estão convidados também. |
 
 * **grupos que atendem público externo**
 1. Obtenha a aprovação da pessoa na liderança do nível mais alto da hierarquia. 
