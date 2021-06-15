@@ -34,6 +34,7 @@ Para que a decisão de usar o sistema seja duradoura e potencialize os benefíci
 7. Inicie o uso do sistema Contornos nesse contorno. Faça uso de [impulsionadores](https://github.com/renatoac/contornos/wiki#6-impulsionadores), distribuição de decisões operacionais e decisões integrativas para adaptar a estrutura e acordos.
 8. Após 1 semana, faça uma dinâmica para discussão sobre o experimento em pequenos grupos. Sugestão: [world-cafe](http://www.theworldcafe.com/key-concepts-resources/world-cafe-method/). O resultado pode ser, além de reflexões e compreensão compartilhada, novos [impulsionadores](https://github.com/renatoac/contornos/wiki#6-impulsionadores) e novos acordos com decisão integrativa.
 9. Repita o passo 8, porém, agora, de 15 em 15 dias, até chegarem em 3 meses de experimento.
+10. Em cada dinâmica, e em algum canal oficial do público envolvido, compartilhar evidências e métricas do experimento com o sistema [Contornos].
 10. A partir daí o experimento se torna uma prática padrão e pode continuar sendo adaptado a qualquer momento através de [impulsionadores](https://github.com/renatoac/contornos/wiki#6-impulsionadores).
   
 ### Quais as formas de começar com o sistema?
@@ -59,17 +60,30 @@ Se você deseja implementar apenas em um grupo local da organização:
 1. Obtenha a aprovação da pessoa na liderança do nível mais alto da hierarquia. 
 2. Convide a camada mais alta da hierarquia.
 3. Siga os [passos para 'implementar'](#passos-para-implementar).
-4. Caso decidam avançar, compartilhe sobre o sistema [Contornos] com todas as pessoas da organização, informando a motivação. Dê tempo para estudarem e anotarem dúvidas e preocupações. Faça uma sessão com espaço para perguntas e respostas.
-5. Utilize voto majoritário para saber de todas as pessoas da organização quem aceita iniciar o experimento com o sistema [Contornos], explicitando que para continuar terá que ter aprovação acima de 80% das pessoas. Permita que também expressem suas preocupações e também o motivo do voto "sim" ou "não".
+4. Caso decidam avançar, compartilhe sobre o sistema [Contornos] com todas as pessoas da organização, informando a motivação. Dê tempo para estudarem e anotarem dúvidas e preocupações. 
+5. Faça uma sessão com espaço para perguntas e respostas. 
+   - Lembre a elas que não será fácil e nem rápido se forem iniciar com o sistema [Contornos]. Aliás, mudanças de uma organização inteira não são fáceis, e por isso é importante ter as pessoas à bordo. Ter uma compreensão compartilhada do contexto e motivações para o novo sistema é importante.
+   - Lembre a elas que as posições de "chefia" sofrerão alteração, com restrição de autoridade, não mais tendo poder sobre pessoas, porém, a intenção é que as pessoas nessas posições atuais ainda possam ajudar a organização como guardiãs dos escopos que já atendem.
+   - Avisar a elas quais serão os passos para iniciar o novo sistema, como irão identificar se o experimento está indo para um caminho que acreditam ou que está piorando a organização, e o que fará o organização desistir e voltar atrás.
+   - Informar como compartilharão evidências e métricas sobre o andamento do experimento com o sistema [Contornos].
+   - Decidir se desejam oferecer oportunidade para as pessoas que desejarem sair com a mudança de sistema. Exemplo de oportunidade: ofertar 2 salários a mais caso peçam demissão, além de apoio para realocação no mercado de trabalho. 
+6. Avise que haverá duas rodadas de votos, e que a implementação só irá para frente caso 80% das pessoas votem a favor na segunda rodada, e que, ainda assim as pessoas que votarem contra, serão incluídas em discussões para ajudar a mitigar riscos e preocupações. 
+7. Faça uma primeira rodada de votos com uma enquete de "sim" ou "não" a todas as pessoas da organização e pergunte: "Você apoia a implementação do sistema [Contornos]?". Pergunte também o motivo da resposta, dando liberdade para uma resposta aberta com micro-narrativa.
+8. Compartilhe o resultado com toda a organização.
+9. Compartilhe os padrões encontrados nos motivos que as pessoas deram ao responder "sim". Isso pode engajar as pessoas que responderam "não", descobrindo mais motivos percebidos pelas outras pessoas. Caso elas responderam "não" por achar que há outras coisas mais importantes, pode ser um momento delas considerarem que o próprio sistema [Contornos] poderá ajudar resolver o que elas consideravam importante.
+10. Compartilhe os padrões encontrados nos motivos que as pessoas deram ao responder "não", já trazendo propostas de como mitigar os riscos levantados. Ao mesmo tempo, sendo firme no sobre renúncias que serão feitas intencionalmente.
+11. Faça a segunda, e última, rodada de votos com a mesma enquete anterior.
 
--> Se aprovação acima de 80%:
+-> Se aprovação acima de 80% na segunda rodada:
 
-6. Veja se há acordos possíveis de se fazer para minimizar as preocupações e os motivos registrados para as notas "não".
-7. Siga os [passos para 'implementar'](#passos-para-implementar), dessa vez na organização inteira.
+12. Celebrar com toda a organização um passo importante que tomarão. Lembrar que não será fácil e nem rápido, mas será possível com o apoio das pessoas.
+13. Reconhecer as preocupações das pessoas que votaram "não" na segunda rodada, e não optaram por sair, e dizer que elas serão inclusas no processo para trazer feedback.
+14. Pedir para as pessoas que tinham votado "não" e desejarem se identificar, para formarem um grupo e escolherem 4 representantes, as quais serão consultadas periodicamente para ajudar a mitigar riscos nos 3 primeiros meses, trazerem seus pontos de vista e até ajudarem a fazer o papel de advogado do diabo nas discussões sobre o andamento do experimento com o novo sistema. 
+15. Siga os [passos para 'implementar'](#passos-para-implementar), dessa vez na organização inteira.
 
--> Se não tiver aprovação acima de 80%:
+-> Se não tiver aprovação acima de 80% na segunda rodada:
 
-Inicie em grupo local, veja mais abaixo.
+Decida por iniciar em grupo local, veja mais abaixo.
 
 * **grupos que atendem público externo**
 1. Obtenha a aprovação da pessoa na liderança do nível mais alto da hierarquia. 
