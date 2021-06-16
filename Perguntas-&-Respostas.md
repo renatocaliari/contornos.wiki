@@ -54,7 +54,7 @@ Pode iniciar com um novo desenho organizacional.
 #### Em um grupo local
 Se você deseja implementar apenas em um grupo local da organização:
 1. Siga os [passos para 'implementar'](#passos-para-implementar) apenas nesse grupo local.
-2. Caso, o grupo tenha subtimes atualmente, siga os passos do tópico sobre como implementar na [organização inteira](#na-organização-inteira), porém foque apenas do grupo atual para dentro, nos subtimes.
+2. Caso, o grupo tenha subtimes atualmente e desejam usar o sistema neles também, siga os passos do tópico sobre como implementar na [organização inteira](#na-organização-inteira), porém foque apenas do grupo atual para dentro, nos subtimes.
 
 #### Na organização inteira
 * **todas as pessoas à bordo sobre o que irá acontecer e 80% confirmando próximo passo**
