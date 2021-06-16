@@ -1,4 +1,4 @@
-# Sistema [Contornos] - [Versão: 0.6.9]
+# Sistema [Contornos] - [Versão: 0.6.10]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -79,7 +79,7 @@ O sistema está em constante adaptação e refinamento nessa fase experimental.
   - Pessoas que participam das decisões também sofrem o impacto das decisões.
   - Considerar informações das pessoas impactadas que não participam das decisões antes de tomar decisões.
   - Colher reações das pessoas impactadas que não participam das decisões depois de tomar decisões.
-- Disponibilizar e tornar compreensível as informações para todas as pessoas participantes da organização.
+- Disponibilizar e tornar compreensível as informações para todas as pessoas que precisam ou podem se beneficiar dessas informações.
 - Tudo é permitido desde que não seja explicitamente proibido.
 
 # 1. Estrutura organizacional
