@@ -74,7 +74,7 @@ Se você deseja implementar apenas em um grupo local da organização:
 9. Compartilhe o resultado com toda a organização.
 10. Compartilhe os padrões encontrados nos motivos que as pessoas deram ao responder "sim". Isso pode engajar as pessoas que responderam "não", descobrindo mais motivos percebidos pelas outras pessoas. Caso elas responderam "não" por achar que há outras coisas mais importantes, pode ser um momento delas considerarem que o próprio sistema [Contornos] poderá ajudar resolver o que elas consideravam importante.
 11. Compartilhe os padrões encontrados nos motivos que as pessoas deram ao responder "não", já trazendo propostas de como mitigar os riscos levantados. Ao mesmo tempo, sendo firme no sobre renúncias que serão feitas intencionalmente.
-12. Faça a segunda, e última, rodada de votos com a mesma enquete anterior.
+12. Faça a segunda, e última, rodada de votos com a mesma enquete anterior, sem a pergunta sobre o motivo da nota.
 
 | Se aprovação igual ou acima de 80% na segunda rodada | Se não tiver aprovação por ao menos 80% das pessoas |
 | --- | --- |
