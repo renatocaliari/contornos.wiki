@@ -38,7 +38,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Cuidar das pessoas](#cuidar-das-pessoas) 
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Mentoria de Aprendizes](#mentoria-de-aprendizes)
-- [Nomeação de pessoas para um contornos](#nomeação-de-pessoas-para-um-contorno)
+- [Nomeação de pessoas para um contorno](#nomeação-de-pessoas-para-um-contorno)
 - [Avaliação de pessoas](#avalia%C3%A7%C3%A3o-de-pessoas)
   * [Geral: influenciar expectativas de mentoria, parceria ou variações de bônus](#avaliação-geral)
   * [Avaliação em um contorno](#avaliação-em-um-contorno)
