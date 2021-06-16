@@ -215,7 +215,7 @@ Quando chegar o período de reavaliação, ou quando alguma participante do cont
 Uma guardiã para um novo contorno interno é nomeada por decisão integrativa por todas participantes do contorno **externo**.
  
 #### Agente
-Agentes são propostas diretamente pela guardiã ou em processo de nomeação, caso a guardiã opte por isso, porém é necessário decisão integrativa entre participantes do contorno.
+Agentes são propostas diretamente pela guardiã ou em [processo de nomeação](https://github.com/renatoac/contornos/wiki/Apps#nomea%C3%A7%C3%A3o-de-pessoas-para-um-contorno), caso a guardiã opte por isso, porém é necessário decisão integrativa entre participantes do contorno.
 
 Qualquer pessoa pode se candidatar como agente de um contorno a qualquer momento, levando a questão para a guardiã do mesmo. A guardiã do contorno pode negar o pedido ou trazer para decisão integrativa do contorno, caso considere a inclusão da pessoa.
 
@@ -225,7 +225,7 @@ Também, qualquer pessoa pode indicar uma pessoa para o papel estrutural de agen
 Antes de fazer uma proposta de alocação a um novo contorno, se questionem:
 - o quanto de horas desejam que seja investido nesse contorno? e com que frequência?
 
-Ao fazerem uma decisão integrativa de nomeação, se questionem como potencializador de objeção:
+Ao fazerem uma decisão integrativa de [nomeação](https://github.com/renatoac/contornos/wiki/Apps#nomea%C3%A7%C3%A3o-de-pessoas-para-um-contorno), se questionem como potencializador de objeção:
 - a pessoa possui tempo e foco necessários para esse outro contorno? É indicado que a própria pessoa também avalie para possível objeção se está com sobrecarga cognitiva ao estar em muitos contextos diferentes que exigem atividades rotineiras.
 
 ### 3.2.3 Reavaliação de alocação
