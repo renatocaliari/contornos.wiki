@@ -38,6 +38,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
 - [Cuidar das pessoas](#cuidar-das-pessoas) 
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Mentoria de Aprendizes](#mentoria-de-aprendizes)
+- [Nomeação de pessoas para um contornos](#nomeação-de-pessoas-para-um-contorno)
 - [Avaliação de pessoas](#avalia%C3%A7%C3%A3o-de-pessoas)
   * [Geral: influenciar expectativas de mentoria, parceria ou variações de bônus](#avaliação-geral)
   * [Avaliação em um contorno](#avaliação-em-um-contorno)
@@ -354,6 +355,17 @@ Além disso, essas pessoas precisam definir uma frequência de encontros individ
 **Dependência de apps:**
 - [Tipo de energia em contorno](#tipo-de-energia-em-contorno)
 - [Contorno Mentoria](#contorno-mentoria)
+
+## Nomeação de pessoas para um contorno
+O processo de nomeação de pessoas serve para qualquer papel estrutural, exceto para Guardiã, para a qual é [aplicado outro processo](#nomeação-de-guardiã-em-processo-de-avaliação-em-um-contorno).
+
+Para um processo de nomeação não é necessário convergência ou consenso inicial.
+
+Veja os passos para nomeação:
+- Cada pessoa escreve em privado quem nomeia para determinado contorno e função: eu nomeio PESSOA X para preenher esse contorno como [nome do papel estrutural]. Lembre a todas as pessoas que cada uma delas pode se auto nomear.
+- Rodada de anúncio das nomeações: em uma rodada, peça para cada pessoa anunciar sua nomeação e suas razões de forma breve.
+- Rodada de alterações: em uma rodada, ofereça oportunidade das pessoas mudarem sua nomeação. Se alguma pessoa alterar sua nomeação, pergunte se ela deseja compartilhar o que levou a essa mudança.
+- Proposta e decisão integrativa: a guardiã faz uma proposta levando em consideração os nomes e razões que as outras pessoas trouxeram nas nomeações. As participantes fazem uma decisão integrativa por consentimento.
 
 ## Avaliação de pessoas
 
