@@ -78,19 +78,7 @@ Se você deseja implementar apenas em um grupo local da organização:
 
 | Se aprovação igual ou acima de 80% na segunda rodada | Se não tiver aprovação por ao menos 80% das pessoas |
 | --- | --- |
-| 13. Celebrar com toda a organização um passo importante que tomarão. Lembrar que não será fácil e nem rápido, mas será possível com o apoio das pessoas.<br />14. Reconhecer as preocupações das pessoas que votaram "não" na segunda rodada, e não optaram por sair, e dizer que elas serão inclusas no processo para trazer feedback.<br />
-15. Crie um contorno de "Sistema Organizacional".<br />
-16. Determine quem será a guardiã do contorno "Sistema Organizacional" durante o período de 3 meses. Após isso, façam um novo processo de nomeação.<br />
-17. Pedir para as pessoas que tinham votado "não" e desejarem se identificar, para  escolherem 2 representantes.<br />
-  - as representante serão consultadas periodicamente para ajudar a mitigar riscos nos 3 primeiros meses, trazerem seus pontos de vista e até ajudarem a fazer o papel de advogado do diabo nas discussões sobre o andamento do experimento com o novo sistema. <br />
-  - adicione como agentes do novo contorno as 2 representantes. Faça um acordo de que essa participação será apenas por 3 meses.<br />
-18. Peça para a Guardiã nomear mais 3 pessoas para fazerem parte como agente deste contorno. <br />
-19. A partir daqui a evolução do experimento com o sistema Contornos é coordenada pelo contorno "Sistema Organizacional".<br /> 
-20. Siga os [passos para 'implementar'](#passos-para-implementar), dessa vez na organização inteira. 
-
-| 13. Celebrar com toda a organização uma decisão de não seguir pois conseguiram fazer isso envolvendo toda a organização. <br /> 
-14. Decidir se iniciarão o sistema apenas em um [grupo local](#em-um-grupo-local) (veja [aqui](#em-um-grupo-local)). <br />
-15. Avisar a organização que o experimento será feito em grupos locais. E se outros grupos desejarem, estão convidados também. |
+| 13. Celebrar com toda a organização um passo importante que tomarão. Lembrar que não será fácil e nem rápido, mas será possível com o apoio das pessoas.<br />14. Reconhecer as preocupações das pessoas que votaram "não" na segunda rodada, e não optaram por sair, e dizer que elas serão inclusas no processo para trazer feedback.<br />15. Crie um contorno de "Sistema Organizacional".<br />16. Determine quem será a guardiã do contorno "Sistema Organizacional" durante o período de 3 meses. Após isso, façam um novo processo de nomeação.<br />17. Pedir para as pessoas que tinham votado "não" e desejarem se identificar, para  escolherem 2 representantes.<br />  - as representante serão consultadas periodicamente para ajudar a mitigar riscos nos 3 primeiros meses, trazerem seus pontos de vista e até ajudarem a fazer o papel de advogado do diabo nas discussões sobre o andamento do experimento com o novo sistema. <br />  - adicione como agentes do novo contorno as 2 representantes. Faça um acordo de que essa participação será apenas por 3 meses.<br />18. Peça para a Guardiã nomear mais 3 pessoas para fazerem parte como agente deste contorno. <br />19. A partir daqui a evolução do experimento com o sistema Contornos é coordenada pelo contorno "Sistema Organizacional".<br /> 20. Siga os [passos para 'implementar'](#passos-para-implementar), dessa vez na organização inteira. | 13. Celebrar com toda a organização uma decisão de não seguir pois conseguiram fazer isso envolvendo toda a organização. <br />14. Decidir se iniciarão o sistema apenas em um [grupo local](#em-um-grupo-local) (veja [aqui](#em-um-grupo-local)). <br />15. Avisar a organização que o experimento será feito em grupos locais. E se outros grupos desejarem, estão convidados também. |
 
 * **grupos que atendem público externo**
 1. Obtenha a aprovação da pessoa na liderança do nível mais alto da hierarquia. 
