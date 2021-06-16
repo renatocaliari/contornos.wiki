@@ -1,5 +1,5 @@
 - [Início [Contornos]](https://github.com/renatoac/contornos/wiki)
-- [Apps](https://github.com/renatoac/contornos/wiki/Apps)
+- [Apps - Biblioteca de acordos extras](https://github.com/renatoac/contornos/wiki/Apps)
 - [Curiosidades](https://github.com/renatoac/contornos/wiki/curiosidades)
 - [Perguntas & Respostas](https://github.com/renatoac/contornos/wiki/perguntas-&-respostas)
 - [Referências](https://github.com/renatoac/contornos/wiki/referências)
