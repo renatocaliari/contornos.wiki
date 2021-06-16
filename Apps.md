@@ -26,7 +26,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   * [Contorno Mediação de conflitos](#contorno-media%C3%A7%C3%A3o-de-conflitos)
   * [Contorno Escuta](#contorno-escuta)
 - [Processo para propostas](#processo-para-propostas-de-decis%C3%B5es-integrativas)
-  - [Ideação e criação de proposta](#ideação-e-criação-de-proposta)
+  - [Ideação e cocriação de proposta](#ideação-e-cocriação-de-proposta)
   - [Decisão integrativa de proposta](#decisão-integrativa-de-proposta) 
   - [Decisão integrativa assíncrona de proposta](#decisão-integrativa-assíncrona-de-proposta)
 - [Colaboração](#colabora%C3%A7%C3%A3o)
@@ -189,7 +189,7 @@ Contorno para aconselhar, direcionar e treinar em habilidades específicas.
 Contorno com pessoas com intenção de fazer escuta empática, sem aconselhamento.
 
 ## Processo para propostas de decisões integrativas
-### Ideação e criação de proposta
+### Ideação e cocriação de proposta
 Para a criação de uma proposa colaborativa, utilize esse processo:
 
 - **Apresentação do impulsionador com contexto**
@@ -252,7 +252,7 @@ Ao abrir um tópico com alguém, explicite qual é sua intenção:
 - **Escuta**: quando uma pessoa deseja ser escutada ou compreendida por outras. Exemplos de ferramentas para apoiar: perguntas abertas, sumário ou [reflexões](https://nelianafiglie.com.br/blog/tipos-de-reflexao-2/).
 - **Reação** (feedback): quando alguém deseja reações emocionais, opiniões ou ideias, mas não é esperado necessariamente respostas às reações.
 - **Discussão**: quando deseja discutir ideias e pontos de vista.
-- **Criação de proposta**: quando deseja fazer uma [ideação em grupo e criar uma proposta](#ideação-e-criação-de-proposta).
+- **Cocriação de proposta**: quando deseja fazer uma [ideação em grupo e criar uma proposta](#ideação-e-cocriação-de-proposta).
 - **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#7-decis%C3%A3o-integrativa)**: quando há uma proposta a ser decidida de forma integrativa. Se for necessário, explicite qual contorno tem autoridade para decidir ou de qual contorno é esperada a decisão.
 
 #### Rodadas de fala
