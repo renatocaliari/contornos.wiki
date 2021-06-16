@@ -6,7 +6,7 @@
 
 Ele torna desnecessário organogramas hierárquicos e rígidos onde pessoas têm **poder sobre** as outras e cargos que se tornam pesados e difíceis para manter e adaptar. Neste sistema, há uma hierarquia de escopos através de contornos, onde pessoas têm **poder com** as outras em uma gestão distribuída.
 
-Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), que permite você importar ou desenvolver [apps](https://github.com/renatoac/contornos/wiki/apps) (acordos extras pré-definidos) para o seu contexto, além de adaptar o próprio sistema, se necessário.
+Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), que permite você importar [apps](https://github.com/renatoac/contornos/wiki/apps) (acordos extras pré-definidos) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
 [Contornos] foi inspirado em [tecnologias sociais validadas](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais), outros conceitos existentes e experiência prática.
 
