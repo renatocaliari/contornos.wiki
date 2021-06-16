@@ -1,5 +1,5 @@
 - [Como iniciar com o sistema Contornos?](#como-iniciar-com-o-sistema-contornos)
-  - [Como tomar a decisão?](#como-tomar-a-decisão)
+  - [Como tomar a decisão de usar o sistema?](#como-tomar-a-decisão-de-usar-o-sistema)
   - [Quais as formas de começar com o sistema?](#quais-as-formas-de-começar-com-o-sistema)
   - [Por onde começar?](#por-onde-começar)
   - [Como mapear os contornos?](#como-mapear-os-contornos)
