@@ -298,7 +298,7 @@ Se uma decisão operacional de um contorno:
 Evoluímos para tomar decisões muito rapidamente com base em uma varredura parcial de dados, privilegiando nossas experiências mais recentes ou mais marcantes [[1](https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule), [2](https://en.wikipedia.org/wiki/Recency_bias), [3](https://en.wikipedia.org/wiki/Availability_heuristic)]. Por isso, a intenção é minimizar nossos vieses e aumentar os dados para tomarmos melhores decisões em determinados contextos, como sugerido acima.
 
 ## 4.5 Estratégia (’Como?’)
-A estratégia é uma declaração explícita de **limites de segurança** que facilitem tomadas de decisões, priorizações e experimentos relacionados à razão de existir de um contorno. 
+A estratégia é uma declaração explícita de diretrizes ou limites de segurança que facilitem tomadas de decisões, priorizações e experimentos relacionados à razão de existir de um contorno ou uma declaração explícita de priorização. 
 Nela é possível conter [regras simples, renúncias ou práticas recorrentes](https://github.com/renatoac/contornos/wiki/refer%C3%AAncias#refer%C3%AAncias-sobre-estrat%C3%A9gias).
 
 A estratégia é proposta pela guardiã do contorno, **alinhada com a estratégia do contorno externo** e definida em [decisão integrativa](#7-decis%C3%A3o-integrativa) no próprio contorno.
