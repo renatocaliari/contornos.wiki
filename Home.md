@@ -1,4 +1,4 @@
-# Sistema [Contornos] - [Versão: 0.6.10]
+# Sistema [Contornos] - [Versão: 0.6.11]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -181,13 +181,10 @@ A guardiã não pode:
   * ter responsabilidades adicionadas. Para novas responsabilidades crie um contorno interno.
   * contratatar novas pessoas para a organização ou demitir pessoas. 
     * para resolver ambos os casos pode existir um [contorno especial](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais) para isso.
-  * microgerenciar ou violar acordos ou elemetos de controle exclusivo de outro contorno, inclusive contornos internos.
+  * microgerenciar ou violar acordos ou elementos de controle exclusivo de outro contorno, inclusive contornos internos.
   * exigir relatório detalhado exclusivo de alguém sobre tarefas.
     * se a intenção de alguma pessoa, incluindo quem está no papel estrutural de guardiã, é ter atualizações, informações específicas ou projeções de algo sob demanda, ela pode perguntar essas questões a qualquer pessoa diretamente.
     * se o contorno desejar, é possível criar um acordo estrutural sobre rituais de compartilhamento em grupo, seja em reuniões ou através de alguma ferramenta, determinando a frequência para ser realizado.
-  * exigir reuniões um-para-um (1+1) com pessoas do contorno. Qualquer pessoa pode voluntariamente combinar conversar com outras, sem autoridade para criar obrigatoriedade. É possível criar um acordo estrutural em um contorno para definir algo entre as participantes. 
-    * além de uma conversa individual, se a intenção é saber o progresso do que está sendo feito ou direcionar sobre algo, tente utilizar algum espaço comum do contorno -- seja em reunião síncrona ou compartilhamento assíncrono em canal específico. 
-    * se a intenção é aconselhamento em determinado escopo, treinar, apoiar ou realizar escuta, crie [contornos especiais](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais) para isso.
 
 ### 3.1.2 Agente do contorno
 
