@@ -146,7 +146,7 @@ Além desses dois papéis estruturais, é possível instalar [papéis estruturai
   * guardar o espaço do contorno e responder pela razão de existir do mesmo.
 
 #### Participação
-  * toda guardiã de um contorno também é participante do contorno externo como agente.
+  * toda guardiã de um contorno também é participante do contorno externo como [agente](https://github.com/renatoac/contornos/wiki#312-agente-do-contorno).
 
 #### Responsabilidades
   * _todas responsabilidades gerais de participantes de contorno_.
@@ -213,7 +213,7 @@ Quando chegar o período de reavaliação, ou quando alguma participante do cont
 Uma guardiã para um novo contorno interno é nomeada por decisão integrativa por todas participantes do contorno **externo**.
  
 #### Agente
-Agentes são propostas diretamente pela guardiã ou em [processo de nomeação](https://github.com/renatoac/contornos/wiki/Apps#nomea%C3%A7%C3%A3o-de-pessoas-para-um-contorno), caso a guardiã opte por isso, porém é necessário decisão integrativa entre participantes do contorno.
+Para alocar novas agentes no contorno a guardiã faz uma proposta ou pede por um [processo de nomeação](https://github.com/renatoac/contornos/wiki/Apps#nomea%C3%A7%C3%A3o-de-pessoas-para-um-contorno), sendo necessário decisão integrativa entre participantes do contorno.
 
 Qualquer pessoa pode se candidatar como agente de um contorno a qualquer momento, levando a questão para a guardiã do mesmo. A guardiã do contorno pode negar o pedido ou trazer para decisão integrativa do contorno, caso considere a inclusão da pessoa.
 
