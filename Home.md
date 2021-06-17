@@ -146,7 +146,7 @@ Além desses dois papéis estruturais, é possível instalar [papéis estruturai
   * guardar o espaço do contorno e responder pela razão de existir do mesmo.
 
 #### Participação
-  * toda guardiã de um contorno também é participante do contorno externo.
+  * toda guardiã de um contorno também é participante do contorno externo como agente.
 
 #### Responsabilidades
   * _todas responsabilidades gerais de participantes de contorno_.
@@ -192,7 +192,8 @@ A guardiã não pode:
   * evoluir o contorno em direção à razão de existir.
 
 #### Participação
-  * uma agente é participante apenas do contorno onde foi escolhia.
+  * caso a agente não seja também guardiã de algum contorno interno, sua participação é restrita ao contorno como agente.
+  * caso a agente também seja guardiã de algum contorno interno, sua participção acontece tanto no contorno como agente quanto no contorno como guardiã.
 
 #### Responsabilidades
   * _todas responsabilidades gerais de participante de contorno_.
@@ -321,7 +322,6 @@ Regras simples:
 * é necessário [decisão integrativa](#7-decis%C3%A3o-integrativa) para utilizá-lo no contorno.
 * capturar todas as etapas necessárias em um fluxo sem chegar no nível de prever pequenas tarefas. 
 * comece com a pergunta: qual a primeira coisa que é feito ou precisa ser feita quando uma demanda chega? E depois, pergunta: qual a próxima coisa? Continue com essa pergunta até responder a pergunta: o que precisa ser concluído para entregar o resultado?
-
 
 ## 4.7 Elementos de controle exclusivo (’Como?’)
 Cada contorno pode ter elementos (material, digital ou conceitual) de controle exclusivo. Qualquer pessoa de outro contorno que deseje manipular esse elemento, precisará pedir pela ação desejada para as participantes do contorno que detém o controle exclusivo.
