@@ -18,3 +18,23 @@ Essa tabela não traz informações contextuais para quem não conhece tais tecn
 | [indicadores](https://github.com/renatoac/contornos/wiki#48-indicadores-de-sa%C3%BAde-ou-progresso) | [indicadores de saúde ou progresso](https://github.com/renatoac/contornos/wiki#48-indicadores-de-sa%C3%BAde-ou-progresso) | -<br />(não definido como atributo de círculo no [meta-acordo](https://o2.targetteal.com/meta-acordos) mas [prevê possível utilização](https://o2.targetteal.com/meta-acordos#1-5-transparencia)) | -<br />(comentado sobre métricas apenas na avaliação de políticas) | [key metrics](https://sociocracy30.org/_res/practical-guide/S3-practical-guide.pdf) | -<br />(não é um [atributo de papel](https://github.com/holacracyone/Holacracy-Constitution/blob/v5.0-beta2/Holacracy-Constitution.md#11-role-definition) ou círculo mas deixa em aberto caso um papel [colete métricas](https://github.com/holacracyone/Holacracy-Constitution/blob/v5.0-beta2/Holacracy-Constitution.md#21-duty-of-transparency) e processe em reuniões)  
 | reuniões obrigatórias | - | [reunião de círculo (4 modos de uso flexível)](https://o2.targetteal.com/meta-acordos#3-reunioes-de-circulo)  | reunião de círculo (governança + operacional)  | - | reunião de governança e reunião operacional  |
 | extensão da tecnologia | [apps](https://github.com/renatoac/contornos/wiki/Apps) | [padrões](https://o2.targetteal.com/biblioteca/padroes) | - | [padrões](https://illustrations.sociocracy30.org/img/en/framework/pattern-map.png) | [apps](https://www.holacracy.org/apps) |
+
+---
+
+## Outra diferença
+Uma outra diferença entre o sistema [Contornos] e as outras tecnologias é a forma de crescimento do número de participantes de um contorno.
+Em [Contornos], para delimitar um novo escopo dentro de um contorno, só existe a possibilidade de criar um novo contorno. Então, ao alocar mais pessoas para trabalhar nesse novo escopo, no contorno interno, elas participarão apenas desse contorno, como agentes, e por isso não participarão do contorno externo, onde a guardiã participará.
+
+Já nas outras tecnologias, ao delimitar um escopo, é possível criar papel ou círculo. E é comum começar com a criação de um papel em vez de um círculo. Por isso, caso se delimite um novo escopo como papel e aloque várias pessoas no papel, todas elas estarão participando do mesmo círculo maior, favorecendo o crescimento do número de participantes por círculos na organização.
+
+Resumindo:
+- [Contornos] favorece ter menos participantes por contorno. Porém é possível convidar pessoas de contornos internos para participarem como agentes de um contorno externo. 
+  - Por padrão, a tendência é ter menos participantes com alternativa de alocar mais participantes em um contorno de forma intencional e selecionada. 
+- Outras tecnologias sociais favorecem ter mais participantes por contorno ao usar papéis. Porém é possível criar um círculo para englobar as responsabilidades de um papel, alocando as participantes do papel nesse círculo, e deixando apenas uma pessoa participando no círculo externo como elo externo.
+  - O que parece ser comum, é a criação de papel antes de criação de um círculo, e por isso, a tendência é ter mais participantes com a alternativa de criar um círculo para mudar isso.  
+
+## Exemplo
+- No caso do sistema [Contornos]:
+  - Imagine que temos um contorno de Produto. Agora, desejamos criar um contorno de Desenvolvimento. Ao alocar mais pessoas no contorno de Desenvolvimento, não estaremos aumentando o número de participantes do contorno de Produto, pois apenas a guardiã fará parte dele.
+- No caso das outras tecnologias citadas:
+  - No mesmo caso acima, imagine que temos um círculo de Produto. Agora, desejamos criar um papel de desenvolvimento, como opção mais comum. Ao alocar mais pessoas nesse papel, estaremos aumentando o número de participantes do contorno de Produto. A opção seria criar um círculo de desenvolvimento para minimizar o número de participantes no círculo externo.
