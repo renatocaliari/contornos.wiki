@@ -6,10 +6,11 @@ Essa tabela não traz informações contextuais para quem não conhece tais tecn
 É importante lembrar que todos esses elementos e características das tecnologias sociais abaixo podem ser alterados através de decisão integrativa, adicionando ou removendo algo. Aliás, a própria decisão integrativa pode mudar a forma de tomar decisões.
 
 ---
+## Índice
+- [Diferença no favorecimento de número de participantes](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais#diferen%C3%A7a-no-favorecimento-de-n%C3%BAmero-de-participantes)
+- [Tabela comparativa de outras diferenças]
 
-- Diferença no favorecimento de número de participantes
-- Tabela comparativa de outras diferenças
---
+---
 
 ## Diferença no favorecimento de número de participantes
 Uma outra diferença entre o sistema [Contornos] e as outras tecnologias é a forma de crescimento do número de participantes de um contorno.
