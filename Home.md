@@ -2,7 +2,7 @@
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
-[Contornos] é um sistema contendo regras básicas que cuida de aspectos organizacionais para distribuição de decisões e adaptação organizacional contínua.
+[Contornos] é um sistema contendo regras básicas que cuida de aspectos organizacionais para distribuição de decisões e adaptação organizacional contínua que fomentem mais experimentações para dentro, para e com o público interno, e para fora, para e com o público externo.
 
 Ele torna desnecessário organogramas hierárquicos e rígidos onde pessoas têm **poder sobre** as outras e cargos que se tornam pesados e difíceis para manter e adaptar. Neste sistema, há uma hierarquia de escopos através de contornos, onde pessoas têm **poder com** as outras em uma gestão distribuída.
 
@@ -84,6 +84,8 @@ O sistema está em constante adaptação e refinamento nessa fase experimental.
   - Colher reações das pessoas impactadas que não participam das decisões depois de tomar decisões.
 - Disponibilizar e tornar compreensível as informações para todas as pessoas que precisam ou podem se beneficiar dessas informações.
 - Tudo é permitido desde que não seja explicitamente proibido.
+- Mantenha o sistema simples. Simplifique, e simplifique mais.
+  - Apesar do sistema [Contornos] oferecer possibilidade para diversos contexto, cenários e tamanho de organizações, evolua a partir dele mantendo apenas o mínimo de elementos necessários (contornos, acordos, processos, elementos de controle exclusivo, etc) para distribuir decisões, adaptar continuamente.
 
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
@@ -108,7 +110,7 @@ Crie contornos quando:
 
 Regras simples: 
 - desenhe novos contornos a partir de demandas do público, interno ou externo.
-- potencialize a criação de contornos que dependam de entregas recorrentes, previstas e necessárias entre eles (_handover_ ou _handoff_)  dentro de um mesmo contorno externo. 
+- minimize a criação de contornos que dependam de entregas recorrentes, previstas e necessárias entre eles (_handover_ ou _handoff_) que não estejam dentro de um mesmo contorno externo. 
 
 Uma forma que pode ajudar descobrir a necessidade de contornos internos é mapear um [processo existente ou necessário no contorno](#44-processo-como) e observar quais etapas não possuem contornos responsáveis.
 
