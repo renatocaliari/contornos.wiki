@@ -134,9 +134,9 @@ Essa pergunta em geral vem ao menos de duas premissas de quem pergunta:
      - se não permitirmos às pessoas praticarem e experimentarem, é difícil alcançarem alguma maturidade, seja lá o que signifique em seu contexto. De qualquer forma, não acredito que maturidade seja mágica, mas experiência. E só é possível ganhar experiência praticando.
 2. relacionada a tomadas de decisões que não dependam de chefes: as pessoas precisam de alguém, num papel paternalista, que tome decisões por elas.
    - observações:
-     - as pessoas já tomam diversas decisões em sua vida: com quem se relacionar, qual casa ou carro compras (e se desejam comprar), entrar ou sair de uma empresa, como se alimentar, etc. Podemos voltar a incluí-las nas decisões que afetam seus trabalhos e vida. 
+     - as pessoas já tomam diversas decisões em sua vida: com quem se relacionar, qual casa ou carro comprar (e se desejam comprar), entrar ou sair de uma empresa, como se alimentar, etc. Podemos voltar a incluí-las nas decisões que afetam seus trabalhos e vida. 
      - falado isso acima, é importante lembrar que ainda assim há pessoas que não querem ter a responsabilidade da decisão, preferem terceirizar decisões que impactam seu escopo e ter menos 'accountability' por isso. Então, é uma decisão que precisarão tomar: desejamos qual perfil de pessoa?
-     -  e, como qualquer outro sistema, jogo e regras, nem todas as pessoas terão preferência por ele ou aceitarão. Aqui cabe uma [decisão de como seguir em frente](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#como-iniciar-com-o-sistema-contornos).  
+     -  e, como qualquer outro sistema, jogo e regras, nem todas as pessoas terão preferência por ele ou desejarão apoiar esse sistema. Aqui cabe uma [decisão de como seguir em frente](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#como-iniciar-com-o-sistema-contornos).  
 
 ## Como contratar pessoas que desejam um título e poder de chefe, diretor, líder ou de C-level?
 - Primeiro, se questionem: desejam pessoas em busca de título ou pessoas dispostas e engajadas em resolver os desafios de um determinado escopo?
