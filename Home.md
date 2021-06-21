@@ -84,8 +84,8 @@ O sistema está em constante adaptação e refinamento nessa fase experimental.
   - Colher reações das pessoas impactadas que não participam das decisões depois de tomar decisões.
 - Disponibilizar e tornar compreensível as informações para todas as pessoas que precisam ou podem se beneficiar dessas informações.
 - Tudo é permitido desde que não seja explicitamente proibido.
-- Mantenha o sistema simples. Simplifique, e simplifique mais.
-  - Apesar do sistema [Contornos] oferecer possibilidade para diversos contexto, cenários e tamanho de organizações, evolua a partir dele mantendo apenas o mínimo de elementos necessários (contornos, acordos, processos, elementos de controle exclusivo, etc) para distribuir decisões, adaptar continuamente.
+- Mantenha o sistema simples. Simplifique, e depois simplifique mais.
+  - Apesar do sistema [Contornos] oferecer possibilidade para diversos contextos, cenários e tamanho de organizações, evolua a partir dele mantendo apenas o mínimo de elementos necessários (contornos, acordos, processos, elementos de controle exclusivo, etc).
 
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
