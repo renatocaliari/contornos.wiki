@@ -183,7 +183,7 @@ Além desses dois papéis estruturais, é possível instalar [papéis estruturai
 A guardiã não pode:
   * ter responsabilidades adicionadas. Para novas responsabilidades crie um contorno interno.
   * contratatar novas pessoas para a organização ou demitir pessoas. 
-    * para resolver ambos os casos pode existir um [contorno especial](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais) para isso ou um [acordo estrutural](#491-acordos-estruturais) que determine como contratações e demissões serão feitas. Mas isso não é uma responsabilidade da Guardiã e nem está na autoridade deste papel estrutural.
+    * para resolver ambos os casos pode existir um [contorno especial](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais) para isso ou um [acordo estrutural](#491-acordos-estruturais) que determine como contratações e demissões serão feitas. Mas isso não é uma responsabilidade do papel estrutural Guardiã e nem está em sua autoridade.
   * microgerenciar ou violar acordos ou elementos de controle exclusivo de outro contorno, inclusive contornos internos.
   * exigir relatório detalhado **exclusivo** de alguém sobre tarefas.
     * se a intenção de alguma pessoa, incluindo quem está no papel estrutural de guardiã, é ter atualizações, informações específicas ou projeções de algo sob demanda, ela pode perguntar essas questões a qualquer pessoa diretamente.
