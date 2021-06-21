@@ -3,7 +3,7 @@ Essa tabela não traz informações contextuais para quem não conhece tais tecn
 
 Se você não conhece as outras tecnologias sociais, deixo aqui o meu convite para conhecer, aprender e se inspirar nelas também. Vá à [tabela comparativa](#tabela-comparativa-de-outras-diferen%C3%A7as) mais abaixo e clique no link que contém o nome da tecnologia social.
 
-❤️ Agradeço a todas as pessoas e organizações que ajudaram e ajudam a evoluir todas essas outras tecnologias sociais.
+❤️ Agradeço a todas as pessoas e organizações que ajudaram e ajudam a evoluir todas essas tecnologias sociais.
 
 ## Importante
 
