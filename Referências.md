@@ -8,6 +8,7 @@
   - [Referências sobre "progressão" de carreira ou especialidade](#refer%C3%AAncias-sobre-progress%C3%A3o-de-carreira-ou-especialidade)
   - [Referências sobre processo seletivo com dicas sobre modelo assíncrono](#referências-sobre-processo-seletivo)
   - [Referências sobre escuta e diálogo](#referências-sobre-escuta-e-diálogo)
+  - [Referências sobre aprendizado em grupo](#referências-sobre-aprendizado-em-grupo)
   - [Referências sobre organizações e formas de gestão](#refer%C3%AAncias-sobre-organiza%C3%A7%C3%B5es-e-forma-de-gest%C3%A3o)
   - [Referências sobre ferramentas de facilitação](#referências-sobre-ferramentas-de-facilitação)
 
@@ -82,6 +83,10 @@ Alguns livros:
 - Disciplina positiva: O guia clássico para pais e professores que desejam ajudar as crianças a desenvolver autodisciplina, responsabilidade, cooperação e habilidades para resolver problemas - Jane Nelsen
 - Getting to Yes: Negotiating Agreement Without Giving In
 - The Coaching Habit: Say Less, Ask More & Change the Way You Lead Forever
+
+## Referências sobre aprendizado em grupo
+- [Action Learning](https://en.wikipedia.org/wiki/Action_learning)
+- [Working Out Loud](https://workingoutloud.com/)
 
 ## Referências sobre organizações e forma de gestão
 Alguns livros:
