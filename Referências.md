@@ -1,7 +1,7 @@
   - [Referências sobre estratégias](#refer%C3%AAncias-sobre-estrat%C3%A9gias)
   - [Referências sobre tomadas de decisões assíncronas](#referências-sobre-tomada-de-decisões-assíncronas)
   - [Referências sobre mapeamento de processo](#referências-sobre-mapeamento-de-processo)
-  - [Referências sobre topologia de times de tecnologia](#topologia-de-times-de-tecnologia)
+  - [Referências sobre topologia de times de tecnologia](#refer%C3%AAncias-sobre-topologia-de-times-de-tecnologia)
   - [Referências sobre mudanças e experimentação](#refer%C3%AAncias-sobre-mudan%C3%A7as-e-experimenta%C3%A7%C3%A3o)
   - [Referências sobre salários](#referências-sobre-salários)
   - [Referências sobre metas](#referências-sobre-metas)
