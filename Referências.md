@@ -68,6 +68,7 @@ Apesar das referências abaixo não serem apenas sobre mapeamento de processos, 
 - [Creating career progression without management hierarchy](https://medium.com/maptio/creating-career-progression-without-management-hierarchy-22191d32d395)
 - [Say Goodbye To Linear Career Paths](https://corporate-rebels.com/linear-career-paths/)
 - [Role Advice Process](https://teal.ianmartin.com/role-advice-process/)
+- [Progression.fyi - Looking to build clearer career progression for your team?](https://www.progression.fyi/)
 
 ## Referências sobre processo seletivo
 - [Trabalho Distribuído - Processo Seletivo](https://miro.com/app/board/o9J_kussM2M=/?moveToWidget=3074457347474374029&cot=14)
