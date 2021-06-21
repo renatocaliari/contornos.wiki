@@ -8,6 +8,9 @@ Ele torna desnecessário organogramas hierárquicos e rígidos onde pessoas têm
 
 Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), que permite você importar [apps](https://github.com/renatoac/contornos/wiki/apps) (acordos extras pré-definidos) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
+**Mantenha o sistema organizacional simples. Simplifique, e depois simplifique mais.**
+Apesar do sistema [Contornos] oferecer possibilidade para diversos contextos, cenários e tamanhos de organizações, evolua a partir dele mantendo apenas o mínimo de elementos necessários (contornos, acordos, processos, elementos de controle exclusivo, etc).
+
 [Contornos] foi inspirado em [tecnologias sociais validadas](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais), outros conceitos existentes e experiência prática.
 
 Vale lembrar que essa tecnologia social, ou qualquer outra, não funciona como mágica, que ao usar tudo se resolve. Não, longe disso. 
@@ -84,8 +87,6 @@ O sistema está em constante adaptação e refinamento nessa fase experimental.
   - Colher reações das pessoas impactadas que não participam das decisões depois de tomar decisões.
 - Disponibilizar e tornar compreensível as informações para todas as pessoas que precisam ou podem se beneficiar dessas informações.
 - Tudo é permitido desde que não seja explicitamente proibido.
-- Mantenha o sistema simples. Simplifique, e depois simplifique mais.
-  - Apesar do sistema [Contornos] oferecer possibilidade para diversos contextos, cenários e tamanho de organizações, evolua a partir dele mantendo apenas o mínimo de elementos necessários (contornos, acordos, processos, elementos de controle exclusivo, etc).
 
 # 1. Estrutura organizacional
 A estrutura organizacional é definida por contornos. As pessoas parceiras da organização trabalham orientadas por esses contornos, uma hierarquia de especificidade e não de pessoas. 
