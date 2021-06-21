@@ -5,6 +5,7 @@
   - [Referências sobre salários](#referências-sobre-salários)
   - [Referências sobre metas](#referências-sobre-metas)
   - [Referências sobre avaliação de desempenho](#referências-sobre-avaliação-de-desempenho)
+  - [Referências sobre "progressão" de carreira ou especialidade](#)
   - [Referências sobre processo seletivo com dicas sobre modelo assíncrono](#referências-sobre-processo-seletivo)
   - [Referências sobre escuta e diálogo](#referências-sobre-escuta-e-diálogo)
   - [Referências sobre organizações e formas de gestão](#refer%C3%AAncias-sobre-organiza%C3%A7%C3%B5es-e-forma-de-gest%C3%A3o)
@@ -62,6 +63,11 @@ Apesar das referências abaixo não serem apenas sobre mapeamento de processos, 
 
 ## Referências sobre avaliação de desempenho
 - [Os perigos da avaliação de desempenho nas organizações - E porque não usar a famosa Nine-Box](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3)
+
+## Referências sobre "progressão" de carreira ou especialidade
+- [Creating career progression without management hierarchy](https://medium.com/maptio/creating-career-progression-without-management-hierarchy-22191d32d395)
+- [Say Goodbye To Linear Career Paths](https://corporate-rebels.com/linear-career-paths/)
+- [Role Advice Process](https://teal.ianmartin.com/role-advice-process/)
 
 ## Referências sobre processo seletivo
 - [Trabalho Distribuído - Processo Seletivo](https://miro.com/app/board/o9J_kussM2M=/?moveToWidget=3074457347474374029&cot=14)
