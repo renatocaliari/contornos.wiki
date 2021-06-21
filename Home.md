@@ -29,7 +29,7 @@ Ela é apenas uma ferramenta e um meio, como tantos outros, que faz sentido quan
 ---
 
 ### Contato e fase experimental
-Este sistema é desenvolvido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Você pode entrar em contato pelo site: [renatocaliari.com](https://renatocaliari.com/). 
+Até então, este sistema é desenvolvido e mantido por [Cali (Renato Caliari)](https://www.linkedin.com/in/renatocaliari/). Você pode entrar em contato pelo site: [renatocaliari.com](https://renatocaliari.com/). 
 
 O sistema está em constante adaptação e refinamento nessa fase experimental. 
 
