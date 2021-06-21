@@ -45,6 +45,7 @@ Faça uma decisão integrativa no contorno que deseja utilizar e importe-o nos a
   * [Nomeação de Guardiã em processo de avaliação em um contorno](#nomeação-de-guardiã-em-processo-de-avaliação-em-um-contorno)
 - [Remuneração e salários](#remunera%C3%A7%C3%A3o-e-sal%C3%A1rios)
 - [Processo seletivo](#processo-seletivo)
+- [Combinação com outros processos ou tecnologias existentes](#combinação-com-outros-processos-ou-tecnologias-existentes) 
 
 ## Papéis estruturais extras
 ### Papel estrutural de Representante
@@ -517,3 +518,11 @@ A remuneração pode ser por horas fixas pré-definidas na contratação relacio
 ## Processo seletivo
 [A ser desenvolvido]
 Enquanto isso, consulte [Referências sobre processo seletivo](https://github.com/renatoac/contornos/wiki/refer%C3%AAncias#refer%C3%AAncias-sobre-processo-seletivo)
+
+## Combinação com outros processos ou tecnologias existentes
+É possível combinar [Contornos] com a adaptação de outros processos já existentes.
+
+Por exemplo:
+- [Fast Agile](https://www.fastagile.io/method)
+- [Shape Up](https://basecamp.com/shapeup)
+- [Foco & Fôlego](https://medium.com/tentaculus/processo-foco-f-c3-b4lego-atualizado-60c6468160c)
