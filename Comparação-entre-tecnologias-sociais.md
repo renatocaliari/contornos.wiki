@@ -23,10 +23,10 @@ Em [Contornos], para delimitar um novo escopo dentro de um contorno, só existe 
 Já nas outras tecnologias, ao delimitar um escopo, é possível criar papel ou círculo. E é comum começar com a criação de um papel em vez de um círculo. Por isso, caso se delimite um novo escopo como papel e aloque várias pessoas no papel, todas elas estarão participando do mesmo círculo maior, favorecendo o crescimento do número de participantes por círculos na organização.
 
 ### Resumo:
-- [Contornos] favorece ter menos participantes por contorno. Porém é possível convidar pessoas de contornos internos para participarem como agentes de um contorno externo. 
+- [Contornos] favorece ter menos participantes por contorno. Porém, é possível convidar pessoas de contornos internos para participarem como agentes de um contorno externo. 
   - Por padrão, a tendência é ter menos participantes com alternativa de alocar mais participantes em um contorno de forma intencional e selecionada. 
-- Outras tecnologias sociais favorecem ter mais participantes por contorno ao usar papéis. Porém é possível criar um círculo para englobar as responsabilidades de um papel, alocando as participantes do papel nesse círculo, e deixando apenas uma pessoa participando no círculo externo como elo externo.
-  - O que parece ser comum, é a criação de papel antes de criação de um círculo, e por isso, a tendência é ter mais participantes com a alternativa de criar um círculo para mudar isso.  
+- Outras tecnologias sociais favorecem ter mais participantes por contorno quando usam papéis. Porém, é possível criar um círculo para englobar as responsabilidades de um papel, alocando as participantes do papel nesse círculo, e deixando apenas uma pessoa participando no círculo externo como elo externo.
+  - O que parece ser comum, é a criação de papel antes de criação de um círculo, e por isso, a tendência é ter mais participantes por círculo.  
 
 ### Exemplo
 - No caso do sistema [Contornos]:
