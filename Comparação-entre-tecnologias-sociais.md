@@ -1,7 +1,7 @@
 Essa tabela é uma tentativa arriscada e simplista para que as pessoas que conheçam as demais tecnologias listadas possam ter uma noção superficial de comparação sobre os elementos previstos no núcleo de cada tecnologia.
 Essa tabela não traz informações contextuais para quem não conhece tais tecnologias.
 
-Se você não conhece as outras tecnologias sociais, fica aqui um convite para conhecer, aprender e se inspirar nelas também.
+Se você não conhece as outras tecnologias sociais, deixo aqui o meu convite para conhecer, aprender e se inspirar nelas também. Vá à [tabela comparativa](#tabela-comparativa-de-outras-diferen%C3%A7as) mais abaixo e clique no link que contém o nome da tecnologia social.
 
 ## Importante
 
