@@ -2,7 +2,7 @@
   - [Como tomar a decisão de usar o sistema?](#como-tomar-a-decisão-de-usar-o-sistema)
   - [Quais as formas de começar com o sistema?](#quais-as-formas-de-começar-com-o-sistema)
   - [Por onde começar?](#por-onde-começar)
-  - [Como mapear os contornos?](#como-mapear-os-contornos)
+  - [Como mapear os primeiros contornos?](#como-mapear-os-primeiros-contornos)
 - [Como medir o impacto de mudanças no design organizacional?](#como-medir-o-impacto-de-mudanças-no-design-organizacional)
 - [Como definir as responsabilidades de um contorno?](#como-definir-as-responsabilidades-de-um-contorno)
 - [As pessoas precisam ter prévia maturidade para atuar em um sistema assim?](#as-pessoas-precisam-ter-prévia-maturidade-para-atuar-em-um-sistema-assim)
@@ -101,6 +101,7 @@ Se você deseja implementar apenas em um grupo local da organização:
 #### Opções 
 - Mapear [processo e fluxo de valor](#refer%C3%AAncias-sobre-mapeamento-de-processo) do contorno maior em relação à razão de existir da organização.
 - Mapear atividades que as pessoas fazem atualmente e [converter em responsabilidades](#defini%C3%A7%C3%A3o-de-responsabilidades). Após isso, definir os contornos e todos seus atributos.
+- Times de produto/serviço: considere levar em conta o propósito ou job do público que o negócio atende (para ajudar, pode consultar materiais de Fit For Purpose ou Jobs To Be Done, por exemplo), complexidade de um escopo e a modularização dos serviços tecnológicos.
 
 Não acredite que precisará ter uma versão idealizada perfeita. Ela não existe. 
 O próprio sistema [Contornos] é estruturado para adaptação contínua.
