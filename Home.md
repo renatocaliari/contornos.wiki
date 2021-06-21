@@ -1,4 +1,4 @@
-# Sistema [Contornos] - [Versão: 0.6.11]
+# Sistema [Contornos] - [Versão: 0.6.12]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -298,12 +298,15 @@ Se uma decisão operacional de um contorno:
 Evoluímos para tomar decisões muito rapidamente com base em uma varredura parcial de dados, privilegiando nossas experiências mais recentes ou mais marcantes [[1](https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule), [2](https://en.wikipedia.org/wiki/Recency_bias), [3](https://en.wikipedia.org/wiki/Availability_heuristic)]. Por isso, a intenção é minimizar nossos vieses e aumentar os dados para tomarmos melhores decisões em determinados contextos, como sugerido acima.
 
 ## 4.5 Estratégia (’Como?’)
-A estratégia é uma declaração explícita de diretrizes ou limites de segurança que facilitem tomadas de decisões, priorizações e experimentos relacionados à razão de existir de um contorno. 
+A estratégia é uma declaração explícita de diretrizes ou limites de segurança do contorno que facilitam tomadas de decisões, priorizações e experimentos à razão de existir do contorno e que se alinha com a estratégia atual do contorno externo. 
+
 Nela é possível conter [regras simples, renúncias ou práticas recorrentes](https://github.com/renatoac/contornos/wiki/refer%C3%AAncias#refer%C3%AAncias-sobre-estrat%C3%A9gias).
 
 A estratégia é proposta pela guardiã do contorno, **alinhada com a estratégia do contorno externo** e definida em [decisão integrativa](#7-decis%C3%A3o-integrativa) no próprio contorno.
 
-Quando uma estratégia é alterada, é necessário rever os indicadores para que além de trazer informação relacionada à razão de existir do contorno, também possa contemplar a nova estratégia. Além disso é necessário notificar o contorno externo.
+Quando uma estratégia é alterada, é necessário rever os indicadores para que além de trazer informação relacionada à razão de existir do contorno, também possam contemplar a nova estratégia. Além disso é necessário notificar o contorno externo.
+
+A partir daí priorize os projetos que estejam alinhados à nova estratégia. 
 
 O sistema [Contornos] não prevê ou recomenda o uso de metas, por [todos os perigos que elas trazem](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02), sendo ele mesmo uma alternativa pela sua própria estrutura e dinâmica. Ao mesmo tempo, caso deseje se arriscar, é possível utilizar o atributo estratégia para contemplar metas.
 
