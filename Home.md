@@ -416,7 +416,7 @@ Categorias de indicadores:
 - de urgência, com um alvo, em caso excepcional apenas quando for necessário promover uma mudança rápida para salvar o negócio, produto ou serviço.
 
 É recomendado que os indicadores: 
-- sejam relacionados a aspectos de qualidade e quantidade com relação à razão de existir, estratégia, resultado gerado na perspectiva dos clientes do contorno ou engajamento de pessoas.
+- sejam relacionados a aspectos de qualidade e quantidade com relação à razão de existir, estratégia, resultado gerado na perspectiva de clientes do contorno ou engajamento de pessoas.
   - mudanças na estratégia de um contorno levam a adaptações de alguns inidicadores que possam refletir a execução e resultado da estratégia.
   - mudanças na forma que clientes avaliam um resultado levam a adaptações de alguns indicadores que possam refletir a avaliação desse resultado.
 - sejam baseados em resultado e não em atividades (outcome-based e não activity-based).
