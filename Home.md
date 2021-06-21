@@ -8,9 +8,6 @@ Ele torna desnecessário organogramas hierárquicos e rígidos onde pessoas têm
 
 Pense nisso como um sistema operacional enxuto 'open-source' (código aberto), que permite você importar [apps](https://github.com/renatoac/contornos/wiki/apps) (acordos extras pré-definidos) para o seu contexto, além de adaptar o próprio sistema, se necessário.
 
-**Mantenha o sistema organizacional simples. Simplifique, e depois simplifique mais.**
-Apesar do sistema [Contornos] oferecer possibilidade para diversos contextos, cenários e tamanhos de organizações, evolua a partir dele mantendo apenas o mínimo de elementos necessários (contornos, acordos, processos, elementos de controle exclusivo, etc).
-
 [Contornos] foi inspirado em [tecnologias sociais validadas](https://github.com/renatoac/contornos/wiki/Compara%C3%A7%C3%A3o-entre-tecnologias-sociais), outros conceitos existentes e experiência prática.
 
 Vale lembrar que essa tecnologia social, ou qualquer outra, não funciona como mágica, que ao usar tudo se resolve. Não, longe disso. 
