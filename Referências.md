@@ -113,6 +113,7 @@ Alguns livros:
 - Cascades: How to Create a Movement That Drives Transformational Change
 - The Surprising Power of Liberating Structures: Simple Rules to Unleash A Culture of Innovation
 - Motivational Interviewing for Leadership: MI-LEAD
+- MOTIVATIONAL INTERVIEWING FOR LEADERS IN THE HELPING PROFESSIONS
 
 ## Referências sobre ferramentas de facilitação
 - [Going Horizontal Game](https://goinghorizontal.co/game/): The card game that invites us to explore horizontal leadership through real life stories
