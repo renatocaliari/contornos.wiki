@@ -1,6 +1,7 @@
   - [Referências sobre estratégias](#refer%C3%AAncias-sobre-estrat%C3%A9gias)
   - [Referências sobre tomadas de decisões assíncronas](#referências-sobre-tomada-de-decisões-assíncronas)
   - [Referências sobre mapeamento de processo](#referências-sobre-mapeamento-de-processo)
+  - [Referências sobre topologia de times de tecnologia](#topologia-de-times-de-tecnologia)
   - [Referências sobre mudanças e experimentação](#refer%C3%AAncias-sobre-mudan%C3%A7as-e-experimenta%C3%A7%C3%A3o)
   - [Referências sobre salários](#referências-sobre-salários)
   - [Referências sobre metas](#referências-sobre-metas)
@@ -44,6 +45,9 @@ Apesar das referências abaixo não serem apenas sobre mapeamento de processos, 
 
 ### Freedom Map - Crankset Group
 - [FREEDOM MAPPING - JUMPSTART 2020 - The Practice Leader’s Success Toolkit](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjthszU2NrwAhXFrJUCHeZVB5sQFjABegQIAhAD&url=https%3A%2F%2Fwww.dentalspeakerinstitute.com%2Fwp-content%2Fuploads%2F2020%2F01%2FJumpStart-2020-Freedom-Mapping-Worksheet.pdf&usg=AOvVaw0J9ZM9-FNZNJ2UleNsZDSB)
+
+## Referências sobre topologia de times de tecnologia
+- [Team Topologies: Organizing Business and Technology Teams for Fast Flow](https://www.amazon.com/Team-Topologies-Organizing-Business-Technology/dp/1942788819)
 
 ## Referências sobre mudanças e experimentação
 - [Como realizar experimentos organizacionais para promover transformações?](https://medium.com/tentaculus/como-impulsionar-transformacoes-em-uma-organizacao-2ce77777b7ec)
