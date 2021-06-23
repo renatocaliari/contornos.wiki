@@ -99,9 +99,10 @@ Se você deseja implementar apenas em um grupo local da organização:
 
 ### Como mapear os primeiros contornos?
 #### Opções 
-- Mapear [processo e fluxo de valor](#refer%C3%AAncias-sobre-mapeamento-de-processo) do contorno maior em relação à razão de existir da organização.
-- Mapear atividades que as pessoas fazem atualmente e [converter em responsabilidades](#defini%C3%A7%C3%A3o-de-responsabilidades). Após isso, definir os contornos e todos seus atributos.
-- Times de produto/serviço: considere levar em conta o propósito ou job do público que o negócio atende (para ajudar, pode consultar materiais de Fit For Purpose ou Jobs To Be Done, por exemplo), complexidade de um escopo e a modularização dos serviços tecnológicos.
+a. Mapear [processo e fluxo de valor](#refer%C3%AAncias-sobre-mapeamento-de-processo) do contorno maior em relação à razão de existir da organização.
+b. Mapear atividades que as pessoas fazem atualmente e [converter em responsabilidades](#defini%C3%A7%C3%A3o-de-responsabilidades). Após isso, definir os contornos e todos seus atributos.
+c. Times de produto/serviço: levar em conta o propósito, intenção ou job (job-to-be-done) do público que o negócio atende, complexidade de um escopo e a modularização dos serviços tecnológicos. Para ajudar, pode consultar materiais de [Fit For Purpose](https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers/dp/0985305118), [Jobs To Be Done](https://medium.com/tentaculus/jobs-to-be-done-parte-1-42bfdf4875c8) e [Team Topologies](https://www.amazon.com/Team-Topologies-Organizing-Business-Technology-ebook/dp/B07NSF94PC).
+d. Realizar uma "Análise de Redes Organizacionais" e observar o tipo de conexões que existem atualmente.
 
 Não acredite que precisará ter uma versão idealizada perfeita. Ela não existe. 
 O próprio sistema [Contornos] é estruturado para adaptação contínua.
