@@ -99,13 +99,10 @@ Se você deseja implementar apenas em um grupo local da organização:
 
 ### Como mapear os primeiros contornos?
 #### Opções 
-a. Mapear [processo e fluxo de valor](#refer%C3%AAncias-sobre-mapeamento-de-processo) do contorno maior em relação à razão de existir da organização.
-b. Mapear atividades que as pessoas fazem atualmente e [converter em responsabilidades](#defini%C3%A7%C3%A3o-de-responsabilidades). Após isso, definir os contornos e todos seus atributos.
-c. Times de produto/serviço: levar em conta o propósito, intenção ou job (job-to-be-done) do público que o negócio atende, complexidade de um escopo e a modularização dos serviços tecnológicos. Para ajudar, pode consultar materiais de [Fit For Purpose](https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers/dp/0985305118), [Jobs To Be Done](https://medium.com/tentaculus/jobs-to-be-done-parte-1-42bfdf4875c8) e [Team Topologies](https://www.amazon.com/Team-Topologies-Organizing-Business-Technology-ebook/dp/B07NSF94PC).
-d. Realizar uma "Análise de Redes Organizacionais" e observar o tipo de conexões que existem atualmente.
-
-Não acredite que precisará ter uma versão idealizada perfeita. Ela não existe. 
-O próprio sistema [Contornos] é estruturado para adaptação contínua.
+- Realizar uma ["Análise de Redes Organizacionais"](https://www2.deloitte.com/us/en/pages/human-capital/articles/organizational-network-analysis.html) e observar o tipo de conexões que existem atualmente.
+- Mapear [processo e fluxo de valor](#refer%C3%AAncias-sobre-mapeamento-de-processo) do contorno maior em relação à razão de existir da organização.
+- Mapear atividades que as pessoas fazem atualmente e [converter em responsabilidades](#defini%C3%A7%C3%A3o-de-responsabilidades). Após isso, definir os contornos e todos seus atributos.
+- Times de produto/serviço: levar em conta o propósito, intenção ou job (job-to-be-done) do público que o negócio atende, complexidade de um escopo e a modularização dos serviços tecnológicos. Para ajudar, pode consultar materiais de [Fit For Purpose](https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers/dp/0985305118), [Jobs To Be Done](https://medium.com/tentaculus/jobs-to-be-done-parte-1-42bfdf4875c8) e [Team Topologies](https://www.amazon.com/Team-Topologies-Organizing-Business-Technology-ebook/dp/B07NSF94PC).
 
 ## Como medir o impacto de mudanças no design organizacional?
 De forma simplista, eu tentaria saber mais sobre o engajamento das pessoas, o quanto estamos atendendo às necessidades do público que atendemos com nossos produtos e serviços, além de tentar saber se os padrões de tensões organizacionais estão mudando.
