@@ -384,7 +384,7 @@ Regras:
 Afirmações para darem uma nota de 1 a 5:
 - dado o que eu percebo sobre o desempenho da pessoa, e se fosse meu dinheiro, eu sempre recontrataria essa pessoa com a remuneração mais alta em sua faixa. (1–5)
 - eu sempre escolheria esta pessoa para trabalhar junto a mim. (1-5)
-- dado o que é esperado de comportamentos dentro na organização, para mim essa pessoa é um exemplo perfeito do que é esperado. (1-5)
+- dado o que é esperado de comportamentos dentro na organização, para mim essa pessoa é um exemplo perfeito. (1-5)
 
 Aviso:
 - As palavras acima foram selecionadas intencionalmente para favorecer confiabilidade e causar variância nos dados. 
