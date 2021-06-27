@@ -5,6 +5,7 @@
   - [Referências sobre mudanças e experimentação](#refer%C3%AAncias-sobre-mudan%C3%A7as-e-experimenta%C3%A7%C3%A3o)
   - [Referências sobre salários](#referências-sobre-salários)
   - [Referências sobre metas](#referências-sobre-metas)
+  - [Referências sobre indicadores](#referências-sobre-indicadores)
   - [Referências sobre avaliação de desempenho](#referências-sobre-avaliação-de-desempenho)
   - [Referências sobre "progressão" de carreira ou especialidade](#refer%C3%AAncias-sobre-progress%C3%A3o-de-carreira-ou-especialidade)
   - [Referências sobre processo seletivo com dicas sobre modelo assíncrono](#referências-sobre-processo-seletivo)
@@ -65,6 +66,9 @@ Apesar das referências abaixo não serem apenas sobre mapeamento de processos, 
 
 ## Referências sobre metas
 - [O perigo de utilizar metas nas organizações - E se você descobrir que sua empresa não precisa de metas?](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02)
+
+## Referências sobre indicadores
+- [The four types of metrics - Fit For Purpose](https://medium.com/@marciosete/the-four-types-of-metrics-e4c4f477dbaa)
 
 ## Referências sobre avaliação de desempenho
 - [Os perigos da avaliação de desempenho nas organizações - E porque não usar a famosa Nine-Box](https://medium.com/tentaculus/os-perigos-da-avalia%C3%A7%C3%A3o-de-desempenho-nas-organiza%C3%A7%C3%B5es-21a92e261fe3)
