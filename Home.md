@@ -19,7 +19,7 @@ Ela é apenas uma ferramenta e um meio, como tantos outros, que faz sentido quan
 
 ---
 ### Mais informações
-- [Apps](https://github.com/renatoac/contornos/wiki/Apps) - biblioteca de acordos extras pré-definidos prontos para implementar.
+- [Apps](https://github.com/renatoac/contornos/wiki/Apps) - biblioteca de acordos extras pré-definidos para implementar no sistema [Contornos].
 - [Curiosidades](https://github.com/renatoac/contornos/wiki/curiosidades)
 - [Perguntas & Respostas](https://github.com/renatoac/contornos/wiki/perguntas-&-respostas)
   - [Como iniciar com o sistema Contornos?](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#como-iniciar-com-o-sistema-contornos)
