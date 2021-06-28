@@ -382,7 +382,7 @@ Ao mesmo tempo, quanto mais acordos e mais especificidades, a tendência é ter 
 O próprio sistema [Contornos] é um acordo para o desenvolvimento da estrutura organizacional.
 Porém, a partir daí podem ser necessários novos acordos.
 
-Há dois tipos de acordos: estruturais e pessoais. Ambos podem ser adaptados, e qualquer participante do contorno pode sugerir uma proposta de modificação para uma decisão integrativa.
+Há dois tipos de acordos: estruturais e pessoais. Ambos podem ser adaptados, e qualquer participante do contorno pode sugerir uma proposta de modificação.
 
 Regras simples:
 * Crie acordos quando surgirem questões recorrentes que precisem do mesmo tipo de decisão. 
@@ -390,7 +390,7 @@ Regras simples:
 * Acordos são realizados para definir expectativas estruturais ou pessoais a serem cumpridas.
 * Um acordo deve ser criado apenas com [decisão integrativa](#7-decis%C3%A3o-integrativa) entre as participantes do contorno.
 * Os acordos só podem restringir ou criar expectativas dentro do seu próprio contorno e contornos internos desde que não viole o controle exclusivo de outros contornos externos.
-* Se uma proposta de acordo também está relacionada à razão de existir, responsabilidades ou controle exclusivo de outros contornos, é indicado que exista uma avaliação da proposta com as guardiãs desses outros contornos e seja feita uma decisão integrativa com elas. 
+* Se uma proposta de acordo também está relacionada à razão de existir, responsabilidades, estratégia, processo ou elementos de controle exclusivo de outros contornos externos ao contorno atual, é indicado que exista uma avaliação da proposta com as guardiãs desses outros contornos e seja feita uma decisão integrativa com elas. 
 
 **Tempo para reavaliação**
 
