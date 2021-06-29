@@ -105,11 +105,14 @@ Se você deseja implementar apenas em um grupo local da organização:
 - Times de produto/serviço: levar em conta o propósito, intenção ou job (job-to-be-done) do público que o negócio atende, complexidade de um escopo e a modularização dos serviços tecnológicos. Para ajudar, pode consultar materiais de [Fit For Purpose](https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers/dp/0985305118), [Jobs To Be Done](https://medium.com/tentaculus/jobs-to-be-done-parte-1-42bfdf4875c8) e [Team Topologies](https://www.amazon.com/Team-Topologies-Organizing-Business-Technology-ebook/dp/B07NSF94PC).
 
 ## Como medir o impacto de mudanças no design organizacional?
-De forma simplista, eu tentaria saber mais sobre o engajamento das pessoas, o quanto estamos atendendo às necessidades do público que atendemos com nossos produtos e serviços, além de tentar saber se os padrões de tensões organizacionais estão mudando.
-
-- sobre pesquisa de engajamento, poderíamos pensar nas 8 perguntas do [Engagement Pulse](https://www.tmbc.com/wp-content/uploads/2021/04/IN0092_Engagement_Pulse_white_paper_r02v01.pdf).
-- para medir o quanto estamos atendendo às necessidades do público que fazem sentido para o nosso negócio, poderíamos pensar em uma pesquisa como [Fit For Purpose](https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers-ebook/dp/B078JFTVS8/).
-- para avaliar padrões de tensões organizacionais, poderíamos pensar em algo simples como o [Mapa Tentaculus](https://medium.com/tentaculus/mapear-oportunidades-organizacoes-ad66f1b9a913) ou [OS Canvas](https://medium.com/the-ready/the-operating-system-canvas-420b8b4df062), perguntando para cada aspecto o que tem funcionado bem e o que não tem funcionado bem.
+De forma simplista, é possível tentar comparar antes e depois: 
+- o nível de engajamento das pessoas
+  - alternativa de exemplo: 8 perguntas do [Engagement Pulse](https://www.tmbc.com/wp-content/uploads/2021/04/IN0092_Engagement_Pulse_white_paper_r02v01.pdf)
+- o quanto a organização está atendendo às necessidades do público, que faz sentido para o negócio, com os produtos e serviços oferecidos
+  - alternativa de exemplo: pesquisa como [Fit For Purpose](https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers-ebook/dp/B078JFTVS8/)
+- os padrões de tensões organizacionais: estão mudando?
+  - alternativa como exemplo: usar o [Mapa Tentaculus](https://medium.com/tentaculus/mapear-oportunidades-organizacoes-ad66f1b9a913) ou o [OS Canvas](https://medium.com/the-ready/the-operating-system-canvas-420b8b4df062), perguntando para cada aspecto o que tem funcionado bem e o que não tem funcionado bem
+- receita líquida
 
 ## Como definir as responsabilidades de um contorno?
 - Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#492-acordos-pessoais).
