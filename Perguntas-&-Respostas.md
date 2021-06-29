@@ -112,7 +112,6 @@ De forma simplista, é possível tentar comparar antes e depois:
   - alternativa de exemplo: pesquisa como [Fit For Purpose](https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers-ebook/dp/B078JFTVS8/)
 - os padrões de tensões organizacionais: estão mudando?
   - alternativa como exemplo: usar o [Mapa Tentaculus](https://medium.com/tentaculus/mapear-oportunidades-organizacoes-ad66f1b9a913) ou o [OS Canvas](https://medium.com/the-ready/the-operating-system-canvas-420b8b4df062), perguntando para cada aspecto o que tem funcionado bem e o que não tem funcionado bem
-- receita líquida
 
 ## Como definir as responsabilidades de um contorno?
 - Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#492-acordos-pessoais).
