@@ -142,7 +142,7 @@ Essa pergunta em geral vem ao menos de duas premissas de quem pergunta:
 ## Como contratar pessoas que desejam um título e poder de chefe, diretor, líder ou de C-level?
 - Primeiro, se questionem: desejam pessoas em busca de título ou pessoas dispostas e engajadas em resolver os desafios de um determinado escopo?
 - Segundo, em vez de tentar dar um título ou poder concentrado a essa pessoa, compartilhe com ela sobre: 
-  - qual contorno estão fazendo processo seletivo
+  - para qual contorno estão fazendo o processo seletivo
   - quais são as responsabilidades do contorno e os desafios   
   - como funciona o sistema [Contornos] de forma simplificada
   - quais as responsabilidades do papel estrutural Guardiã, no qual ela será alocada
