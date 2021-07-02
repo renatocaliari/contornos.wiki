@@ -2,7 +2,7 @@
 - [Para utilização do sistema Contornos](#para-utilização-do-sistema-contornos)
 - [Para colher reações em massa de pessoas colaboradoras](#para-colher-reações-em-massa-de-pessoas-colaboradoras)
 - [Para votação e enquetes](#para-votação-e-enquetes)
-
+- [Para reuniões facilitadas](#para-reuniões-facilitadas)
 ----
 
 ## Para utilização do sistema Contornos
@@ -25,3 +25,6 @@
 ## Para votação e enquetes
 - [Loomio](https://www.loomio.org/) - Loomio helps your group make better decisions together.
 - [ElectionBuddy](https://electionbuddy.com/) - Every Vote Counts. ElectionBuddy is the easiest way to improve voter engagement, save time, create a better voter experience, and guarantee election integrity.
+
+## Para reuniões facilitadas
+- [Ńavigator](https://navigator.com/) - Navigator brings collaborative agendas, files, notes and action items to every meeting on your calendar.
