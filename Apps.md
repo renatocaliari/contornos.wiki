@@ -212,12 +212,12 @@ Ao apresentar uma proposta para decisão integrativa, utilize esse processo:
 - **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#7-decis%C3%A3o-integrativa)**: 
   - a pessoa proponente busca consentimento oara sua proposta, ajustada ou não.
   - se alguma participante tiver objeção, ela declara à proponente.
-  - grupo valida a objeção. Lembre-se de dar oportunidade à pessoa que levantar uma objeção de aprofundar e revelar mais detalhes conforme surigerem perguntas.
+  - grupo valida a objeção. 
     - Critérios para validar uma objeção:
       1. **demonstra falta de oportunidade adequada para adaptação antes que a proposta cause algum dano comentado na objeção**. 
       2. é **baseada em evidências**. Caso seja algo apenas preditivo, e não passe pelo critério 1, não considere uma objeção válida nesse processo.
       3. **revela dano que só existirá caso a proposta seja colocada em prática**. 
-      4. **revela uma violação dos acordos da organização** ou **dano a algum contorno de expressar sua razão de existir e realizar suas responsabilidades**.
+      4. **revela uma violação dos acordos da organização** ou **revela obstáculos para algum contorno expressar sua razão de existir e realizar suas responsabilidades**.
   - se for uma objeção válida, a proponente deve adaptar a proposta para cuidar das objeções. e, em seguida, o processo volta para o estágio de **esclarecimento** mais acima, onde as pessoas poderão tirar dúvidas sobre as alterações e segue para próximos estágios: reações, ajustes e decisão integrativa.
 
 ### Decisão integrativa assíncrona de proposta
