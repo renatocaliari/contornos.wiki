@@ -1,4 +1,4 @@
-# Sistema [Contornos] - [Versão: 0.7.0]
+# Sistema [Contornos] - [Versão: 0.7.1]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -485,9 +485,12 @@ As possibilidades de impulsionadores são quase que infinitas, surgindo a todo m
 # 7. Decisão integrativa
 Decisão integrativa é um tipo de decisão **em consentimento** envolvendo todas as participantes de uma decisão. Quando não especificado, por padrão, uma decisão integrativa envolve todas participantes de um contorno.
 
-Consentimento não é questão de preferência pessoal e sim de saber se há objeções: algo que coloque em risco os atributos do contorno ou contornos externos (razão de existir, responsabilidades, controle exclusivo)?
+Consentimento não é questão de preferência pessoal e sim de saber se há objeções. 
 
-Duas perguntas para ajudar encontrar objeções para uma proposta: é boa o suficiente por agora e segura o suficiente para experimentar?
+Em contornos há 3 critérios para considerar uma objeção válida:
+  1. Violação ou Obstáculo: **revela uma violação dos acordos da organização** ou **revela obstáculos especificamente para os contornos de quem levantou a objeçãoexpressar sua razão de existir e realizar suas responsabilidades**. Se a pessoa levantar objeção de contornos que ela não participa, não considere uma objeção válida. As guardiãs de cada contorno poderão levantar suas próprias objeções.
+  2. Dano causado pela proposta: **revela dano que só existirá caso a proposta seja colocada em prática** e **que não haverá oportunidade adequada para adaptação antes que a proposta cause o dano**.
+  3. Evidências: é **baseada em evidências**. Caso seja algo apenas preditivo, e não passe pelo critério 1, não considere uma objeção válida nesse processo.
 
 Se houver objeções, a pessoa que fez a proposta deve adaptá-la para integrar as objeções. Se não for possivel, a proposta é arquivada.
 Se houver adaptação, é necessário consentir sobre a alteração com as participantes do contorno.
