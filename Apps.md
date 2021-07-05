@@ -207,9 +207,18 @@ Para a criação de uma proposa colaborativa, utilize esse processo:
 Ao apresentar uma proposta para decisão integrativa, utilize esse processo:
 - **Proposta**: uma proposta escrita é criada para lidar com alguma questão.
 - **Esclarecimento**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, de fazer perguntas para entender à fundo a proposta. Uma pergunta por vez. Assim que surgem perguntas, a pessoa que propõe pode ir respondendo. Se alguma pessoa der opinião ou sugestão, informe-a para salvar isso para o próximo passo. A etapa é apenas para esclarecimento.
-- **Reações**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para oferecer qualquer reação sobre a proposta ou sugestão que possam ajudar a melhorar a proposta. A pessoa proponente escuta todas reações mas não responde a elas.
+- **Reações**: faça uma rodada onde todas as pessoas terão oportunidade, uma a uma, para oferecer qualquer reação sobre a proposta ou sugestão que possam ajudar a melhorar a proposta. A pessoa proponente escuta todas reações mas não precisa responder a elas.
 - **Ajustes**: baseada nas perguntas e reações, a pessoa proponente pode alterar a proposta (ou não) e esclarecer qualquer coisas que ainda não estava explícita e específica.
-- **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#7-decis%C3%A3o-integrativa)**: consentimento + integração de objeções. 
+- **[Decisão integrativa](https://github.com/renatoac/contornos/wiki#7-decis%C3%A3o-integrativa)**: 
+  - a pessoa proponente busca consentimento oara sua proposta, ajustada ou não.
+  - se alguma participante tiver objeção, ela declara à proponente.
+  - grupo valida a objeção. Lembre-se de dar oportunidade à pessoa que levantar uma objeção de aprofundar e revelar mais detalhes conforme surigerem perguntas.
+    - Critérios para validar uma objeção:
+      1. **demonstra falta de oportunidade adequada para adaptação antes que a proposta cause algum dano comentado na objeção**. 
+      2. é **baseada em evidências**. Caso seja algo apenas preditivo, e não passe pelo critério 1, não considere uma objeção válida nesse processo.
+      3. **revela dano que só existirá caso a proposta seja colocada em prática**. 
+      4. **revela uma violação dos acordos da organização** ou **dano a algum contorno de expressar sua razão de existir e realizar suas responsabilidades**.
+  - se for uma objeção válida, a proponente deve adaptar a proposta para cuidar das objeções. e, em seguida, o processo volta para o estágio de **esclarecimento** mais acima, onde as pessoas poderão tirar dúvidas sobre as alterações e segue para próximos estágios: reações, ajustes e decisão integrativa.
 
 ### Decisão integrativa assíncrona de proposta
 
