@@ -66,6 +66,7 @@ Apesar das referências abaixo não serem apenas sobre mapeamento de processos, 
 
 ## Referências sobre metas
 - [O perigo de utilizar metas nas organizações - E se você descobrir que sua empresa não precisa de metas?](https://medium.com/tentaculus/metas-funcoes-perigos-e-alternativas-532a2801ca02)
+- [https://nesslabs.com/smart-goals-pact](SMART goals are not so smart: make a PACT instead)
 
 ## Referências sobre indicadores
 - [The four types of metrics - Fit For Purpose](https://medium.com/@marciosete/the-four-types-of-metrics-e4c4f477dbaa)
