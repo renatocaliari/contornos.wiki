@@ -1,4 +1,4 @@
-# Sistema [Contornos] - [Versão: 0.6.12]
+# Sistema [Contornos] - [Versão: 0.7.0]
 
 ![Contornos Logo](https://github.com/renatoac/contornos/blob/main/logo.png)
 
@@ -414,7 +414,15 @@ Cada contorno possui indicadores, que podem ser compartilhados por mais de um co
 
 Apesar de indicadores raramente fornecerem respostas definitivas, eles promovem conversas e apoiam tomadas de decisão e adaptações usando uma base em comum.
 
-Categorias de indicadores:
+Indicadores podem ser métricas ou uma lista de práticas recorrentes (checklist).
+
+Regras simples:
+- A escolha dos indicadores para um determinado contorno é feita através de decisão integrativa pelo contorno externo, no qual também tem como participante a guardiã do contorno que assumirá os indicadores. 
+- Os indicadores têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno compartilha o último resultado dos indicadores na frequência acordada.
+
+#### Recomendação para indicadores que utilizam métricas
+
+Categorias de métricas:
 - de resultado, na perspectiva de clientes: indicadores que usam em suas tomadas de decisões e escolha dos serviços ou produtos. É possível ter delimitador inferior e/ou superior. Abaixo do limite inferior, não está atendendo necessidades de clientes. Acima do superior pode indicar que clientes não percebem os benefícios a mais e também pode estar super servindo desnecessariamente quando causa prejuízos em outros aspectos do negócio, serviço ou produto.
 - de saúde, para monitorar aspectos importantes do negócio, serviço, produto ou engajameno de pessoas em um contorno. É possível ter determinador inferior e/ou superior, quando há limites conhecidos que indicam o intervalo de saúde. 
 - de urgência, com um alvo, em caso excepcional apenas quando for necessário promover uma mudança rápida para salvar o negócio, produto ou serviço.
@@ -425,10 +433,6 @@ Categorias de indicadores:
   - mudanças na forma que clientes avaliam um resultado levam a adaptações de alguns indicadores que possam refletir a avaliação desse resultado.
 - sejam baseados em resultado e não em atividades (outcome-based e não activity-based).
 - sejam compostos por indicadores iniciais (leading) e atrasados (lagging). Indicadores iniciais nos dizem sobre tendências e sinais preditivos. Indicadores atrasados confirmam uma tendência em andamento, tendo relação com medição de rendimento ("throughput"). Isso inclui, por exemplo, informações se um contorno está resolvendo suas demandas.
-
-Regras simples:
-- A escolha dos indicadores para um determinado contorno é feita através de decisão integrativa pelo contorno externo, no qual também tem como participante a guardiã do contorno que assumirá os indicadores. 
-- Os indicadores têm frequência de compartilhamento sobre atualização definida pelo contorno externo. A guardiã do contorno compartilha o último resultado dos indicadores na frequência acordada.
 
 # 5. Quem define os atributos?
 
