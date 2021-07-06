@@ -145,7 +145,7 @@ Exemplo:
       - Implementação
 
 ## Como medir o impacto de mudanças no design organizacional?
-De forma simplista, é possível tentar comparar antes e depois: 
+De forma simplista e limitada, é possível tentar comparar antes e depois: 
 - o nível de engajamento das pessoas
   - alternativa de exemplo: 8 perguntas do [Engagement Pulse](https://www.tmbc.com/wp-content/uploads/2021/04/IN0092_Engagement_Pulse_white_paper_r02v01.pdf)
 - o quanto a organização está atendendo às necessidades do público, que faz sentido para o negócio, com os produtos e serviços oferecidos
