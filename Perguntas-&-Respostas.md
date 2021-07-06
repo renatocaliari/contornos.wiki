@@ -98,11 +98,13 @@ Se você deseja implementar apenas em um grupo local da organização:
 6. Inicie por outras áreas da organização.
 
 ### Como mapear os primeiros contornos?
-#### Opções 
+#### Opções, podendo usar mais de uma de acordo com a necessidade e escopo
+- Times de produto/serviço: levar em conta a intenção* do público que o negócio atende, complexidade de um escopo e a modularização dos serviços tecnológicos. Para ajudar, pode consultar materiais de [Fit For Purpose](https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers/dp/0985305118), [Jobs To Be Done](https://medium.com/tentaculus/jobs-to-be-done-parte-1-42bfdf4875c8) e [Team Topologies](https://www.amazon.com/Team-Topologies-Organizing-Business-Technology-ebook/dp/B07NSF94PC).
 - Realizar uma ["Análise de Redes Organizacionais"](https://www2.deloitte.com/us/en/pages/human-capital/articles/organizational-network-analysis.html) e observar o tipo de conexões que existem atualmente.
 - Mapear [processo e fluxo de valor](#refer%C3%AAncias-sobre-mapeamento-de-processo) do contorno maior em relação à razão de existir da organização.
 - Mapear atividades que as pessoas fazem atualmente e [converter em responsabilidades](#defini%C3%A7%C3%A3o-de-responsabilidades). Após isso, definir os contornos e todos seus atributos.
-- Times de produto/serviço: levar em conta o propósito, intenção ou job (job-to-be-done) do público que o negócio atende, complexidade de um escopo e a modularização dos serviços tecnológicos. Para ajudar, pode consultar materiais de [Fit For Purpose](https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers/dp/0985305118), [Jobs To Be Done](https://medium.com/tentaculus/jobs-to-be-done-parte-1-42bfdf4875c8) e [Team Topologies](https://www.amazon.com/Team-Topologies-Organizing-Business-Technology-ebook/dp/B07NSF94PC).
+
+*A intenção pode ser entendida como um job de Jobs To Be Done, propósito de Fit For Purpose, padrões de torres ou agrupamento de torres do diagrama Mental Model da Indi Young, etc.
 
 ## Como medir o impacto de mudanças no design organizacional?
 De forma simplista, é possível tentar comparar antes e depois: 
@@ -155,7 +157,7 @@ Qualquer modelo pré-fabricado sobre o desenho de times é falho por natureza ju
 
 Existem inúmeras possibilidades. Não existe receita de bolo ou algo universal.
 
-Para fins meramente de exemplo, a possibilidade abaixo mostra uma mistura de modelo por intenção* de cliente dentro de contorno de produtos/serviços, com contornos de especialização internamente, além de contornos de suporte da organização como um todo, externos ao contorno de produto. É possível diversas outras alternativas, como por exemplo, ter alguns contornos que estão comuns dentro de produto/serviço - atendimento, vendas & marketing, pesquisa, etc - dentro de cada contorno de intenção, caso seja útil e mais eficiente, dependendo da escala da organização.
+Para fins meramente de exemplo, a possibilidade abaixo mostra uma mistura de modelo por intenção* do púbico que o negócio atende delimitado dentro do contorno de produtos/serviços, com contornos de especialização internamente, além de contornos de suporte da organização como um todo, externos ao contorno de produto. É possível diversas outras alternativas, como por exemplo, ter alguns contornos que estão comuns dentro de produto/serviço - atendimento, vendas & marketing, pesquisa, etc - dentro de cada contorno de intenção, caso seja útil e mais eficiente, dependendo da escala da organização.
 
 *A intenção pode ser entendida como um job de Jobs To Be Done, propósito de Fit For Purpose, padrões de torres ou agrupamento de torres do diagrama Mental Model da Indi Young, etc.
 
