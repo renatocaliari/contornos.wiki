@@ -157,7 +157,7 @@ Existem inúmeras possibilidades. Não existe receita de bolo ou algo universal.
 
 Para fins meramente de exemplos, a possibilidade abaixo mostra uma mistura de modelo por intenção* de cliente dentro de contorno de produtos/serviços, com contornos de especialização internamente, além de contornos de suporte da organização como um todo, externos ao contorno de produto. É possível diversas outras alternativas, como por exemplo, ter alguns contornos que estão comuns dentro de produto/serviço - atendimento, vendas & marketing, pesquisa, etc - dentro de cada contorno de intenção, caso seja útil e mais eficiente, dependendo da escala da organização.
 
-*A intenção pode ser entendida como um job de Jobs To Be Done, propósito de Fit For Purpose, torres de Mental Model da Indi Young, etc.
+*A intenção pode ser entendida como um job de Jobs To Be Done, propósito de Fit For Purpose, padrões de torres ou agrupamento de torres do diagrama Mental Model da Indi Young, etc.
 
 Exemplo:
 - Sistema Organizacional
