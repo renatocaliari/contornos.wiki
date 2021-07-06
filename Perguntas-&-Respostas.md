@@ -3,11 +3,11 @@
   - [Quais as formas de começar com o sistema?](#quais-as-formas-de-começar-com-o-sistema)
   - [Por onde começar?](#por-onde-começar)
   - [Como mapear os primeiros contornos?](#como-mapear-os-primeiros-contornos)
+  - [Exemplo de estrutura de contornos](#exemplo-de-estrutura-de-contornos)
 - [Como medir o impacto de mudanças no design organizacional?](#como-medir-o-impacto-de-mudanças-no-design-organizacional)
 - [Como definir as responsabilidades de um contorno?](#como-definir-as-responsabilidades-de-um-contorno)
 - [As pessoas precisam ter prévia maturidade para atuar em um sistema assim?](#as-pessoas-precisam-ter-prévia-maturidade-para-atuar-em-um-sistema-assim)
 - [Como contratar pessoas que desejam um título e poder de chefe, diretor, líder ou de C-level?](#como-contratar-pessoas-que-desejam-um-t%C3%ADtulo-e-poder-de-chefe-diretor-l%C3%ADder-ou-de-c-level)
-- [Exemplo de estrutura de contornos](#exemplo-de-estrutura-de-contornos)
 - [O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?](#o-que-fazer-se-desejamos-tomar-todas-as-decis%C3%B5es-de-um-contorno-de-forma-integrativa)
 - [O que faço se me sentir insegura para tomar uma decisão, mesmo sabendo que o contorno que participo tem autoridade para a decisão?](#o-que-fa%C3%A7o-se-me-sentir-insegura-para-tomar-uma-decis%C3%A3o-mesmo-sabendo-que-o-contorno-que-participo-tem-autoridade-para-a-decis%C3%A3o)
 - [O que faço se alguma pessoa me mandar fazer algo?](#o-que-fa%C3%A7o-se-alguma-pessoa-me-mandar-fazer-algo)
@@ -106,52 +106,7 @@ Se você deseja implementar apenas em um grupo local da organização:
 
 *A intenção pode ser entendida como um job de Jobs To Be Done, propósito de Fit For Purpose, padrões de torres ou agrupamento de torres do diagrama Mental Model da Indi Young, etc.
 
-## Como medir o impacto de mudanças no design organizacional?
-De forma simplista, é possível tentar comparar antes e depois: 
-- o nível de engajamento das pessoas
-  - alternativa de exemplo: 8 perguntas do [Engagement Pulse](https://www.tmbc.com/wp-content/uploads/2021/04/IN0092_Engagement_Pulse_white_paper_r02v01.pdf)
-- o quanto a organização está atendendo às necessidades do público, que faz sentido para o negócio, com os produtos e serviços oferecidos
-  - alternativa de exemplo: pesquisa como [Fit For Purpose](https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers-ebook/dp/B078JFTVS8/)
-- os padrões de tensões organizacionais: estão mudando?
-  - alternativa como exemplo: usar o [Mapa Tentaculus](https://medium.com/tentaculus/mapear-oportunidades-organizacoes-ad66f1b9a913) ou o [OS Canvas](https://medium.com/the-ready/the-operating-system-canvas-420b8b4df062), perguntando para cada aspecto o que tem funcionado bem e o que não tem funcionado bem
-
-## Como definir as responsabilidades de um contorno?
-- Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#492-acordos-pessoais).
-- Evite responsabilidades que são esperadas de qualquer pessoa da organização.
-- Comece com verbo no infinitivo: Corrigir, Definir, Realizar, etc.
-- Explicite e especifique o que é ambíguo
-- Na responsabilidade descreva qual é a participação **ativa** em uma atividade.
-
-**Evite esses verbos:**
-* Aprovar → não use esse verbo ou espere esse tipo de responsabilidade. Responsabilidades não limitam outros contornos. Se deseja limitar o tipo de interação com qualquer artefato organizacional, então utilize-se de [elementos de controle exclusivo](https://github.com/renatoac/contornos/wiki#47-elementos-de-controle-exclusivo-como), [processo](https://github.com/renatoac/contornos/wiki#46-processo-como) ou [acordos estruturais](https://github.com/renatoac/contornos/wiki#491-acordos-estruturais).
-* Alinhar → alinhamento é ambíguo. O que é esperado com o alinhamento? Se aconselhar ou aconselhar alguém? Consultar? Compartilhar informação?
-* Colaborar / Responder pessoas (ou mensagens de pessoas) → já é esperado que elas colaborem e se comuniquem. O que mais é esperado especificamente na colaboração?
-* Garantir / Assegurar → em vez disso explicite como deseja garantir ou assegurar algo para chegar em algo mais específico e prático?
-* Reunir → descubra o que a reunião deseja resolver ou decidir e quais as responsabilidades específicas nisso.
-* Gerenciar pessoas → responsabilidades não podem prever esse tipo de autoridade e poder. O que deseja com gerenciar? Aconselhar, mentorar, treinar? Veja mais sobre [contornos especiais em Apps](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais).
-
-## As pessoas precisam ter prévia maturidade para atuar em um sistema assim?
-Essa pergunta em geral vem ao menos de duas premissas de quem pergunta:
-1. relacionada a maturidade: as pessoas precisam estar 'prontas' ou 'maduras' para algo, antes de praticar esse algo.
-   - observações: 
-     - se não permitirmos às pessoas praticarem e experimentarem, é difícil alcançarem alguma maturidade, seja lá o que signifique em seu contexto. De qualquer forma, não acredito que maturidade seja mágica, mas experiência. E só é possível ganhar experiência praticando.
-2. relacionada a tomadas de decisões que não dependam de chefes: as pessoas precisam de alguém, num papel paternalista, que tome decisões por elas.
-   - observações:
-     - as pessoas já tomam diversas decisões em sua vida: com quem se relacionar, qual casa ou carro comprar (e se desejam comprar), entrar ou sair de uma empresa, como se alimentar, etc. Podemos voltar a incluí-las nas decisões que afetam seus trabalhos e vida. 
-     - falado isso acima, é importante lembrar que ainda assim há pessoas que não querem ter a responsabilidade da decisão, preferem terceirizar decisões que impactam seu escopo e ter menos 'accountability' por isso. Então, é uma decisão que precisarão tomar: desejamos qual perfil de pessoa?
-     -  e, como qualquer outro sistema, jogo e regras, nem todas as pessoas terão preferência por ele ou desejarão apoiar esse sistema. Aqui cabe uma [decisão de como seguir em frente](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#como-iniciar-com-o-sistema-contornos).  
-
-## Como contratar pessoas que desejam um título e poder de chefe, diretor, líder ou de C-level?
-- Primeiro, se questionem: desejam pessoas em busca de título ou pessoas dispostas e engajadas em resolver os desafios de um determinado escopo?
-- Segundo, em vez de tentar dar um título ou poder concentrado a essa pessoa, compartilhe com ela sobre: 
-  - para qual contorno estão fazendo o processo seletivo
-  - quais são as responsabilidades do contorno e os desafios   
-  - como funciona o sistema [Contornos] de forma simplificada
-  - quais as responsabilidades do papel estrutural Guardiã, no qual ela será alocada
-  - quais restrições de poder do papel Guardiã
-  - quais acordos do contorno e da organização
-
-## Exemplo de estrutura de contornos
+### Exemplo de estrutura de contornos
 O desenho de contornos depende e varia pela intenção das pessoas e contexto de uma organização. 
 Qualquer modelo pré-fabricado sobre o desenho de times é falho por natureza justamente por não refletir ou se adequar à realidade. Porém, alguns podem ser úteis para inspirar e iniciar experimentos.
 
@@ -188,6 +143,51 @@ Exemplo:
     - Desenvolvimento
       - Design
       - Implementação
+
+## Como medir o impacto de mudanças no design organizacional?
+De forma simplista, é possível tentar comparar antes e depois: 
+- o nível de engajamento das pessoas
+  - alternativa de exemplo: 8 perguntas do [Engagement Pulse](https://www.tmbc.com/wp-content/uploads/2021/04/IN0092_Engagement_Pulse_white_paper_r02v01.pdf)
+- o quanto a organização está atendendo às necessidades do público, que faz sentido para o negócio, com os produtos e serviços oferecidos
+  - alternativa de exemplo: pesquisa como [Fit For Purpose](https://www.amazon.com/Fit-Purpose-Businesses-Satisfy-Customers-ebook/dp/B078JFTVS8/)
+- os padrões de tensões organizacionais: estão mudando?
+  - alternativa como exemplo: usar o [Mapa Tentaculus](https://medium.com/tentaculus/mapear-oportunidades-organizacoes-ad66f1b9a913) ou o [OS Canvas](https://medium.com/the-ready/the-operating-system-canvas-420b8b4df062), perguntando para cada aspecto o que tem funcionado bem e o que não tem funcionado bem.
+
+## Como definir as responsabilidades de um contorno?
+- Não coloque expectativas de comportamento em responsabilidades. Para isso veja sobre [acordos pessoais](https://github.com/renatoac/contornos/wiki#492-acordos-pessoais).
+- Evite responsabilidades que são esperadas de qualquer pessoa da organização.
+- Comece com verbo no infinitivo: Corrigir, Definir, Realizar, etc.
+- Explicite e especifique o que é ambíguo
+- Na responsabilidade descreva qual é a participação **ativa** em uma atividade.
+
+**Evite esses verbos:**
+* Aprovar → não use esse verbo ou espere esse tipo de responsabilidade. Responsabilidades não limitam outros contornos. Se deseja limitar o tipo de interação com qualquer artefato organizacional, então utilize-se de [elementos de controle exclusivo](https://github.com/renatoac/contornos/wiki#47-elementos-de-controle-exclusivo-como), [processo](https://github.com/renatoac/contornos/wiki#46-processo-como) ou [acordos estruturais](https://github.com/renatoac/contornos/wiki#491-acordos-estruturais).
+* Alinhar → alinhamento é ambíguo. O que é esperado com o alinhamento? Se aconselhar ou aconselhar alguém? Consultar? Compartilhar informação?
+* Colaborar / Responder pessoas (ou mensagens de pessoas) → já é esperado que elas colaborem e se comuniquem. O que mais é esperado especificamente na colaboração?
+* Garantir / Assegurar → em vez disso explicite como deseja garantir ou assegurar algo para chegar em algo mais específico e prático?
+* Reunir → descubra o que a reunião deseja resolver ou decidir e quais as responsabilidades específicas nisso.
+* Gerenciar pessoas → responsabilidades não podem prever esse tipo de autoridade e poder. O que deseja com gerenciar? Aconselhar, mentorar, treinar? Veja mais sobre [contornos especiais em Apps](https://github.com/renatoac/contornos/wiki/Apps#contornos-especiais).
+
+## As pessoas precisam ter prévia maturidade para atuar em um sistema assim?
+Essa pergunta em geral vem ao menos de duas premissas de quem pergunta:
+1. relacionada a maturidade: as pessoas precisam estar 'prontas' ou 'maduras' para algo, antes de praticar esse algo.
+   - observações: 
+     - se não permitirmos às pessoas praticarem e experimentarem, é difícil alcançarem alguma maturidade, seja lá o que signifique em seu contexto. De qualquer forma, não acredito que maturidade seja mágica, mas experiência. E só é possível ganhar experiência praticando.
+2. relacionada a tomadas de decisões que não dependam de chefes: as pessoas precisam de alguém, num papel paternalista, que tome decisões por elas.
+   - observações:
+     - as pessoas já tomam diversas decisões em sua vida: com quem se relacionar, qual casa ou carro comprar (e se desejam comprar), entrar ou sair de uma empresa, como se alimentar, etc. Podemos voltar a incluí-las nas decisões que afetam seus trabalhos e vida. 
+     - falado isso acima, é importante lembrar que ainda assim há pessoas que não querem ter a responsabilidade da decisão, preferem terceirizar decisões que impactam seu escopo e ter menos 'accountability' por isso. Então, é uma decisão que precisarão tomar: desejamos qual perfil de pessoa?
+     -  e, como qualquer outro sistema, jogo e regras, nem todas as pessoas terão preferência por ele ou desejarão apoiar esse sistema. Aqui cabe uma [decisão de como seguir em frente](https://github.com/renatoac/contornos/wiki/Perguntas-&-Respostas#como-iniciar-com-o-sistema-contornos).  
+
+## Como contratar pessoas que desejam um título e poder de chefe, diretor, líder ou de C-level?
+- Primeiro, se questionem: desejam pessoas em busca de título ou pessoas dispostas e engajadas em resolver os desafios de um determinado escopo?
+- Segundo, em vez de tentar dar um título ou poder concentrado a essa pessoa, compartilhe com ela sobre: 
+  - para qual contorno estão fazendo o processo seletivo
+  - quais são as responsabilidades do contorno e os desafios   
+  - como funciona o sistema [Contornos] de forma simplificada
+  - quais as responsabilidades do papel estrutural Guardiã, no qual ela será alocada
+  - quais restrições de poder do papel Guardiã
+  - quais acordos do contorno e da organização
 
 ## O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?
 Crie um acordo estrutural no contorno, informando que todas decisões serão tomadas de forma integrativa entre as participantes do contorno.
