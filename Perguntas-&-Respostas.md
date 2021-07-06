@@ -151,17 +151,21 @@ Essa pergunta em geral vem ao menos de duas premissas de quem pergunta:
 
 ## Exemplo de estrutura de contornos
 O desenho de contornos depende e varia pela intenção das pessoas e contexto de uma organização. 
+Qualquer modelo pré-fabricado sobre o desenho de times é falho por natureza justamente por não refletir ou se adequar à realidade. Porém, alguns podem ser úteis para inspirar e iniciar experimentos.
+
 Existem inúmeras possibilidades. Não existe receita de bolo ou algo universal.
 
-Ainda assim, como exemplo, abaixo está uma possibilidade para inspiração:
+Para fins meramente de exemplos, a possibilidade abaixo mostra uma mistura de modelo por intenção* de cliente dentro de contorno de produtos/serviços, com contornos de especialização internamente, além de contornos de suporte da organização como um todo, externos ao contorno de produto. É possível diversas outras alternativas, como por exemplo, ter alguns contornos que estão comuns dentro de produto/serviço - atendimento, vendas & marketing, pesquisa, etc - dentro de cada contorno de intenção, caso seja útil e mais eficiente, dependendo da escala da organização.
 
+*A intenção pode ser entendida como um job de Jobs To Be Done, propósito de Fit For Purpose, torres de Mental Model da Indi Young, etc.
+
+Exemplo:
 - Sistema Organizacional
   - Design Organizacional & Design de Serviço
 - Cuidado & Aconselhamento
   - Mediação de conflitos
   - Aconselhamento & Mentoria
   - Escuta
-
 - [Manutenção de parceria](https://github.com/renatoac/contornos/wiki/Apps#contorno-manuten%C3%A7%C3%A3o-de-parceria)
 - Financeiro
 - Produto ou Serviço XPTO
@@ -170,9 +174,18 @@ Ainda assim, como exemplo, abaixo está uma possibilidade para inspiração:
   - Pesquisa
   - Conteúdo
   - Parcerias
-  - Desenvolvimento
-    - Design
-    - Implementação
+  - Intenção ABC
+    - Modelagem de iniciativas
+    - Experiência de serviço e produto
+    - Desenvolvimento
+      - Design
+      - Implementação
+  - Intenção DEF
+    - Modelagem de iniciativas
+    - Experiência de serviço e produto
+    - Desenvolvimento
+      - Design
+      - Implementação
 
 ## O que fazer se desejamos tomar todas as decisões de um contorno de forma integrativa?
 Crie um acordo estrutural no contorno, informando que todas decisões serão tomadas de forma integrativa entre as participantes do contorno.
