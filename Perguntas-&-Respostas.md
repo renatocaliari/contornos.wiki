@@ -112,9 +112,11 @@ Qualquer modelo pré-fabricado sobre o desenho de times é falho por natureza ju
 
 Existem inúmeras possibilidades. Não existe receita de bolo ou algo universal.
 
-Para fins meramente de exemplo, a possibilidade abaixo mostra uma mistura de modelo por intenção* do púbico que o negócio atende delimitado dentro do contorno de produtos/serviços, com contornos de especialização internamente, além de contornos de suporte da organização como um todo, externos ao contorno de produto. É possível diversas outras alternativas, como por exemplo, ter alguns contornos que estão comuns dentro de produto/serviço - atendimento, vendas & marketing, pesquisa, etc - dentro de cada contorno de intenção, caso seja útil e mais eficiente, dependendo da escala da organização.
+Para fins ilustrativos, a possibilidade abaixo mostra uma mistura de contornos de suporte da organização como um todo com contornos por intenção* do púbico que o negócio atende delimitado dentro do contorno de produtos/serviços, tendo também contornos de especialização internamente. 
 
-*A intenção pode ser entendida como um job de Jobs To Be Done, propósito de Fit For Purpose, padrões de torres ou agrupamento de torres do diagrama Mental Model da Indi Young, etc.
+É possível diversas outras alternativas, como por exemplo, ter alguns contornos que abaixo estão dentro de produto/serviço - atendimento, vendas & marketing, pesquisa, etc - dentro de cada contorno de intenção, caso seja útil e mais eficiente, dependendo da escala da organização.
+
+*Intenção pode ser entendida como um job de Jobs To Be Done, propósito de Fit For Purpose, padrões de torres ou agrupamento de torres do diagrama Mental Model da Indi Young, etc.
 
 Exemplo:
 - Sistema Organizacional
@@ -125,24 +127,21 @@ Exemplo:
   - Escuta
 - [Manutenção de parceria](https://github.com/renatoac/contornos/wiki/Apps#contorno-manuten%C3%A7%C3%A3o-de-parceria)
 - Financeiro
-- Produto ou Serviço XPTO
+- Produto ou Serviço XPTO (Exemplo: Formação em Tecnologia)
   - Atendimento
   - Vendas e Marketing
   - Pesquisa
   - Conteúdo
   - Parcerias
-  - Intenção ABC
+  - Intenção A de cliente (exemplo: "Aprender tecnologia")
     - Modelagem de iniciativas
     - Experiência de serviço e produto
     - Desenvolvimento
       - Design
       - Implementação
-  - Intenção DEF
-    - Modelagem de iniciativas
-    - Experiência de serviço e produto
-    - Desenvolvimento
-      - Design
-      - Implementação
+  - Intenção B de cliente (exemplo: "Conectar com profissionais do mercado de trabalho")
+  - Intenção C de cliente (exemplo: "Conseguir o primeiro emprego ou fazer transição de carreira")
+  - Intenção D de cliente (exemplo: "Empreender")
 
 ## Como medir o impacto de mudanças no design organizacional?
 De forma simplista e limitada, é possível tentar comparar antes e depois: 
