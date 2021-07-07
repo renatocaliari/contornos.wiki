@@ -127,7 +127,7 @@ Exemplo:
   - Escuta
 - [Manutenção de parceria](https://github.com/renatoac/contornos/wiki/Apps#contorno-manuten%C3%A7%C3%A3o-de-parceria)
 - Financeiro
-- Produto ou Serviço XPTO (Exemplo: Formação em Tecnologia)
+- Produto ou Serviço A (exemplo: "Formação em Tecnologia")
   - Atendimento
   - Vendas e Marketing
   - Pesquisa
